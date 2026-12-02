@@ -548,6 +548,7 @@ def build() -> int:
     recipes = sorted(existing().values(), key=lambda r: r.get("title", "").lower())
     recipes = [r for r in recipes if r.get("title")]
     for r in recipes:
+        r["title"] = clean_title(r["title"])
         r["diet"] = r["dietManual"] if r.get("dietManual") in ("vegan", "vegetarien", "") else diet_of(r)
     OUTPUT.write_text(json.dumps(recipes, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     return len(recipes)
