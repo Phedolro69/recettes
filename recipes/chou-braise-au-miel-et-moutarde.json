@@ -1,0 +1,72 @@
+{
+  "id": "chou-braise-au-miel-et-moutarde",
+  "title": "Chou braisé au miel et moutarde",
+  "url": "https://freethepickle.fr/2026/03/28/chou-braise-miel-moutarde/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 55,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2026/03/CHOU-BRAISE-MIEL-MOUTARDE-1-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit chou vert"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’huile"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "noisette de beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de moutarde à grains"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de moutarde fine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de miel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de vinaigre de cidre"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "c-à-s d’eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "la feta"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "miel"
+    }
+  ],
+  "steps": [],
+  "tags": [],
+  "addedAt": "2026-12-02T16:11:45Z"
+}

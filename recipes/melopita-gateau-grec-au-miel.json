@@ -1,0 +1,64 @@
+{
+  "id": "melopita-gateau-grec-au-miel",
+  "title": "Melopita (gâteau grec au miel)",
+  "url": "https://freethepickle.fr/2025/12/20/melopita-gateau-grec-miel/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 35,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/12/Melopita-LCDM-5-of-6.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "ricotta ou de mizithra"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œufs"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "miel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pointe de vanille en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le zeste d’un citron"
+    },
+    {
+      "qty": 15,
+      "unit": "g",
+      "name": "fécule de maïs"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "miel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "la cannelle en poudre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à 180°C.",
+    "Dans un saladier, mélangez tous les ingrédients jusqu’à obtenir une consistance lisse et homogène.",
+    "Chemisez le moule et versez la préparation dedans.",
+    "Enfournez 35 min, le centre doit être encore un peu flageolant.",
+    "Laissez refroidir complètement avant de démouler.",
+    "Servez la melopita avec une bonne dose de miel et de cannelle."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:10:56Z"
+}

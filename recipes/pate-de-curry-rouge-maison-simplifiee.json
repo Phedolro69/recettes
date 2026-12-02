@@ -1,0 +1,79 @@
+{
+  "id": "pate-de-curry-rouge-maison-simplifiee",
+  "title": "Pâte de curry rouge maison (simplifiée)",
+  "url": "https://freethepickle.fr/2026/04/25/pate-curry-rouge-maison/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2026/04/PATE-DE-CURRY-ROUGE-2-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "petits piments rouges frais"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de galangal frais"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "bâtons de citronnelle"
+    },
+    {
+      "qty": 10,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "échalotes"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "les zestes de 2 citrons verts bio"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de pâte de miso blanc"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-s de sauce soja"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de coriandre moulue"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de cumin moulu"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de sel"
+    }
+  ],
+  "steps": [
+    "Nettoyez les piments, ôtez la tige et les graines.",
+    "Pelez le galangal ou le gingembre",
+    "Coupez les tiges vertes de la citronnelle, ne gardez que le bulbe.",
+    "Pelez l’ail et les échalotes.",
+    "Placez tous les ingrédients dans un mixeur et mixez jusqu’à obtenir une pâte.",
+    "C’est prêt."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:12:21Z"
+}

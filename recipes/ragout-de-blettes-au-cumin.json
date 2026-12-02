@@ -1,0 +1,91 @@
+{
+  "id": "ragout-de-blettes-au-cumin",
+  "title": "Ragoût de blettes au cumin",
+  "url": "https://freethepickle.fr/2026/04/14/ragout-blettes-pommes-de-terre-tomate/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 50,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2026/03/ragout-blettes-pommes-de-terre-tomate-freethepickleRAGOUT-BLETTES-TOMATE-PDT-3-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "échalotes"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "graines de cumin"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "graines de fenouil"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "graines de moutarde"
+    },
+    {
+      "qty": 5,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "paprika fumé"
+    },
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "blettes"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "pommes de terre à chair ferme"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "tomates concassées"
+    },
+    {
+      "qty": 400,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Émincez les échalotes.",
+    "Faites les revenir dans un faitout avec l’huile avec les graines de cumin, fenouil et moutarde.",
+    "Hachez grossièrement l’ail puis ajoutez-le dans le faitout avec le paprika fumé.",
+    "Séparez les côtes et les feuilles de blettes.",
+    "Coupez les côtes en gros tronçons et ajoutez-les dans le faitout.",
+    "Faites revenir 10 min à feu moyen.",
+    "Pendant ce temps, pelez les pommes de terre puis coupez-les en gros morceaux.",
+    "Ajoutez-les dans le faitout avec les tomates et l’eau.",
+    "Salez, mélangez.",
+    "Portez à ébullition puis baissez le feu et couvrez.",
+    "Laissez cuire à petits bouillons jusqu'à ce que les pommes de terre soient tendres, environ 35 min.",
+    "Ajoutez les feuilles de blettes grossièrement hachées et laissez cuire encore 5 min.",
+    "Servez avec du zhoug."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:12:05Z"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "soupe-cremeuse-aux-haricots-blancs-et-kale",
+  "title": "Soupe crémeuse aux haricots blancs et kale",
+  "url": "https://freethepickle.fr/2026/03/26/soupe-cremeuse-aux-haricots-blancs-et-kale/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2026/03/SOUPE-KALE-HARICOTS-BLANCS-3-of-3.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "céleri"
+    },
+    {
+      "qty": 4,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouillon cube"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "haricots blancs cuits ou en conserve"
+    },
+    {
+      "qty": 1.5,
+      "unit": "l",
+      "name": "eau"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "kale"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’un citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Coupez l’oignon, la carotte et le céleri en petits dés.",
+    "Faites chauffer l’huile d’olive dans une grande casserole et ajoutez la feuille de laurier. Faites revenir les légumes à feu moyen pendant quelques minutes.",
+    "Ajoutez l’ail grossièrement haché. Laissez cuire environ 10 minutes.",
+    "Versez l’eau et ajoutez le bouillon cube.",
+    "Portez à ébullition, puis baissez le feu et laissez cuire à petit bouillon pendant 10 minutes à couvert.",
+    "Ajoutez les haricots blancs égouttés et poursuivez la cuisson encore 10 minutes.",
+    "Prélevez deux louches de soupe (avec des haricots) et mixez-les pour obtenir une purée lisse.",
+    "Reversez dans la casserole pour épaissir et apporter du crémeux.",
+    "Ajoutez le kale grossièrement haché et laissez cuire encore 5 minutes.",
+    "En fin de cuisson, versez le jus de citron, salez et poivrez à votre goût.",
+    "Servez la soupe bien chaude, accompagnée d’une cuillerée de picada noix kale sur le dessus."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:11:30Z"
+}

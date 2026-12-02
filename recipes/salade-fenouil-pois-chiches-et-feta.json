@@ -1,0 +1,56 @@
+{
+  "id": "salade-fenouil-pois-chiches-et-feta",
+  "title": "Salade fenouil, pois chiches et feta",
+  "url": "https://freethepickle.fr/2026/08/31/salade-fenouil-pois-chiches-feta-rapide/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2026/07/Salade-fenouil-feta-2-of-2-scaled.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "petits fenouil"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "pois chiches cuits"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "olives noires dénoyautées et coupées"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "ou 200 g de fêta en cubes"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’un citron"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Émincez très finement le fenouil, à la mandoline ou au couteau.",
+    "Assemblez tous les ingrédients.",
+    "C’est prêt ! Effort minimum, fraîcheur maximum 🌵🍋"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:12:42Z"
+}

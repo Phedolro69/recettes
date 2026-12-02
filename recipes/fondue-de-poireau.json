@@ -1,0 +1,51 @@
+{
+  "id": "fondue-de-poireau",
+  "title": "Fondue de poireau",
+  "url": "https://freethepickle.fr/2026/03/17/fondue-de-poireau/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2026/03/fondue-de-poireau-freethepickleFONDUE-DE-POIREAU-1-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "poireaux"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Enlevez les feuilles extérieures abîmées des poireaux si nécessaire.",
+    "Option : coupez le vert (moi, je le garde quasi en entier).",
+    "Fendez les poireaux à l’aide d’un couteau, sur environ ⅓ de leur longueur et passez-les sous l’eau, vert vers le bas, puis rincez entre chaque feuille pour enlever la terre. Il n’y a pas de terre dans le blanc des poireaux.",
+    "Émincez très finement les poireaux.",
+    "Faites fondre le beurre avec l’huile d’olive à feu doux dans un faitout.",
+    "Versez les poireaux dedans et remuez. Si vous utilisez du thym, ou un autre aromatique, c’est le moment de l’ajouter.",
+    "La cuisson se fait à feu doux et à couvert. Remuez régulièrement. Comptez environ 25 min.",
+    "Salez et poivrez en fin de cuisson."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:11:16Z"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "zhoug-coriandre-et-menthe",
+  "title": "Zhoug coriandre et menthe",
+  "url": "https://freethepickle.fr/2026/03/31/zhoug-coriandre-et-menthe/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2026/03/zhoug-coriandre-et-menthe-freethepickleZHOUG-MENTHE-CORIANDRE-1-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "piment vert"
+    },
+    {
+      "qty": 1,
+      "unit": "botte",
+      "name": "coriandre"
+    },
+    {
+      "qty": 3,
+      "unit": "branche",
+      "name": "menthe"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cumin en poudre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "graines de coriandre en poudre"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "yaourt grec"
+    }
+  ],
+  "steps": [
+    "Mixez tous les ingrédients, sauf le yaourt.",
+    "Quand vous obtenez une consistance relativement lisse, vous pouvez ajouter le yaourt (si vous en utilisez) et mélangez à la main.",
+    "Laissez reposer un peu avant de servir."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:11:59Z"
+}

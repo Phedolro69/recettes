@@ -1,0 +1,49 @@
+{
+  "id": "sauce-gyoza",
+  "title": "Sauce gyoza",
+  "url": "https://freethepickle.fr/2026/04/11/sauce-gyoza/",
+  "source": "freethepickle.fr",
+  "prepTime": 1,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2026/03/SAUCE-GYOZA-1-of-1.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de sauce soja"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de vinaigre de riz"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’huile de sésame toasté"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d’eau"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de graines de sésame"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "flocons de piment optionnel"
+    }
+  ],
+  "steps": [
+    "Mélangez tous les ingrédients."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:11:56Z"
+}

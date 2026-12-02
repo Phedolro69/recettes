@@ -1,0 +1,97 @@
+{
+  "id": "ragout-de-lentilles-a-la-harissa",
+  "title": "Ragoût de lentilles à la harissa",
+  "url": "https://freethepickle.fr/2026/02/19/ragout-de-lentilles-a-la-harissa/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": null,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2026/02/ragout-lentilles-harissa-free-the-pickle-RAGOUT-LENTILLES-HARISSA-5-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oignons"
+    },
+    {
+      "qty": 4,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "paprika fumé"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "cumin moulu"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "fenugrec moulu"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "harissa"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "butternut"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "chou-fleur"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "lentilles vertes"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "tomates en conserve"
+    },
+    {
+      "qty": 800,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 200,
+      "unit": "ml",
+      "name": "crème végétale au choix"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Émincez les oignons puis hachez grossièrement l’ail.",
+    "Faites-les revenir dans un faitout quelques minutes dans l’huile d’olive avec les épices.",
+    "Pelez et coupez la butternut en gros morceaux.",
+    "Cassez le chou-fleur en gros morceaux.",
+    "Ajoutez la harissa et les légumes dans le faitout et faites revenir 5 min.",
+    "Ajoutez les tomates et l’eau. Ne salez pas tout de suite, cela empêcherait les lentilles de cuire correctement.",
+    "Portez à ébullition, baissez le feu, couvrez et laissez mijoter à petits bouillons jusqu’à ce que les lentilles soient cuites, env 30min.",
+    "Ajoutez la crème, le sel et le poivre. Mélangez.",
+    "Servez avec du riz ou une autre céréale."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:11:12Z"
+}

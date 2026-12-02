@@ -1,0 +1,91 @@
+{
+  "id": "legumes-d-hiver-facon-couscous",
+  "title": "Légumes d’hiver façon couscous",
+  "url": "https://freethepickle.fr/2025/11/30/legumes-hiver-couscous/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/11/Legumes-facon-couscous-5-of-5.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "céleri"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "bombées de ras al hanout"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "concentré de tomate"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "carottes"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "navets"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "bouillon cube de légumes"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "pois chiches cuits et égouttés"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "semoule"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "harissa"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "et en fonction des goûts : raisins secs"
+    }
+  ],
+  "steps": [
+    "Hachez l’oignon et le céleri (moi je mets les feuilles aussi).",
+    "Faites-les revenir dans un faitout avec l’huile et le ras al hanout.",
+    "Détaillez les légumes racines en bûchettes.",
+    "Quand les oignons sont dorés, ajoutez le concentré de tomates et les légumes.",
+    "Ajoutez l’eau pour couvrir complètement les légumes et le demi bouillon cube. Salez.",
+    "Portez à ébullition puis baissez le feu, couvrez et laissez cuire à petits bouillons 25-30min.",
+    "Quand les légumes sont tendres, ajoutez les pois chiches et laissez cuire encore 5min.",
+    "Servez avec de la semoule, de la harissa et les accompagnements de votre choix."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:10:36Z"
+}

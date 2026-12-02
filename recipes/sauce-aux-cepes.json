@@ -1,0 +1,84 @@
+{
+  "id": "sauce-aux-cepes",
+  "title": "Sauce aux cèpes",
+  "url": "https://freethepickle.fr/2025/11/13/sauce-aux-cepes/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/11/sauce-aux-cepes-free-the-pickleSauce-cepes-1-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "cèpes déshydratés"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "échalotes"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 200,
+      "unit": "ml",
+      "name": "vin blanc"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "eau de trempage des cèpes"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "cognac"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "bouillon cube de légumes"
+    },
+    {
+      "qty": 300,
+      "unit": "ml",
+      "name": "crème"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "miso blanc ou de moutarde fine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Placez les cèpes dans un bol et versez de l’eau bouillante dessus.",
+    "Laissez-les se réhydrater pendant 15 à 20 min (ou selon les indications du paquet).",
+    "Égouttez-les et conservez 100ml d’eau de trempage.",
+    "Hachez finement l’ail et les échalotes.",
+    "Faites fondre le beurre dans une casserole, puis ajoutez-les. Laissez revenir à feu moyen jusqu’à ce qu’ils deviennent translucides et commencent à dorer.",
+    "Si les cèpes sont en gros morceaux, hachez-les grossièrement.",
+    "Ajoutez-les dans la casserole et faites revenir 5 à 6 minutes en remuant régulièrement.",
+    "Déglacez avec le vin blanc, puis ajoutez 100 ml de l’eau de trempage des cèpes, le cognac (si utilisé) et le demi-bouillon cube.",
+    "Laissez mijoter à feu doux jusqu’à réduction de moitié (env 10min).",
+    "Versez ensuite la crème, salez légèrement, poivrez, et laissez cuire à petit bouillon pendant 5 min, en remuant de temps en temps.",
+    "En fin de cuisson, ajoutez le miso blanc (ou la moutarde), mélangez bien, et servez bien chaud."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:10:16Z"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "sauce-aux-echalotes-toute-simple",
+  "title": "Sauce aux échalotes toute simple",
+  "url": "https://freethepickle.fr/2025/11/15/sauce-aux-echalotes-toute-simple/",
+  "source": "freethepickle.fr",
+  "prepTime": null,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/11/sauce-aux-echalotes-toute-simple-free-the-pickleSauce-echalotes-1-of-1.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "échalotes"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "cognac"
+    },
+    {
+      "qty": 200,
+      "unit": "ml",
+      "name": "vin rouge"
+    },
+    {
+      "qty": 300,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouillon cube de légumes"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "fécule de maïs"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Émincez les échalotes finement.",
+    "Faites-les revenir dans le beurre avec le thym jusqu’à ce qu'elles commencent tout juste à dorer.",
+    "Déglacez avec le cognac.",
+    "Ajoutez le vin rouge, l’eau et le bouillon cube.",
+    "Laissez cuire à petits bouillons 10-15min, jusqu’à ce que la sauce réduise de moitié.",
+    "Dans un petit bol, mélangez la fécule et l’eau et versez dans la sauce.",
+    "Laissez cuire encore 5min. Et c’est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:10:28Z"
+}

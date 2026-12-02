@@ -1,0 +1,86 @@
+{
+  "id": "muffins-chocolat-potimarron",
+  "title": "Muffins chocolat potimarron",
+  "url": "https://freethepickle.fr/2026/02/12/muffins-chocolat-potimarron/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 12,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/12/Muffins-potimarron-chocolat-3-of-3.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat noir pâtissier"
+    },
+    {
+      "qty": 30,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "purée de potimarron"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œufs"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "poudre d’amande"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pointe de vanille en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile végétale"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "pépites de chocolat"
+    }
+  ],
+  "steps": [
+    "Pelez le potimarron, coupez-le en morceaux et faites-le cuire à la vapeur. Réduisez-le en purée.",
+    "Faites fondre le chocolat noir au bain-marie avec le lait. Une fois le mélange bien lisse, ajoutez la purée de potimarron et mélangez.",
+    "Préchauffez le four à 180 °C.",
+    "Dans un saladier, battez les œufs avec le sucre. Ajoutez-y la préparation chocolat-potimarron.",
+    "Incorporez ensuite la poudre d’amande, la farine, la vanille, le sel, la levure chimique et l’huile. Mélangez mais sans trop insister.",
+    "Ajoutez les pépites de chocolat dans la pâte, en gardant éventuellement une partie pour saupoudrer sur le dessus.",
+    "Répartissez la préparation dans des moules à muffins et enfournez 15 à 20 min, selon la taille des moules.",
+    "Laissez tiédir avant de déguster."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:11:00Z"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "picada-noix-kale",
+  "title": "Picada noix kale",
+  "url": "https://freethepickle.fr/2026/03/24/picada-noix-kale/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2026/03/picada-noix-kale-freethepicklePICADA-KALE-NOIX-2-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "noix"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piment en flocons"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "feuilles de kale"
+    },
+    {
+      "qty": 80,
+      "unit": "ml",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Placez tous les ingrédients dans un petit mixeur et mixez jusqu’à obtenir une consistance proche d’un pesto."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:11:23Z"
+}

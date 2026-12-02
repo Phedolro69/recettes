@@ -1,0 +1,77 @@
+{
+  "id": "cake-potimarron-chocolat-vegan",
+  "title": "Cake potimarron chocolat vegan",
+  "url": "https://freethepickle.fr/2025/12/05/cake-potimarron-chocolat-vegan/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 50,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/12/Cake-potimarron-vegan-3-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "purée de potimarron"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 120,
+      "unit": "ml",
+      "name": "huile végétale tournesol"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "lait végétal"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c d’extrait de vanille"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "poudre d’amande"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "pépites de chocolat"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "noix concassées"
+    }
+  ],
+  "steps": [
+    "Pelez et coupez le potimarron et faites-le cuire à la vapeur.",
+    "Réduisez-le en purée.",
+    "Préchauffer le four à 180°C.",
+    "Dans un saladier, mélangez la purée de potimarron avec le sucre puis ajoutez l’huile et le lait. Mélangez bien.",
+    "Ajoutez la vanille, la farine, la poudre d’amande et la levure. Mélangez, mais sans trop insister. Sinon le cake sera compact.",
+    "Ajoutez les pépites et les noix. Mélangez.",
+    "Transférez dans votre moule à cake chemisé ou tapissé de papier cuisson.",
+    "Enfournez 50min à 1h.",
+    "Laissez complètement refroidir avant de le couper."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:10:46Z"
+}

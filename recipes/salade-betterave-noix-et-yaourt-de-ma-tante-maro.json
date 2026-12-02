@@ -1,0 +1,65 @@
+{
+  "id": "salade-betterave-noix-et-yaourt-de-ma-tante-maro",
+  "title": "Salade betterave, noix et yaourt de ma tante Maro",
+  "url": "https://freethepickle.fr/2026/04/23/salade-betterave-noix-yaourt/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2026/04/SALADE-BETTERAVE-MARO-2-of-2.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "betteraves cuites"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail hachées"
+    },
+    {
+      "qty": 3,
+      "unit": "branche",
+      "name": "menthe fraîche hachées"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "c-à-s d’huile"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de vinaigre balsamique"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de vinaigre de cidre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "noix concassées"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-s de yaourt grec"
+    }
+  ],
+  "steps": [
+    "Mélangez tous les ingrédients de la sauce.",
+    "Versez sur les betteraves coupées en petits dés et mélangez. C’est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:12:35Z"
+}

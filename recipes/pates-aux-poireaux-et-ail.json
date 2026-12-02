@@ -1,0 +1,65 @@
+{
+  "id": "pates-aux-poireaux-et-ail",
+  "title": "Pâtes aux poireaux et ail",
+  "url": "https://freethepickle.fr/2026/04/08/pates-poireaux-ail/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2026/03/Pates-ail-poireaux-4-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poireau"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "parmesan"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "louche d’eau de cuisson des pâtes"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "pâtes de votre choix"
+    }
+  ],
+  "steps": [
+    "Nettoyez et émincez finement le poireau.",
+    "Faites-le revenir dans une poêle chaude avec l’huile pendant une dizaine de minutes.",
+    "Pendant ce temps faites cuire vos pâtes. Réservez une louche d’eau de cuisson.",
+    "Quand le poireau a bien fondu, ajoutez la gousse d’ail pressée. Faites revenir encore 2-3min.",
+    "Ajoutez la crème et faites revenir encore 4-5min.",
+    "Ajoutez la louche d’eau de cuisson des pâtes, puis les pâtes et remuez bien.",
+    "Servez avec du parmesan !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:11:33Z"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "salade-de-kale-pomme-et-feta",
+  "title": "Salade de kale, pomme et féta",
+  "url": "https://freethepickle.fr/2026/03/20/salade-de-kale-pomme-et-feta/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2026/03/salade-de-kale-pomme-et-feta-freethepickleSALADE-KALE-POMME-2-of-3.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "boulgour"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chou kale"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "grosse pomme"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon rouge"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": 2,
+      "unit": "poignée",
+      "name": "noix"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "miel"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre de cidre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre de framboise"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "moutarde à grains"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "levure maltée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Faites cuire le boulgour dans un grand volume d’eau bouillante. Égouttez, laissez refroidir.",
+    "Retirez la côte centrale des feuilles de kale, puis hachez-les très finement.",
+    "Râpez la carotte, émincez finement l’oignon rouge, coupez la pomme et la feta en dés, concassez les noix.",
+    "Dans un grand saladier, mélangez tous les ingrédients.",
+    "Dans un bol, préparez la vinaigrette en mélangeant tous les ingrédients. Versez sur la salade, mélangez bien et laissez reposer 15 à 20 minutes pour attendrir le kale avant de servir."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:11:26Z"
+}

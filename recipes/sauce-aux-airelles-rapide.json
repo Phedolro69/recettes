@@ -1,0 +1,68 @@
+{
+  "id": "sauce-aux-airelles-rapide",
+  "title": "Sauce aux airelles rapide",
+  "url": "https://freethepickle.fr/2025/11/18/sauce-aux-airelles-rapide/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/11/sauce-aux-airelles-rapide-free-the-pickleSauce-airelles-3-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 290,
+      "unit": "g",
+      "name": "airelles en bocal"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "confiture de groseille"
+    },
+    {
+      "qty": 6,
+      "unit": "ml",
+      "name": "porto"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "bouillon cube"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "fécule de maïs"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "eau froide"
+    }
+  ],
+  "steps": [
+    "Égouttez les airelles, conservez le jus.",
+    "Hachez l’oignon.",
+    "Faites revenir l’oignon dans le beurre jusqu'à ce qu’il soit translucide.",
+    "Ajoutez les airelles et faites revenir quelques minutes.",
+    "Ajoutez la confiture et le porto et mélangez.",
+    "Ajoutez le jus des airelles et le bouillon cube.",
+    "Laissez cuire à petits bouillons jusqu’à ce que la sauce ait réduit de moitié et soit sirupeuse.",
+    "Mélangez la fécule et l’eau froide dans un petit bol et versez dans la sauce pour l’épaissir.",
+    "Laissez mijoter encore 5min.",
+    "C’est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:10:22Z"
+}

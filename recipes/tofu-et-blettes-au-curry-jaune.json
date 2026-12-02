@@ -1,0 +1,103 @@
+{
+  "id": "tofu-et-blettes-au-curry-jaune",
+  "title": "Tofu et blettes au curry jaune",
+  "url": "https://freethepickle.fr/2026/03/29/tofu-et-blettes-au-curry-jaune/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 35,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2026/03/tofu-et-blettes-au-curry-jaune-free-the-pickleTOFU-CURRY-COCO-3-of-5.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "tofu ferme"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "blettes"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "gingembre frais"
+    },
+    {
+      "qty": 3,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile neutre type arachide"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "curry jaune"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cumin en poudre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "fenugrec moulu"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "paprika fumé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piment au goût."
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "concentré de tomates"
+    },
+    {
+      "qty": 400,
+      "unit": "ml",
+      "name": "crème de coco en conserve"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "citron vert"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Plongez le tofu dans de l’eau bouillante pendant 3 min.",
+    "Égouttez-le et séchez-le soigneusement dans un torchon propre.",
+    "Coupez-le en cubes.",
+    "Pour une cuisson dans une poêle en inox : préchauffer votre poêle et suivant la méthode de la goutte d'eau.",
+    "Une fois qu’elle est à température, versez 1 càs d’huile d’arachide, puis saupoudrez de sel fin. Déposez le tofu sur la poêle et faites-le griller sur toutes les faces.",
+    "Pendant ce temps, rincez puis hachez les côtes de blettes finement. Coupez les feuilles grossièrement.",
+    "Hachez le gingembre et l’ail.",
+    "Faites-les revenir dans une casserole avec 1 càs d’huile.",
+    "Ajoutez les épices et les côtes de blettes et faites-les revenir environ 10 min à feu moyen.",
+    "Ajoutez le concentré de tomates et remuez un peu.",
+    "Ajoutez la crème de coco.",
+    "Portez à ébullition puis baissez le feu et laissez mijoter jusqu’à ce que les côtes soient tendres (env 20 min).",
+    "Ajoutez ensuite les feuilles de blettes et le tofu grillé et laissez cuire encore 5 min.",
+    "Ajoutez le jus de citron vert.",
+    "Servez avec du riz ou la céréale de votre choix."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:11:40Z"
+}

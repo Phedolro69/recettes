@@ -1,0 +1,89 @@
+{
+  "id": "lentilles-aux-epinards-sauce-yaourt",
+  "title": "Lentilles aux épinards, sauce yaourt",
+  "url": "https://freethepickle.fr/2026/02/23/lentilles-aux-epinards-sauce-yaourt/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 22,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2026/02/lentilles-aux-epinards-sauce-yaourth-free-the-pickle-LENTILLES-EPINARDS-SAUCE-YAOURT-3-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "lentilles noires ou vertes"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cumin moulu"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "curcuma"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "épinards frais ou surgelés"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "yaourt grec"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "jus de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "dukkah"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "persil"
+    }
+  ],
+  "steps": [
+    "Faites cuire les lentilles dans de l’eau bouillante. Quand elles sont tendres, égouttez et réservez.",
+    "Émincez l’oignon et hachez grossièrement l’ail.",
+    "Faites-les revenir dans une poêle avec les épices jusqu'à ce qu’ils soient dorés (8-10min).",
+    "Ajoutez les épinards (décongelés s’ils sont surgelés) et les lentilles. Faites cuire encore quelques minutes.",
+    "Mélangez le yaourt avec l’ail pressé, le citron, le sel et le poivre.",
+    "Servez les lentilles sur la sauce yaourt."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:11:09Z"
+}
