@@ -81,7 +81,8 @@ textarea { min-height: 120px; resize: vertical; }
 .item:hover { background: var(--sunk); }
 .thumb { position: relative; aspect-ratio: 4 / 3; max-width: 100%; border-radius: 8px; overflow: hidden; background: var(--sunk); display: grid; place-items: center; }
 .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.thumb .pill { position: absolute; left: 6px; bottom: 6px; background: var(--time-soft); color: var(--time); font-weight: 700; font-size: .78rem; padding: 1px 7px; border-radius: 999px; font-variant-numeric: tabular-nums; }
+.item .dur { color: var(--time); font-weight: 700; font-variant-numeric: tabular-nums; }
+.add-btn { width: 44px; height: 44px; padding: 0; justify-content: center; border-radius: 999px; color: var(--accent); }
 .item > div { min-width: 0; }
 .mins { text-align: center; color: var(--time); font-family: var(--f-display); font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
 .mins b { display: block; font-size: 1.7rem; }
@@ -108,7 +109,11 @@ textarea { min-height: 120px; resize: vertical; }
 .fact { display: grid; }
 .fact b { font-family: var(--f-display); font-size: 1.4rem; font-variant-numeric: tabular-nums; }
 .cols { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 28px; align-items: start; }
-@media (max-width: 640px) { .cols { grid-template-columns: minmax(0, 1fr); } .item { grid-template-columns: 96px 1fr auto; gap: 12px; } }
+@media (max-width: 640px) { .cols { grid-template-columns: minmax(0, 1fr); } 
+  .item { grid-template-columns: minmax(0, 1fr) auto; gap: 10px 12px; padding: 16px 0; }
+  .item .thumb { grid-column: 1 / -1; aspect-ratio: 16 / 9; border-radius: var(--r); }
+  .item .thumb .mins { padding: 24px 0; }
+}
 .ing { list-style: none; padding: 0; margin: 0; display: grid; }
 .ing li { padding: 8px 0; border-bottom: 1px solid var(--line); display: flex; gap: 10px; }
 .ing .q { min-width: 72px; font-weight: 700; font-variant-numeric: tabular-nums; }
@@ -255,12 +260,29 @@ function timeBadge(r) {
 function thumb(r) {
   const src = safeUrl(r.image);
   if (!src) return h("div", { class: "thumb" }, timeBadge(r));
-  const t = totalOf(r);
   const box = h("div", { class: "thumb" });
-  const img = h("img", { src, alt: "", loading: "lazy", decoding: "async", referrerpolicy: "no-referrer",
-    onerror: () => box.replaceChildren(timeBadge(r)) });
-  box.append(img, h("span", { class: "pill" }, t ? t + " min" : "? min"));
+  box.append(h("img", { src, alt: "", loading: "lazy", decoding: "async", referrerpolicy: "no-referrer",
+    onerror: () => box.replaceChildren(timeBadge(r)) }));
   return box;
+}
+const SVG_NS = "http://www.w3.org/2000/svg";
+function icon(done) {
+  // calendrier avec un + (ajouter au menu) ou une coche (déjà au menu)
+  const svg = document.createElementNS(SVG_NS, "svg");
+  svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("width", "22"); svg.setAttribute("height", "22"); svg.setAttribute("aria-hidden", "true");
+  const paths = ["M4 6.5h16v13H4z", "M4 10h16", "M8 4v4M16 4v4", done ? "M9 15l2 2 4-4" : "M12 12.5v5M9.5 15h5"];
+  for (const d of paths) {
+    const p = document.createElementNS(SVG_NS, "path");
+    p.setAttribute("d", d); p.setAttribute("fill", "none"); p.setAttribute("stroke", "currentColor");
+    p.setAttribute("stroke-width", "1.8"); p.setAttribute("stroke-linecap", "round"); p.setAttribute("stroke-linejoin", "round");
+    svg.append(p);
+  }
+  return svg;
+}
+function menuBtn(r) {
+  const on = inMenu(r.id);
+  return h("button", { class: "add-btn", "aria-pressed": String(on), "aria-label": on ? "Retirer du menu" : "Ajouter au menu", title: on ? "Retirer du menu" : "Ajouter au menu",
+    onclick: e => { e.preventDefault(); toggleMenu(r.id); } }, icon(on));
 }
 function allIngredients() {
   const s = new Set();
@@ -330,9 +352,10 @@ function viewList() {
     list.length ? h("div", { class: "list" }, ...list.slice(0, ui.shown).map(r => h("a", { class: "item", href: "#r-" + r.id },
       thumb(r),
       h("div", {}, h("div", { class: "tags" }, h("span", { class: "cat" }, r.category || ""), dietBadge(r)), h("div", { class: "title" }, r.title),
-        h("div", { class: "meta" }, r.rating ? stars(r.rating, false) : null, r.rating ? " · " : null, [r.prepTime ? "Prépa " + r.prepTime + " min" : null, r.cookTime ? "cuisson " + r.cookTime + " min" : null, (r.ingredients || []).length + " ingrédients", r.source || null].filter(Boolean).join(" · "))),
-      h("button", { class: "add-btn", "aria-pressed": String(inMenu(r.id)), title: "Ajouter au menu",
-        onclick: e => { e.preventDefault(); toggleMenu(r.id); } }, inMenu(r.id) ? "✓ Menu" : "+ Menu"))))
+        h("div", { class: "meta" }, h("span", { class: "dur" }, "⏱ " + (totalOf(r) ? totalOf(r) + " min" : "? min")),
+          r.rating ? " · " : null, r.rating ? stars(r.rating, false) : null,
+          " · " + [(r.ingredients || []).length + " ingr.", r.source || null].filter(Boolean).join(" · "))),
+      menuBtn(r))))
       : null,
     list.length > ui.shown ? h("button", { style: "justify-self:center", onclick: () => { ui.shown += 60; render(); } }, "Voir plus de recettes (" + (list.length - ui.shown) + " restantes)") : null,
     list.length ? null
