@@ -1,0 +1,76 @@
+{
+  "id": "feuilletes-aux-oignons-caramelises-a-la-biere-2",
+  "title": "Feuilletés aux oignons caramélisés à la bière",
+  "url": "https://freethepickle.fr/en/2024/09/28/beer-caramelized-onion-puff-pastries/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 10,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/09/Roules-oignon-a-la-biere-5-of-6-1.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "oignons"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": 125,
+      "unit": "ml",
+      "name": "bière"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "rouleau de pâte feuilletée"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "chèvre frais"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "noix concassées"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l’emmental râpé"
+    }
+  ],
+  "steps": [
+    "Émincez finement les oignons.",
+    "Faites-les revenir dans l’huile et le beurre avec la branche de thym jusqu'à ce qu’ils commencent à colorer.",
+    "Ajoutez la bière et faites caraméliser les oignons jusqu’à ce que toute la bière s’évapore et qu’ils brunissent. Salez, poivrez.",
+    "Préchauffer le four à 180°C.",
+    "Etalez le chèvre sur la pâte puis les oignons, les noix et le thym.",
+    "Roulez la pâte pour former un “boudin” et coupez le en tronçons d'environ 2cm.",
+    "Déposez-les sur une plaque de cuisson et saupoudrez-les de fromage râpé.",
+    "Enfournez 30min."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:57:22Z"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "tarte-rustique-champignons-comte",
+  "title": "Tarte Rustique Champignons Comté",
+  "url": "https://freethepickle.fr/2022/11/16/tarte-rustique-salee-champignons-comte/",
+  "source": "freethepickle.fr",
+  "prepTime": 25,
+  "cookTime": 45,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/11/Tarte-champi-comte-2-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte brisée"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignons jaunes"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "champignons de paris"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "romarin"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "moutarde à l’ancienne"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "comté râpé"
+    }
+  ],
+  "steps": [
+    "Émincer les oignons et les champignons.",
+    "Les faire revenir dans une poêle avec l’huile d’olive et la branche de romarin pendant environ 15min. Les champignons doivent avoir rendu toute leur eau.",
+    "Préchauffer le four à 190 degrés.",
+    "Étaler la pâte à tarte sur une plaque de cuisson recouverte de papier cuisson.",
+    "Étaler la moutarde sur le fond de la pâte, en laissant 2-3cm de bords.",
+    "Verser les champignons par-dessus puis le comté râpé.",
+    "Replier les bords de la pâte.",
+    "Enfourner 45min."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:51:09Z"
+}

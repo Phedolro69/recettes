@@ -1,0 +1,109 @@
+{
+  "id": "salade-potimarron-ble-et-feta",
+  "title": "Salade Potimarron blé et feta",
+  "url": "https://freethepickle.fr/2022/11/17/salade-potimarron-ble-et-feta/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 5,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/11/Salade-potimarron-ebly-4-of-4.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de miel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de vinaigre de vin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "potimarron"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "carottes"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "blé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit oignon rouge émincé finement"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "féta émiettée"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "graines de tournesol"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques feuilles de persil"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d'huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de vinaigre de vin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de miel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de moutarde à l'ancienne"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 190°C.",
+    "Préparer la marinade dans un saladier en mélangeant tous les ingrédients.",
+    "Eplucher le potimarron (ou pas) et les carottes et les couper en lamelles et bâtonnets.",
+    "Les enduire de marinade.",
+    "Recouvrir une plaque de papier cuisson et les étaler dessus.",
+    "Enfourner 30min.",
+    "Pendant ce temps, faire cuire le blé en suivant les indications du paquet. Égoutter et réserver.",
+    "Émincer l’oignon rouge et émietter la feta.",
+    "Préparer la vinaigrette en mélangeant tous les ingrédients.",
+    "Une fois que les légumes sont cuits, assembler la salade.",
+    "Servir tiède ou froid."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:51:13Z"
+}

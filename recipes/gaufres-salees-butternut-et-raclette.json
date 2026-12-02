@@ -1,0 +1,74 @@
+{
+  "id": "gaufres-salees-butternut-et-raclette",
+  "title": "Gaufres Salées Butternut et Raclette",
+  "url": "https://freethepickle.fr/2021/10/26/gaufres-salees-butternut-et-raclette/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 4,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/10/Gaufres-butternut-2-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "purée de courge butternut"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 75,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 25,
+      "unit": "ml",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "noix de muscade râpée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "fromage à raclette"
+    }
+  ],
+  "steps": [
+    "Couper 300g de courge butternut et la faire cuire à la vapeur. La réduire en purée très lisse.",
+    "Dans un saladier, ajouter les oeufs, le lait et l’huile à la purée et mélanger.",
+    "Ajouter la farine, la levure, la noix de muscade, sel et poivre et bien mélanger jusqu’à obtenir un mélange lisse.",
+    "Faire chauffer l’appareil à gaufre.",
+    "Couper le fromage à raclette en morceaux.",
+    "Quand l’appareil à gaufres est chaud, huiler les plaques à l’aide d’un pinceau.",
+    "Verser une cuillère à soupe de pâte sur chaque plaque et déposer 2 ou 3 morceaux de fromage à raclette dessus.",
+    "Verser une nouvelle cuillère à soupe de pâte par dessus. S’assurer que le fromage est bien recouvert.",
+    "Refermer l’appareil à gaufre et laisser cuire environ 4min30. Quand les gaufres sont cuites, elles se détachent toutes seules des plaques.",
+    "Recommencer jusqu’à épuisement de la pâte.",
+    "Servir avec une salade !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:43:56Z"
+}

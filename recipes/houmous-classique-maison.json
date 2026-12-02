@@ -1,0 +1,66 @@
+{
+  "id": "houmous-classique-maison",
+  "title": "Houmous Classique Maison",
+  "url": "https://freethepickle.fr/2020/05/14/houmous-classique-maison/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/10/houmous-3-of-5-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "pois chiches cuits et égouttés ou 150g de pois chiches secs"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d'un 1⁄2 citron"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de purée de sésame ou « tahini »"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d'huile d'olive"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-s d'huile de sésame"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-s d'eau"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "cumin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Si vous avez opté pour les pois chiches secs, les faire tremper dans un grand volume d’eau la veille. Le lendemain, les cuire 45min dans une cocotte minute ou bien 2h dans une casserole. Puis les égoutter. Vous pouvez en profiter pour faire de l&#039;aquafaba !",
+    "Mixer tous les ingrédients. Ajouter de l'eau jusqu'à obtenir une consistance bien lisse. Ajuster l'assaisonnement. Réserver au frais.",
+    "Servir frais accompagné de bâtonnets de légumes, de gressins, de pain pita ou tout simplement de pain grillé. Le houmous se conserve facilement quelques jours au réfrigérateur recouvert de film alimentaire ou dans une boîte hermétique pour qu’il ne s’assèche pas !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:36:11Z"
+}

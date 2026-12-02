@@ -1,0 +1,56 @@
+{
+  "id": "tapenade-d-olives-vertes-vegan",
+  "title": "Tapenade d’olives vertes vegan",
+  "url": "https://freethepickle.fr/2023/05/29/tapenade-dolives-vertes-vegan/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/05/Tapenade-olives-vertes-2-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "olives vertes dénoyautées"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "câpres"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "thym et/ ou de romarin"
+    },
+    {
+      "qty": 60,
+      "unit": "ml",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’½ citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Placer tous les ingrédients dans un mixeur et mixer jusqu’à obtenir une consistance satisfaisante.",
+    "Laisser reposer la tapenade quelques heures pour que les saveurs se développent.",
+    "Si vous souhaitez la conserver quelques semaines, la mettre dans un bocal, couvrir d’huile, fermer et placer au frigo."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:53:02Z"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "salade-de-haricots-blancs-et-legumes-rotis",
+  "title": "Salade de haricots blancs et légumes rôtis",
+  "url": "https://freethepickle.fr/2024/04/29/salade-de-haricots-blancs-et-legumes-rotis/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/04/Salade-carotte-haricots-blancs-BV-6-of-6.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "carottes"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "betterave crue"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "flocons de piment"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit bouquet d'aneth"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "pistaches"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit oignon rouge"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "haricots blancs cuits"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus de 2 citrons jaune"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à 200°C.",
+    "Epluchez et coupez les carottes et les betteraves. Placez-les dans un plat, versez un peu d’huile d’olive par-dessus, de sel et de poivre et enfin des flocons de piment. Remuez puis enfournez 40min.",
+    "Hachez l’aneth et les pistaches.",
+    "Émincez l’oignon.",
+    "Placer les haricots blancs égouttés avec les légumes cuits, l’aneth, la pistache et l’oignon dans un saladier.",
+    "Pressez les deux citrons, salez et poivrez.",
+    "Remuez puis servez !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:56:00Z"
+}

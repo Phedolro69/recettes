@@ -1,0 +1,63 @@
+{
+  "id": "oeufs-cocotte-aux-girolles",
+  "title": "Œufs Cocotte aux Girolles",
+  "url": "https://freethepickle.fr/2020/11/02/oeufs-cocotte-aux-girolles/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 15,
+  "totalTime": null,
+  "servings": 3,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/11/Oeufs-cocotte-girolles-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "girolles"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet d’huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petite gousse d’ail pressée"
+    },
+    {
+      "qty": 4,
+      "unit": "brin",
+      "name": "persil"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-s de crème végétale"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œufs"
+    }
+  ],
+  "steps": [
+    "Il vous faudra 3 petits ramequins et un plat (pour le four) suffisamment grand pour y mettre les 3 ramequins pour une cuisson au bain-marie.",
+    "Remplir le grand plat au ⅔ avec de l’eau. Allumez le four à 180 degrés et y mettre le plat rempli d’eau.",
+    "Émincez l’échalote, et faites les revenir avec un filet d’huile d’olive dans un poêle à feu moyen-fort.",
+    "Nettoyez les girolles et coupez les plus grosses. Une fois que les échalotes sont translucides (3-4min), ajoutez les girolles et la gousse d’ail pressée.",
+    "Faites revenir encore 7-8 min à feu moyen.",
+    "Nettoyez et hachez le persil. Éteindre le feu sous la poêle et ajoutez le persil aux girolles.",
+    "Dans chaque ramequin, mettez une c-à-s de crème, ⅓ des girolles, et par dessus, cassez un oeuf.",
+    "Enfournez les ramequins dans le four, dans le bain marie.",
+    "Laissez cuire 5 à 6min (c’est prêt une fois que le blanc a pris).",
+    "Et voilà ! Dégustez rapidement (mais attention de ne pas vous brûler :))"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:39:06Z"
+}

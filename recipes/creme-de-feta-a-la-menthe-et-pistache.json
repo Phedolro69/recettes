@@ -1,0 +1,56 @@
+{
+  "id": "creme-de-feta-a-la-menthe-et-pistache",
+  "title": "Crème de feta à la menthe et pistache",
+  "url": "https://freethepickle.fr/2024/02/16/creme-de-feta-a-la-menthe-et-pistache/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/02/Creme-feta-pistache-2-of-7.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "pistaches émondées"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": 5,
+      "unit": "branche",
+      "name": "menthe"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "yaourt"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    }
+  ],
+  "steps": [
+    "Placez les pistaches dans le mixeur et mixez longuement jusqu’à ce qu’elles se transforment en pâte.",
+    "Ajoutez la feta, les feuilles de menthe et le reste des ingrédients. Mixez jusqu’à obtenir une consistance crémeuse. Au besoin, ajoutez un peu de yaourt.",
+    "A déguster avec un peu d’huile d’olive et des pistaches concassées, à l’apéro ou avec des légumes grillés par-dessus !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:55:09Z"
+}

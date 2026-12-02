@@ -1,0 +1,55 @@
+{
+  "id": "pain-pitas-maison",
+  "title": "Pain Pitas maison",
+  "url": "https://freethepickle.fr/2019/06/03/pain-pitas-maison/",
+  "source": "freethepickle.fr",
+  "prepTime": 25,
+  "cookTime": 10,
+  "totalTime": 35,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/06/Pain-pitas-maison-2-of-6-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 240,
+      "unit": "ml",
+      "name": "eau tiède"
+    },
+    {
+      "qty": 6,
+      "unit": "g",
+      "name": "levure de boulanger"
+    },
+    {
+      "qty": 360,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-c de sel"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    }
+  ],
+  "steps": [
+    "Dissoudre la levure dans l’eau tiède (pas chaude), et laisser reposer 5min.",
+    "Préparer un saladier propre, que vous huilez avec un peu d’huile d’olive pour laisser reposer la pâte ultérieurement.",
+    "Dans un autre saladier, mélanger la farine et le sel. Puis ajouter la levure et l’huile d’olive et pétrir pendant 7-8 min.",
+    "Former une belle boule et la mettre dans le saladier huilé. Couvrir avec un torchon propre et laisser reposer au moins 1h.",
+    "Dégazer en donnant un petit coup de poing (notre moment préféré) dans la boule de pita, puis la séparer en 8 petites boules égales.",
+    "Étaler un peu de farine sur le plan de travail. Aplatir une première boule, avec la paume de la main, puis former un disque d’environ 20cm avec le rouleau à pâtisserie.",
+    "Vous pouvez saupoudrer de farine pour éviter que la pâte ne colle au rouleau. Si la pâte se rétracte trop, laissez la reposer quelques minutes de plus et recommencer.",
+    "Faire chauffer une poêle à feu moyen-fort, ajouter un peu d’huile d’olive, et mettre la pita à cuire. Des “bulles” vont apparaître au bout de 30sec/1min.",
+    "Retourner la pita, et laisser cuire 1 à 2min.",
+    "Recommencer les opérations précédentes avec les 7 boules restantes.",
+    "Stocker les pitas cuites dans un torchon propre (ou le même utilisé pour faire monter la pâte précédemment). Attention, c’est important, sans cela, les pitas risquent de se dessécher très vite.",
+    "Et voilà, vous avez fait vos propres pitas ! Facile, non ?"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:31:52Z"
+}

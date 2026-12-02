@@ -1,0 +1,76 @@
+{
+  "id": "muffins-butternut-feta",
+  "title": "Muffins Butternut Féta",
+  "url": "https://freethepickle.fr/2018/10/15/muffins-butternut-feta/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 45,
+  "totalTime": 65,
+  "servings": 6,
+  "image": "",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "butternut coupée en cubes"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel, poivre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "cup de fêta coupée en petits cubes"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 180,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-c de moutarde à l’ancienne"
+    },
+    {
+      "qty": 230,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "levure de bière"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 200°C.",
+    "Dans un saladier, mélanger les cubes de butternut avec l’huile, le sel et le poivre.",
+    "Disposer les sur une plaque recouverte d’un papier cuisson et enfourner pendant 20 min.",
+    "Sortir du four et attendre qu’ils refroidissent complètement.",
+    "Dans un saladier, bien mélanger les oeufs, le lait et la moutarde. Ajouter ¾ des cubes de butternut et ¾ de la fêta.",
+    "Ajouter progressivement la levure de bière, la levure chimique et la farine tout en mélangeant.",
+    "Une fois que vous avez tout incorporé, transférer la pâte dans les moules à muffins et ajouter les cubes de butternut et de fêta restants au dessus (en les enfonçant un peu pour ne pas qu’ils tombent à la cuisson).",
+    "Enfourner à 200 degrés et laisser cuire entre 23 et 25 min (vérifier avec un cure dent que la pâte est bien cuite)."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:28:17Z"
+}

@@ -1,0 +1,108 @@
+{
+  "id": "tacos-aux-pleurotes-facon-carnitas",
+  "title": "Tacos aux Pleurotes façon carnitas",
+  "url": "https://freethepickle.fr/2020/10/22/tacos-aux-pleurotes-facon-carnitas/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": 30,
+  "servings": 3,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/10/tacos-pleurotes.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c d’origan"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de cumin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de paprika fumé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c d’ail en poudre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de poivre moulu"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-s de sauce soja"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de jus de citron vert"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piment moulu au goût"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "pleurotes"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon rouge émincé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "avocat"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "bouquet de coriandre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tortillas"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-s de guacamole"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "crudités au choix"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four à 180 degrés, et préparez une plaque de cuisson recouverte d’un papier cuisson.",
+    "Puis, préparez la marinade : mélangez les épices, la sauce soja, le citron vert et l’huile dans un saladier.",
+    "Rincez rapidement les champignons si nécessaire puis effilochées les avec les mains (en essayant de les casser dans le sens de la longueur pour obtenir des lanières).",
+    "Épluchez et émincez la moitié d’un oignon rouge (conservez l’autre moitié pour garnir le gyros ensuite).",
+    "Mettez les champignons et l’oignon dans la marinade et mélangez bien pour qu’elle soit bien répartie partout.",
+    "Versez les légumes sur la plaque de cuisson et étalez-les au maximum.",
+    "Enfournez à mi-hauteur pour 20min. Remuez à mi-cuisson.",
+    "Pendant ce temps, vous pouvez préparer un guacamole (recette ici), ou simplement écraser ou couper en petits morceaux un avocat et émincé la 2e moitié de l’oignon rouge.",
+    "Une fois que les pleurotes sont cuites, laissez refroidir.",
+    "Ensuite, formez vos tacos : du guacamole/avocat, des pleurotes, un peu d’oignon rouge, un peu de coriandre et le tour est joué !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:38:57Z"
+}

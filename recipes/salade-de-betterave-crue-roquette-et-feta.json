@@ -1,0 +1,86 @@
+{
+  "id": "salade-de-betterave-crue-roquette-et-feta",
+  "title": "Salade de betterave crue, roquette et feta",
+  "url": "https://freethepickle.fr/2025/04/12/salade-betterave-crue-roquette-et-feta/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/03/salade-betterave-crue-roquette-et-feta.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "quinoa"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "petites betteraves crues"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 2,
+      "unit": "poignée",
+      "name": "roquette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon rouge"
+    },
+    {
+      "qty": 3,
+      "unit": "branche",
+      "name": "menthe"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "levure maltée"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "vinaigre de framboise"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "moutarde fine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Rincer puis faire cuire le quinoa dans de l’eau bouillante (env 10min).",
+    "Égoutter et réserver.",
+    "Éplucher puis râper les betteraves et la carotte.",
+    "Hacher les feuilles de menthe.",
+    "Émincer l’oignon rouge.",
+    "Émietter la feta.",
+    "Mélanger tous les ingrédients de la vinaigrette.",
+    "Il ne vous reste plus qu’à assembler votre salade !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:00:08Z"
+}

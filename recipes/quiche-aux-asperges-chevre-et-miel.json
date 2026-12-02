@@ -1,0 +1,96 @@
+{
+  "id": "quiche-aux-asperges-chevre-et-miel",
+  "title": "Quiche aux asperges, chèvre et miel",
+  "url": "https://freethepickle.fr/2023/04/11/quiche-aux-asperges-chevre-et-miel/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 45,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/04/Quiche-asperge-miel-3-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "belle pincée de sel"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "beurre froid coupé en dés"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’eau froide"
+    },
+    {
+      "qty": 160,
+      "unit": "g",
+      "name": "ricotta"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "moutarde"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "thym"
+    },
+    {
+      "qty": 180,
+      "unit": "g",
+      "name": "chèvre en bûche en petits morceaux"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "asperges vertes"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "miel"
+    }
+  ],
+  "steps": [
+    "Mélanger la farine et le sel dans un saladier.",
+    "Ajouter le beurre et mélanger du bout des doigts pour faire comme un crumble.",
+    "Ajouter ensuite l’œuf et l’eau une cuillère à la fois et mélanger jusqu’à ce qu’une boule homogène non collante se forme (si besoin ajouter de la farine).",
+    "Réserver au frais, au minimum 30min.",
+    "Dans un grand bol, mélanger la ricotta, les œufs, la moutarde, le thym, la moitié du chèvre émietté et le sel et poivre. Réserver.",
+    "Rincer les asperges. Casser le pied puis les couper en deux dans la longueur. Attention, elles sont fragiles, allez-y délicatement.",
+    "Couper le reste de la chèvre en rondelles.",
+    "Préchauffer le four à 190°C.",
+    "Abaisser la pâte à tarte sur un plan de travail fariné.",
+    "La déposer dans un moule à tarte et la foncer.",
+    "Verser l’appareil sur la pâte puis déposer les rondelles de chèvre et les asperges par-dessus.",
+    "Enfourner 45min.",
+    "Servir tiède avec un généreux filet de miel de fleurs sauvages."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:52:44Z"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "creme-de-haricots-blancs-au-miso",
+  "title": "Crème de haricots blancs au miso",
+  "url": "https://freethepickle.fr/2023/08/14/creme-de-haricots-blancs-au-miso/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/08/Creme-haricots-blancs-2-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "haricots blancs en conserve égouttés"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’½ citron jaune"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "miso blanc"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "glaçons"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Placer tous les ingrédients dans un mixeur et mixer jusqu’à obtenir une consistance lisse.",
+    "Ajouter un filet d’huile d’olive et de la fleur de sel avant de servir.",
+    "Déguster à l’apéro ou avec des légumes rôtis."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:53:37Z"
+}

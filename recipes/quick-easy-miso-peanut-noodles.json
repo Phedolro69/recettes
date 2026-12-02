@@ -1,0 +1,77 @@
+{
+  "id": "quick-easy-miso-peanut-noodles",
+  "title": "Quick & Easy Miso Peanut Noodles",
+  "url": "https://freethepickle.fr/en/2025/02/10/quick-easy-miso-peanut-noodles/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 10,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/02/Nouilles-express-cacahuete-miso-2-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "noodles"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tsp white miso paste"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tsp peanut butter"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tsp sesame oil"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tsp maple syrup"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tsp rice vinegar"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tbsp soy sauce"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "garlic clove"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "green onions"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "red pepper flakes"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "a few sprigs of fresh cilantro"
+    }
+  ],
+  "steps": [
+    "Cook the noodles according to the package instructions.",
+    "Prepare the sauce: In a bowl, mix all the other ingredients until smooth.",
+    "Assemble the dish: Divide the sauce between two bowls. Drain the noodles and toss them in the sauce until well coated.",
+    "Serve & enjoy!"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:59:06Z"
+}

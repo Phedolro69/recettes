@@ -1,0 +1,62 @@
+{
+  "id": "agua-fresca-pasteque-fraise",
+  "title": "Agua Fresca Pastèque Fraise",
+  "url": "https://freethepickle.fr/2019/07/21/agua-fresca-pasteque-fraise/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/07/Cocktail-pasteque-fraise-5-of-7-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "pastèque en cubes"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "fraises"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-s de jus de citron vert"
+    },
+    {
+      "qty": 200,
+      "unit": "ml",
+      "name": "limonade ou de l’eau gazeuse"
+    },
+    {
+      "qty": 450,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques tranches de citrons verts"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques tranches de concombre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "feuilles de menthe"
+    }
+  ],
+  "steps": [
+    "Dans un blender, mixer la pastèque, les fraises, le jus de citron vert, la limonade (ou eau gazeuse) et l&#x27;eau jusqu&#x27;à obtenir une consistance lisse. Vous pouvez ajouter plus ou moins de fruits ou de limonade pour sucrer à votre goût.",
+    "Vous pouvez servir cette boisson immédiatement ou la réserver au frais pendant une heure pour laisser les saveurs se développer. Si vous optez pour cette option, j'aime ajouter des tranches de concombre et quelques brins de menthe à l'agua fresca pour lui donner plus de saveur.",
+    "Servir les agua frescas avec de la glace et garnir de tranches de citron vert, de concombre et de feuilles de menthe.",
+    "A consommer dans la journée."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:32:31Z"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "legumes-racines-hasselback-beurre-d-escargot",
+  "title": "Légumes racines hasselback beurre d’escargot",
+  "url": "https://freethepickle.fr/2023/01/10/legumes-racines-hasselback-beurre-descargot/",
+  "source": "freethepickle.fr",
+  "prepTime": 25,
+  "cookTime": 70,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/01/Legumes-racines-hasselback-beurre-persille-1-of-8.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "légumes racines"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre fondu"
+    },
+    {
+      "qty": 4,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "belle branche de romarin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre mou"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petite gousse d’ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petite échalote"
+    },
+    {
+      "qty": 5,
+      "unit": "branche",
+      "name": "persil plat"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 220°C.",
+    "Éplucher les légumes puis couper des tranches dans les légumes sans trancher jusqu’au bout pour obtenir l’effet hasselback.",
+    "Pour les plus gros légumes, les couper en 2 avant.",
+    "Hacher finement les feuilles romarin et détacher le thym des branches. Mélanger avec le beurre fondu. Saler, poivrer.",
+    "Badigeonner très généreusement les légumes avec ce mélange en allant dans les interstices des tranches.",
+    "Enfourner pour 1h10 environ.",
+    "Placer l’ail, l’échalote et le persil dans un mixeur et mixer.",
+    "Ajouter le beurre mou coupé en morceaux et le sel et poivre. Mixer.",
+    "Servir tiède avec le beurre."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:52:11Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "bacon-de-carotte",
+  "title": "Bacon de carotte",
+  "url": "https://freethepickle.fr/2021/11/18/bacon-de-carotte-vegan-sans-gluten/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/11/Bacon-carotte-1-of-1.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "une grosse carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "purée de sésame"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sirop d’érable"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile végétale"
+    },
+    {
+      "qty": 1.5,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "paprika fumé"
+    }
+  ],
+  "steps": [
+    "Peler une grosse carotte, puis à l’aide d’une mandoline ou d’un couteau bien effilé faire des tranches de carotte dans la longueur (environ 2mm, il ne faut pas qu’elles soient trop fines sinon elles risquent de brûler à la cuisson). Déposer les carottes dans un grand plat à bords hauts.",
+    "Dans un bol, mixer tous les ingrédients pour la marinade, puis verser sur les carottes. Bien enduire chaque tranche de carotte de marinade. Laisser reposer 30 min.",
+    "Préchauffer le four à 200°C.",
+    "Préparer une plaque recouverte de papier cuisson et déposer les tranches de carottes les unes à côté des autres (répartir un peu de marinade par dessus).",
+    "Enfourner et cuire entre 15 et 20 min en fonction de la consistance souhaitée (plus ou moins croustillantes).",
+    "Sortir du four et déposer sur une grille de refroidissement, le lamelles de carottes vont durcir un peu plus en refroidissant."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:44:36Z"
+}

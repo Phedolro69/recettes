@@ -1,0 +1,59 @@
+{
+  "id": "poires-au-four-comme-des-pommes-de-terre",
+  "title": "Poires au four comme des Pommes de Terre",
+  "url": "https://freethepickle.fr/2021/10/16/poires-au-four-comme-des-pommes-de-terre/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 45,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/10/Poires-au-four-3-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "poires conférences"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "pommes de terre à chair ferme"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "oignon rouge"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "romarin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 190°C.",
+    "Éplucher les poires et les pommes de terre.",
+    "Couper les poires en 4, puis les épépiner.",
+    "Couper les pommes de terre en assez grosses frites. Les pommes de terre doivent être un peu plus fines que les poires, pour que la cuisson soit homogène.",
+    "Déposer les poires et les pommes de terre dans un plat qui va au four. Verser l’huile, les herbes puis saler et poivrer. Mélanger pour que tous les légumes soient couverts d’huile.",
+    "Enfourner à mi-hauteur pour 45min. Remuer à mi-cuisson."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:43:40Z"
+}

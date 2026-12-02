@@ -1,0 +1,68 @@
+{
+  "id": "ketchup-fait-maison-facile",
+  "title": "Ketchup fait Maison facile",
+  "url": "https://freethepickle.fr/2021/04/20/ketchup-fait-maison-facile/",
+  "source": "freethepickle.fr",
+  "prepTime": 2,
+  "cookTime": 15,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/04/ketchup-maison-1-of-1.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "ail en poudre"
+    },
+    {
+      "qty": 0.25,
+      "unit": "c. à café",
+      "name": "paprika doux"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "piment d’espelette"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "4 épices"
+    },
+    {
+      "qty": 90,
+      "unit": "ml",
+      "name": "sirop d’érable"
+    },
+    {
+      "qty": 280,
+      "unit": "g",
+      "name": "concentré de tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre blanc"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 130,
+      "unit": "ml",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Cette recette est simplissime.",
+    "Faites chauffer une casserole et mettez-y tous les ingrédients en même temps. N’ajoutez que la moitié de l’eau, cela vous permettra d’ajuster plus tard en fonction de la texture souhaitée.",
+    "Portez le mélange à ébullition et baissez le feu pour avoir de petits bouillons. Laissez cuire 15 min en remuant de temps en temps. Ajustez la texture avec l’eau restante.",
+    "Laissez refroidir complètement avant de servir.",
+    "Le ketchup se conserve plusieurs jours au frigo dans des bocaux."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:41:12Z"
+}

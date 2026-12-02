@@ -1,0 +1,73 @@
+{
+  "id": "fenouil-et-petits-pois-a-l-aneth",
+  "title": "Fenouil et petits pois à l’aneth",
+  "url": "https://freethepickle.fr/2024/04/09/fenouil-et-petits-pois-a-laneth/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/04/Fenouil-citron-aneth-5-of-5.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignons"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "bulbes de fenouil"
+    },
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "pommes de terre à chair ferme"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "petits pois frais ou surgelés"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citron jaune"
+    },
+    {
+      "qty": 400,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "bouquet d’aneth frais"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Éplucher et émincer les oignons.",
+    "Couper les tiges dures des fenouils, puis les émincer.",
+    "Éplucher et couper les pommes de terre en dés.",
+    "Ecosser les petits pois s’ils sont frais.",
+    "Faire revenir les oignons et le fenouil dans une poêle à bords hauts avec l’huile d’olive pendant 5min.",
+    "Ajouter les pommes de terre et les petits pois et faire revenir encore 5min.",
+    "Saler. Verser l’eau et le jus du citron et couvrir. Laisser cuire à feu doux une vingtaine de minutes.",
+    "Hacher l’aneth.",
+    "Retirer du feu et ajouter l’aneth dans la poêle. Ajuster l'assaisonnement.",
+    "Servir avec du riz et de la feta."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:55:42Z"
+}

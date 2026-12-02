@@ -1,0 +1,62 @@
+{
+  "id": "clafoutis-aux-mirabelles",
+  "title": "Clafoutis aux mirabelles",
+  "url": "https://freethepickle.fr/2025/08/17/clafoutis-mirabelles/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 40,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/08/Clafoutis-mirabelles-7-of-8.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "mirabelles"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œufs"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 300,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sucre"
+    }
+  ],
+  "steps": [
+    "Dénoyautez les mirabelles.",
+    "Préchauffez le four à 200°C.",
+    "Dans un saladier, mélangez les œufs et le sucre.",
+    "Ajoutez la farine, puis le lait.",
+    "Mélangez jusqu’à obtenir une pâte homogène.",
+    "Beurrez le fond d’un moule, de préférence en terre cuite ou en verre. Saupoudrez une cuillère à soupe de sucre par-dessus.",
+    "Versez les mirabelles dans le moule, puis l’appareil par-dessus.",
+    "Enfournez pour 40 minutes.",
+    "Laissez refroidir avant de déguster."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:02:34Z"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "patates-au-four-a-la-grecque",
+  "title": "Patates au four à la grecque",
+  "url": "https://freethepickle.fr/2022/02/28/patates-au-four-a-la-grecque/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 40,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/02/Patates-au-four-a-la-grecque-2-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 7,
+      "unit": "",
+      "name": "belles pommes de terre à chair ferme épluchées"
+    },
+    {
+      "qty": 7,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’½ citron"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’origan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Couper les pommes de terre en deux, puis en 4 quartiers (ou plus si les pommes de terre sont très grosses). Les rincer puis les disposer dans un plat allant four.",
+    "Ajouter les autres ingrédients et mélanger pour que toutes les pommes de terre soient bien enduites.",
+    "Enfourner à mi-hauteur à 200 degrés. Mélanger toutes les 10 à 15 min au cours de la cuisson. Laisser cuire entre 40min et 50min. Quand les pommes de terre sont tendres, c'est cuit !",
+    "Laisser refroidir, et servir tiède, avec ou sans fêta :)"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:46:50Z"
+}

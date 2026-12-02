@@ -1,0 +1,74 @@
+{
+  "id": "crumble-avoine-fruits-rouges",
+  "title": "Crumble Avoine Fruits Rouges",
+  "url": "https://freethepickle.fr/2021/05/24/crumble-avoine-fruits-rouges/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/05/crumble-fruits-rouge-2-of-3.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "flocons d’avoine"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "sucre non raffiné"
+    },
+    {
+      "qty": 0.25,
+      "unit": "c. à café",
+      "name": "bicarbonate de soude"
+    },
+    {
+      "qty": 0.25,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "beurre à température ambiante"
+    },
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "fruits rouges"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "tapioca"
+    },
+    {
+      "qty": 0.25,
+      "unit": "c. à café",
+      "name": "vanille en poudre"
+    }
+  ],
+  "steps": [
+    "Mélanger les flocons d’avoine, la farine, le sucre, le bicarbonate et le sel dans un saladier.",
+    "Ajouter le beurre en morceaux et sabler jusqu’à obtenir une pâte friable. Réserver au frais.",
+    "Laver et couper les fruits (si nécessaire) et les mettre dans un saladier. Ajouter le sucre, le tapioca et la vanille en poudre, mélanger délicatement.",
+    "Préchauffer le four à 200°C.",
+    "Verser les fruits dans le moule et répartir le crumble sur toute la garniture.",
+    "Enfourner et cuire pendant 30 min. Retirer du four et laisser refroidir. Vous pouvez le déguster tiède ou froid, seul ou accompagné d’une belle boule de glace vanille."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:41:52Z"
+}

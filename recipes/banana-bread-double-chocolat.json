@@ -1,0 +1,75 @@
+{
+  "id": "banana-bread-double-chocolat",
+  "title": "Banana bread Double Chocolat",
+  "url": "https://freethepickle.fr/2020/07/05/banana-bread-double-chocolat-vegan-sans-gluten/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 60,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/07/Banana-Bread-SG-3-of-5-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "bananes + 1 banane pour la déco"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "huile végétale neutre"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "extrait de vanille"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "farine sans gluten"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "bicarbonate de soude"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "cacao en poudre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "noix de pécan"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "pépites de chocolat noir"
+    }
+  ],
+  "steps": [
+    "Chemiser un moule avec du papier cuisson.",
+    "Dans un grand saladier mélanger les bananes écrasées en purée, l’huile, le sucre et l’extrait de vanille.",
+    "Ajouter ensuite la farine, la poudre de cacao, le bicarbonate de soude et le sel et mélanger jusqu'à ce que le tout soit bien incorporé.",
+    "Ajouter les noix de pécan et les pépites de chocolat, mélanger doucement.",
+    "Préchauffer le four à 180°C.",
+    "Verser la préparation dans le moule chemisé, enfourner et cuire pendant 55 à 65 minutes.",
+    "Laisser refroidir pendant au moins 30 minutes avant de démouler. Passer un couteau sur le pourtour du moule, retourner le moulet et transférer le banana bread sur une grille de refroidissement. Attendre que le banana refroidisse complètement avant de le déguster (si vous y arrivez)."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:37:14Z"
+}

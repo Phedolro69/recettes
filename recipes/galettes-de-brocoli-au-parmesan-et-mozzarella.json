@@ -1,0 +1,60 @@
+{
+  "id": "galettes-de-brocoli-au-parmesan-et-mozzarella",
+  "title": "Galettes de brocoli au parmesan et mozzarella",
+  "url": "https://freethepickle.fr/2025/03/26/galettes-brocoli-parmesan-mozzarella/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": null,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/03/galettes-brocoli-mozza-parmesan-4-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "brocoli"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "parmesan"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "mozzarella râpée"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail pressée"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "chapelure"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Détaillez le brocoli et faites le cuire à la vapeur jusqu’à ce qu’il soit al dente (env 10min).",
+    "Préchauffer le four à 180°C.",
+    "Écrasez grossièrement le brocoli dans un saladier. Ajoutez tous les autres ingrédients et mélangez. Il se peut qu’il faille ajuster un peu la quantité de chapelure en fonction de l’humidité de votre mélange.",
+    "Tapissez une plaque de cuisson avec du papier cuisson et un peu d’huile d’olive.",
+    "Mouillez-vous les mains puis formez les galettes.",
+    "Déposez-les sur la plaque et enfournez 40min. Retournez délicatement les galettes à mi-cuisson.",
+    "Dégustez avec la sauce de votre choix. Une mayo fait parfaitement l’affaire !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:59:53Z"
+}

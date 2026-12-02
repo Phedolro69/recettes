@@ -1,0 +1,75 @@
+{
+  "id": "quiche-blette-chevre-sans-pate",
+  "title": "Quiche Blette Chèvre Sans Pâte",
+  "url": "https://freethepickle.fr/2019/05/13/quiche-blette-chevre-sans-pate-sans-gluten/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 40,
+  "totalTime": 70,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/05/Quiche-blette-chevre-2-of-5-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "botte",
+      "name": "blettes"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche épaisse"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "maïzena"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "chèvre frais"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "bûche de chèvre coupée en morceaux"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "fromage râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "qq brins de ciboulette hachée"
+    }
+  ],
+  "steps": [
+    "Faire revenir les blettes dans une sauteuse avec l’huile d’olive et un peu de sel et de poivre, à feu doux, pendant 15 min en remuant régulièrement.",
+    "Préchauffer le four à 190 degrés.",
+    "Pendant ce temps, mélanger tous les autres ingrédients dans une grand saladier. Le chèvre frais va se dissoudre et aromatiser la pâte (miam miam).",
+    "Une fois que les blettes sont cuites, les incorporer au mélange.",
+    "Verser le mélange dans 5 ramequins, ou un grand plat à tarte.",
+    "Enfourner pendant 30 à 35 min.",
+    "Démouler, servir avec une salade verte !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:31:33Z"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "tartines-peche-rotie-et-chevre-frais",
+  "title": "Tartines Pêche Rôtie et Chèvre Frais",
+  "url": "https://freethepickle.fr/2019/07/02/tartines-peche-rotie-et-chevre-frais/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/07/Tartines-pèches-2-of-7-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pêche jaune mûre"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "belles tranches de pain complet"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de miel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques branches de thym frais"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "fromage de chèvre frais"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "une dizaine de brin de ciboulette hachés"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Commencer par préchauffer le four en mode grill à 200 degrés.",
+    "Découper la pêche en fins quartiers. Mélanger le miel et le thym dans un bol, et napper les quartiers de pêche. Les disposer sur une plaque de cuisson recouverte de papier cuisson et enfourner une petite dizaine de minutes en haut du four. Vérifier la cuisson, les quartiers doivent se colorer mais surtout ne pas brûler !",
+    "Passer les tranches de pain au grille-pain.",
+    "Dans un autre bol, mélanger le chèvre, la ciboulette hachée, le sel et poivre.",
+    "Assemblez vos tartines : une couche de fromage, puis les pêches !",
+    "A servir tiède ou froid !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:32:15Z"
+}

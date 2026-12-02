@@ -1,0 +1,44 @@
+{
+  "id": "sauce-ranch",
+  "title": "Sauce Ranch",
+  "url": "https://freethepickle.fr/2021/03/29/sauce-ranch-option-vegan/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/03/sauce-ranch-1-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "mayo"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "ail semoule"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "aneth séchée"
+    },
+    {
+      "qty": 25,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel au goût"
+    }
+  ],
+  "steps": [
+    "Mélangez tous les ingrédients, et c'est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:40:57Z"
+}

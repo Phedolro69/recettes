@@ -1,0 +1,49 @@
+{
+  "id": "lemon-curd",
+  "title": "Lemon Curd",
+  "url": "https://freethepickle.fr/2021/05/21/lemon-curd-maison-facile-et-rapide/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/05/Lemon-curd-3-of-4.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "ml",
+      "name": "jus de citron frais"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "jaunes d’oeuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre"
+    }
+  ],
+  "steps": [
+    "Presser les citrons pour obtenir 150 ml de jus de citron. Passer le jus à travers une passoire à maille fine ou un chinois pour obtenir un jus bien lisse sans pulpe ni pépins. Réserver.",
+    "Dans un saladier, disposer les œufs, les jaunes d'œufs et le sucre. Fouetter vigoureusement pendant 3 à 4 minutes, jusqu'à ce que le mélange soit épais et de couleur plus pâle.",
+    "Versez le mélange dans une casserole en acier inoxydable et ajoutez le jus de citron et fouettez pour homogénéiser le tout.",
+    "Cuire le lemon curd à feu moyen (doux), en mélangeant constamment et en raclant le fond de la casserole à l’aide d’une maryse. Laisser cuire pendant 5 à 10 minutes, jusqu&#039;à ce que le curd épaississe et s&#039;accroche au bord de la casserole. Retirer immédiatement du feu.",
+    "Ajouter le beurre et mélanger au fouet jusqu'à ce que le beurre soit complètement fondu.",
+    "Transférer le curd dans un bol ou un bocal en verre et filmer au contact. Attendre quelques minutes puis réserver au frais. Le lemon curd peut être conservé au réfrigérateur jusqu'à 2 semaines."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:41:49Z"
+}

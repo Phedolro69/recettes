@@ -1,0 +1,92 @@
+{
+  "id": "butternut-hasselback-a-la-feta",
+  "title": "Butternut Hasselback à la Feta",
+  "url": "https://freethepickle.fr/2024/09/24/courge-butternut-hasselback-a-la-feta/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 60,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/09/Butternut-Hasselback-5-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petite butternut"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sirop d’érable"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail hachée"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "feta émiettée"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "graines de courge"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "baie de genévrier"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 210°C.",
+    "Éplucher et couper la butternut en deux dans la longueur. Ôter les pépins.",
+    "Déposer la, face coupée vers le bas, sur une plaque de cuisson recouverte de papier cuisson.",
+    "A l’aide d’un pinceau, huiler toute la surface. Enfourner 15min.",
+    "Mélanger tous les ingrédients de la marinade.",
+    "Sortir la plaque du four.",
+    "Attendre que la butternut refroidisse un peu pour pouvoir la manipuler.",
+    "Couper des tranches dans la butternut, sans la couper complètement. Vous pouvez vous aider de 2 cuillères en bois.",
+    "A l’aide de votre pinceau, enduire généreusement de marinade.",
+    "Enfourner 15min.",
+    "Sortir la plaque du four et enduire avec le reste de la marinade.",
+    "Enfourner 30min.",
+    "Sortir la plaque du four et saupoudrer de feta, graines de courge, de genévrier, et de thym.",
+    "Servir tiède."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:57:10Z"
+}

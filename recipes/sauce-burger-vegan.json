@@ -1,0 +1,77 @@
+{
+  "id": "sauce-burger-vegan",
+  "title": "Sauce Burger Vegan",
+  "url": "https://freethepickle.fr/2020/08/27/la-meilleure-sauce-burger-vegan-au-monde/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/08/Sauce-Burger-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "c-à-s d’aquafaba)"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de moutarde fine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de vinaigre de cidre de pomme"
+    },
+    {
+      "qty": 200,
+      "unit": "ml",
+      "name": "huile végétale neutre"
+    },
+    {
+      "qty": 45,
+      "unit": "g",
+      "name": "d&#039;oignons nouveaux"
+    },
+    {
+      "qty": 45,
+      "unit": "g",
+      "name": "câpres"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de paprika fumé"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-c de moutarde fine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-c de vinaigre de cidre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de sirop d&#039;érable"
+    }
+  ],
+  "steps": [
+    "Mettre tous les ingrédients dans un bol, sauf l’huile.",
+    "Utiliser le mixeur plongeant pour bien les mélanger, quelques secondes. Le mélange devient un peu mousseux.",
+    "Ajouter l’huile en fin filet tout en continuant à mélanger avec le mixeur plongeant.",
+    "Il faut vraiment ajouter l’huile petit à petit, quitte à arrêter d’en verser et à mixer s’il en reste un peu en surface. Puis continuer à verser.",
+    "Le mélange va s’épaissir petit à petit et prendre la consistance de la mayo.",
+    "Saler et poivrer au goût à la fin.",
+    "Ajouter les oignons et les câpres, la moutarde, le vinaigre et le sirop à la mayo.",
+    "Mélanger, goûter et ajuster l&#039;assaisonnement.",
+    "Comme cette sauce est vegan et ne contient pas d’oeuf cru, elle se conserve sans problème plusieurs jours au frais (dans un tupperware couvert)."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:37:45Z"
+}

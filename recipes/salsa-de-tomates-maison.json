@@ -1,0 +1,65 @@
+{
+  "id": "salsa-de-tomates-maison",
+  "title": "Salsa de Tomates Maison",
+  "url": "https://freethepickle.fr/2018/08/29/salsa-de-tomates-maison/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "grosses tomates bien mûres hachées finement"
+    },
+    {
+      "qty": 0.3333333333333333,
+      "unit": "",
+      "name": "oignon rouge ou blanc haché finement"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "piment frais en lamelles"
+    },
+    {
+      "qty": 0.5,
+      "unit": "botte",
+      "name": "coriandre hachée"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail hachée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d'1/2 citron vert"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de cumin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piment en poudre au goût"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel au goût"
+    }
+  ],
+  "steps": [
+    "Mélanger tous les ingrédients dans un bol, ajuster l'assaisonnement.",
+    "Servir avec des chips “tortillas” ou tout ce qui vous plaira !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:27:02Z"
+}

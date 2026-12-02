@@ -1,0 +1,77 @@
+{
+  "id": "cake-tomates-cerises-olives-et-feta",
+  "title": "Cake tomates cerises, olives et feta",
+  "url": "https://freethepickle.fr/2022/08/03/cake-tomates-cerises-olives-et-feta/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 50,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/08/Cake-tomates-cerises-feta-olive-2-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "tomates cerises coupées en deux"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "olives vertes grossièrement hachées"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "feta"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 180°C.",
+    "Préparer votre moule à cake en le chemisant ou en le couvrant de papier cuisson.",
+    "Dans un saladier, mélanger tous les ingrédients secs.",
+    "Ajouter les liquides et les œufs et bien mélanger.",
+    "Ajouter les tomates, les olives et les ⅔ de la feta émiettée et mélanger.",
+    "Transférer dans votre moule à cake.",
+    "Émietter le reste de la feta sur le dessus du cake.",
+    "Enfourner pour 50min à 1h (vérifier la cuisson avec un cure-dent ou un couteau).",
+    "Laisser refroidir avant de couper."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:49:33Z"
+}

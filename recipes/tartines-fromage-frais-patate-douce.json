@@ -1,0 +1,70 @@
+{
+  "id": "tartines-fromage-frais-patate-douce",
+  "title": "Tartines Fromage Frais Patate Douce",
+  "url": "https://freethepickle.fr/2018/09/12/tartines-fromage-frais-patate-douce/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": 35,
+  "servings": 2,
+  "image": "",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "belles tranches de pain de campagne"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "fromage de chèvre frais"
+    },
+    {
+      "qty": 0.5,
+      "unit": "gousse",
+      "name": "ail pressée"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de ciboulette hachée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel, poivre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d'huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de paprika"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "patate douce en dés"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "une poignée de roquette"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 200°C.",
+    "Dans un saladier mélanger la patate douce en dés avec l'huile, le paprika, le sel et le poivre.",
+    "Etaler les dés de patates douces sur une plaque de cuisson recouverte d'un papier cuisson.",
+    "Enfourner et laisser cuire pendant 25 min",
+    "Pendant ce temps, mélanger le fromage frais avec l'ail pressé et la ciboulette hachée. Ajuster l'assaisonnement.",
+    "Faire griller les tartines au grille pain, étaler le fromage frais dessus, puis quelques feuilles de roquette et enfin les dés de patates douces.",
+    "Servir tiède !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:27:21Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "dip-petits-pois-menthe",
+  "title": "Dip Petits Pois Menthe",
+  "url": "https://freethepickle.fr/2018/06/15/dip-petits-pois-menthe/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 10,
+  "totalTime": 15,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/08/dip-petits-pois-11-of-11.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "petits pois frais ou surgelés"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de ricotta"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de parmesan râpé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de jus de citron"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petite gousse d'ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d'huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d'eau"
+    },
+    {
+      "qty": 2,
+      "unit": "branche",
+      "name": "menthe effeuillées"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel et poivre au goût"
+    }
+  ],
+  "steps": [
+    "Cuire les petits pois à la vapeur une dizaine de minutes.",
+    "Mettre tous les ingrédients dans le mixeur et mixer jusqu'à ce que le mélange devienne lisse. Ajuster l’assaisonnement. Réserver au frais.",
+    "Servir frais accompagné de gressins, tartines de pain grillées ou de bâtonnets de légumes."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:25:17Z"
+}

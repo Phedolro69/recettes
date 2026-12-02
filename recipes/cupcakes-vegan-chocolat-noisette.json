@@ -1,0 +1,106 @@
+{
+  "id": "cupcakes-vegan-chocolat-noisette",
+  "title": "Cupcakes Vegan Chocolat Noisette",
+  "url": "https://freethepickle.fr/2020/12/07/cupcakes-vegan-chocolat-noisette/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 17,
+  "totalTime": null,
+  "servings": 10,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/12/Cupcake-mediant-noel-bocoloco-3-2.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 180,
+      "unit": "ml",
+      "name": "lait d’amande"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "vinaigre de cidre"
+    },
+    {
+      "qty": 80,
+      "unit": "ml",
+      "name": "huile végétale"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "extrait de vanille"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "café moulu"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "cacao en poudre non sucré"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "levure"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "bicarbonate de soude"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "càc de sel ou 2 grosses pincées"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "noisettes torréfiées"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "crème de coco"
+    },
+    {
+      "qty": 290,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "sucre glace"
+    }
+  ],
+  "steps": [
+    "Préparer un moule à muffin avec des caissettes pour cupcake.",
+    "Mélanger le lait d'amande et le vinaigre de cidre de pomme et réserver pendant 5 minutes pour obtenir du \"babeurre\".",
+    "Ensuite, ajoutez l'huile et l'extrait de vanille.",
+    "Mélangez tous les ingrédients secs dans un bol.",
+    "Versez les ingrédients humides dans les ingrédients secs et mélangez jusqu'à obtenir un mélange lisse.",
+    "Préchauffer le four à 175°C.",
+    "Versez la pâte à la cuillère dans votre moule, en remplissant aux 3/4.",
+    "Faites cuire au four pendant 17-19 minutes, ou jusqu'à ce qu'un cure-dent en ressorte propre.",
+    "Dans une casserole à feu moyen, chauffer la crème de coco. Éteindre le feu et ajouter le chocolat noir, mélanger jusqu’à ce qu’il soit entèrement fondu.",
+    "Réserver à température ambiante, en refroidissant la préparation va se raffermir. Si besoin, vous pouvez mettre au frais pendant 15-20 pour une texture plus ferme.",
+    "Ajouter le sucre glace et battre au fouet pour une texture plus aérienne.",
+    "Utiliser une poche à douille pour appliquer le glaçage sur les cupcakes.",
+    "Garnir avec un joli mendiant !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:39:55Z"
+}

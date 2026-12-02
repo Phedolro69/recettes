@@ -1,0 +1,54 @@
+{
+  "id": "tarte-fine-courgettes-olives-et-feta-4-ingredients",
+  "title": "Tarte fine courgettes, olives et feta (4 ingrédients)",
+  "url": "https://freethepickle.fr/2025/05/30/tarte-fine-courgettes-olives-et-feta/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/05/tarte-fine-courgettes-olives-et-feta.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "courgettes"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "rouleau de pâte feuilletée"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "tapenade"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "origan séché"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à 190°C.",
+    "À l’aide d’une mandoline, découpez les courgettes en fines rondelles.",
+    "Déroulez la pâte feuilletée sur une plaque allant au four. Tartinez-la de tapenade.",
+    "Disposez les rondelles de courgettes sur la tapenade, en les chevauchant légèrement. Émiettez la feta sur le dessus, saupoudrez d’un peu d’origan, puis arrosez d’un filet d’huile d’olive.",
+    "Enfournez pour 25 minutes.",
+    "Servez chaud ou tiède avec une salade."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:01:17Z"
+}

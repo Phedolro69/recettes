@@ -1,0 +1,87 @@
+{
+  "id": "raviolis-poire-chocolat",
+  "title": "Raviolis Poire Chocolat",
+  "url": "https://freethepickle.fr/2022/11/28/raviolis-poire-chocolat/",
+  "source": "freethepickle.fr",
+  "prepTime": 45,
+  "cookTime": 5,
+  "totalTime": null,
+  "servings": 10,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/11/Raviolis-poire-chocolat-4-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel fin"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œufs"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "eau"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "chocolat finement râpé"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "poires"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "cassonade"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "fécule de maïs"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "fève tonka râpée"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "chocolat noir râpé"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "lait d’amande"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "chocolat noir"
+    }
+  ],
+  "steps": [
+    "Mélanger la farine et le sel dans un grand saladier, faire un trou au milieu et y déposer les œufs. A l’aide d’une fourchette, casser les œufs et remuer en ramenant la farine des côtés. Intégrer toute la farine petit à petit puis pétrir à la main une dizaine de minutes. La pâte doit devenir élastique. Former une boule et réserver au frais au moins 1h dans un bol sous un linge humide.",
+    "Éplucher les poires et les couper en petits dés. Les mettre dans une petite casserole à feu doux avec le sucre. Râper une pincée de fève tonka. Laisser compoter env 30min en remuant de temps en temps.",
+    "En fin de cuisson, ajouter 1 càs de fécule et bien mélanger.",
+    "Laisser refroidir puis râper le chocolat dans le mélange. Mélanger. Réserver.",
+    "Préparer la sauce au chocolat en faisant fondre le chocolat dans le lait chaud. Battre avec un fouet.",
+    "Couper le pâton en 2 et étaler la pâte finement sur votre plan de travail en forme de long rectangle. Vous pouvez saupoudrer du chocolat râpé très finement dessus puis replier la pâte et l’étaler de nouveau pour un effet marbré.",
+    "Déposer une càc de compotée à intervalles réguliers sur le rectangle, le plier sur lui même dans la longueur et couper vos raviolis.",
+    "Faire bouillir un grand volume d’eau et y faire cuire les raviolis env 2 min. Ils remontent à la surface quand ils sont cuits.",
+    "Servir avec la sauce au chocolat et un peu de chocolat râpé."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:51:16Z"
+}

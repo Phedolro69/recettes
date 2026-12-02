@@ -1,0 +1,60 @@
+{
+  "id": "creme-de-feta-tahini-et-cumin",
+  "title": "Crème de feta tahini et cumin",
+  "url": "https://freethepickle.fr/2025/01/30/creme-de-feta-au-tahini-et-cumin/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/03/creme-de-feta-au-tahini-et-cumin.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "tahini semi complet"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’un citron"
+    },
+    {
+      "qty": 60,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "menthe séchée ou fraîche"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cumin en poudre"
+    },
+    {
+      "qty": 0.25,
+      "unit": "c. à soupe",
+      "name": "graines de cumin"
+    }
+  ],
+  "steps": [
+    "Mettre tous les ingrédients dans un mixeur et mixer jusqu’à obtenir une consistance qui vous plaît. Goûter et ajuster l’assaisonnement.",
+    "Servir avec de l’huile d’olive de qualité, du cumin, paprika et origan grec."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:58:39Z"
+}

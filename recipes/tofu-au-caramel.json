@@ -1,0 +1,89 @@
+{
+  "id": "tofu-au-caramel",
+  "title": "Tofu au caramel",
+  "url": "https://freethepickle.fr/2025/04/14/tofu-au-caramel/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 35,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/03/tofu-au-caramel-freethepickle-.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bloc de tofu ferme de 200g"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "fécule de maïs"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 5,
+      "unit": "g",
+      "name": "gingembre frais"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "sucre complet"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "levure maltée"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "miso blanc"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "jus de citron vert"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "vinaigre de riz"
+    }
+  ],
+  "steps": [
+    "Presser votre bloc de tofu une quinzaine de minutes. Pour cela, le placer dans un torchon et poser quelque chose de lourd par-dessus.",
+    "Préchauffer le four à 180°C.",
+    "Casser le tofu en morceaux avec vos doigts.",
+    "Le recouvrir de fécule de maïs puis le déposer sur une plaque de cuisson. Verser un filet d’huile par-dessus et enfourner pour 30min.",
+    "Pendant ce temps, émincer l’oignon en lamelles. Hacher le gingembre et l’ail. Réserver.",
+    "Dans un bol, mélanger tous les autres ingrédients de la sauce. Réserver.",
+    "Faire chauffer une poêle et y faire revenir l’oignon, l’ail et le gingembre dans une càs d’huile pendant une dizaine de minutes.",
+    "Quand les oignons sont bien tendres, verser le bol de sauce par-dessus. Faire réduire environ 5min, le temps que la sauce épaississe.",
+    "Ajouter le tofu cuit et bien mélanger.",
+    "Servir avec du riz, de la ciboulette et de la menthe fraîche.",
+    "Bon app !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:00:18Z"
+}

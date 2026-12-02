@@ -1,0 +1,48 @@
+{
+  "id": "roules-de-concombre-et-fromage-frais",
+  "title": "Roulés de Concombre et Fromage Frais",
+  "url": "https://freethepickle.fr/2021/08/19/roules-de-concombre-au-fromage-frais/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 16,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/08/Roules-concombre-fromage-4-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "noix"
+    },
+    {
+      "qty": 20,
+      "unit": "brin",
+      "name": "ciboulette"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "petites gousses d’ail"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "fromage frais"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "grand concombre"
+    }
+  ],
+  "steps": [
+    "Hachez les noix et la ciboulette finement. Mettez les dans un grand bol. Pressez l’ail et ajoutez le fromage frais. Mélangez bien.",
+    "A l’aide d’un économe, “pelez” des rubans de concombre. Posez-les au fur et à mesure sur un torchon propre pour qu’il imbibe leur eau. Une fois arrivé aux pépins du concombre, retournez le et recommencez. Vous devriez obtenir environ 15-20 rubans.",
+    "Séchez bien les rubans avec le torchon.",
+    "Étalez un peu de fromage sur chaque lanière puis roulez-la, un peu comme un maki.",
+    "Et voilà, c’est prêt ! Et c’est frais :)"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:43:06Z"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "mini-pizzas-sur-champignons",
+  "title": "Mini Pizzas sur Champignons",
+  "url": "https://freethepickle.fr/2019/05/27/mini-pizzas-sur-champignons-sans-gluten/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": 30,
+  "servings": 10,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/05/Champignons-mini-pizza-1-of-6-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "champignons de paris roses"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail pressée"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "mozzarella coupée en dés"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "to mates cerises coupées en 4"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "câpres"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques cristaux de fleur de sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques feuilles de basilic"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 180 degrés.",
+    "Enlever le pied des champignons, et lavez les bien pour enlever toute la terre. Les sécher avec un torchon propre (pour éviter qu’ils ne s’imbibent d’eau).",
+    "Dans une petite casserole, mettre l’ail pressé et le beurre et laisser fondre à feu doux quelques minutes.",
+    "Badigeonner chaque champignon du beurre à l’ail et les disposer sur une plaque recouverte de papier cuisson.",
+    "Enfourner 10min à 180 degrés.",
+    "Pendant ce temps, préparer les autres ingrédients.",
+    "Sortir les champignons du four, et monter la température à 220 degrés. Il se peut qu’ils se soient remplis d’eau, si c’est le cas, videz-les.",
+    "Mettre un peu de mozzarella puis de tomate et de câpres dans chaque champignon.",
+    "Enfourner de nouveau, à 220 degrés en mode grill pendant 10min.",
+    "Sortir du four, agrémenter d’un peu de fleur de sel et de basilic !Enjoy !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:31:46Z"
+}

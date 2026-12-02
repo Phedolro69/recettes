@@ -1,0 +1,72 @@
+{
+  "id": "salsa-a-la-peche",
+  "title": "Salsa à la Pêche",
+  "url": "https://freethepickle.fr/2020/08/29/salsa-a-la-peche/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/08/salsa-peches-3-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "pêches bien mûres"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "to mate bien mûre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit oignon doux"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail pressée"
+    },
+    {
+      "qty": 0.5,
+      "unit": "botte",
+      "name": "coriandre hachée"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "c-à-c de piment concassé"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de cumin en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’½ citron vert"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de vinaigre d’alcool"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Couper les pêches, la tomate et l’oignon en tout petits dés.",
+    "Les mettre dans un bol avec la gousse d’ail pressée, la coriandre hachée (n’hésitez pas à hacher les tiges aussi, elles se mangent et ont autant de goût que les feuilles) et tous les autres ingrédients.",
+    "Bien mélanger et rectifier l'assaisonnement si nécessaire.",
+    "Il est préférable de laisser la salsa reposer au moins 30min avant de la servir. Elle se conserve très bien 2 jours dans un récipient hermétique."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:38:11Z"
+}

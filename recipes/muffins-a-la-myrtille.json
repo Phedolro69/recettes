@@ -1,0 +1,78 @@
+{
+  "id": "muffins-a-la-myrtille",
+  "title": "Muffins à la Myrtille",
+  "url": "https://freethepickle.fr/2018/07/06/muffins-a-la-myrtille/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": 40,
+  "servings": 9,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/07/B096D867-04D8-4A0E-815F-F68DD9FC0141.jpeg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "beurre doux"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le zeste d' ½ citron"
+    },
+    {
+      "qty": 210,
+      "unit": "g",
+      "name": "yaourt grec"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 0.5,
+      "unit": "sachet",
+      "name": "levure"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de bicarbonate de soude"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "myrtilles"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de cassonade"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 190 degrés.",
+    "Selon vos moules à muffins, les beurrer ou mettre des caissettes en papier dans le fond.",
+    "Dans un saladier, mélanger le beurre fondu, le sucre, les zestes, le yaourt et l’œuf jusqu'à obtenir une préparation bien lisse.",
+    "Ajouter la levure, le bicarbonate et le sel et bien mélanger.",
+    "Puis incorporer la farine et les myrtilles avec délicatesse. La préparation doit être assez épaisse comme de la pâte à cookies.",
+    "Verser la préparation dans les moules et saupoudrer chaque muffin d'une c-à-c de cassonade.",
+    "Enfourner et cuire 25 à 30 min, le dessus des muffins doit être bien doré et la pointe d'un couteau doit ressortir propre (ou juste avec de la myrtille).",
+    "Laisser refroidir 10 min dans le moule puis complètement sur une grille.",
+    "A déguster à tout moment de la journée ! Si par miracle il vous en reste le lendemain, vous pouvez les couper en deux, les réchauffer et avec un petit peu beurre... mmmh un délice !",
+    "Et si vous avez aimé ces muffins, vous aimerez aussi certainement ce gâteau à la framboise et à la ricotta !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:25:51Z"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "chutney-de-menthe-et-coriandre",
+  "title": "Chutney de menthe et coriandre",
+  "url": "https://freethepickle.fr/2023/09/06/chutney-de-menthe-et-coriandre/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/09/Chutney-a-la-menthe-1-of-1.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "beau bouquet de coriandre"
+    },
+    {
+      "qty": 15,
+      "unit": "branche",
+      "name": "de menthe"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "gingembre frais épluché"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail épluchée"
+    },
+    {
+      "qty": 10,
+      "unit": "g",
+      "name": "piment frais ou de flocons de piment au goût"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "beurre de cacahuète"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "piment en flocons optionnel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’1/2 citron"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "yaourt grec"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Placez tous les ingrédients dans un mixeur et mixez jusqu’à obtenir une consistance lisse.",
+    "Déguster avec des beignets, dans un wrap, en accompagnement d’un curry etc…"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:54:10Z"
+}

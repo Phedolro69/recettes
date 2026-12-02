@@ -1,0 +1,85 @@
+{
+  "id": "crumble-fraise-rhubarbe",
+  "title": "Crumble Fraise Rhubarbe",
+  "url": "https://freethepickle.fr/2022/06/11/crumble-fraise-rhubarbe/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/06/Crumble-fraises-rhubarbe-1-of-1.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "rhubarbe"
+    },
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "fraises"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "fécule de tapioca ou de maïs"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "flocons d’avoine"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "amandes effilées"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "beurre mou"
+    }
+  ],
+  "steps": [
+    "Sortir le beurre du frigo, si ce n’est pas déjà fait.",
+    "Éplucher et couper la rhubarbe en tronçons d’environ 1cm.",
+    "Équeuter et couper les fraises en 4.",
+    "Éplucher et couper la pomme en dés.",
+    "Mettre tous les fruits dans un saladier avec le sucre et la fécule et bien mélanger. Réserver.",
+    "Préchauffer le four à 200°C.",
+    "Mélanger les flocons d’avoine, la farine, le sucre, et le sel dans un saladier.",
+    "Ajouter le beurre en morceaux et sabler du bout des doigts jusqu’à obtenir une pâte friable.",
+    "Ajouter les amandes effilées et sabler de nouveau.",
+    "Verser les fruits dans un grand plat qui va au four (ou 2 petits) et disposer le crumble par-dessus.",
+    "Enfourner pour 30 à 35min. Le crumble doit-être doré.",
+    "Sortir du four et laisser refroidir (ou au moins tiédir) avant de déguster."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:48:24Z"
+}

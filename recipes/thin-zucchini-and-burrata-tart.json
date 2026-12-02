@@ -1,0 +1,71 @@
+{
+  "id": "thin-zucchini-and-burrata-tart",
+  "title": "Thin zucchini and burrata tart",
+  "url": "https://freethepickle.fr/en/2024/07/05/thin-zucchini-and-burrata-tart/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/07/Tarte-fine-courgette-burrata-4-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "ricotta cheese"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "clove garlic"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "handful fresh basil + a few extra leaves"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "salt and pepper"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "zucchinis"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "roll puff pastry"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "olive oil"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "burrata cheese"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "balsamic vinegar"
+    }
+  ],
+  "steps": [
+    "Chop garlic and basil and mix with burrata. Season with salt and pepper.",
+    "Preheat oven to 190°C.",
+    "Using a mandolin, slice zucchini into thin strips.",
+    "Roll out the puff pastry on a baking sheet and spread the ricotta on top.",
+    "Arrange the zucchini slices and drizzle with olive oil.",
+    "Bake for 25min.",
+    "Remove from the oven, place the burrata ball in the center and add a little balsamic vinegar, fleur de sel and the remaining basil leaves.",
+    "Serve warm or cold."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:56:42Z"
+}

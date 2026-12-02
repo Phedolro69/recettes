@@ -1,0 +1,70 @@
+{
+  "id": "tarte-fine-asperges-burrata",
+  "title": "Tarte fine asperges burrata",
+  "url": "https://freethepickle.fr/2024/06/19/tarte-fine-asperges-burrata/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 35,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/06/Tarte-fine-asperge-1-of-1.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "asperges vertes"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "ricotta"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 15,
+      "unit": "brin",
+      "name": "ciboulette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "rouleau de pâte feuilletée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "burrata"
+    }
+  ],
+  "steps": [
+    "Coupez la partie dure des tiges des asperges.",
+    "Puis coupez les asperges en tronçons d’environ 10cm.",
+    "Faites-les cuire 5min à la vapeur pour des asperges fondantes, ou vous pouvez aussi de ne pas les faire précuire pour des asperges croquantes.",
+    "Préchauffez le four à 200°C.",
+    "Mélangez la ricotta avec l'ail pressé et la ciboulette hachée.",
+    "Etalez la pâte feuilletée sur une plaque de cuisson.",
+    "Répartissez la ricotta par-dessus, en laissant environ 1cm sur les bords.",
+    "Coupez les plus grosses tiges d’asperges en deux dans la longueur puis répartissez les asperges sur la ricotta.",
+    "Versez un filet d’huile d’olive par-dessus.",
+    "Enfournez 30min.",
+    "Déposez la burrata au centre de la tarte, saupoudrez de ciboulette, de sel et versez un petit filet d’huile.",
+    "Servez tiède ou froid."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:56:16Z"
+}

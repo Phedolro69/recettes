@@ -1,0 +1,76 @@
+{
+  "id": "pates-a-la-creme-de-legumes-du-soleil",
+  "title": "Pâtes à la crème de légumes du soleil",
+  "url": "https://freethepickle.fr/2022/07/27/pates-a-la-creme-de-legumes-du-soleil/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 40,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/07/Pates-creme-legumes-four-2-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "aubergine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron rouge"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "to mate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon jaune"
+    },
+    {
+      "qty": 5,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "origan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "pâtes"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 190°C.",
+    "Couper les légumes en gros morceaux. Éplucher les gousses d’ail.",
+    "Tout mettre dans un plat avec l’huile, les herbes, le sel et le poivre. Bien mélanger.",
+    "Enfourner pour 40min. Mélanger à mi-cuisson.",
+    "Faire cuire vos pâtes.",
+    "Passer tous les légumes au mixeur jusqu’à obtenir une crème lisse.",
+    "Verser sur vos pâtes et ajouter du basilic frais et éventuellement le fromage de votre choix.",
+    "Vous pouvez congeler cette sauce dans des bocaux et les ressortir à votre convenance."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:49:29Z"
+}

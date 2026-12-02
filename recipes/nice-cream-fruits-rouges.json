@@ -1,0 +1,31 @@
+{
+  "id": "nice-cream-fruits-rouges",
+  "title": "Nice Cream Fruits Rouges",
+  "url": "https://freethepickle.fr/2021/05/02/nice-cream-fruits-rouges-rapide-et-facile/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/05/Nice-cream-fruits-rouge-banane-4.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "bananes glacées)"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "fruits rouges congelés"
+    }
+  ],
+  "steps": [
+    "Déposer les bananes glacées coupées en rondelles et les fruits rouges glacés dans un robot mixeur.",
+    "Mixer jusqu&#039;à obtenir une consistance lisse et homogène.",
+    "Transvaser dans un petit bol ou verrine et ajouter des toppings (ici, quelques fruits et des amandes effilées). C&#039;est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:41:21Z"
+}

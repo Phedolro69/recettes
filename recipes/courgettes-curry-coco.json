@@ -1,0 +1,91 @@
+{
+  "id": "courgettes-curry-coco",
+  "title": "Courgettes curry coco",
+  "url": "https://freethepickle.fr/2025/09/24/courgettes-curry-coco/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/09/courgettes-curry-coco-freethepickle-recettes.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "grosse courgette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron"
+    },
+    {
+      "qty": 3,
+      "unit": "gousse",
+      "name": "ail pressées"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "gingembre frais râpé"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile neutre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "curry jaune"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cumin en poudre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "fenugrec moulu"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "paprika fumé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piment"
+    },
+    {
+      "qty": 400,
+      "unit": "ml",
+      "name": "crème de coco"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "concentré de tomates"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Détaillez les légumes en bâtonnets.",
+    "Faites chauffer une poêle à bords hauts et versez-y l’huile.",
+    "Faites-y revenir l’ail et le gingembre avec les épices pendant quelques minutes.",
+    "Ajoutez les légumes et faites revenir encore quelques minutes.",
+    "Ajoutez la crème de coco et le concentré de tomates.",
+    "Mélangez et portez à ébullition.",
+    "Baissez le feu pour avoir des petits bouillons, couvrez et laissez cuire env 15-20min, ou jusqu’à ce que les légumes soient tendres.",
+    "Servez avec du riz et du tofu !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:03:08Z"
+}

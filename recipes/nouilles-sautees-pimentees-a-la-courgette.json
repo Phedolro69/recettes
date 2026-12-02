@@ -1,0 +1,72 @@
+{
+  "id": "nouilles-sautees-pimentees-a-la-courgette",
+  "title": "Nouilles sautées pimentées à la courgette",
+  "url": "https://freethepickle.fr/2023/09/25/nouilles-sautees-pimentees-a-la-courgette/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/09/Nouilles-sautees-courgette-cristel-3-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "cébettes"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "nouilles aux oeufs ou de nouilles de riz"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile de tournesol"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "sauce soja tamari"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sauce yakitori"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre de riz"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "flocons de piment"
+    }
+  ],
+  "steps": [
+    "Émincez l’échalote dans la longueur.",
+    "Coupez la courgette et les cébettes en petits bâtonnets.",
+    "Faites cuire les nouilles en suivant les instructions du paquet et réservez-les dans de l’eau froide.",
+    "Dans un bol, mélangez les ingrédients de la sauce. Réservez.",
+    "Faites chauffer votre wok et versez-y l’huile.",
+    "Faites d’abord revenir les échalotes, 4-5min. Puis ajoutez les courgettes et la partie blanche des cébettes. Faites revenir en remuant constamment 4-5min.",
+    "Egouttez bien les nouilles et ajoutez-les au wok avec la sauce.",
+    "Faites revenir encore 3-4min en remuant constamment.",
+    "Ajoutez le vert des cébettes. Servez immédiatement !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:54:32Z"
+}

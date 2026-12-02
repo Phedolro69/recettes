@@ -1,0 +1,63 @@
+{
+  "id": "pates-aux-champignons-et-a-l-ail-express",
+  "title": "Pâtes aux champignons et à l’ail express",
+  "url": "https://freethepickle.fr/2025/07/10/pate-champignons-ail/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 15,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/06/Pate-creme-champignon-express-4-of-5.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "champignons de paris"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile olive"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "parmesan râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "pâtes"
+    }
+  ],
+  "steps": [
+    "Épluchez la gousse d’ail.",
+    "Écrasez-la légèrement avec le plat du couteau.",
+    "Émincez les champignons.",
+    "Faites bouillir de l’eau dans une grande casserole et faites-y cuire les pâtes.",
+    "Faites revenir l’ail dans une poêle chaude avec l’huile pendant quelques minutes puis ajoutez les champignons.",
+    "Faites-les revenir une dizaine de minutes, jusqu’à ce qu’ils rejettent toute leur eau.",
+    "Ajoutez la crème et le parmesan et faites revenir quelques minutes. Salez, poivrez.",
+    "Réservez une louche d’eau de cuisson des pâtes. Versez-la dans la sauce et faites chauffer encore quelques minutes.",
+    "Egouttez les pâtes et déposez-les dans la poêle. Mélangez.",
+    "Servez immédiatement avec du parmesan."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:02:01Z"
+}

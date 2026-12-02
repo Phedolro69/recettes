@@ -1,0 +1,69 @@
+{
+  "id": "moelleux-vegan-aux-abricots",
+  "title": "Moelleux Vegan aux Abricots",
+  "url": "https://freethepickle.fr/2019/07/07/moelleux-vegan-aux-abricots/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/07/Moelleux-abricots-1-of-8-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "poudre d’amande"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "fleur ou fécule de maïs"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "huile de coco"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "cassonade"
+    },
+    {
+      "qty": 30,
+      "unit": "cl",
+      "name": "lait d’amande"
+    },
+    {
+      "qty": 0.5,
+      "unit": "sachet",
+      "name": "poudre à lever"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d’amande effilées"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-c de sucre glace"
+    }
+  ],
+  "steps": [
+    "Dans un saladier mélanger la farine, la poudre d'amande, la fleur de maïs, la cassonade et la poudre à lever.",
+    "Ajouter l'huile de coco préalablement fondue et le lait petit à petit tout en fouettant.",
+    "Préchauffer le four à 180°C.",
+    "Verser dans un moule puis disposer des morceaux d'abricots sur le dessus.",
+    "Enfourner pour une trentaine de minutes, vérifier la cuisson avec la pointe d’un couteau.",
+    "Sortir du four et laisser refroidir. Saupoudrer de sucre glace avant de servir !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:32:18Z"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "veloute-de-champignon-express",
+  "title": "Velouté de champignon express",
+  "url": "https://freethepickle.fr/2024/09/25/veloute-de-champignons-express/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 35,
+  "totalTime": null,
+  "servings": 3,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/09/Veloute-champignons-1-of-4.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignons"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "céleri"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pommes de terre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 450,
+      "unit": "g",
+      "name": "champignons"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouillon cube"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l’eau"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "crème"
+    }
+  ],
+  "steps": [
+    "Epluchez les oignons, carottes et pommes de terre puis coupez grossièrement tous les légumes.",
+    "Les faire revenir 5min dans une casserole avec l’huile.",
+    "Ajoutez le bouillon cube et versez de l’eau pour couvrir les légumes. Portez à ébullition et couvrez. Laissez mijoter 30min.",
+    "Mixez la soupe. Ajoutez la crème. Enjoy !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:57:13Z"
+}

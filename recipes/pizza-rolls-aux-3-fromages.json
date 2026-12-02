@@ -1,0 +1,83 @@
+{
+  "id": "pizza-rolls-aux-3-fromages",
+  "title": "Pizza rolls aux 3 fromages",
+  "url": "https://freethepickle.fr/2022/03/14/pizza-rolls-aux-3-fromages/",
+  "source": "freethepickle.fr",
+  "prepTime": 40,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/03/pizza-rolls-1-of-5.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet d’huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail pressée"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "coulis de tomate"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sucre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "origan"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "rouleau de pâte à pizza"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "mozzarella râpée"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "parmesan râpé"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "emmental râpé"
+    }
+  ],
+  "steps": [
+    "Faire chauffer l’huile d’olive dans une petite casserole, et y mettre l’ail pressé à revenir à feu moyen quelques minutes.",
+    "Ajouter le coulis de tomate, le sucre, les herbes, le sel et le poivre. Remuer, couvrir et laisser mijoter 30min.",
+    "Préchauffer le four à 230°C.",
+    "Sortir un plat pour le four d’environ 25cmx25cm.",
+    "Étaler le rouleau de pâte à pizza devant vous, le bord le plus long vers vous.",
+    "Repartir la sauce sur toute la surface de la pâte, sauf sur 1cm sur le bord le plus éloigné de vous.",
+    "Répartir les fromages.",
+    "Rouler la pâte sur elle-même. Puis couper le rouleau en 9 à 12 morceaux.",
+    "Déposer les rolls les uns à côté des autres dans le plat.",
+    "Enfourner à mi-hauteur pour 25 à 30min."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:47:03Z"
+}

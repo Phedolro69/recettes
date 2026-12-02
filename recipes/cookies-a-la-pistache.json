@@ -1,0 +1,75 @@
+{
+  "id": "cookies-a-la-pistache",
+  "title": "Cookies à la pistache",
+  "url": "https://freethepickle.fr/2023/12/21/cookies-a-la-pistache/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 10,
+  "totalTime": null,
+  "servings": 12,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/12/Cookies-a-la-pistache-3-of-6.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 140,
+      "unit": "g",
+      "name": "pistaches"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "beurre pommade"
+    },
+    {
+      "qty": 130,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf à température ambiante"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "fécule de maïs"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "bicarbonate de soude"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "pépites de chocolat"
+    }
+  ],
+  "steps": [
+    "Passer 80g de pistaches au mixeur jusqu’à obtenir une poudre.",
+    "Dans le bol de votre robot ou dans un saladier, battre le beurre avec les sucres jusqu’à obtenir une consistance crémeuse. Ajouter l’oeuf et mélanger pour incorporer.",
+    "Ajouter la farine, la poudre de pistache, la fécule et le bicarbonate. Incorporer, sans trop mélanger (environ 1min).",
+    "Concasser grossièrement le reste des pistaches.",
+    "Les ajouter avec les pépites et mélanger brièvement pour incorporer.",
+    "Placer le saladier au frigo au moins 1h.",
+    "Préchauffer le four à 175°C.",
+    "Préparer une plaque de cuisson et la couvrir d’un papier cuisson.",
+    "Prélever l’équivalent d’une cuillère à soupe de pâte à cookies et la rouler entre vos mains. La poser sur la plaque. Recommencer avec toute la pâte en espaçant les cookies sur la plaque (vous aurez certainement besoin de le faire en 2 fournées).",
+    "Enfourner pour 10 à 12min.",
+    "Laisser refroidir sur la plaque avant de transférer sur une grille de refroidissement.",
+    "Vous pouvez ajouter un peu de fleur de sel sur les cookies !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:54:41Z"
+}

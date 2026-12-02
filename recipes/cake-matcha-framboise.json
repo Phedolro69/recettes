@@ -1,0 +1,78 @@
+{
+  "id": "cake-matcha-framboise",
+  "title": "Cake Matcha Framboise",
+  "url": "https://freethepickle.fr/2019/06/01/cake-matcha-framboise/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 60,
+  "totalTime": 80,
+  "servings": 10,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/06/Cake-matcha-framboise-4-of-5-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "jaunes d’oeufs"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de levure chimique"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de sel"
+    },
+    {
+      "qty": 2.5,
+      "unit": "",
+      "name": "c-à-c de poudre de matcha"
+    },
+    {
+      "qty": 175,
+      "unit": "g",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 0.75,
+      "unit": "g",
+      "name": "framboises"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 180°C.",
+    "Dans un saladier, mélanger la farine, la levure, le sel et la poudre de matcha.",
+    "Dans une petite casserole, faire fondre le beurre. Ajouter la crème fraîche, mélanger à l’aide d’un fouet et retirer du feu.",
+    "A l’aide d’un batteur électrique, battre les oeufs entiers, les jaunes et le sucre jusqu’à ce que la préparation blanchisse et ait doublée de volume.",
+    "Avec une maryse, incorporer petit à petit le mélange de farine/matcha.",
+    "Enfin, ajouter le beurre et la crème.",
+    "Dans un moule tapisser de papier cuisson, verser ⅓ de la préparation et déposer la moitié des framboises, recouvrir d’un ⅓ de la préparation et déposer l’autre moitié des framboises et finir de recouvrir avec le ⅓ restant de pâte à cake.",
+    "Enfourner et laisser cuire environ 1h, vérifier la cuisson avec la pointe d’un couteau.",
+    "Sortir du four et laisser refroidir 10 min, puis démouler et laisser refroidir complètement sur une grille.",
+    "Bonne dégustation !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:31:49Z"
+}

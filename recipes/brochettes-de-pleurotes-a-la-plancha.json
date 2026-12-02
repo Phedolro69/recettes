@@ -1,0 +1,100 @@
+{
+  "id": "brochettes-de-pleurotes-a-la-plancha",
+  "title": "Brochettes de pleurotes à la plancha",
+  "url": "https://freethepickle.fr/2025/05/23/brochettes-de-pleurotes-a-la-plancha/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 3,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/05/brochettes-de-pleurotes-a-la-plancha-freethepickle-recette.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "pleurotes"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "yaourt grec"
+    },
+    {
+      "qty": 3,
+      "unit": "gousse",
+      "name": "ail pressées"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "origan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’1 citron jaune"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "miso blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "paprika fumé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pains pita"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tzatziki"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "feta"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon rouge"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "roquette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "juste ce que vous aimez"
+    }
+  ],
+  "steps": [
+    "Dans un saladier, mélangez le yaourt, l’ail, l’origan, le jus de citron, le miso, la sauce soja, l’huile et le paprika fumé.",
+    "Coupez les plus gros pleurotes en 2.",
+    "Ajoutez-les dans la marinade et mélangez bien pour les enrober. Laissez reposer au moins 15 min.",
+    "Pendant ce temps, vous pouvez préparer un tzatziki maison !",
+    "Enfilez les pleurotes sur des pics à brochette, en les aplatissant bien pour une cuisson homogène. Vous devriez obtenir 6 brochettes.",
+    "Faites chauffer une plancha (ou un barbecue bien chaud), puis faites cuire les brochettes environ 10 min de chaque côté à feu moyen, jusqu’à ce qu’elles soient bien dorées.",
+    "Servez les brochettes dans une pita avec du tzatziki, de la feta émiettée, de l’oignon rouge émincé, de la roquette et un filet de jus de citron."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:01:20Z"
+}

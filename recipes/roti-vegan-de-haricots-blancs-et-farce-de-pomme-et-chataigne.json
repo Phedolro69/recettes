@@ -1,0 +1,231 @@
+{
+  "id": "roti-vegan-de-haricots-blancs-et-farce-de-pomme-et-chataigne",
+  "title": "Rôti Vegan de Haricots Blancs et farce de Pomme et Châtaignes",
+  "url": "https://freethepickle.fr/2019/12/16/roti-vegan-de-haricots-blancs-et-farce-de-pomme-et-chataignes/",
+  "source": "freethepickle.fr",
+  "prepTime": 75,
+  "cookTime": 150,
+  "totalTime": 225,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/12/Roti-vegan-haricots-blancs-3-of-5-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 35,
+      "unit": "g",
+      "name": "cèpes déshydratés"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "échalotes émincées"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignons émincés"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "carottes émincées"
+    },
+    {
+      "qty": 2,
+      "unit": "branche",
+      "name": "céleri émincées"
+    },
+    {
+      "qty": 4,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 4,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de porto"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de levure de bière"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de confiture de cassis"
+    },
+    {
+      "qty": 1.5,
+      "unit": "",
+      "name": "c-à-s de fécule de maïs"
+    },
+    {
+      "qty": 1.5,
+      "unit": "l",
+      "name": "eau"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "bouillon cubes de légumes"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-s de vinaigre de vin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "la moitié des légumes de la gravy"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "châtaignes cuites"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "haricots blancs cuits"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de miso blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de levure maltée"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de romarin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c d’ail en poudre"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "farine de pois chiche"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "fécule de maïs"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "la gaze à fromage."
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "échalotes émincées"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "une vingtaine de châtaignes émiettées"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "grosse pomme épluchée et coupées en petits dés"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "potimarron coupés en gros dés"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "to pinambours coupés en gros dés"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "la fin des châtaignes de votre bocal"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "et tous les légumes de votre choix !"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un fond d’eau"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "herbes"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Le plus simple pour réaliser cette recette, est de commencer par préparer la sauce gravy en suivant les instructions dans cet article https://freethepickle.fr/2019/12/16/sauce-gravy-vegan-sauce-brune-pour-vos-rotis-et-plats-vegans/",
+    "Ensuite, mixer la moitié des légumes restants après avoir filtré la gravy avec les 2 gousses d’ail, les châtaignes, haricots blancs bien égouttés et rincés, la 1 c-à-c de miso blanc, la 1 c-à-s de levure maltée, le romarin et l’ail en poudre et 1 belle c-à-s d’huile d’olive. Goûtez la mixture et salez et poivrez au goût.",
+    "Ajouter ensuite progressivement la farine de pois chiche et la fécule de maïs tout en mélangeant avec une spatule. La préparation doit rester un peu collante mais pas trop. Réserver.",
+    "Faire revenir les ingrédients de la farce dans une pôele à feu moyen avec un fond d’huile d’olive, jusqu'à ce que les échalotes et la pomme deviennent fondantes.",
+    "On va maintenant aplatir la préparation de haricots blancs pour pouvoir disposer la garniture dessus et ensuite la rouler en rôti.",
+    "Préchauffer votre four à 190 degrés.",
+    "Pour cela, étalez un papier cuisson sur votre plan de travail et le huiler uniformément. Etaler la préparation de haricots blancs sur votre papier cuisson, en faisant attention qu’il rentre dans votre plat une fois roulé. Nous avons formé un rectangle d’environ 20cm sur 35cm et 1/2cm d’épaisseur.",
+    "Etalez ensuite la farce sur toute la surface de la mixture, en laissant juste 2cm libre en haut de votre rectangle (cela permettra de fermer/coller le rouleau à la fin).",
+    "Roulez votre rôti sur lui-même en roulant à partir du côté le plus petit, en vous aidant du papier cuisson.",
+    "Pressez les extrémités du rouleau pour enfermer la farce.",
+    "Disposez votre gaze à fromage sur votre plat de travail et rouler votre rôti dedans (il faut qu’il y ait au moins 3 couches de gaze) et fermer les extrémités avec de la ficelle.",
+    "Disposer le rôti dans votre plat, ajouter les légumes autour, l’eau, l’huile et les aromates.",
+    "Enfourner à mi-hauteur. La cuisson dure 1h30. Retourner le rôti après 20min de cuisson. Puis 20 min plus tard, le sortir du four, retirer la gaze sans vous brûler ! Et remettre au four pour les 50min restante. Ajouter un peu d’eau au fond du plat si besoin."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:34:22Z"
+}

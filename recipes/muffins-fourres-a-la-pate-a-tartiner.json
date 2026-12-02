@@ -1,0 +1,76 @@
+{
+  "id": "muffins-fourres-a-la-pate-a-tartiner",
+  "title": "Muffins fourrés à la pâte à tartiner",
+  "url": "https://freethepickle.fr/2021/03/10/muffins-fourres-a-la-pate-a-tartiner/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 12,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/03/muffins-pate-a-tatiner-3.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 280,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 0.5,
+      "unit": "sachet",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "yaourt nature"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pâte à tartiner"
+    }
+  ],
+  "steps": [
+    "Mélanger dans un saladier la farine, le sel et la levure. Réserver.",
+    "Dans un autre saladier, battre les œufs avec le sucre et le sucre vanillé.",
+    "Dans le même saladier que les œufs battus avec le sucre, verser le beurre fondu et mélanger. Puis ajouter le lait et le yaourt et mélanger de nouveau.",
+    "Enfin verser les ingrédients secs sur les ingrédients liquides.",
+    "Préchauffer le four à 180°C.",
+    "Remplir les moules au tiers avec la pâte, déposer une (grosse) noix de pâte à tartiner au centre puis recouvrir de pâte à 5/7mm du bord.",
+    "Enfourner et cuire 20 min.",
+    "Tadaaam c’est prêt ! Les muffins sont délicieux tels quels mais libre à vous de les recouvrir de pâte à tartiner et de les saupoudrer de noisettes concassées pour les rendre encore plus gourmands !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:40:44Z"
+}

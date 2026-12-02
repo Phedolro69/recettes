@@ -1,0 +1,78 @@
+{
+  "id": "cake-aux-pommes-sans-matiere-grasse",
+  "title": "Cake aux pommes sans matière grasse",
+  "url": "https://freethepickle.fr/2022/10/08/cake-aux-pommes-sans-matiere-grasse/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 50,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/10/Cake-pomme-amande-sans-MG-3-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 140,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "poudre d’amande"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "cannelle"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 110,
+      "unit": "g",
+      "name": "yaourt grec"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pommes - env 400g"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "amandes effilées"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 180°C.",
+    "Dans un saladier, mélanger les ingrédients secs : poudre d’amande, farine, levure, sel.",
+    "Ajouter les ingrédients humides : yaourt, oeufs, ainsi que la pomme râpée.",
+    "Mélanger jusqu’à ce que la pâte soit homogène. Inutile de trop mélanger.",
+    "Ajouter les morceaux de pommes. Garder 3 quartiers pour la décoration.",
+    "Mélanger et transférer dans votre moule à cake (préalablement chemisé).",
+    "Disposer les quartiers de pommes restants, coupés en lamelles par-dessus.",
+    "Saupoudrer d’amandes effilées.",
+    "Enfourner 50 à 55min.",
+    "Laisser refroidir avant de couper."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:50:40Z"
+}

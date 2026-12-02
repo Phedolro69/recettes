@@ -1,0 +1,59 @@
+{
+  "id": "pancakes-ultra-faciles",
+  "title": "Pancakes (ultra faciles)",
+  "url": "https://freethepickle.fr/2018/06/22/pancakes-ultra-faciles/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 12,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/08/pancakes-7-of-71.jpg",
+  "category": "petit-déjeuner",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de bicarbonate"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œufs"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "lait"
+    }
+  ],
+  "steps": [
+    "Dans un grand saladier, mélanger tous les ingrédients secs.",
+    "Battre les œufs dans un bol et les verser sur les ingrédients, mélanger.",
+    "Finalement, verser le lait petit à petit et mélanger.",
+    "Laisser reposer la pâte au moins 30min ou même toute la nuit. Facile et rapide, non ?!",
+    "Pour la cuisson, à l’aide d’une louche verser la pâte en essayant de former des ronds plus ou moins grands (c’est comme vous préférez) sur une poêle bien chaude antiadhésive. Laisser cuire 1m environ de chaque côté ! Et hop, c’est prêt !",
+    "Déguster immédiatement avec un peu de beurre, de sirop d’érable, de confiture, de chocolat, de fruits frais variés, de noix concassées… euh toutes les combinaisons sont possibles !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:25:30Z"
+}

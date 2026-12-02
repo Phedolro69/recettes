@@ -1,0 +1,73 @@
+{
+  "id": "blettes-curry-coco",
+  "title": "Blettes curry coco",
+  "url": "https://freethepickle.fr/2024/04/24/blettes-curry-coco/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 35,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/04/Blettes-curry-coco-5-of-5.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "tofu ferme"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "fécule de maïs"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "blettes"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "poudre de curry"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "fenugrec moulu"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cumin"
+    },
+    {
+      "qty": 400,
+      "unit": "ml",
+      "name": "crème de coco"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Sortez le tofu de son emballage et enveloppez le dans un torchon. Déposez quelque chose de lourd dessus pour le presser (env 15min) et en extraire un maximum d’eau. Cela va rendre sa texture plus ferme et lui permettre d’absorber plus de sauce ensuite.",
+    "Coupez le tofu en dés. Dans un bol, mélangez le tofu et la fécule pour bien recouvrir tous les dés.",
+    "Faites-les revenir dans une sauteuse avec 2 càs d’huile de tournesol jusqu’à ce qu’ils soient dorés (env 15min). Réservez.",
+    "Émincez l’oignon.",
+    "Faites le revenir dans une sauteuse avec 2 càs d’huile de tournesol et les épices pendant 5min.",
+    "Rincez les blettes et émincez-les. Ajoutez-les à la sauteuse.",
+    "Faites-les revenir jusqu’à ce que les côtes commencent à être translucides. Environ 10min.",
+    "Ajoutez la crème de coco et le sel. Laissez la sauce réduire à petit feu une dizaine de minutes.",
+    "En fin de cuisson, ajoutez le tofu et mélangez.",
+    "Servez avec du riz."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:55:54Z"
+}

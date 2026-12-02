@@ -1,0 +1,82 @@
+{
+  "id": "risotto-aux-poireaux-et-champignons-de-paris",
+  "title": "Risotto aux Poireaux et Champignons de paris",
+  "url": "https://freethepickle.fr/2019/02/25/risotto-aux-poireaux-et-champignons-de-paris/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 50,
+  "totalTime": 70,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/02/Risotto-poireaux-6-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poireau émincé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote émincée"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "champignons de paris en rondelles"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouillon cube végétal"
+    },
+    {
+      "qty": 900,
+      "unit": "ml",
+      "name": "eaupour le bouillon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de beurre"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "riz arborio"
+    },
+    {
+      "qty": 150,
+      "unit": "ml",
+      "name": "vin blanc sec"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel, poivre"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "parmesan rapé"
+    }
+  ],
+  "steps": [
+    "Mettre l’eau à chauffer et y ajouter le bouillon cube, s’assurer qu’il soit bien dissout et réserver.",
+    "Dans une casserole à bords hauts, faire fondre 1 c-à-s de beurre et mettre le poireau et l’échalote à revenir à feu moyen, 6-7 minutes en remuant régulièrement.",
+    "Saler, poivrer, ajouter les champignons et faire revenir encore 10-12 minutes, ou jusqu’à ce que les champignons aient rendu toute leur eau.",
+    "Ajouter le riz, et le faire revenir jusqu’à ce qu’il commence à devenir translucide ; environ 5min.",
+    "Ajouter le vin en remuant le riz constamment jusqu’à absorption complète.",
+    "Ajouter le bouillon petit à petit (avec une louche), tout en continuant à remuer en permanence. La cuisson dure environ 35min.",
+    "Goûtez le riz de temps en temps pour vérifier la cuisson et arrêter de verser du bouillon quand la cuisson semble bonne.",
+    "En dehors du feu, ajouter la 2e c-à-s de beurre et le parmesan. Bien mélanger.",
+    "Servir chaud !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:30:37Z"
+}

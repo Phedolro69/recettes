@@ -1,0 +1,53 @@
+{
+  "id": "tartines-de-brie-et-poire-caramelisee",
+  "title": "Tartines de Brie et Poire caramélisée",
+  "url": "https://freethepickle.fr/2018/07/20/tartines-de-brie-et-poire-caramelisee/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 15,
+  "totalTime": 20,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/08/tartines-brie-poire-3-of-7.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "belles tranches de pain"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "belles tranches de brie"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "romarin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poire"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "noisette de beurre salé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de miel"
+    }
+  ],
+  "steps": [
+    "Faire griller les tranches de pain au grille pain.",
+    "Disposer le brie et quelques brin de romarin dessus et enfourner en mode grill à 200°C entre 5 et 10 min (jusqu'à ce que le fromage commence à fondre et griller).",
+    "Pendant ce temps, couper les poires en rondelles. Dans une poêle, faire fondre le beurre à feu doux, disposer la poire et napper avec le miel avec un peu de romarin. Faire cuire 4-5 min de chaque côté.",
+    "Sortir les tartines du four, disposer les poires dessus. Assaisonner au goût.",
+    "C’est prêt ! Les tartines se dévorent chaudes pour apprécier les différents goûts et textures. Et oui, on arrive pas en retard à un mariage ;) !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:26:14Z"
+}

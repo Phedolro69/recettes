@@ -1,0 +1,112 @@
+{
+  "id": "shortcakes-aux-fraises",
+  "title": "Shortcakes aux fraises",
+  "url": "https://freethepickle.fr/2020/05/03/shortcakes-aux-fraises/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 15,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/05/shortcake-fraise-2-of-6-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "bicarbonate de soude"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sucre"
+    },
+    {
+      "qty": 0.25,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le zeste d’un citron bio"
+    },
+    {
+      "qty": 115,
+      "unit": "g",
+      "name": "beurre doux froid"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "babeurre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "cassonade"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "fraises"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sucre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "crème liquide entière"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "mascarpone bien froid"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "⅛ càc de poudre de vanille"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 215°C et recouvrir une plaque de papier cuisson.",
+    "Dans un saladier, mélanger la farine, la levure, le bicarbonate de soude, le sucre, le sel et le zeste de citron.",
+    "Ajouter le beurre doux froid coupé en petits cubes et sabler avec le bout des doigts ou dans votre robot (ou une fourchette mais je trouve que c’est moins pratique) jusqu’à ce que les plus gros morceaux de beurre aient la taille d’un petit pois.",
+    "Ajouter ensuite le babeurre tout en mélangeant avec une maryse ou une cuillère. La consistance de la pâte doit être très épaisse et collante.",
+    "Déposer la pâte à biscuits sur la plaque recouverte de papier cuisson à l’aide d’une cuillère. Vous pouvez faire 6 gros biscuits ou 8 biscuits. Saupoudrer les 6 ou 8 pâtons de cassonade.",
+    "Cuire les biscuits pendant 15 min puis les laisser refroidir à température ambiante.",
+    "Couper les fraises en tranches et les déposer dans un saladier.",
+    "Ajouter le sucre et le jus de citron provenant du citron zesté.",
+    "Laisser reposer à température ambiante le temps que les biscuits refroidissent.",
+    "Dans un cul de poule (petite astuce, mettre le cul de poule 15/20min au congélateur avant de préparer la chantilly) mélanger la crème liquide bien froide avec le mascarpone froid, le sucre glace et la poudre de vanille. Le but étant de délayer le mascarpone dans la crème.",
+    "A l’aide d’un batteur électrique ou dans d’un robot, monter la chantilly, doucement au début et plus rapidement lorsqu’elle commence à épaissir. La chantilly est prête lorsqu'elle est bien épaisse et qu'elle forme un bec au bout du fouet !",
+    "Couper les biscuits en deux avec un couteau à pain (comme un bun).",
+    "Sur la partie inférieure, déposer de la crème fouettée sur toute la surface et garnir de fraises.",
+    "Placer la moitié supérieure du biscuits sur les fraises et ajoutez un peu de crème fouettée sur le dessus. Vous pouvez déposer une jolie fraise pour la touche finale et/ou arroser de sirop de fraises. Et voilà !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:35:59Z"
+}

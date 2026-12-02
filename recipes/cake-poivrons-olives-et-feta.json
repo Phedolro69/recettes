@@ -1,0 +1,91 @@
+{
+  "id": "cake-poivrons-olives-et-feta",
+  "title": "Cake Poivrons, Olives et Feta",
+  "url": "https://freethepickle.fr/2021/09/07/cake-poivrons-olives-et-feta/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 50,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/09/Cake-poivrons-olive-feta-1-of-4-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron jaune"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron rouge"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignons nouveaux"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 180,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "thym"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œufs"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "lait végétal"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "olives vertes dénoyautées"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "feta"
+    }
+  ],
+  "steps": [
+    "Nettoyez puis coupez les poivrons en lamelles. Émincez les oignons.",
+    "Faites chauffer la càs d’huile dans une poêle et mettez les poivrons et les oignons à revenir dedans pendant 10min, à feu moyen, pendant 10min.",
+    "Pendant ce temps, préchauffez le four à 180°C.",
+    "Tapissez votre moule à cake avec du papier cuisson.",
+    "Mélangez les ingrédients secs du cake dans un saladier (farine, sel, levure, thym). Ajoutez les œufs, l’huile et le lait et battez pour obtenir un mélange homogène.",
+    "Coupez les olives en deux. Émiettez la feta et mettez-en ⅓ de côté.",
+    "Ajoutez les poivrons, les olives et les ⅔ de la feta dans la pâte à cake et mélangez. Versez la préparation dans le moule et saupoudrez la feta restante par dessus.",
+    "Enfournez à mi-hauteur pour 50min. Vérifiez la cuisson en enfonçant un couteau dans le cake. S’il ressort “sec”, le cake est cuit !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:43:15Z"
+}

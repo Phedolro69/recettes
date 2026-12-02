@@ -1,0 +1,50 @@
+{
+  "id": "caramel-macchiato-facon-kakigori",
+  "title": "Caramel Macchiato façon Kakigori",
+  "url": "https://freethepickle.fr/2022/07/04/caramel-macchiato-facon-kakigori/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/07/Macchiato-glace-kitchenaid-6-of-7.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 640,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "extrait de vanille"
+    },
+    {
+      "qty": 240,
+      "unit": "ml",
+      "name": "café fort ou 6 espressos"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "caramel au beurre salé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques pépites de chocolat"
+    }
+  ],
+  "steps": [
+    "Mélanger 360ml de lait avec l’extrait de vanille et répartir dans 2 des moules à glace.",
+    "Mélanger 280ml de lait avec 2 espressos ou 80ml de café fort et répartir dans les 2 moules à glace restant.",
+    "Placer les 4 moules au congélateur minimum 12h.",
+    "Sortir les moules à glace du congélateur et réserver pendant 10 min.",
+    "Monter l’accessoire à râper à glace sur votre robot avec la lame fine (neige) et placer une après l’autre les glaces de lait à vanille, râper les glaces en les répartissant dans les 4 coupes (jusqu’à mi hauteur/basse des coupes)",
+    "Répéter l’opération avec les glaces “latte” ou café au lait, en les répartissant dans les 4 coupes (jusqu’au bord des coupes).",
+    "Verser sur chaque coupe un espresso froid, puis verser du caramel au beurre salé en essayant de former un quadrillage (si possible) et si vous le souhaitez ajouter quelques pépites de chocolat. C’est prêt ! Bonne dégustation !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:48:53Z"
+}

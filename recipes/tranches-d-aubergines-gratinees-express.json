@@ -1,0 +1,49 @@
+{
+  "id": "tranches-d-aubergines-gratinees-express",
+  "title": "Tranches d’aubergines gratinées express",
+  "url": "https://freethepickle.fr/2023/08/12/tranches-daubergines-gratinees-express/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/08/Aubergines-gratinees-1-of-1-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "aubergines"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "origan ou thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "emmental râpé"
+    }
+  ],
+  "steps": [
+    "Couper les aubergines en belles et longues tranches d’environ 5mm d’épaisseur.",
+    "Préchauffer le four à 190°C.",
+    "Poser les tranches sur une ou 2 plaques de cuisson recouvertes de papier cuisson.",
+    "Verser un filet d’huile d’olive par-dessus. Puis saupoudrer d’origan (ou de thym), de sel et de poivre. Répartir l’emmental râpé par-dessus.",
+    "Enfourner 15 à 20min. L’emmental doit commencer à dorer.",
+    "Déguster immédiatement."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:53:31Z"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "soupe-de-brocoli-et-cheddar-gratinee",
+  "title": "Soupe de Brocoli et Cheddar Gratinée",
+  "url": "https://freethepickle.fr/2025/01/16/soupe-de-brocoli-et-cheddar-gratinee-un-classique-reconfortant/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/01/Soupe-brocoli-gratinee-3-of-3.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": 2,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "pommes de terre à potage"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "brocolis"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "bouillon cube de légumes"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "crème"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "cheddar râpé"
+    }
+  ],
+  "steps": [
+    "Émincez l’oignon.",
+    "Epluchez et coupez les pommes de terre en dés.",
+    "Faites revenir l’oignon quelques minutes dans une casserole (qui passe au four) avec l’huile d’olive et l’ail pressé.",
+    "Ajoutez les pommes de terre et faites revenir encore 3-4min.",
+    "Ajoutez la farine et mélangez.",
+    "Versez de l’eau jusqu’à couvrir les légumes. Ajoutez le bouillon cube et portez à ébullition.",
+    "Baissez le feu, couvrez et laissez mijoter 15min.",
+    "Séparez le brocolis en fleurettes et émincez le tronc.",
+    "Ajoutez les dans la casserole et laissez mijoter encore 10min à couvert.",
+    "Retirez du feu et ajoutez la crème. Mélangez.",
+    "Saupoudrez le dessus de la soupe de de cheddar.",
+    "Enfournez sous le grill 5min.",
+    "Servez immédiatement."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:58:26Z"
+}

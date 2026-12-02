@@ -1,0 +1,76 @@
+{
+  "id": "wraps-proteines-aux-lentilles-corail",
+  "title": "Wraps protéinés aux lentilles corail",
+  "url": "https://freethepickle.fr/2022/05/24/wraps-proteines-aux-lentilles-corail/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 5,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/05/Tortillas-de-lentilles-kitchenaid-7-of-7.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "lentilles corail"
+    },
+    {
+      "qty": 400,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive pour la cuisson"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œufs en omelette"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "roquette"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "betterave crue râpée"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "fêta émiettée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet d’une huile d’olive"
+    }
+  ],
+  "steps": [
+    "Faire tremper les lentilles corail dans l’eau pendant au moins 3h.",
+    "Mixer les lentilles et l’eau dans un blender jusqu’à obtention d’une consistance bien lisse (ou à l’aide d’un mixeur plongeant).",
+    "Ajouter du sel et du poivre et mélanger",
+    "Faire chauffer une poêle à feu moyen-fort et y verser 1 càs d’huile d’olive.",
+    "Verser ¼ de la préparation dans la poêle chaude. Etaler avec le dos d’une cuillère pour former une tortilla ronde.",
+    "Laisser cuire jusqu’à ce que le dessus de la tortilla semble sec (environ 3min).",
+    "Puis retourner (environ 3min). Laisser cuire encore 1 à 2min.",
+    "Réserver.",
+    "Remuez la préparation entre 2 tortillas pour éviter qu'elle ne déphase !",
+    "Battre deux œufs puis les verser dans une poêle bien chaude légèrement huilée. Déposer une tortilla de lentilles par-dessus et laisser cuire l’omelette. Quand elle est cuite, retourner et laisser cuire encore quelques secondes.",
+    "Vous aurez une tortilla/omelette.",
+    "Ajouter le reste des garnitures et rouler la tortilla en wrap !",
+    "Varier les garnitures en fonction de vos goûts et des saisons !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:48:04Z"
+}

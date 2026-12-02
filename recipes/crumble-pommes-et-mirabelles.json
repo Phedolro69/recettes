@@ -1,0 +1,67 @@
+{
+  "id": "crumble-pommes-et-mirabelles",
+  "title": "Crumble pommes et mirabelles",
+  "url": "https://freethepickle.fr/2025/08/21/crumble-pommes-mirabelles/",
+  "source": "freethepickle.fr",
+  "prepTime": 25,
+  "cookTime": 31,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/08/Crumble-pomme-mirabelles-7-of-8.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "mirabelles"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pommes"
+    },
+    {
+      "qty": 175,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "flocons d’avoine"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "amandes en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 175,
+      "unit": "g",
+      "name": "beurre"
+    }
+  ],
+  "steps": [
+    "Dénoyautez les mirabelles et coupez-les en deux.",
+    "Pelez, épépinez les pommes et coupez-les en petits cubes.",
+    "Mettez les fruits dans un moule.",
+    "Préchauffez le four à 200°C.",
+    "Dans un saladier, mettez la farine, le sucre, les flocons d’avoine et la poudre d’amande.",
+    "Coupez le beurre en petits dés.",
+    "Ajoutez-le et, du bout des doigts, sablez jusqu’à obtenir une texture de crumble.",
+    "Disposez le crumble sur les fruits.",
+    "Enfournez 35min jusqu’à ce que le dessus soit bien doré."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:02:44Z"
+}

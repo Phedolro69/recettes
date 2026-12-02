@@ -1,0 +1,82 @@
+{
+  "id": "vermicelles-sautees-express",
+  "title": "Vermicelles sautées express",
+  "url": "https://freethepickle.fr/2024/03/15/vermicelles-sautees-express/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 10,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/03/Vermicelles-sautees-express-4-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "vermicelles de riz"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "échalotes"
+    },
+    {
+      "qty": 3,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 3,
+      "unit": "feuille",
+      "name": "chou chinois"
+    },
+    {
+      "qty": 2,
+      "unit": "poignée",
+      "name": "pousses d’épinards"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sirop d'érable"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre de riz"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sriracha"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile de sésame"
+    }
+  ],
+  "steps": [
+    "Mettez les vermicelles à tremper dans de l’eau froide. Réservez.",
+    "Mélangez tous les ingrédients de la sauce. Réservez.",
+    "Battez les œufs. Réservez.",
+    "Hachez les échalotes et l’ail.",
+    "Émincez les feuilles de chou.",
+    "Faites chauffer un wok ou une poêle avec 2 càs d’huile de tournesol. Faites-y revenir les échalotes et l’ail pendant quelques minutes.",
+    "Ajoutez le chou et faites revenir encore 1-2min. Poussez les légumes sur le côté et versez les œufs battus. Brouillez-les. Puis mélangez-les avec le reste. Ajoutez les épinards.",
+    "Egouttez les vermicelles et ajoutez-les à la poêle avec la sauce.",
+    "Faites revenir encore quelques minutes. C’est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:55:26Z"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "cookies-choco-noisettes",
+  "title": "Cookies Choco Noisettes",
+  "url": "https://freethepickle.fr/2021/12/07/cookies-choco-noisettes/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 12,
+  "totalTime": null,
+  "servings": 12,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/12/Cookies-chocolat-noisette-2-of-6.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine t55"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "bicarbonate de soude"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre blond"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre complet"
+    },
+    {
+      "qty": 65,
+      "unit": "g",
+      "name": "poudre de noisette"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "pépites de chocolat"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "noisettes"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d’œuf"
+    },
+    {
+      "qty": 175,
+      "unit": "g",
+      "name": "beurre doux fondu"
+    }
+  ],
+  "steps": [
+    "Hacher grossièrement les noisettes.",
+    "Verser le reste des ingrédients secs dans un grand saladier, ajouter les noisettes concassées puis mélanger à sec avec la cuillère.",
+    "Ajouter l’œuf et le jaune d’œuf, puis le beurre fondu. Mélanger à l’aide d’une maryse jusqu’à obtenir une préparation homogène. Couvrir le saladier et réserver au frais pendant 2h.",
+    "Préchauffer le four à 160 degrés.",
+    "A l’aide d’une cuillère à glace, former des boules de pâte à cookie et déposer les suffisamment espacées les unes des autres sur une plaque recouverte de papier cuisson (6 boules par plaque en 1 ou 2 fournées en fonction du nombre de plaques à disposition).",
+    "Enfourner et cuire 12 min. Retirer du four et laisser complètement refroidir avant de manipuler les cookies. Les cookies se conservent 3 jours dans un contenant hermétique à température ambiante."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:45:07Z"
+}

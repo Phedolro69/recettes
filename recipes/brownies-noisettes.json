@@ -1,0 +1,78 @@
+{
+  "id": "brownies-noisettes",
+  "title": "Brownies Noisettes",
+  "url": "https://freethepickle.fr/2020/11/10/brownies-noisettes/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 16,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/11/Brownies-4.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "noisettes torréfiées"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": 45,
+      "unit": "g",
+      "name": "cacao en poudre non sucré"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "café finement moulu"
+    },
+    {
+      "qty": 160,
+      "unit": "g",
+      "name": "beurre doux"
+    },
+    {
+      "qty": 230,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "pépites de chocolat"
+    }
+  ],
+  "steps": [
+    "Tapisser un moule carré de 20/22cm de papier cuisson.",
+    "Dans un grand saladier, tamiser ensemble la farine, la levure chimique, le sel, le cacao en poudre et le café. Réserver.",
+    "Dans une casserole,mélanger le beurre et la moitié du sucre. Chauffer à feu moyen, en remuant fréquemment, jusqu'à ce que le beurre soit complètement fondu. Retirer du feu.",
+    "Dans un saladier, mélanger les oeufs et le reste du sucre. Fouetter jusqu'à ce que le mélange soit mousseux.",
+    "Verser lentement le mélange de beurre chaud dans le mélange d'oeufs, en l'ajoutant petit à petit et en fouettant constamment jusqu'à ce que le tout soit bien mélangé.",
+    "Ajouter les ingrédients secs, les noisettes et les pépites de chocolat, mélanger lentement à l’aide d’une maryse jusqu'à ce que le tout soit bien mélangé (ne pas trop mélanger, arrêter de mélanger dès que la dernière trace d'ingrédients secs est incorporée. Si vous mélangez trop, vous obtiendrez des brownies avec une texture de gâteau).",
+    "Préchauffer le four à 175°C.",
+    "Verser la préparation dans le moule préparé et lisser le dessus.",
+    "Enfourner et cuire pendant 30 minutes.",
+    "Placer le moule sur une grille de refroidissement et laissez refroidir complètement avant de le découper."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:39:19Z"
+}

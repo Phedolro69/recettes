@@ -1,0 +1,62 @@
+{
+  "id": "brochettes-de-champignons-a-la-sauce-soja-brochettes-yakitor",
+  "title": "Brochettes de Champignons à la Sauce Soja (Brochettes Yakitoris Végétaliennes)",
+  "url": "https://freethepickle.fr/2021/08/02/brochettes-de-champignons-a-la-sauce-soja/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": null,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/08/Yakitoris-Vege-4-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 18,
+      "unit": "",
+      "name": "petits champignons de paris"
+    },
+    {
+      "qty": 8,
+      "unit": "c. à soupe",
+      "name": "sauce soja sucrée"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile de sésame"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre de riz"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "cébettes"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "pics à brochettes"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "graines de sésame"
+    }
+  ],
+  "steps": [
+    "Nettoyer les champignons et enlever les pieds.",
+    "Dans un plat, mélanger la sauce soja, l’huile de sésame et le vinaigre de riz.",
+    "Verser les champignons dans le plat et mélanger pour qu’ils soient tous recouverts de sauce.",
+    "Laisser mariner quelques minutes.",
+    "Pendant ce temps, couper les cébettes en tronçons d’environ 4cm. Les ajouter à la marinade.",
+    "Faire chauffer une poêle à feu moyen.",
+    "Verser tout le contenu du plat dans la poêle et faire revenir en remuant régulièrement pendant 15min.",
+    "Faire les brochettes en alternant un champignon avec un tronçon de cébette. Saupoudrez de graines de sésame.",
+    "Servir chaud."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:43:00Z"
+}

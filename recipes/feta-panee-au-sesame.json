@@ -1,0 +1,54 @@
+{
+  "id": "feta-panee-au-sesame",
+  "title": "Feta panée au sésame",
+  "url": "https://freethepickle.fr/2022/09/03/feta-panee-au-sesame/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/09/Feta-sesame-4-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œufs"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "la farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "graines de sésame"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l’huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "miel"
+    }
+  ],
+  "steps": [
+    "Couper la feta en bâtonnets de la taille de votre choix.",
+    "Battre 2 œufs dans un bol.",
+    "Verser de la farine dans une assiette creuse et des graines de sésame dans un autre.",
+    "Tremper les bâtonnets dans la farine, puis l'œuf battu puis finalement le sésame.",
+    "Faire chauffer une poêle à feu moyen-fort. Quand elle est bien chaude, y verser un fond d’huile et faire revenir les bâtonnets environ 4min par face.",
+    "Servir avec un filet de miel."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:50:01Z"
+}

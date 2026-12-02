@@ -1,0 +1,73 @@
+{
+  "id": "riz-au-lait-vegan-et-sans-gluten",
+  "title": "Riz au lait vegan et sans gluten",
+  "url": "https://freethepickle.fr/2019/05/04/riz-au-lait-vegan-et-sans-gluten/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 25,
+  "totalTime": 30,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/05/Riz-au-lait-fraise-6-of-7-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 160,
+      "unit": "g",
+      "name": "riz rond"
+    },
+    {
+      "qty": 400,
+      "unit": "ml",
+      "name": "lait de coco"
+    },
+    {
+      "qty": 600,
+      "unit": "ml",
+      "name": "lait d’amande"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "sucre blond de canne"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "vanille ou ¼ c-à-c de poudre de vanille"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "ou ½ c-à-c de cannelle"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "fraises"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de jus de citron"
+    }
+  ],
+  "steps": [
+    "Verser le lait de coco et le lait d’amande dans une casserole et faire bouillir. Retirer du feu.",
+    "Fendre la gousse de vanille en deux. Déposer la gousse de vanille et laisser infuser 10 à 15 min.",
+    "Retirer la gousse de vanille et gratter les grains de vanille pour les ajouter au lait. Ajouter la cannelle.",
+    "Ajouter le riz dans la casserole et faire cuire sur feu moyen environ 20 min en remuant assez souvent.",
+    "Ajouter le sucre et poursuivre la cuisson encore 2 min.",
+    "Versez dans des ramequins et laisser refroidir. Réserver au frais.",
+    "Laver et équeuter les fraises. Les couper en 2 ou en 4 selon leur taille et les mettre dans un saladier à bords hauts.",
+    "Ajouter le sucre glace et le jus de citron.",
+    "Mixer avec un mixeur plongeant de façon à obtenir une purée lisse.",
+    "Réserver au frais dans un récipient avec couvercle ou recouvert de film plastique."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:31:24Z"
+}

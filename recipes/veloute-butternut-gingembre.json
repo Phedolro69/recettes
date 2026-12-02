@@ -1,0 +1,67 @@
+{
+  "id": "veloute-butternut-gingembre",
+  "title": "Velouté Butternut Gingembre",
+  "url": "https://freethepickle.fr/2018/10/24/veloute-butternut-gingembre/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 35,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/10/Velouté-butternut-gingembre-3-of-5.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d’huile végétale"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon grossièrement émincé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de gingembre haché"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de curcuma"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de cannelle"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de noix de muscade"
+    },
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "courge butternut épluchée et coupée en gros dés"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "carottes épluchées et coupées en gros morceaux"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel, poivre"
+    }
+  ],
+  "steps": [
+    "Dans une grande casserole, faire revenir l’oignon et le gingembre dans l’huile à feu doux pendant 3 min, ajouter ensuite les épices et faire revenir encore 2 min.",
+    "Ajouter la courge et les carottes et monter le feu à moyen. Couvrir d’eau, saler, poivrer. Couvrir et laisser cuire à petits bouillons environ 30 min (ou jusqu’à ce que les légumes soient tendres).",
+    "Retirer du feu et mixer avec le mixeur plongeant jusqu’à ce que la texture soit bien lisse.",
+    "C’est prêt ! A déguster avec des croûtons ou des graines (ici des graines de courge)."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:28:27Z"
+}

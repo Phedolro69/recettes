@@ -1,0 +1,58 @@
+{
+  "id": "puree-douce-de-carottes-haricots-blancs-et-orange",
+  "title": "Purée douce de carottes, haricots blancs et orange",
+  "url": "https://freethepickle.fr/2025/05/01/puree-douce-carottes-haricots-blancs-et-orange/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/04/puree-douce-carottes-haricots-blancs-et-orange-freethepickle.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "carottes"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "haricots blancs en conserve"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’une orange"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "muscade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Faites cuire les carottes à la vapeur pendant une vingtaine de minutes jusqu’à ce qu’elles soient bien tendres.",
+    "Égouttez les haricots blancs et épluchez les gousses d’ail.",
+    "Dans un mixeur, ajoutez les carottes cuites, les haricots blancs, le jus d’orange, la crème liquide, l’ail, la muscade, du sel et du poivre.",
+    "Mixez longuement jusqu’à obtenir une texture parfaitement lisse et crémeuse.",
+    "Si besoin, faites réchauffer la purée dans une poêle à feu doux avant de servir."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:00:40Z"
+}

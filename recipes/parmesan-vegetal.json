@@ -1,0 +1,40 @@
+{
+  "id": "parmesan-vegetal",
+  "title": "Parmesan végétal",
+  "url": "https://freethepickle.fr/2020/04/14/parmesan-vegetal/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/04/Parmesan-végétal-1-of-3-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "noix au choix"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "levure de bière"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "fleur de sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c d’ail en poudre"
+    }
+  ],
+  "steps": [
+    "Mettre tous les ingrédients dans le mixeur. Mixer jusqu’à obtention d’une poudre.",
+    "Déguster sur des pâtes ou sur une salade !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:35:36Z"
+}

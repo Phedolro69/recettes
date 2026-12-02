@@ -1,0 +1,75 @@
+{
+  "id": "cake-courgette-olive-feta",
+  "title": "Cake courgette olive feta",
+  "url": "https://freethepickle.fr/2023/08/15/cake-courgette-olive-feta/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 60,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/08/Cake-courgette-feta-2-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "belle pincée de sel"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "thym"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "olives vertes dénoyautées"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "feta"
+    }
+  ],
+  "steps": [
+    "Couper la courgette en dés et la faire revenir 15min dans une poêle avec une càs d’huile d’olive.",
+    "Préchauffer le four à 180°C.",
+    "Dans un saladier, mélanger la farine, la levure, le sel et le thym. Ajouter l’huile, le lait et les œufs et battre jusqu’à obtenir un mélange lisse.",
+    "Couper grossièrement les olives et émietter la feta.",
+    "Ajouter les olives, la feta et les courgettes au mélange.",
+    "Chemiser un moule à cake ou le tapisser de papier cuisson et transvaser la préparation dedans.",
+    "Enfourner pour 50min à 1h."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:53:41Z"
+}

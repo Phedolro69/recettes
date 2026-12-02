@@ -1,0 +1,77 @@
+{
+  "id": "gateau-framboise-ricotta",
+  "title": "Gâteau Framboise Ricotta",
+  "url": "https://freethepickle.fr/2018/08/01/gateau-framboises-ricotta/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 50,
+  "totalTime": 60,
+  "servings": 10,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/08/gateau-framboises-4-of-7.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 180,
+      "unit": "g",
+      "name": "cassonade"
+    },
+    {
+      "qty": 0.5,
+      "unit": "sachet",
+      "name": "levure"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de sel"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "ricotta"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c d’extrait de vanille"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c d’extrait d’amande amère"
+    },
+    {
+      "qty": 110,
+      "unit": "g",
+      "name": "beurre doux fondu"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "framboises fraîches"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 175°C.",
+    "Beurrer et fariner le moule (à bords hauts de préférence).",
+    "Dans un grand saladier, mélanger la farine le sucre, la levure et le sel.",
+    "Dans un autre saladier,mélanger les oeufs, la ricotta, la vanille, l’extrait d’amande amère et le beurre.",
+    "Ajouter les ingrédients liquides aux ingrédients secs et mélanger jusqu’à obtenir une pâte homogène et lisse.",
+    "Verser la pâte dans le moule et “saupoudrer” de framboises sur toute la surface.",
+    "Enfourner et cuire 50 à 55 minutes ou jusqu’à ce que le gâteau soit doré, gonflé et ferme sur le dessus.",
+    "Une fois refroidi, saupoudrer de sucre glace.",
+    "Pour plus de gourmandise, accompagner le gâteau d’une boule de glace à la vanille, de crème fraîche ou de fromage blanc (le choix se fait en fonction de votre niveau de gourmandise hehe)."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:26:30Z"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "gaufres-vegan-au-sirop-d-erable",
+  "title": "Gaufres Vegan au Sirop d'Érable",
+  "url": "https://freethepickle.fr/2018/07/14/gaufres-vegan-au-sirop-derable/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 2,
+  "totalTime": 7,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/08/gauffres-vegan-3-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-s de sirop d'érable"
+    },
+    {
+      "qty": 150,
+      "unit": "ml",
+      "name": "lait d'amande sans sucres ajoutés"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-s ou 1 petit pot de compote de pomme"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d'huile neutre"
+    }
+  ],
+  "steps": [
+    "Dans un saladier, mélanger la farine, le sel et la levure.",
+    "Ajouter la compote, le lait, l'huile et le sirop d'érable, mélanger. Puis réserver minimum 30 min.",
+    "Préchauffer vos plaques à gaufres et les huiler à l'aide d'un pinceau ou de papier absorbant.",
+    "A l'aide d'une louche verser, une boule au milieu de chaque plaque et cuire environ 2min (faites un premier essai en réalisant une première gaufre pour doser la quantité et le temps de cuisson).",
+    "Les gaufres sont à dévorer chaudes recouvertes de sucre glace, de sirop d'érable, de chocolat ou encore de fruits frais... N'attendez pas trop, elles ont tendances à ramollir en refroidissant !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:26:02Z"
+}

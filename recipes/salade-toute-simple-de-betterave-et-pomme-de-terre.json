@@ -1,0 +1,64 @@
+{
+  "id": "salade-toute-simple-de-betterave-et-pomme-de-terre",
+  "title": "Salade toute simple de Betterave et Pomme de Terre",
+  "url": "https://freethepickle.fr/2022/01/11/salade-toute-simple-de-betterave-et-pomme-de-terre/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 3,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/01/Salade-betterave-2-of-3.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "pommes de terre à chair ferme"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "betterave cuite"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "moutarde à grains"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "jus de citron jaune"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques brins de persil plat"
+    }
+  ],
+  "steps": [
+    "Faire cuire les pommes de terre entières à la vapeur. Elles sont cuites quand elles sont tendres, vous pouvez tester en enfonçant un couteau dans la plus grosse pomme de terre. La cuisson dure généralement entre 20 min et 30min.",
+    "Une fois qu’elles sont cuites, épluchez-les et coupez les en dés.",
+    "Coupez les betteraves en dés.",
+    "Emincez finement l’échalote.",
+    "Faites la vinaigrette en mélangeant la moutarde, l’huile, le citron, sel et poivre.",
+    "Mélangez tout ! C’est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:45:51Z"
+}

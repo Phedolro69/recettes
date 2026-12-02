@@ -1,0 +1,92 @@
+{
+  "id": "haricots-verts-et-tofu-au-gochujang",
+  "title": "Haricots verts et tofu au gochujang",
+  "url": "https://freethepickle.fr/2025/07/14/tofu-au-gochujang-et-haricots-verts/",
+  "source": "freethepickle.fr",
+  "prepTime": 25,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/06/tofu-au-gochujang-et-haricots-verts.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "haricots verts frais"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "tofu fumé"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "fécule de maïs"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile végétale neutre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "cébettes émincées"
+    },
+    {
+      "qty": 3,
+      "unit": "gousse",
+      "name": "ail pressées"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "gingembre frais râpé"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "gochujang"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "pâte de miso blanc"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre de riz"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sucre"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "nouilles au choix"
+    }
+  ],
+  "steps": [
+    "Équeutez les haricots.",
+    "Coupez-les en fines rondelles.",
+    "Faites-les cuire à la vapeur 5 min puis réservez.",
+    "Émiettez le tofu dans un bol puis mélangez-le à la fécule.",
+    "Versez l’huile dans une poêle chaude et faites-y revenir le tofu en remuant régulièrement.",
+    "Dans un bol, mélangez tous les ingrédients de la sauce.",
+    "Une fois que le tofu est doré, ajoutez les cébettes, les haricots et la sauce.",
+    "Faites revenir encore 5 min.",
+    "Servez sur les nouilles de votre choix."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:02:07Z"
+}

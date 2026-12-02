@@ -1,0 +1,95 @@
+{
+  "id": "salade-d-hiver-pecan-betterave-roquefort",
+  "title": "Salade d’hiver pécan betterave roquefort",
+  "url": "https://freethepickle.fr/2022/12/30/salade-dhiver-pecan-betterave-roquefort/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/12/Salade-dhiver-betterave-roquefort-1-of-6.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "roquette"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "mâche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon rouge émincé finement"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte râpée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "betterave crue râpée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pomme émincée"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "cranberries séchées"
+    },
+    {
+      "qty": 2,
+      "unit": "poignée",
+      "name": "noix de pécan grossièrement concassées"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "roquefort en petits dés"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "moutarde à l’ancienne"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "levure maltée"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile de noix"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre de vin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Assembler tous les ingrédients de la salade.",
+    "Mélanger tous les ingrédients de la vinaigrette puis verser sur la salade."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:51:52Z"
+}

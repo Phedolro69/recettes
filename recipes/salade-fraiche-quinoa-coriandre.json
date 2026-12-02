@@ -1,0 +1,79 @@
+{
+  "id": "salade-fraiche-quinoa-coriandre",
+  "title": "Salade fraîche Quinoa Coriandre",
+  "url": "https://freethepickle.fr/2018/07/30/salade-fraiche-quinoa-coriandre/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": 5,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/08/salade-quinoa-2-of-7.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "quinoa"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "carottes nouvelles"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "concombre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "bouquet de coriandre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de gingembre"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d’huile de sésame"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’un citron vert"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de sauce soja tamari"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Faire cuire le quinoa suivant les indications du paquet. Egoutter, passer sous l’eau froide pour stopper la cuisson. Réserver.",
+    "Spiralizer le concombre et les carottes. Si vous n’avez pas de spiralizer, vous pouvez utiliser un économe pour faire des “bandes” de légumes. Les mettre dans un saladier.",
+    "Hacher grossièrement les feuilles de coriandre, puis les ajouter dans le saladier. Réserver les tiges pour la sauce.",
+    "Une fois que le quinoa est froid, l’ajouter. Mélanger.",
+    "Mettre tous les ingrédients dans un mixeur, ainsi que les tiges de coriandre (qui sont comestibleet mixer jusqu’à obtenir un texture lisse. Ajuster l'assaisonnement.",
+    "C’est prêt ! Aussi simple que fraîche !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:26:27Z"
+}

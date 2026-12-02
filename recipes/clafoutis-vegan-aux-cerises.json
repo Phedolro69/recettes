@@ -1,0 +1,53 @@
+{
+  "id": "clafoutis-vegan-aux-cerises",
+  "title": "Clafoutis Vegan aux Cerises",
+  "url": "https://freethepickle.fr/2019/07/28/clafoutis-vegan-aux-cerises/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/07/Clafoutis-cerises-vegan-5-of-6-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "ml",
+      "name": "lait d'amande"
+    },
+    {
+      "qty": 130,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "poudre d'amandes"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "sucre non raffiné"
+    },
+    {
+      "qty": 3,
+      "unit": "g",
+      "name": "agar agar"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "cerises"
+    }
+  ],
+  "steps": [
+    "Dans un saladier, mélanger la farine, le sucre, la poudre d'amandes et l'agar agar. Verser le lait, petit à petit, tout en remuant. Utiliser un batteur électrique au besoin.",
+    "Préchauffer le four à 200°C.",
+    "Dans un moule rond ou dans des ramequins, déposer les cerises, lavées. Verser la pâte par dessus.",
+    "Enfourner 20 min pour les ramequins (ou 40 dans un moule rond), puis passer sous le grill 3 ou 4 minutes (optionnel).",
+    "Sortir du four et laisser refroidir avant de réserver le clafoutis au frais pendant 2 heures minimum."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:32:34Z"
+}

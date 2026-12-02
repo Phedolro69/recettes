@@ -1,0 +1,52 @@
+{
+  "id": "oignons-au-sumac",
+  "title": "Oignons au sumac",
+  "url": "https://freethepickle.fr/2024/09/16/oignons-au-sumac/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/09/Oignons-au-sumac-3-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignons doux"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "qq branches de persil plat"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sumac"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’un citron"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "A l’aide d’une mandoline, émincez très finement vos oignons.",
+    "Hachez le persil.",
+    "Mélangez tous les ingrédients.",
+    "Laissez reposer au moins 30min avant de servir."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:57:07Z"
+}

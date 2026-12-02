@@ -1,0 +1,68 @@
+{
+  "id": "salade-d-hiver-au-pamplemousse-sarrasin-et-frisee",
+  "title": "Salade d’hiver au Pamplemousse, Sarrasin et Frisée",
+  "url": "https://freethepickle.fr/2022/03/16/salade-dhiver-au-pamplemousse-sarrasin-et-frisee/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 3,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/03/Salade-pamplemousse-3-of-6.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "graines de sarrasin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "avocat"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pamplemousse"
+    },
+    {
+      "qty": 2,
+      "unit": "poignée",
+      "name": "frisée nettoyées et coupées"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1.5,
+      "unit": "c. à soupe",
+      "name": "vinaigre de vin rouge"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "miel"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "moutarde à grains"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Faire cuire les graines de sarrasin en suivant les instructions du paquet. Egoutter et laisser refroidir.",
+    "Pendant ce temps, éplucher le pamplemousse et enlever les peaux.",
+    "Eplucher et couper l’avocat.",
+    "Préparer la vinaigrette et en mélangeant tous les ingrédients. Goûter et ajuster l’assaisonnement si nécessaire.",
+    "Assembler tous les ingrédients de la salade et servir en accompagnement ou pour un diner léger !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:47:07Z"
+}

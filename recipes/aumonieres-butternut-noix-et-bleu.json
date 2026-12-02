@@ -1,0 +1,76 @@
+{
+  "id": "aumonieres-butternut-noix-et-bleu",
+  "title": "Aumônières Butternut, Noix et Bleu",
+  "url": "https://freethepickle.fr/2022/12/11/aumonieres-butternut-noix-et-bleu/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 60,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/12/Aumoniere-butternut-roquefort-1-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "butternut"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "champignons"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "échalotes"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "ail semoule"
+    },
+    {
+      "qty": 3,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "bleu"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "noix"
+    },
+    {
+      "qty": 4,
+      "unit": "feuille",
+      "name": "filo"
+    }
+  ],
+  "steps": [
+    "réchauffer le four à 190°C.",
+    "Éplucher le butternut et les échalotes. Détailler les légumes en dés.",
+    "Les déposer dans un plat et ajouter l’huile, sel, poivre, ail et thym. Mélanger et enfourner 45min.",
+    "Concasser les noix et couper le bleu en petits dés. Les ajouter aux légumes cuits.",
+    "Couper les feuilles de filo en deux dans la longueur.",
+    "A l’aide d’un pinceau, huiler la moitié de la filo puis replier la pour obtenir un “carré”.",
+    "Déposer une grosse cuillère à soupe de garniture au centre et fermer l’aumônière avec un cure-dent.",
+    "Déposer les aumônières sur une plaque, les huiler et enfourner 15 à 20min à 190°C."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:51:26Z"
+}

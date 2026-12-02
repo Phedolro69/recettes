@@ -1,0 +1,103 @@
+{
+  "id": "pate-vegetal-a-la-chataigne",
+  "title": "Pâté Végétal à la Châtaigne",
+  "url": "https://freethepickle.fr/2021/12/06/pate-vegetal-a-la-chataigne/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 15,
+  "totalTime": null,
+  "servings": 2,
+  "image": "",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "échalotes"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "champignons de paris"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "laurier"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petite branche de romarin"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail pressées"
+    },
+    {
+      "qty": 210,
+      "unit": "g",
+      "name": "châtaignes cuites"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "cognac"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "noisettes"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "pâte de miso blanc"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel fin"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "piment d'espelette"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre de cidre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile de noisette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fleur de sel"
+    }
+  ],
+  "steps": [
+    "Epluchez les échalotes.",
+    "Détaillez les échalotes et les champignons en brunoise (très petits dés).",
+    "Faites chauffer l’huile dans une poêle à feu moyen et mettez les échalotes et les champignons à cuire avec la feuille de laurier, le romarin et les gousses d’ail pressées.",
+    "Faites revenir une quinzaine de minutes en remuant régulièrement. Déglacer avec le cognac et retirer du feu.",
+    "Transférer cette préparation dans le bol de votre robot mixeur (vous pouvez aussi utiliser un mixeur plongeant sans problème).",
+    "Ajoutez les chataignes emiettées, le miso, le sel, poivre, piment, vinaigre et huile de noisette.",
+    "Mixez jusqu’à obtenir une texture quasi-lisse.",
+    "Concassez les noisettes.",
+    "Ajoutez-les dans le bol. Mélangez.",
+    "Goûtez. Ajustez l’assaisonnement. Réservez au frais quelques heures avant de servir sur des toasts. Saupoudrez d’un peu de fleur de sel !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:44:58Z"
+}

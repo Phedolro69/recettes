@@ -1,0 +1,62 @@
+{
+  "id": "granola-aux-amandes-express",
+  "title": "Granola aux amandes express",
+  "url": "https://freethepickle.fr/2022/07/11/granola-aux-amandes-express/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/07/granola-amande-2-of-2.jpg",
+  "category": "petit-déjeuner",
+  "ingredients": [
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "amandes concassées"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "purée d’amandes complète"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "flocons d’avoine"
+    },
+    {
+      "qty": 60,
+      "unit": "ml",
+      "name": "huile de noix de pécan ou huile de noisettes"
+    },
+    {
+      "qty": 50,
+      "unit": "ml",
+      "name": "sirop d’érable"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 160°C.",
+    "Commencer par concasser les amandes, au mixeur ou au couteau. Garder de gros morceaux pour plus de gourmandise.",
+    "Dans un bol, verser tous les ingrédients. Mélanger bien.",
+    "Préparer une plaque de cuisson en la couvrant de papier cuisson.",
+    "Bien étaler le mélange sur la plaque.",
+    "Enfourner, et mélanger à mi-cuisson.",
+    "Sortir la plaque du four et laisser le granola refroidir complètement.",
+    "Si des petites plaques se sont formées, vous pouvez les casser, et les laisser en chunks. Vous pouvez ajouter des fruits secs au granola si vous le souhaitez (raisins secs, cranberries etc…)",
+    "Vous pouvez conserver le granola plusieurs semaines dans un bocal fermé."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:49:03Z"
+}

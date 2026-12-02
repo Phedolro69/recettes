@@ -1,0 +1,59 @@
+{
+  "id": "caviar-de-poivrons-rouges",
+  "title": "Caviar de Poivrons Rouges",
+  "url": "https://freethepickle.fr/2019/10/14/caviar-de-poivrons-rouges-vegan-et-sans-gluten/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": 25,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/10/Poivronade-1-of-5-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "poivrons rouges"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron jaune"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d’huile"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail pressée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de concentré de tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de vinaigre"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 200 degrés, en mode grill.",
+    "Laver les poivrons et les disposer entier sur une grille de cuisson recouverte de papier cuisson. Enfourner en haut du four 25-30min. La peau des poivrons doit commencer à brûler et à se détacher.",
+    "Retirer les poivrons du four et les mettre tout de suite dans un récipient fermé (ou un sac plastique), et les laisser refroidir.",
+    "Une fois qu’ils sont tièdes ou froids, retirer la peau et la partie centrale.",
+    "Les passer au mixeur avec tous les autres ingrédients.",
+    "Réserver au frais 2 ou 3h avant de servir sur des toasts ou dans une salade !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:33:22Z"
+}

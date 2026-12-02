@@ -1,0 +1,75 @@
+{
+  "id": "linguines-a-la-creme-de-brocoli",
+  "title": "Linguines à la Crème de Brocoli",
+  "url": "https://freethepickle.fr/2021/09/17/linguines-a-la-creme-de-brocoli/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/09/Linguini-a-la-creme-de-brocoli-2-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tête de brocoli"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "échalotes"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "parmesan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "linguines"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petite poignée de noix"
+    }
+  ],
+  "steps": [
+    "Nettoyez le brocoli. Détaillez le tronc en cube. Détachez les fleurets et séparez-les avec les mains pour obtenir des petits morceaux.",
+    "Épluchez et coupez grossièrement les échalotes.",
+    "Mettez le brocoli et les échalotes à cuire à la vapeur.",
+    "Au bout de 10min, retirez la moitié des fleurets et réservez.",
+    "Laissez cuire le reste 20min de plus.",
+    "Passez le brocoli restant et les échalotes au mixeur avec la crème et le parmesan. Une fois que le mélange est bien lisse, goûtez, salez et poivrez au goût.",
+    "Faites cuire vos linguines en suivant les instructions du paquet. Réservez 2 cuillères à soupe d’eau de cuisson.",
+    "Épluchez et pressez l’ail.",
+    "Faites chauffer une poêle à feu moyen. Mettez l’ail pressé à revenir dans l’huile d’olive. Au bout de 2min, ajoutez les fleurets de brocolis précuits. Faites revenir 3-4min.",
+    "Versez la crème de brocoli et les 2 cuillères à soupe d’eau de cuisson dans la poêle. Mélangez bien puis ajoutez les linguines.",
+    "Concassez les noix.",
+    "Servez vos linguines à la crème de brocolis en les saupoudrant de noix concassées."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:43:18Z"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "green-goddess",
+  "title": "Green Goddess",
+  "url": "https://freethepickle.fr/2019/06/11/green-goddess-assaisonnement/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/06/Green-Goddess-1-of-7-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "avocat bien mûr"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-c de moutarde fine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de jus de citron"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petite gousse d’ail"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-c de vinaigre de cidre"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "yaourt grec"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "ciboulette fraîche"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "feuilles de menthe fraîche"
+    },
+    {
+      "qty": 10,
+      "unit": "g",
+      "name": "persil"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu d’eau"
+    }
+  ],
+  "steps": [
+    "Mettre tous les ingrédients dans un mixeur et mixer jusqu’à obtenir une consistance bien crémeuse.",
+    "Ajuster l’assaisonnement.",
+    "On peut adapter la quantité d’herbes au goût."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:31:59Z"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "ramen-vegetarien-express",
+  "title": "Ramen végétarien express",
+  "url": "https://freethepickle.fr/2023/04/12/ramen-vegetarien-express/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/04/Ramen-vege-express-2-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "tahini semi complet"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "pâte de miso blanc"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "sauce soja tamari"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "huile de sésame"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "huile pimentée"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "ail semoule"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "env 500ml d’eau bouillante"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "carottes râpées"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "oignons nouveaux émincés très finement"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf mollet"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "nouilles cuites"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "chou émincé très finement"
+    }
+  ],
+  "steps": [
+    "Dans votre bol, mélanger tous les ingrédients de la base. Ajouter les légumes de votre choix (ici carotte, chou blanc et oignons nouveaux, mais vous pouvez mettre des pousses d’épinards, du brocolis, etc…).",
+    "Verser l’eau bouillante par-dessus. Couvrir et laisser reposer quelques minutes.",
+    "Ajouter les nouilles de votre choix cuites au préalable (je réserve mes nouilles précuites dans de l’eau froide pour stopper la cuisson et éviter qu’elles ne collent), et éventuellement un œuf mollet.",
+    "Enjoy !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:52:47Z"
+}

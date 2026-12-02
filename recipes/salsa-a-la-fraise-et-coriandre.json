@@ -1,0 +1,52 @@
+{
+  "id": "salsa-a-la-fraise-et-coriandre",
+  "title": "Salsa à la Fraise et Coriandre",
+  "url": "https://freethepickle.fr/2022/06/22/salsa-a-la-fraise-et-coriandre/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/06/Salsa-fraise-1-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "fraises"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "concombre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon rouge"
+    },
+    {
+      "qty": 0.5,
+      "unit": "botte",
+      "name": "coriandre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’1 citron vert"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Couper les fraises, le concombre épluché et l’oignon en tout petits dés.",
+    "Hacher finement la coriandre",
+    "Presser un citron vert.",
+    "Assembler tous les ingrédients dans un saladier et déguster avec des tortillas !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:48:44Z"
+}

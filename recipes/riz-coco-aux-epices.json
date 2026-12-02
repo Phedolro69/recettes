@@ -1,0 +1,98 @@
+{
+  "id": "riz-coco-aux-epices",
+  "title": "Riz Coco aux Épices",
+  "url": "https://freethepickle.fr/2021/10/12/riz-coco-aux-epices/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 60,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/10/Riz-coco-epices-3-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon jaune"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile végétale"
+    },
+    {
+      "qty": 3,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "curcuma"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "paprika"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cumin"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "gingembre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "noix de muscade râpée"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "coriandre"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "riz blanc long"
+    },
+    {
+      "qty": 200,
+      "unit": "ml",
+      "name": "crème de coco"
+    },
+    {
+      "qty": 220,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "amandes effilées"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit bouquet de coriandre fraîche"
+    }
+  ],
+  "steps": [
+    "Épluchez et émincez l’oignon.",
+    "Faites chauffer, à feu moyen-fort, une cocotte en fonte ou un faitout et versez-y l’huile. Faites revenir les oignons 2-3min. Puis pressez l’ail et ajoutez le directement dans la cocotte. Faites revenir encore 2min.",
+    "Versez les épices et faites revenir en remuant régulièrement encore 3-4min.",
+    "Ajoutez le riz et faites revenir encore un peu.",
+    "Ajoutez la crème de coco et l’eau. Mélangez bien. Couvrez et baissez le feu à moyen-doux (⅔ de la puissance environ).",
+    "Laissez cuire entre 50min et 1h (le temps de cuisson dépend de la casserole que vous utilisez).",
+    "Quand le riz est cuit, mélangez avec une spatule pour décoller le riz et l’aérer. Couvrez de nouveau et laissez le riz reposer un peu.",
+    "Pendant ce temps, faites chauffer une poêle et faites-y toaster les amandes effilées.",
+    "Hachez la coriandre.",
+    "Ajoutez les amandes et la coriandre au riz. C’est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:43:47Z"
+}

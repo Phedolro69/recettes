@@ -1,0 +1,86 @@
+{
+  "id": "rillettes-vegan",
+  "title": "Rillettes vegan",
+  "url": "https://freethepickle.fr/2022/12/21/rillettes-vegan/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/12/Rillettes-vegan-3-of-6.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "lentilles de vertes"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "échalotes"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "pleurotes"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "cognac"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "noix"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "levure maltée"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "eau"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "huile de noisette"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "piment d’espelette"
+    }
+  ],
+  "steps": [
+    "Faire cuire les lentilles dans de l’eau bouillante. Lorsqu’elles sont tendres, égoutter et réserver.",
+    "Émincer finement les échalotes dans la longueur.",
+    "Effilocher très finement les pleurotes avec vos mains dans la longueur pour obtenir de longs filaments.",
+    "Faire chauffer l’huile d’olive dans une petite poêle et mettre les échalotes et les pleurotes avec l’ail pressé à revenir 10 à 15min. Lorsque les pleurotes commencent à dorer, ajouter le cognac, remuer et retirer du feu.",
+    "Mettre tous les ingrédients sauf le mélange de pleurotes dans un mixeur et mixer jusqu’à obtenir une texture plus ou moins lisse. Ajouter un peu d’eau si besoin.",
+    "Ajouter les pleurotes dans le mixeur et mixer un tout petit peu (1 ou 2 à-coups) pour les incorporer. Attention à ne pas trop mixer pour conserver le côté filandreux.",
+    "Transvaser dans un bocal et laisser reposer au frigo au moins 30min avant de servir.",
+    "Servir sur des tranches de pain avec des cornichons !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:51:45Z"
+}

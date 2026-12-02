@@ -1,0 +1,58 @@
+{
+  "id": "pain-perdu",
+  "title": "Pain perdu",
+  "url": "https://freethepickle.fr/2021/07/11/pain-perdu-facile/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 2,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/07/pain-perdu-4-of-4.jpg",
+  "category": "petit-déjeuner",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "tranche",
+      "name": "pain"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "lait d’amande"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cassonade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sirop d’érable"
+    }
+  ],
+  "steps": [
+    "Battre le lait, les oeufs et les sucres.",
+    "Dans un grand plat (ou plusieurs), déposer les tranches de pain toi sans qu’elles se superposent puis répartir la préparation par dessus.",
+    "Laisser reposer environ 30min à 1h, le pain doit avoir absorbé toute la préparation.",
+    "Saupoudrer de cassonade les tranches de pain puis les déposer sur le côté avec de la cassonade dans une poêle chaude (feu moyen à fort) avec un peu de beurre, saupoudrer de nouveau de cassonade et retourner la tranche après 2 minutes de cuisson. Laisser cuire encore 2 minutes.",
+    "C’est prêt, le pain perdu est à déguster encore tiède avec pleeeiiiin de sirop d’érable !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:42:37Z"
+}

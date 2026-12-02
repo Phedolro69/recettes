@@ -1,0 +1,88 @@
+{
+  "id": "champignons-farcis-aux-epinards-et-a-la-feta",
+  "title": "Champignons farcis aux Épinards et à la Fêta",
+  "url": "https://freethepickle.fr/2019/04/08/champignons-farcis-aux-epinards-et-a-la-feta-sans-gluten/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 35,
+  "totalTime": 50,
+  "servings": 10,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/04/Champignons-epinards-feta-3-of-6-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "gros champignons de paris gris"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote émincée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "épinards lavés et grossièrement hachés"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "fêta"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-s de miel"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-s de vinaigre de vin"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-s de polenta"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-s de grana padano"
+    }
+  ],
+  "steps": [
+    "Laver les champignons, et séparer les chapeaux des pieds.",
+    "Disposer les chapeaux sur une plaque de cuisson recouverte d’un papier cuisson et réserver.",
+    "Préchauffer le four à 190 degrés.",
+    "Passer les pieds des champignons au mixeur avec les gousses d’ail pour les hacher grossièrement.",
+    "Faire chauffer l’huile dans une poêle à feu moyen-fort, faire revenir l’échalote une minute et ajouter le mélange champignons/ail et le thym. Saler, poivrer. Faire revenir 5min.",
+    "Ajouter les épinards et faire revenir encore 10min, en remuant régulièrement.",
+    "Hors du feu, ajouter la fêta émiettée à la farce, puis la verser dans les chapeaux des champignons.",
+    "Dans une coupelle, mélanger le vinaigre et le miel, puis verser un filet de ce mélange sur chaque champignons.",
+    "Dans une autre coupelle, mélanger la polenta (ou de la chapelure si le gluten n’est pas un problème) et le grana padano, et saupoudrer les champignons.",
+    "Enfourner à mi-hauteur pour 20min. Les champignons peuvent rendre un peu d’eau, pas d'inquiétude, c’est normal."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:31:10Z"
+}

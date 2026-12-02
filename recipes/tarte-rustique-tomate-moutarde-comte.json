@@ -1,0 +1,86 @@
+{
+  "id": "tarte-rustique-tomate-moutarde-comte",
+  "title": "Tarte Rustique Tomate Moutarde Comté",
+  "url": "https://freethepickle.fr/2023/07/16/tarte-rustique-tomate-moutarde-comte/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 35,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/07/Tarte-rustique-tomate-moutarde-comte-6-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "belle pincée de sel"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "thym séché"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "beurre froid coupé en dés"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’eau froide"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "moutarde"
+    },
+    {
+      "qty": 180,
+      "unit": "g",
+      "name": "comté râpé"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "belles tomates"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Mélanger la farine, le sel et le thym dans un saladier.",
+    "Ajouter le beurre et mélanger du bout des doigts pour faire comme un crumble.",
+    "Ajouter ensuite l’œuf et l’eau une et mélanger jusqu’à ce qu’une boule homogène non collante se forme (si besoin ajouter de la farine).",
+    "Réserver au frais, au minimum 30min.",
+    "Préchauffer le four à 190°C.",
+    "Couper les tomates en rondelles d’environ ½ cm.",
+    "Abaisser la pâte et la déposer sur une plaque de cuisson recouverte de papier cuisson.",
+    "Etaler la moutarde dessus puis le comté râpé.",
+    "Disposer les rondelles de tomates.",
+    "Saupoudrer de thym, origan, sel et poivre du moulin.",
+    "Rabattre les bords de la pâte.",
+    "Enfourner 35min.",
+    "A déguster tiède !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:53:25Z"
+}

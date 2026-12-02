@@ -1,0 +1,85 @@
+{
+  "id": "soupe-de-lentilles-a-la-grecque-fakes",
+  "title": "Soupe de Lentilles à la Grecque (Fakès)",
+  "url": "https://freethepickle.fr/2022/01/16/soupe-de-lentilles-a-la-grecque-fakes/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 40,
+  "totalTime": null,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/01/Soupe-lentilles-Fakes-4-of-4.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "carottes"
+    },
+    {
+      "qty": 1,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "lentilles vertes ou jaunes"
+    },
+    {
+      "qty": 400,
+      "unit": "ml",
+      "name": "coulis de tomate"
+    },
+    {
+      "qty": 1.2,
+      "unit": "l",
+      "name": "eau"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sucre"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "vinaigre de vin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Emincez l’oignon.",
+    "Hachez grossièrement les gousses d’ail.",
+    "Coupez les carottes en rondelles.",
+    "Faites chauffer l’huile d’olive dans une casserole et faites-y revenir les légumes pendant 4-5min avec la feuille de laurier.",
+    "Rincez les lentilles puis ajoutez-les.",
+    "Ajoutez le coulis de tomate, l’eau et le sucre. Ne salez pas tout de suite.",
+    "Bien mélangez et portez à ébullition.",
+    "Quand la soupe boue, baissez le feu et couvrez.",
+    "Laissez mijoter à petits bouillons jusqu’à ce que les lentilles soient tendres. La cuisson peut durer entre 40min et 1h en fonction de vos lentilles.",
+    "Vous pouvez éventuellement ajouter un peu d’eau en fonction de la consistance souhaitée pour votre soupe. Ici, on l’aime assez épaisse.",
+    "Quand la soupe est cuite, salez et ajoutez le vinaigre.",
+    "Servez la soupe avec de la fêta, des olives et du pain !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:45:54Z"
+}

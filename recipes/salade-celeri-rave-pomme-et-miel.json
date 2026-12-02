@@ -1,0 +1,62 @@
+{
+  "id": "salade-celeri-rave-pomme-et-miel",
+  "title": "Salade céleri rave, pomme et miel",
+  "url": "https://freethepickle.fr/2025/03/25/salade-celeri-rave-pomme-miel/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/03/Salade-celeri-rave-miel-3-of-4.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "céleri rave"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "carottes"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "pomme"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’un citron"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "moutarde à l’ancienne"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "miel"
+    }
+  ],
+  "steps": [
+    "Râper les légumes et la pomme.",
+    "Mélanger tous les ingrédients de la vinaigrette.",
+    "Verser la vinaigrette dans la salade et mélangez la salade.",
+    "Idéalement, attendre 30min avant de servir, pour que le céleri rave devienne plus tendre et juteux"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:00:15Z"
+}

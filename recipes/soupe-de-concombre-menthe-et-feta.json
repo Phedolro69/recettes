@@ -1,0 +1,45 @@
+{
+  "id": "soupe-de-concombre-menthe-et-feta",
+  "title": "Soupe de Concombre Menthe et Fêta",
+  "url": "https://freethepickle.fr/2018/07/16/soupe-de-concombre-menthe-feta/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": 4,
+  "image": "",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "concombres épluchés et coupés en petits morceaux"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "fêta"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de jus de citron"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "feuilles de menthe"
+    }
+  ],
+  "steps": [
+    "Dans un grand saladier, mélanger tous les ingrédients et mixer le tout à l'aide d'un mixeur plongeant.",
+    "Réserver au frais. Sortir juste avant de servir, c’est délicieux quand c’est bien froid."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:26:05Z"
+}

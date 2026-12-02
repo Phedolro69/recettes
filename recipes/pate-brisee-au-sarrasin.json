@@ -1,0 +1,57 @@
+{
+  "id": "pate-brisee-au-sarrasin",
+  "title": "Pâte brisée au sarrasin",
+  "url": "https://freethepickle.fr/2025/10/27/pate-brisee-sarrasin-sans-gluten/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/10/Pate-a-tarte-sarrasin-4-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 170,
+      "unit": "g",
+      "name": "farine de sarrasin"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "fécule de maïs"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "graines de sésame"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "belle pincée de sel"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "beurre froid coupé en dés"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’eau froide"
+    }
+  ],
+  "steps": [
+    "Mélanger la farine de sarrasin, la fécule, les graines de sésame et le sel dans un saladier.",
+    "Ajouter le beurre et mélanger du bout des doigts pour faire comme un crumble.",
+    "Ajouter ensuite l’œuf et l’eau et mélanger jusqu’à ce qu’une boule homogène non collante se forme (si besoin ajouter de l’eau).",
+    "Réserver au frais 30min avant de l’abaisser."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:03:35Z"
+}

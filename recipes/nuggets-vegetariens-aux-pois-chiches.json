@@ -1,0 +1,74 @@
+{
+  "id": "nuggets-vegetariens-aux-pois-chiches",
+  "title": "Nuggets Végétariens aux Pois Chiches",
+  "url": "https://freethepickle.fr/2021/04/20/nuggets-vegetariens-aux-pois-chiches/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 10,
+  "totalTime": null,
+  "servings": 20,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/04/nuggets-1-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "oignon rouge"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "pois chiches cuits"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "paprika doux"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "origan"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "levure maltée"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "flocons d’avoine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Épluchez et coupez grossièrement l’oignon. Épluchez et râpez la carotte.",
+    "Mettez les dans le bol de votre mixeur avec tous les autres ingrédients et mixez jusqu'à obtenir une texture à peu près homogène.",
+    "Laissez la pâte reposer une dizaine de minutes (pour que les morceaux de flocons d’avoine puissent gonfler).",
+    "Faites chauffer une poêle avec un peu d’huile végétale à feu moyen-fort.",
+    "Quand elle est chaude, mettez une petite càs de pâte sur la poêle et aplatissez la avec une spatule. Laissez la cuire 4-5 min jusqu’à ce qu’elle soit dorée, puis retournez et laissez de nouveau cuire 4-5min. Répétez l’opération avec toute la pâte.",
+    "Servez avec un peu de ketchup maison ou une sauce au yaourt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:41:15Z"
+}

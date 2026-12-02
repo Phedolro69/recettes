@@ -1,0 +1,79 @@
+{
+  "id": "banana-bread",
+  "title": "Banana bread",
+  "url": "https://freethepickle.fr/2019/01/03/banana-bread/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 50,
+  "totalTime": 65,
+  "servings": 10,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/01/Banana-bread-6-of-12.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "bananes bien mûres"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "beurre demi-sel fondu"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "cassonade"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf battu"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c d'extrait de vanille"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de bicarbonate de soude ou de levure"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de cannelle moulue"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de noix de muscade moulue"
+    },
+    {
+      "qty": 190,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de bourbon"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 175 degrés.",
+    "Écraser les bananes et les mélanger avec le beurre fondu à l'aide d'une cuillère en bois.",
+    "Ajouter le sucre, l’œuf, la vanille puis les épices et mélanger. Ajouter la levure ou le bicarbonate et le sel, mélanger.",
+    "Ajouter la farine et mélanger bien.",
+    "Verser la préparation dans un moule à cake chemisé. Ajouter une banane de décoration si vous le souhaitez.",
+    "Faire cuire entre 50 min et 1h (jusqu'à ce que la pointe d'un couteau ressorte propre). Laisser refroidir 10 min avant de le démouler. A déguster sans modération à tout moment de la journée !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:29:39Z"
+}

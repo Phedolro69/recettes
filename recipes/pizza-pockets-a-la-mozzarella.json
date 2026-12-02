@@ -1,0 +1,101 @@
+{
+  "id": "pizza-pockets-a-la-mozzarella",
+  "title": "Pizza Pockets à la Mozzarella",
+  "url": "https://freethepickle.fr/2021/11/01/pizza-pockets-a-la-mozzarella/",
+  "source": "freethepickle.fr",
+  "prepTime": 45,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 4,
+  "image": "",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "coulis de tomate"
+    },
+    {
+      "qty": 35,
+      "unit": "g",
+      "name": "concentré de tomate"
+    },
+    {
+      "qty": 75,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sucre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "origan séché"
+    },
+    {
+      "qty": 0.25,
+      "unit": "c. à café",
+      "name": "thym séché"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "épinards"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "rouleau de pâte à pizza du commerce"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "mozzarella râpée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf"
+    }
+  ],
+  "steps": [
+    "Épluchez puis émincez finement l’oignon et l’ail. Vous pouvez aussi les passer au mixeur jusqu’à obtenir des petits morceaux.",
+    "Faites chauffer l’huile dans une casserole ou une poêle à bords hauts et faites-y revenir l’oignon, l’ail et la feuille de laurier à feu moyen-fort pendant 3-4min.",
+    "Ajoutez tous les autres ingrédients et mélangez bien. Couvrez, et laissez cuire à tout petit bouillon pendant 35min, en remuant de temps en temps.",
+    "Préchauffez le four à 200°C et préparez une plaque de cuisson avec du papier cuisson.",
+    "Coupez la pâte à pizza en 4 rectangles.",
+    "Prenez un rectangle de pâte et posez le devant vous avec les bords les plus longs sur les côtés. En haut du rectangle, faites des lamelles d’un demi centimètre à l’aide d’un couteau sur environ ⅓ du carré.",
+    "En bas du rectangle, disposez 2 càs de sauce tomate et ¼ de la mozzarella.",
+    "Repliez les bords de longs sur environ 1 cm, puis roulez la pâte en partant du bas. Posez la pizza sur la plaque de cuisson.",
+    "Répétez l’opération pour les 3 autres rectangles.",
+    "S’il vous reste de la sauce tomate, vous pouvez la congeler dans un bocal pour l’utiliser avec des pâtes plus tard.",
+    "Séparez le blanc du jaune de l’oeuf. Battez le jaune dans un petit bol avec une càs d’eau.",
+    "Puis à l’aide d’un pinceau, badigeonnez les pizzas pockets.",
+    "Enfournez à mi-hauteur pour 18 à 20min."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:44:09Z"
+}

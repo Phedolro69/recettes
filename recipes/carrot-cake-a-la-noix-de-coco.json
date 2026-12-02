@@ -1,0 +1,122 @@
+{
+  "id": "carrot-cake-a-la-noix-de-coco",
+  "title": "Carrot cake à la noix de coco",
+  "url": "https://freethepickle.fr/2025/04/19/carrot-cake-noix-coco/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 45,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/04/Carrot-Cake-Coco-7-of-8.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œufs"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre fondu"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cannelle"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "gingembre moulu"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pointe de vanille en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "carottes râpées"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "noix de coco râpée"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "noix concassées"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "copeaux de noix de coco optionnel)"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "fromage frais"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre mou à température ambiante"
+    },
+    {
+      "qty": 0.25,
+      "unit": "c. à café",
+      "name": "vanille poudre"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "copeaux de noix de coco"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sortez le beurre pour le glaçage du frigo."
+    }
+  ],
+  "steps": [
+    "Râpez les carottes.",
+    "Préchauffez le four à 180°C.",
+    "Dans un saladier, fouettez les œufs et le sucre jusqu’à ce que le mélange mousse.",
+    "Ajoutez le beurre fondu et mélangez.",
+    "Incorporez la farine, la noix de coco en poudre, la levure, les épices et le sel. Mélangez sans trop travailler la pâte.",
+    "Ajoutez les carottes râpées, la noix de coco en copeaux et les noix concassées. Mélangez.",
+    "Versez dans un moule à cake chemisé.",
+    "Enfournez 45 min, jusqu’à ce qu’un couteau planté au centre ressorte sec.",
+    "Laissez refroidir avant de démouler."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:00:28Z"
+}

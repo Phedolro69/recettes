@@ -1,0 +1,88 @@
+{
+  "id": "salade-vegetarienne-de-boulgour-et-halloumi",
+  "title": "Salade Végétarienne de Boulgour et Halloumi",
+  "url": "https://freethepickle.fr/2018/06/25/salade-de-boulgour-et-halloumi/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": 25,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/08/salade-halloumi-7-of-81.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "boulgour cuit"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "halloumi coupé en tranche d’1 ou 2 cm"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "oignon rouge en fines lamelles"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "carottes râpées"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "belles poignées de roquette"
+    },
+    {
+      "qty": 20,
+      "unit": "",
+      "name": "petites tomates coupées en deux"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de graines de tournesol et/ou de courge"
+    },
+    {
+      "qty": 0.5,
+      "unit": "botte",
+      "name": "cerfeuil"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de tahini"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d'1/2 citron"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-s d'huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu d'eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Dans un grand volume d’eau bouillante, cuire le boulgour une dizaine de minutes (ou suivre les instructions du paquet). Passez sous l'eau froide pour arrêter la cuisson.",
+    "Mettre tous les ingrédients de la vinaigrette dans le mixeur, et mixer. Ajouter de l'eau pour délayer la sauce et obtenir une consistance fluide. Saler et poivrer au goût.",
+    "Mélanger tous les ingrédients dans un grand saladier.",
+    "Juste avant de servir, frire les tranches de halloumi dans une poêle avec un fond d'huile d'olive. Retourner dès qu'elles commencent à brunir. Attention, le halloumi brûle assez vite, donc surveillez le en permanence.",
+    "Servir la salade avec quelques tranches de halloumi encore chaudes. Saupoudrez de graines et versez la vinaigrette ! Dégustez !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:25:33Z"
+}

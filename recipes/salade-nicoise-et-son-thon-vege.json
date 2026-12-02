@@ -1,0 +1,123 @@
+{
+  "id": "salade-nicoise-et-son-thon-vege",
+  "title": "Salade Niçoise et son Thon Végé",
+  "url": "https://freethepickle.fr/2022/06/25/salade-nicoise-et-son-thon-vege/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/06/salade-nicoise-1-of-1.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "pois chiche cuits grossièrement écrasés"
+    },
+    {
+      "qty": 1,
+      "unit": "feuille",
+      "name": "nori émiettée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon nouveau finement émincé"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à café",
+      "name": "câpres finement hachées"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "mayonnaise"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "jus de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œufs durs"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "to mates coupées en quartiers"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "poivron vert en petits dés"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "concombre en petits dés"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon nouveau émincé"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "jeunes fèves écossées"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "coeurs artichauts violets"
+    },
+    {
+      "qty": 7,
+      "unit": "feuille",
+      "name": "basilic hachées"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "olives noires"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet d’huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fleur de sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Commencer par casser les feuilles de nori en petits morceaux. Vous pouvez les passer rapidement au mixeur.",
+    "Dans un bol, écraser grossièrement les pois chiches avec une fourchette. Puis ajoutez tous les autres ingrédients et mélangez bien. Goûter et ajuster l’assaisonnement.",
+    "Préparer tous les légumes.",
+    "Frotter le saladier avec la gousse d’ail pour le parfumer, puis déposer tous les ingrédients dedans.",
+    "Verser un généreux filet d’huile d’olive et saupoudrer de fleur de sel."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:48:47Z"
+}

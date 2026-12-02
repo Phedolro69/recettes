@@ -1,0 +1,76 @@
+{
+  "id": "salade-d-asperges-a-l-estragon",
+  "title": "Salade d’asperges à l’estragon",
+  "url": "https://freethepickle.fr/2023/05/10/salade-dasperges-a-lestragon/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 3,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/05/Salade-asperges-pdt-estragon-2-of-2.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "asperges vertes"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "pommes de terre à chair ferme"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œufs"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon nouveau"
+    },
+    {
+      "qty": 3,
+      "unit": "branche",
+      "name": "estragon"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "levure maltée"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "moutarde à l’ancienne"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre de vin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Rincer les asperges, puis couper la partie dure de la tige.",
+    "Faire cuire les pommes de terre à l’eau jusqu’à ce qu’elles soient tendres (env 15-20min).",
+    "Faire cuire les asperges à la vapeur 10min.",
+    "Faire cuire les oeufs dans de l’eau bouillante pendant 6 min pour des oeufs mollets ou 12min pour des oeufs durs.",
+    "Émincer l’oignon (bulbe et tige).",
+    "Hacher finement les feuilles d’estragon.",
+    "Mélanger tous les ingrédients et ajuster l’assaisonnement.",
+    "Assembler la salade et déguster tiède ou froid !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:52:53Z"
+}

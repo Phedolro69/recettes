@@ -1,0 +1,86 @@
+{
+  "id": "endives-braisees-sauce-cacahuete",
+  "title": "Endives braisées sauce cacahuète",
+  "url": "https://freethepickle.fr/2024/01/04/endives-braisees-sauce-cacahuete/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 3,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/01/Endives-braisees-sauce-soja-et-cacahuete-2-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pour les endives"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "endives"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "cacahuètes crues"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile de tournesol"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sirop d’érable"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques feuilles de coriandre."
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pour la sauce"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "beurre de cacahuète"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sriracha"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Mettez tous les ingrédients de la sauce dans un petit mixeur et mixez ! Réservez.",
+    "Coupez les endives en deux dans la longueur.",
+    "Concasser grossièrement les cacahuètes.",
+    "Faites chauffer une poêle et faites-y dorer les cacahuètes quelques minutes. Réservez.",
+    "Dans cette même poêle, versez l’huile et le sirop d’érable.",
+    "Déposez-y les endives faces coupées vers le bas. Couvrez et laissez cuire 10min.",
+    "Retournez les endives et laissez cuire encore 3-4min puis versez la sauce par-dessus. Laissez cuire encore 2-3min.",
+    "Servez les endives avec la sauce, les cacahuètes concassées et quelques feuilles de coriandre."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:54:44Z"
+}

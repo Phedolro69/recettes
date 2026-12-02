@@ -1,0 +1,75 @@
+{
+  "id": "crepes-vegan-a-la-farine-d-epeautre",
+  "title": "Crêpes Vegan (à la farine d’épeautre)",
+  "url": "https://freethepickle.fr/2019/02/02/crepes-vegan-farine-depeautre/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 1,
+  "totalTime": 11,
+  "servings": 12,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/02/crepes-vegan-5-of-6.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 380,
+      "unit": "g",
+      "name": "farine d’épeautre"
+    },
+    {
+      "qty": 65,
+      "unit": "g",
+      "name": "maïzena"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de graines de lin broyées au mortier ou au mixeur"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de sel"
+    },
+    {
+      "qty": 480,
+      "unit": "ml",
+      "name": "lait d’amande"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’huile végétale neutre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-s de sirop d’érable"
+    },
+    {
+      "qty": 480,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c d’extrait de vanille"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de rhum"
+    }
+  ],
+  "steps": [
+    "Dans un grand saladier, mélanger au fouet le lait, l’huile, le sirop d’érable, l’eau, la vanille et le rhum (si utilisé).",
+    "Dans autre grand saladier, mélanger la farine, la maïzena, les graines de lin et le sel.",
+    "Verser le mélange liquide sur le mélange sec et fouetter jusqu’à obtenir une pâte homogène. Couvrir le saladier et réserver à température ambiante pendant 1h. Ne vous inquiétez pas si vous trouvez la pâte trop liquide, après un peu de repos, elle sera parfaite !",
+    "Mettre sur le feu une crêpière avec un peu d’huile neutre à feu moyen/fort (chez moi 7/9)",
+    "Une fois chaude, versez une demi louche (à voir en fonction de la taille de votre crêpière, personnellement je me sers de mes “cups” ustensiles de mesure américains, j’utilise une ½ cup) de pâte et bien la répartir sur toute la surface.",
+    "Laisser cuire la crêpe environ 45 secondes, jusqu’à ce qu’elle soit bien dorée. A l’aide d’une spatule, retourner la crêpe et cuire l’autre côté environ 30 secondes.",
+    "Servir chaudes avec du chocolat vegan, des fruits frais, de la confiture ou avec du sucre et du citron (c’est comme ça que nous les préférons chez Free the Pickle)."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:30:16Z"
+}

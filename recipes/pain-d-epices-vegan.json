@@ -1,0 +1,110 @@
+{
+  "id": "pain-d-epices-vegan",
+  "title": "Pain d’épices Vegan",
+  "url": "https://freethepickle.fr/2020/12/03/pain-depices-vegan/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 45,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/12/pain-epice-vegan.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "bâtons de cannelle"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "étoiles de badiane"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "capsules de cardamome"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "clous de girofle"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "gingembre en poudre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "cannelle"
+    },
+    {
+      "qty": 250,
+      "unit": "ml",
+      "name": "lait végétal"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine de seigle"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine t80"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "poudre d’amande"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "vergoise"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus et le zeste d’une orange bio"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 50,
+      "unit": "ml",
+      "name": "huile végétale neutre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sucre perlé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sirop d’érable"
+    }
+  ],
+  "steps": [
+    "Dans une casserole, verser le lait et ajouter les épices. Porter à ébullition puis éteindre le feu et laisser infuser à couvert pendant 30 min minimum.",
+    "Dans un saladier, mélanger les ingrédients secs : la farine, la poudre d’amande, la levure, le sucre, les zestes d’orange et le sel.",
+    "Positionner un chinois au-dessus du saladier avec les ingrédients secs et verser le lait infusé aux épices. Ajouter le jus d’orange et l’huile, mélanger jusqu’à obtenir une préparation bien homogène.",
+    "Préchauffer le four à 170°C.",
+    "Verser la préparation dans un moule préalablement chemisé (huile + farine). Saupoudrer de sucre perlé.",
+    "Enfourner et cuire 45 minutes. Vérifier la cuisson avec la pointe d’un couteau.",
+    "Sortir du four et laisser refroidir 10 min avant de démouler. Une fois démoulé, déposer le pain d’épices sur une grille de refroidissement, badigeonner de sirop d’érable pour le faire briller (optionnel) et laisser refroidir complètement avant la découpe !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:39:52Z"
+}

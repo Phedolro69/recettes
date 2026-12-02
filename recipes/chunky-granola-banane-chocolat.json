@@ -1,0 +1,71 @@
+{
+  "id": "chunky-granola-banane-chocolat",
+  "title": "Chunky Granola Banane Chocolat",
+  "url": "https://freethepickle.fr/2020/08/30/chunky-granola-banane-chocolat-vegan-sans-gluten/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/08/chunky-granola-5-of-7.jpg",
+  "category": "petit-déjeuner",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "banane mûre"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "flocons d’avoine"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "c-à-s de beurre de cacahuète"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de sirop d’érable"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c d’extrait de vanille"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de cannelle"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de pépite de chocolat noir"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 160°C.",
+    "Ecraser la banane et ajouter le beurre de cacahuète (3 c-à-s), l’huile d’olive, le sirop d’érable, l’extrait de vanille, la cannelle et le sel. Bien mélanger.",
+    "Ajouter les flocons d’avoine et mélanger jusqu’à ce que tous les flocons soient bien recouverts du mélange à la banane.",
+    "Etaler le granola sur la plaque de cuisson, le granola doit être bien étalé sur la plaque (plus il est étalé, plus il sera croustillant).",
+    "Enfourner et cuire pendant 25 min.",
+    "Retirer du four et saupoudrer de pépite de chocolat (ou gros morceau de chocolat) et de beurre de cacahuète (1 c-à-s). Enfourner de nouveau pendant 5 min.",
+    "Sortir du four et étaler légèrement le chocolat fondu et le beurre de cacahuète.",
+    "Laisser refroidir complètement avant de casser le granola en gros morceau (les fameux chunks)."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:38:17Z"
+}

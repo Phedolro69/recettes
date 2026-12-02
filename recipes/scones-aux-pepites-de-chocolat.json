@@ -1,0 +1,74 @@
+{
+  "id": "scones-aux-pepites-de-chocolat",
+  "title": "Scones aux Pépites de Chocolat",
+  "url": "https://freethepickle.fr/2020/01/12/scones-aux-pepites-de-chocolat/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 16,
+  "totalTime": null,
+  "servings": 8,
+  "image": "",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 280,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de sel"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "beurre froid"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "pépites de chocolat"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf"
+    },
+    {
+      "qty": 160,
+      "unit": "g",
+      "name": "+1 c-à-s de crème épaisse"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c d'extrait de vanille"
+    }
+  ],
+  "steps": [
+    "Dans un grand bol, mélanger la farine, la levure, le sucre et le sel.",
+    "Incorporer le beurre au mélange de farine et mélanger avec les doigts (ou un coupe-pâte) jusqu'à obtenir un crumble et qu'il y ait de petits morceaux de beurre inégaux partout.",
+    "Incorporer les pépites de chocolat.",
+    "Dans un petit bol, mélangez l'œuf, la crème épaisse et l'extrait de vanille. Verser sur le mélange de farine. Mélanger à l'aide d'une spatule ou d'une fourchette jusqu'à ce que la pâte commence à se former. Ne pas trop mélanger.",
+    "Transférer la pâte sur une surface enfarinée et pétrir doucement jusqu'à ce qu'une boule se forme.",
+    "Tapoter la pâte pour former un cercle d’environ 23 cm de diamètre. Couper le cercle en 8 parts égales.",
+    "Tapoter la pâte et former un rectangle de 3 cm d’épaisseur, à l&#x27;aide d&#x27;un emporte-pièce (environ 6,5 cm), découper 6 ronds. Presser le reste de la pâte dans un autre morceau et répéter le processus pour obtenir 2 ou 3 autres biscuits.",
+    "Préchauffer le four à 200°C. Tapisser une plaque de cuisson de papier cuisson ou d'un tapis de cuisson en silicone. Réserver.",
+    "Placer les scones sur la plaque à pâtisserie préparée. Badigeonner le dessus des scones avec de la crème épaisse.",
+    "Cuire au four de 12 à 16 minutes ou jusqu'à ce que les scones soient dorés. Transférer les scones sur une grille et laisser refroidir pendant 10 minutes. Servir chaud ou à température ambiante.",
+    "Les scones se mangent de préférence le jour même de leur préparation, mais ils peuvent être congelés pendant un à deux mois. Si vous voulez les servir chauds, réchauffer au four avant de les servir."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:34:35Z"
+}

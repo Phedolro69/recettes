@@ -1,0 +1,82 @@
+{
+  "id": "sauce-tomate-pour-pates-pizzas-et-lasagnes",
+  "title": "Sauce Tomate pour Pâtes, Pizzas et Lasagnes",
+  "url": "https://freethepickle.fr/2023/07/19/sauce-tomate-pour-pates-pizzas-et-lasagnes/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 45,
+  "totalTime": null,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/07/Sauce-tomate-4-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignons jaunes"
+    },
+    {
+      "qty": 3,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "thym"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "origan"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sucre"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "concentré de tomate"
+    },
+    {
+      "qty": 700,
+      "unit": "g",
+      "name": "coulis de tomate"
+    },
+    {
+      "qty": 150,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Émincer les oignons.",
+    "Éplucher et écraser grossièrement les gousses d’ail.",
+    "Les faire revenir dans une casserole avec l’huile à feu moyen.",
+    "Ajouter le laurier.",
+    "Quand les oignons sont translucides, ajouter le concentré de tomate, le thym, l’origan et le sucre et faire revenir quelques minutes.",
+    "Ajouter le coulis et l’eau. Saler. Remuer.",
+    "Couvrir et laisser mijoter au moins 40min à petits bouillons.",
+    "Mixer la sauce.",
+    "La consommer immédiatement avec des pâtes, dans des lasagnes ou sur une pizza. Ou alors, la laisser refroidir et la congeler dans des petits bocaux ou dans des bacs à glaçons !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:53:28Z"
+}

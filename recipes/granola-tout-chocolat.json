@@ -1,0 +1,65 @@
+{
+  "id": "granola-tout-chocolat",
+  "title": "Granola tout Chocolat",
+  "url": "https://freethepickle.fr/2020/01/06/granola-tout-chocolat/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/01/Granolas-chocolat-4-of-5-scaled.jpg",
+  "category": "petit-déjeuner",
+  "ingredients": [
+    {
+      "qty": 270,
+      "unit": "g",
+      "name": "flocons d’avoine"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "noix concassées"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "d’huile de coco"
+    },
+    {
+      "qty": 120,
+      "unit": "ml",
+      "name": "sirop d’érable"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c d’extrait de vanille"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "cacao en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "chocolat grossièrement concassé"
+    }
+  ],
+  "steps": [
+    "Dans un grand saladier, mélanger les flocons d’avoine et les noix concassées.",
+    "Dans une casserole, faire fondre l’huile de coco. Ajouter le sirop d’érable, l’extrait de vanille, le cacao en poudre et le sel. Mélanger jusqu’à obtenir une pâte.",
+    "Verser la pâte chocolatée sur les flocons d’avoines et bien mélanger jusqu’à ce que la pâte soit répartie sur tous les flocons.",
+    "Sur une plaque recouverte de papier cuisson, répartir le mélange sur toute la surface.",
+    "Enfourner à 170°C pendant 25 minutes en mélangeant à mi-cuisson.",
+    "Sortir du four et laisser refroidir complètement.",
+    "Ajouter les morceaux de chocolat et mélanger. Voilà, votre granola maison est prêt. Il se conserve pendant plusieurs jours dans un récipient bien hermétique (je pense qu’il se conserve bien plus longtemps mais je n’ai jamais le temps de le conserver plus de quelques jours tellement c’est bon)."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:34:31Z"
+}

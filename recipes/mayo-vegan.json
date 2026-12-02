@@ -1,0 +1,45 @@
+{
+  "id": "mayo-vegan",
+  "title": "Mayo Vegan",
+  "url": "https://freethepickle.fr/2018/09/27/mayo-vegan/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/09/Mayo-aquafaba-2-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "c-à-s d’aquafaba"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de moutarde fine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de vinaigre de cidre de pomme"
+    },
+    {
+      "qty": 200,
+      "unit": "ml",
+      "name": "huile végétale neutre"
+    }
+  ],
+  "steps": [
+    "Mettre tous les ingrédients dans un bol, sauf l’huile.",
+    "Utiliser le mixeur plongeant pour bien les mélanger, quelques secondes. Le mélange devient un peu mousseux.",
+    "Ajouter l’huile en fin filet tout en continuant à mélanger avec le mixeur plongeant.",
+    "Il faut vraiment ajouter l’huile petit à petit, quitte à arrêter d’en verser et à mixer s’il en reste un peu en surface. Puis continuer à verser.",
+    "Le mélange va s’épaissir petit à petit et prendre la consistance de la mayo.",
+    "Saler et poivrer au goût à la fin.",
+    "Comme elle ne contient pas d’oeuf cru, elle se conserve sans problème plusieurs jours au frais (dans un tupperware couvert)."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:27:48Z"
+}

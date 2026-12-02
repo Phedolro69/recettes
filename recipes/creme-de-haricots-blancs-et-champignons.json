@@ -1,0 +1,62 @@
+{
+  "id": "creme-de-haricots-blancs-et-champignons",
+  "title": "Crème de Haricots Blancs et Champignons",
+  "url": "https://freethepickle.fr/2020/02/10/creme-de-haricots-blancs-et-champignons-vegan-sans-gluten/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/02/Creme-champ-haricots-4-of-4-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet d’huile d’olive"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "champignons de paris coupés en rondelles"
+    },
+    {
+      "qty": 3,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 230,
+      "unit": "g",
+      "name": "haricots blancs cuits"
+    },
+    {
+      "qty": 1.5,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Faire revenir les champignons dans une poêle avec une gousse d’ail pressée, les branches de thym et un filet d’huile d’olive, à feu moyen fort. Laisser cuire une dizaine de minutes en remuant régulièrement. C’est cuit lorsque toute l’eau des champignons s’est évaporée et qu’ils commencent à griller légèrement.",
+    "Réserver 1/3 des champignons.",
+    "Mixer le reste avec la gousse d’ail crue restante, les haricots blancs, l’huile et le citron, jusqu’à obtenir une consistance bien crémeuse. Ajuster l’assaisonnement.",
+    "Servir sur des toasts et décorer avec les champignons restants."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:34:54Z"
+}

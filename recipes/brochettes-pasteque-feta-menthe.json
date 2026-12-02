@@ -1,0 +1,42 @@
+{
+  "id": "brochettes-pasteque-feta-menthe",
+  "title": "Brochettes pastèque, feta, menthe",
+  "url": "https://freethepickle.fr/2025/08/15/brochettes-pasteque-feta-menthe/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 20,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/08/Brochettes-pasteque-feta-7-of-8.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "pastèque"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit bouquet de menthe fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piques à brochettes ou cure-dents"
+    }
+  ],
+  "steps": [
+    "Coupez la pastèque et la feta en cubes d’environ 2 cm.",
+    "Lavez et effeuillez la menthe.",
+    "Sur chaque pique, alternez un cube de pastèque, une feuille de menthe, un cube de feta, puis de nouveau un cube de pastèque.",
+    "Servez bien frais !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:02:31Z"
+}

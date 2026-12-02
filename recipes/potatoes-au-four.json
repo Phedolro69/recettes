@@ -1,0 +1,65 @@
+{
+  "id": "potatoes-au-four",
+  "title": "Potatoes au four",
+  "url": "https://freethepickle.fr/2022/06/15/potatoes-au-four/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 35,
+  "totalTime": null,
+  "servings": 5,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/06/Potatoes-3-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "pommes de terre bio à chair ferme"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "ail en poudre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "paprika fumé"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "paprika doux"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "origan séché"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Bien nettoyer les pommes de terre sous l’eau à l’aide d’une brosse.",
+    "Ne pas les éplucher.",
+    "Porter une grande casserole d’eau à ébullition.",
+    "Couper les pommes de terre en 2 dans la longueur. Puis couper les demi-pommes de terre en 4 (elles doivent avoir 3 faces).",
+    "Faire bouillir les pommes de terre 6-7min.",
+    "Préchauffer le four à 210°C. Préparer une plaque de cuisson recouverte de papier cuisson.",
+    "Égoutter les pommes de terre puis les mettre dans la casserole vide.",
+    "Fermer avec le couvercle et secouer la casserole pour casser un peu les pommes de terre. Cela leur permettra de mieux absorber la marinade.",
+    "Toujours dans la casserole, verser l’huile et les épices. Bien mélanger.",
+    "Bien étaler les frites sur toute la surface de la plaque.",
+    "Enfourner 35min.",
+    "Déguster avec une sauce barbecue !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:48:30Z"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "tartines-figues-chevre-miel",
+  "title": "Tartines Figues Chèvre Miel",
+  "url": "https://freethepickle.fr/2018/06/29/tartines-figues-chevre-miel/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/08/tartines-figues-chevre-4-of-71.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "tranche",
+      "name": "pain de campagne"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d'huile d'olive"
+    },
+    {
+      "qty": 2,
+      "unit": "branche",
+      "name": "thym frais ou quelques pincées de thym sec"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "(ou 2 en fonction de la taillcrottin de chèvre coupé en 6 tranches"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "figues coupées en 4"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de miel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "une petite poignée de noix grossièrement concassées"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "une poignée de roquette"
+    }
+  ],
+  "steps": [
+    "Faire légèrement griller le pain au grille pain (pour du pain bien croustillanpuis disposer vos tranches sur la grille du four recouverte de papier cuisson.",
+    "Verser un filet d'huile d'olive dessus puis saupoudrer un peu de thym.",
+    "Disposer le fromage puis les figues par dessus.",
+    "Verser un filet de miel et un peu de thym.",
+    "Enfourner à 170° en mode grill une dizaine de minutes (ou jusqu'à ce que le fromage commence à fondre).",
+    "Retirer du four et laisser refroidir une à deux min.",
+    "Ajouter un peu de roquette sur les tartines, et saupoudrer de noix concassées. Saler et poivrer, pour les plus gourmands, on peut également rajouter encore un peu de miel.",
+    "C’est prêt ! Les tartines se dévorent encore chaudes !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:25:39Z"
+}

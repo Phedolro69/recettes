@@ -1,0 +1,29 @@
+{
+  "id": "compote-de-pommes-a-la-vapeur",
+  "title": "Compote de pommes à la vapeur",
+  "url": "https://freethepickle.fr/2025/09/13/compote-pommes-vapeur/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/08/Compote-de-pomme-vapeur-5-of-6.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "pommes"
+    }
+  ],
+  "steps": [
+    "Pelez et épépinez les pommes.",
+    "Coupez-les en gros morceaux.",
+    "Placez-les dans le panier de votre casserole vapeur et faites cuire jusqu’à ce que les pommes soient tendres (entre 10 et 15min).",
+    "Écrasez-les avec un écrase purée ou éventuellement au mixeur pour un rendu complètement liste.",
+    "Vous pouvez ajouter du sucre ou le sucrant de votre choix.",
+    "Se conserve au frais ou au congélateur."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:02:38Z"
+}

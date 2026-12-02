@@ -1,0 +1,63 @@
+{
+  "id": "champignons-farcis-au-saint-nectaire",
+  "title": "Champignons farcis au Saint-Nectaire",
+  "url": "https://freethepickle.fr/2023/01/07/champignons-farcis-au-saint-nectaire/",
+  "source": "freethepickle.fr",
+  "prepTime": 25,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/01/Champignons-farcis-St-Nectaire-1-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "champignons de paris"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "grosse échalote émincée"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail pressée"
+    },
+    {
+      "qty": 4,
+      "unit": "branche",
+      "name": "persil haché"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "chapelure"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "saint-nectaire"
+    }
+  ],
+  "steps": [
+    "Ôter le pied des champignons.",
+    "Émincer l’échalote et les pieds de champignons.",
+    "Les faire revenir à feu moyen dans une petite poêle avec l’huile d’olive.",
+    "Ajouter l’ail pressé et laisser revenir une dizaine de minutes.",
+    "Hors du feu, ajouter le persil haché et la chapelure. Saler et poivrer. Bien mélanger.",
+    "Préchauffer le four à 175°C.",
+    "Déposer les champignons sur une plaque de cuisson et les remplir de mélange persillé.",
+    "Déposer un carré de Saint-Nectaire sur chaque champignons et saupoudrer un peu de chapelure.",
+    "Enfourner 25min.",
+    "Servir immédiatement !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:52:01Z"
+}

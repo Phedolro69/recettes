@@ -1,0 +1,43 @@
+{
+  "id": "cafe-frappe-a-la-grecque",
+  "title": "Café frappé à la grecque",
+  "url": "https://freethepickle.fr/2022/07/15/cafe-frappe-a-la-grecque/",
+  "source": "freethepickle.fr",
+  "prepTime": 3,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/07/cafe-frappe-4-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "café soluble"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sucre"
+    },
+    {
+      "qty": 380,
+      "unit": "ml",
+      "name": "eau ou de lait ou un mixe des deux"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "glaçons"
+    }
+  ],
+  "steps": [
+    "Verser le café soluble et le sucre dans un grand verre.",
+    "Verser un fond d’eau par-dessus.",
+    "Plonger votre mousseur à lait dedans et mixer jusqu’à obtenir une mousse assez compacte.",
+    "Ajouter l’eau puis les glaçons.",
+    "Mélanger un peu et déguster avec une paille !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:49:16Z"
+}

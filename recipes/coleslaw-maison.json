@@ -1,0 +1,82 @@
+{
+  "id": "coleslaw-maison",
+  "title": "Coleslaw maison",
+  "url": "https://freethepickle.fr/2020/11/19/coleslaw-maison/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/11/Coleslaw-2-1.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "chou blanc"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques brins de ciboulette"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "mayonnaise"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de vinaigre de cidre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d’œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de moutarde fine"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "huile de tournesol"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de vinaigre de cidre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Dans un bol, mettez le jaune d’œuf et la moutarde. Commencez à fouetter (ça marche très bien avec un batteur électrique, ou un fouet manuel) tout en versant l’huile en fin filet.",
+    "Fouettez constamment jusqu’à incorporation complète de l’huile.",
+    "Ajoutez le vinaigre, le sel et le poivre, et mélangez.",
+    "Réservez au frais, et consommez dans les 24h.",
+    "Râpez la carotte.",
+    "Émincez très finement le chou blanc (au couteau ou à la mandoline).",
+    "Hachez la ciboulette.",
+    "Mettez tout dans un saladier. Ajoutez la mayonnaise, le vinaigre, salez et poivrez et mélangez.",
+    "Et voilà ! Rien de plus simple !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:39:28Z"
+}

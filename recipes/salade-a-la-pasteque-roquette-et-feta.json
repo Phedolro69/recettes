@@ -1,0 +1,60 @@
+{
+  "id": "salade-a-la-pasteque-roquette-et-feta",
+  "title": "Salade à la Pastèque, Roquette et Feta",
+  "url": "https://freethepickle.fr/2021/07/18/salade-a-la-pasteque-roquette-et-feta/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/07/Salade-pasteque-1-of-2.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 700,
+      "unit": "g",
+      "name": "pastèque bien mûre"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "fêta"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "roquette"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "graines de tournesol"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d’olive extra vierge"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre de vin"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre balsamique"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Coupez la pastèque et la fêta en dés. Versez-les dans un saladier avec les graines de tournesol et la roquette.",
+    "Mélangez tous les ingrédients de la vinaigrette et ajoutez la au saladier juste avant de servir !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:42:43Z"
+}

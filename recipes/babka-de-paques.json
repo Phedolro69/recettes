@@ -1,0 +1,85 @@
+{
+  "id": "babka-de-paques",
+  "title": "Babka de Pâques",
+  "url": "https://freethepickle.fr/2022/04/13/babka-de-paques/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 45,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/04/Babka-Paques-5-of-6.jpg",
+  "category": "petit-déjeuner",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 8,
+      "unit": "g",
+      "name": "levure de boulanger déshydratée"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 2,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œufs"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "beurre doux mou"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "œufs fourrés au chocolat"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "petits morceaux de chocolat"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "pâte à tartiner"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    }
+  ],
+  "steps": [
+    "Dans une petite casserole, chauffer doucement le lait. Veillez à ne pas dépasser les 50 degrés (la température est très importante de manière à ne pas « tuer » la levure). Verser la levure sèche et laissée reposer 10min le temps de la réactiver.",
+    "Dans le bol de votre robot, mélanger la farine, le sel, le sucre. Ajouter ensuite les œufs et mélanger de nouveau. Verser le mélange lait et levure et pétrir pendant environ 5 min pour homogénéiser la pâte.",
+    "Ajouter ensuite progressivement le beurre mou en petit cube et pétrir encore 15min jusqu’à ce que la pâte soit lisse et élastique.",
+    "Réunir la pâte au centre du bol et couvrir avec un torchon et placer le bol dans un endroit chaud (25 degrés) et laisser reposer minimum 1h ou jusqu’à ce que la pâte ait doublé de volume. En fonction de la température cela peut prendre 1h30 ou 2h.",
+    "Dégazer la pâte en donnant un bon coup de poing puis former une boule. Filmer et placer au réfrigérateur toute une nuit ou alors 1h puis 20 min au congélateur.",
+    "Étaler la pâte de manière à former un rectangle de 30x40cm.",
+    "Commencer par étaler la pâte à tartiner puis parsemer de petits morceaux de chocolat et enfin placer les petits œufs de Pâques fourrés un œuf partout en évitant qu’ils se retrouvent alignés dans la largeur.",
+    "Rouler la pâte sur la longueur de manière à former un cylindre bien serré. Couper en deux dans la longueur puis tresser les deux brins avec la partie interne du cylindre vers le haut.",
+    "Enrouler la pâte comme un escargot et placer sur une plaque recouverte de papier cuisson (pour une forme libre) sinon placer dans un moule de 20cm chemisé (pour une forme parfaitement ronde).",
+    "Réserver dans un endroit chaud et laisser pousser environ 1h.",
+    "Préchauffer le four à 170 degrés.",
+    "Badigeonner d’œuf battu et enfourner. Cuire environ 45min, tester la cuisson à partir de 40min et ne pas hésiter à couvrir avec du papier cuisson si la brioche est un peu trop colorée sur la fin de la cuisson."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:47:30Z"
+}

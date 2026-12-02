@@ -1,0 +1,54 @@
+{
+  "id": "frappe-citron-menthe",
+  "title": "Frappé Citron Menthe",
+  "url": "https://freethepickle.fr/2018/07/05/frappe-citron-menthe/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/08/frappc3a9-menthe-citron-1-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "citrons jaunes pressés"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "citrons verts pressés"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "feuilles de menthe"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de miel"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "c-à-s de cassonade"
+    },
+    {
+      "qty": 30,
+      "unit": "",
+      "name": "glaçons"
+    },
+    {
+      "qty": 0.5,
+      "unit": "l",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Dans un blender, ajouter tous les ingrédients (les glaçons en dernier pour pas qu’ils ne fondent entre temps). Mixer ! Voilà c’est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:25:48Z"
+}

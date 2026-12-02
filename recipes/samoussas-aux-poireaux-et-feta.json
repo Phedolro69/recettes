@@ -1,0 +1,78 @@
+{
+  "id": "samoussas-aux-poireaux-et-feta",
+  "title": "Samoussas aux poireaux et feta",
+  "url": "https://freethepickle.fr/2022/10/10/samoussas-aux-poireaux-et-feta/",
+  "source": "freethepickle.fr",
+  "prepTime": 40,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 18,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/10/Samoussas-poireau-feta-2-of-5.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 280,
+      "unit": "g",
+      "name": "poireaux"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 10,
+      "unit": "branche",
+      "name": "persil plat"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "aneth séché"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "origan séché"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 10,
+      "unit": "feuille",
+      "name": "filo"
+    }
+  ],
+  "steps": [
+    "Émincer finement les poireaux.",
+    "Les faire revenir dans une poêle avec l’huile d’olive à feu moyen pendant 20min à couvert.",
+    "Remuer de temps en temps. C’est prêt lorsqu'ils sont fondants.",
+    "Les transférer dans un bol.",
+    "Hacher le persil.",
+    "L’ajouter au bol avec l’aneth, l'origan, le sel, le poivre et la feta émiettée.",
+    "Ajouter les 2 œufs.",
+    "Mélanger.",
+    "Préchauffer le four à 190°C.",
+    "Couper les feuilles de filo en deux dans la longueur.",
+    "Plier un rectangle en 2 dans la longueur pour obtenir une longue bande.",
+    "Passer un pinceau imbibé d’huile dessus.",
+    "Déposer 1 grosse càs de garniture et plier.",
+    "Déposer les samoussas sur une plaque de cuisson.",
+    "Huiler le dessus des samoussas et enfourner pour 25min."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:50:42Z"
+}

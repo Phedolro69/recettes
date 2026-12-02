@@ -1,0 +1,62 @@
+{
+  "id": "sauce-bearnaise-facile-au-blender",
+  "title": "Sauce béarnaise facile au blender",
+  "url": "https://freethepickle.fr/2022/09/02/sauce-bearnaise-facile-au-blender/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 5,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/09/Bearnaise-2-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "échalotes"
+    },
+    {
+      "qty": 3,
+      "unit": "branche",
+      "name": "estragon"
+    },
+    {
+      "qty": 50,
+      "unit": "ml",
+      "name": "vin blanc sec"
+    },
+    {
+      "qty": 50,
+      "unit": "ml",
+      "name": "vinaigre blanc"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "jaunes d’œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Émincer finement les 2 échalotes et la moitié de l’estragon.",
+    "Les mettre dans une petite casserole avec le vin et le vinaigre. Porter à ébullition et baisser le feu. Laisser réduire de moitié, voire un peu plus, env 3-4 min.",
+    "Faire fondre le beurre.",
+    "Passer le mélange d’échalote au chinois en pressant bien pour récupérer un maximum de liquide.",
+    "Le verser dans votre mixeur ou blender avec les jaunes d’œufs.",
+    "Le mettre en marche à puissance forte pendant une dizaine de secondes. En laissant le blender en marche, verser petit à petit le beurre fondu.",
+    "Ajouter la fin des feuilles d’estragon et mixer une dernière fois.",
+    "La sauce va épaissir en refroidissant. Consommer la tout de suite, ou dans les 24h (à conserver au frigo).",
+    "Si elle devient trop dure, faites-la réchauffer au bain-marie."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:49:58Z"
+}

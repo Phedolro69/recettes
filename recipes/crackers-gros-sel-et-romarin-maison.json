@@ -1,0 +1,52 @@
+{
+  "id": "crackers-gros-sel-et-romarin-maison",
+  "title": "Crackers Gros Sel et Romarin maison",
+  "url": "https://freethepickle.fr/2022/08/23/crackers-gros-sel-et-romarin-maison/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/08/Crackers-au-romarin-2-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 170,
+      "unit": "g",
+      "name": "farine t80"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "gros sel"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "romarin frais haché"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 120,
+      "unit": "ml",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Mélanger la farine avec le sel et le romarin haché.",
+    "Ajouter l’huile et l’eau et pétrir avec les mains jusqu’à formation d’une boule uniforme. Ajouter éventuellement 1 à 2 càs d’eau si la pâte est sèche. Elle doit être souple mais ne pas coller.",
+    "Préchauffer le four à 220°C.",
+    "Etaler la pâte en un grand carré d’une taille légèrement inférieure à votre plaque de cuisson.",
+    "Déposer la pâte sur une plaque de cuisson couverte d’un papier cuisson.",
+    "Couper délicatement la pâte en bandes horizontales et verticales pour obtenir des carrés.",
+    "A l’aide d’un pinceau, humidifier la pâte avec un peu d’eau et saupoudrer de gros sel.",
+    "Enfourner 15min.",
+    "Laisser refroidir. Attendre 1 ou 2h avant de déguster pour que les crackers durcissent et craquent bien !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:49:48Z"
+}

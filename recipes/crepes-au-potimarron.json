@@ -1,0 +1,83 @@
+{
+  "id": "crepes-au-potimarron",
+  "title": "Crêpes au Potimarron",
+  "url": "https://freethepickle.fr/2022/09/29/crepes-au-potimarron/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/09/Crepes-potimarron-1-of-6.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "purée de potimarron"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "noix de muscade"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "clou de girofle en poudre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 90,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "fromage frais"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petite gousse d’ail pressée"
+    },
+    {
+      "qty": 10,
+      "unit": "brin",
+      "name": "ciboulette hachés"
+    },
+    {
+      "qty": 15,
+      "unit": "g",
+      "name": "noix concassées"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Faire cuire le potimarron à la vapeur ou dans de l’eau bouillante et le réduire en purée.",
+    "Mélanger cette purée avec la farine, puis avec tous les autres ingrédients.",
+    "Faire chauffer une crêpière avec un peu d’huile. Quand elle est bien chaude, verser une louche de pâte à crêpe et laisser cuire. Quand les bords de la crêpe se décollent, retourner délicatement (elles sont un peu plus fragiles que des crêpes classiques).",
+    "Laisser cuire quelques minutes sur l’autre face.",
+    "Déguster sucré ou salé !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:50:23Z"
+}

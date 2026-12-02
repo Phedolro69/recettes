@@ -1,0 +1,79 @@
+{
+  "id": "invisible-pomme-cannelle",
+  "title": "Invisible Pomme Cannelle",
+  "url": "https://freethepickle.fr/2020/12/01/invisible-pomme-cannelle/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 45,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/12/gateau-invisible-4.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "pommes"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "cassonade"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cannelle"
+    },
+    {
+      "qty": 2,
+      "unit": "pincée",
+      "name": "noix de muscade"
+    },
+    {
+      "qty": 60,
+      "unit": "ml",
+      "name": "lait végétal"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre doux"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "amandes effilées"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sucre glace pour la déco"
+    }
+  ],
+  "steps": [
+    "Faire fondre le beurre, réserver.",
+    "Dans un grand saladier, mélanger le sucre et les œufs. Ajouter la cannelle, la noix de muscade et la farine, mélanger. Puis verser le lait petit à petit et le beurre fondu en mélangeant doucement jusqu’à incorporation.",
+    "Couper les pommes en fines tranches (1 à 2 mm) à l’aide d’une mandoline ou d’un couteau bien aiguisé et ajoutez-les délicatement au mélange.",
+    "Une fois toutes les pommes dans le mélange, à l’aide d’une spatule, enduire délicatement les tranches de pommes avec la préparation (veillez à ne pas casser les tranches de pommes).",
+    "Préchauffer le four à 180°C.",
+    "Préparer le moule en le chemisant avec du beurre doux et en saupoudrant d’environ ½ càs de cassonade. Tapisser le fond du moule d'une bande de papier sulfurisé.",
+    "Verser le mélange dans le moule préparé, en alignant les tranches de pommes dans le même sens (vous obtiendrez une jolie présentation à la découpe).",
+    "Saupoudrer les pommes et la préparation avec des amandes effilées et enfourner pendant environ 45 minutes.",
+    "Sortir le gâteau du four et laisser refroidir pendant quelques minutes. Démouler et laisser refroidir encore 15 min.",
+    "Réserver au frais pendant au moins 2 heures avant de servir (important pour la découpe).",
+    "Saupoudrer de sucre glace avant de servir."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:39:43Z"
+}

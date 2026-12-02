@@ -1,0 +1,67 @@
+{
+  "id": "express-mushroom-soup",
+  "title": "Express Mushroom Soup",
+  "url": "https://freethepickle.fr/en/2024/09/29/express-mushroom-soup/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 35,
+  "totalTime": null,
+  "servings": 3,
+  "image": "",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "onions"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carrot"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "celery stalk"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "potatoes"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tablespoons olive oil"
+    },
+    {
+      "qty": 450,
+      "unit": "g",
+      "name": "mushrooms"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouillon cube"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "water"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "cream"
+    }
+  ],
+  "steps": [
+    "Peel the onions, carrots and potatoes, then roughly chop all the vegetables.",
+    "Fry in oil for 5min.",
+    "Add the stock cube and pour in water to cover the vegetables. Bring to the boil and cover. Simmer for 30min.",
+    "Blend the soup. Add the cream. Enjoy!"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:57:28Z"
+}

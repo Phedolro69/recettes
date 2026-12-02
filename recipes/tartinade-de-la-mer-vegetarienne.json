@@ -1,0 +1,63 @@
+{
+  "id": "tartinade-de-la-mer-vegetarienne",
+  "title": "Tartinade de la mer (végétarienne)",
+  "url": "https://freethepickle.fr/2020/11/29/tartinade-de-la-mer-vegetarienne/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/11/tartinade-de-la-mer-4.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "tofu fumé bien ferme"
+    },
+    {
+      "qty": 1.5,
+      "unit": "feuille",
+      "name": "nori"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "fromage frais"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petite échalote émincée finement"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de câpres hachées"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’½ citron"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "c-à-c d’aneth séchée"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "c-à-c de paprika fumé"
+    }
+  ],
+  "steps": [
+    "Émiettez le tofu entre vos doigts.",
+    "Coupez les feuilles de nori en petits morceaux (à la main ou en les passant rapidement au mixeur).",
+    "Mettez le tofu et les algues dans un bol. Ajoutez tous les autre ingrédients et mélangez bien.",
+    "Goûtez et ajustez l'assaisonnement.",
+    "Servir sur des toasts !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:39:37Z"
+}

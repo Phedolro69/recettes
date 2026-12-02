@@ -1,0 +1,51 @@
+{
+  "id": "sauce-hollandaise-methode-facile-et-inratable",
+  "title": "Sauce Hollandaise méthode facile et inratable",
+  "url": "https://freethepickle.fr/2022/04/11/sauce-hollandaise-methode-facile-et-inratable/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/04/Sauce-hollandaise-2-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 115,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "jaunes d’œufs"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d'un citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Faire fondre le beurre à feu doux dans une petite casserole.",
+    "Séparer le blanc du jaune des œufs. Nous n’utiliserons que les jaunes.",
+    "Mettre les jaunes, avec l’eau et le jus de citron dans un blender.",
+    "Allumer le blender sur vitesse moyenne et verser le beurre fondu très chaud en fin filet dans le blender, sans l’arrêter.",
+    "La sauce va prendre.",
+    "Arrêter le blender. Assaisonner.",
+    "Vous pouvez consommer la sauce immédiatement ou la conserver au frais 24h.",
+    "Elle va s'épaissir. Vous pouvez la chauffer au bain-marie pour retrouver une consistance fluide."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:47:20Z"
+}

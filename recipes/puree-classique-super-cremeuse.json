@@ -1,0 +1,52 @@
+{
+  "id": "puree-classique-super-cremeuse",
+  "title": "Purée classique super crémeuse",
+  "url": "https://freethepickle.fr/2022/02/03/puree-classique-super-cremeuse/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 5,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/01/Puree-pdt-classique-1-of-1.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "pommes de terre à purée"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 30,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail hachée"
+    },
+    {
+      "qty": 2,
+      "unit": "pincée",
+      "name": "noix de muscade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Faire cuire les pommes de terre entières et non épluchées à la vapeur pendant 20 à 30min (en fonction de leur taille).",
+    "Vérifier la cuisson en enfonçant un couteau dans la plus grosse pomme de terre.",
+    "Quand la cuisson est terminée, éplucher les pommes de terre.",
+    "Ecraser les et ajouter tous les autres ingrédients. Mélanger. Goûter et ajuster l’assaisonnement."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:46:29Z"
+}

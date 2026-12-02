@@ -1,0 +1,69 @@
+{
+  "id": "veloute-de-fenouil-coriandre-et-carotte",
+  "title": "Velouté de fenouil, coriandre et carotte",
+  "url": "https://freethepickle.fr/2025/04/22/veloute-fenouil-coriandre-carotte/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 35,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/03/Veloute-fenouil-carotte-coriandre-4-of-4-1.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon jaune"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "carottes"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "fenouils"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouillon cube de légumes"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "eau"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "yaourt grec"
+    },
+    {
+      "qty": 1,
+      "unit": "botte",
+      "name": "coriandre hachée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Couper grossièrement l’oignon, les carottes et le fenouil. Les faire revenir 5 min dans une casserole avec de l’huile d’olive.",
+    "Ajouter le bouillon cube et verser de l’eau jusqu’à recouvrir les légumes.",
+    "Couvrir et laisser mijoter à petits bouillons 30 min (jusqu’à ce que les carottes soient tendres).",
+    "Passer la soupe au mixeur jusqu’à obtenir une consistance bien lisse.",
+    "Ajouter le yaourt, la coriandre hachée et un généreux filet d’huile d’olive. Saler, poivrer.",
+    "C’est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:00:24Z"
+}

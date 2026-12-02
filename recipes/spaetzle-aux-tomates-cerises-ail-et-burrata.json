@@ -1,0 +1,71 @@
+{
+  "id": "spaetzle-aux-tomates-cerises-ail-et-burrata",
+  "title": "Spaetzle aux tomates cerises ail et burrata",
+  "url": "https://freethepickle.fr/2022/06/20/spaetzle-aux-tomates-cerises-ail-et-burrata/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/06/Spaetzles-tomates-cerises-et-burrata-1-of-5.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "spaetzle"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "tomates cerises"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boule de burrata"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "feuilles de basilic"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre balsamique"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fleur de sel"
+    }
+  ],
+  "steps": [
+    "Faire chauffer une grande poêle. Quand elle est chaude, y verser 1 càs d’huile d’olive et y faire revenir les spaetzles à feu moyen-fort pendant 8 min. Remuer souvent.",
+    "Quand les spaetzles sont dorés, les retirer de la poêle et réserver.",
+    "Dans la même poêle, faire revenir les tomates cerises entières avec 1 càs d’huile d’olive. Si vous avez un couvercle anti-projection, c’est le moment de l’utiliser.",
+    "Faire cuire à feu moyen en remuant régulièrement jusqu’à ce que la peau des tomates commence à se fissurer (environ 8 min).",
+    "Ajouter les gousses d’ail hachées finement et faire revenir encore 2 minutes.",
+    "Verser les spaetzles dans la poêle et faire revenir encore 1 ou 2 minutes.",
+    "Retirer du feu.",
+    "Servir avec de la burrata, des feuilles de basilic, un filet de vinaigre balsamique et un peu de fleur de sel."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:48:27Z"
+}

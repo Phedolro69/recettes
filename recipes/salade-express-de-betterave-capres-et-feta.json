@@ -1,0 +1,67 @@
+{
+  "id": "salade-express-de-betterave-capres-et-feta",
+  "title": "Salade Express de Betterave Câpres et Feta",
+  "url": "https://freethepickle.fr/2022/10/16/salade-express-de-betterave-capres-et-feta/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/10/Salade-betterave-feta-2-of-4.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "betterave cuite"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon rouge"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "feta émiettée"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "câpres"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "cornichons"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre de vin"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à soupe",
+      "name": "aneth séché"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Couper les betteraves en dés et émincer finement l’oignon.",
+    "Emietter la feta.",
+    "Hacher les câpres et les cornichons et les verser dans un bol. Ajouter l’huile, le vinaigre, l’aneth. Saler, poivrer. Mélanger.",
+    "Assembler tous les éléments de la salade et déguster !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:50:46Z"
+}

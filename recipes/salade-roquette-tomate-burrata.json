@@ -1,0 +1,69 @@
+{
+  "id": "salade-roquette-tomate-burrata",
+  "title": "Salade roquette tomate burrata",
+  "url": "https://freethepickle.fr/2023/08/25/salade-roquette-tomate-burrata/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/08/Salade-roquette-burrata-2-of-4.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "poignée",
+      "name": "roquette"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "concombre en dés"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tomate émincée"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "oignon rouge émincé finement"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "feuilles de basilic"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boule de burrata"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "graines de tournesol"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "vinaigre balsamique"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fleur de sel"
+    }
+  ],
+  "steps": [
+    "Assembler tous les ingrédients et déguster immédiatement !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:54:04Z"
+}

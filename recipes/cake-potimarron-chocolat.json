@@ -1,0 +1,89 @@
+{
+  "id": "cake-potimarron-chocolat",
+  "title": "Cake potimarron chocolat",
+  "url": "https://freethepickle.fr/2025/11/22/cake-potimarron-chocolat/",
+  "source": "freethepickle.fr",
+  "prepTime": 25,
+  "cookTime": 50,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/11/cake-potimarron-chocolat-free-the-pickleCake-potimarron-chocolat-4-of-9.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "potimarron"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "yaourt grec"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf"
+    },
+    {
+      "qty": 180,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 80,
+      "unit": "ml",
+      "name": "huile neutre"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "vanille en poudre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cannelle"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pointe de noix de muscade moulue"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "pépites de chocolat"
+    }
+  ],
+  "steps": [
+    "Pelez et coupez le potimarron en morceaux et faites-le cuire à la vapeur jusqu’à ce qu’il soit tendre (env 15 min).",
+    "Réduisez-le en purée.",
+    "Préchauffez le four à 180°C.",
+    "Dans un saladier, mélangez la purée, le yaourt, l'œuf, le sucre et l’huile.",
+    "Ajoutez tous les autres ingrédients, sauf les pépites.",
+    "Mélangez jusqu’à ce que tout soit bien incorporé, mais sans trop insister (sinon le cake deviendra compact).",
+    "Ajoutez les ⅔ des pépites et mélangez.",
+    "Tapissez un moule à cake avec du papier cuisson et versez la pâte dedans.",
+    "Saupoudrez avec les pépites restantes.",
+    "Enfournez 50 min.",
+    "Laissez le cake refroidir complètement avant de le découper."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:04:00Z"
+}

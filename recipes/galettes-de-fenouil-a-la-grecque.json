@@ -1,0 +1,73 @@
+{
+  "id": "galettes-de-fenouil-a-la-grecque",
+  "title": "Galettes de fenouil à la grecque",
+  "url": "https://freethepickle.fr/2023/08/19/galettes-de-fenouil-a-la-grecque/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 12,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/08/galettes-de-fenouil-1-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "petits fenouils"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon nouveau"
+    },
+    {
+      "qty": 10,
+      "unit": "branche",
+      "name": "persil plat"
+    },
+    {
+      "qty": 10,
+      "unit": "branche",
+      "name": "aneth"
+    },
+    {
+      "qty": 110,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 120,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citron jaune"
+    }
+  ],
+  "steps": [
+    "Ôtez la couche extérieure des bulbes de fenouil, puis rincez-les.",
+    "A l'aide d'une mandoline, ou d'un couteau bien aiguisé, émincez-les très finement.",
+    "Émincez l'oignon nouveau (tige et bulbe) puis hachez finement le persil et l'aneth.",
+    "Déposez tous les légumes dans un grand bol avec les herbes, la farine, l'eau, le sel et le poivre.",
+    "Mélangez (avec les mains c'est plus simple) pour bien combiner tous les ingrédients.",
+    "Faites chauffer un fond d'huile d'olive dans une poêle à feu moyen-fort.",
+    "Quand elle est bien chaude, déposez-y 2 càs de la préparation et aplatissez avec le dos de la cuillère pour former une galette.",
+    "Vous pouvez faire cuire 4-5 galettes en même temps en fonction de la taille de votre poêle.",
+    "Laissez cuire 3-4min de chaque côté, la galette doit être dorée.",
+    "Servir avec un trait de citron, de la fleur de sel et du tzatziki !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:53:54Z"
+}

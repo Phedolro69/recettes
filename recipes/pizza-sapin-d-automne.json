@@ -1,0 +1,68 @@
+{
+  "id": "pizza-sapin-d-automne",
+  "title": "Pizza Sapin d’Automne",
+  "url": "https://freethepickle.fr/2021/10/28/pizza-sapin-dautomne/",
+  "source": "freethepickle.fr",
+  "prepTime": 35,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/10/Pizza-Sapin-3-of-5.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "courge butternut"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "champignons de paris"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "saint-nectaire"
+    },
+    {
+      "qty": 15,
+      "unit": "brin",
+      "name": "ciboulette"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "rouleaux de pâtes à pizza biobleud"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    }
+  ],
+  "steps": [
+    "Faites cuire la courge à la vapeur. Une fois qu’elle est molle, réduisez-la en purée, ajoutez la crème fraîche, salez et poivrez. Réservez.",
+    "Mettez un champignon de côté. Coupez les autres en brunoise.",
+    "Râpez le Saint-Nectaire, et mettez-en ¼ de côté.",
+    "Hachez la ciboulette.",
+    "Prélevez les ⅔ de la purée de courge, et mélangez la avec les champignons en brunoise, les ¾ du Saint Nectaire et la ciboulette.",
+    "Préchauffez le four à 200°C. Préparez une plaque de cuisson couverte d’un papier cuisson.",
+    "Étalez une pâte à pizza et coupez-la en 16 rectangles (6x4). Placez une cuillère à soupe de mélange sur un premier rectangle. Repliez les 4 coins et formez une boule. Déposez-la sur la plaque de cuisson (côté replié vers le bas). Commencez par former la rangée du bas du sapin (6 boules), puis montez progressivement. Il faudra 22 boules pour former le sapin. Vous devrez donc couper 6 rectangles supplémentaires dans la deuxième pâte. Vous pouvez réaliser des petits serpents apéritifs avec les restes de la deuxième pâte à pizza ou simplement une petite pizza.",
+    "Une fois que vous avez formé le sapin, badigeonnez-le d’huile d’olive à l’aide d’un pinceau. Puis étalez le reste de la purée de courge par dessus. Coupez le dernier champignon en lamelles et répartissez-les sur le sapin. Saupoudrez de Saint-Nectaire râpé.",
+    "Enfournez à mi-hauteur pour 20 min.",
+    "Servez le sapin encore chaud pour un Saint-Nectaire fondant !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:43:59Z"
+}

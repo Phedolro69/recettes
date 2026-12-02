@@ -1,0 +1,60 @@
+{
+  "id": "feta-grillee-au-four-aux-olives-et-tomates-cerises",
+  "title": "Fêta Grillée au Four aux Olives et Tomates Cerises",
+  "url": "https://freethepickle.fr/2021/06/28/feta-grillee-au-four-aux-olives-et-tomates-cerises/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/06/Feta-grillee-olives-2-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bloc de fêta de 200g"
+    },
+    {
+      "qty": 7,
+      "unit": "",
+      "name": "to mates cerises mûres coupées"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "oignon rouge en fines lamelles"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "petites olives noires"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "to urs de poivre du moulin"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c d’origan séché"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four en mode grill à 220 degrés.",
+    "Disposez la fêta dans un petit plat qui va au four.",
+    "Coupez les tomates et l’oignon.",
+    "Déposez les tomates, l’oignon et les olives sur et autour de la fêta.",
+    "Versez l’huile au dessus, puis le poivre et l’origan.",
+    "Enfournez en haut du four pour 20 à 25min.",
+    "C’est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:42:30Z"
+}

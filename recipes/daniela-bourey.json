@@ -1,0 +1,58 @@
+{
+  "id": "daniela-bourey",
+  "title": "Daniela Bourey",
+  "url": "https://freethepickle.fr/2020/03/08/poires-feuilletees/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/03/Feuilleté-poires-4-of-4-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "poires bio ni trop mûre ni trop dures"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "une pâte feuilletée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’extrait de vanille"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de sucre cassonade"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf battu"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sucre glace pour la finition"
+    }
+  ],
+  "steps": [
+    "Laver et couper les poires en 2 puis en retirer le coeur.",
+    "Faire 5 incisions assez profonde sur chaque demi-poire.",
+    "Étaler la pâte feuilletée sur votre plan de travail fariné.",
+    "Déposer les poires sur la pâte feuilletée, face bombée vers le haut et découper la pâte tout autour du fruit (c’est là le moment où il faut s’appliquer), tout en gardant un rebord entre 0,5 et 1cm.",
+    "Déposer les 4 feuilletés en forme de poires sur la plaque de votre four recouverte de papier cuisson.",
+    "Avec le reste de pâte, découper des petites feuilles et dessiner les veines grâce à un couteau. Souder deux petites feuilles par feuilleté.",
+    "Préchauffer le four à 180°.",
+    "Badigeonner la poire d’extrait de vanille et la pâte d’œuf battu, et enfin saupoudrer le tout (pâte et fruit ) de sucre cassonade.",
+    "Enfourner et cuire environ 20 minutes.",
+    "Saupoudrer de sucre glace et c'est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:35:17Z"
+}

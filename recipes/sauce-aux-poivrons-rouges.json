@@ -1,0 +1,73 @@
+{
+  "id": "sauce-aux-poivrons-rouges",
+  "title": "Sauce aux Poivrons Rouges",
+  "url": "https://freethepickle.fr/2020/09/29/sauce-aux-poivrons-rouge-super-cremeuse-et-vegane/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/09/Pate-sauce-poivron.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon émincé"
+    },
+    {
+      "qty": 3,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "poivrons rouges émincés en gros morceaux"
+    },
+    {
+      "qty": 3,
+      "unit": "gousse",
+      "name": "ail hachées"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "- tomates coupées en morceaux"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "bicarbonate de soude ou de sucre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "pâtes"
+    }
+  ],
+  "steps": [
+    "Dans une poêle, faire revenir les oignons et les branches de thym à feu moyen-fort.",
+    "Quand ils commencent à se colorer, ajouter 2 gousses d’ail hachées (on ajoutera la dernière en fin de cuisson), puis les poivrons.",
+    "Saler et poivrer.",
+    "Laisser cuire une vingtaine de minutes, jusqu’à ce que les poivrons soient tendres.",
+    "Ajouter les tomates, et la pincée de bicarbonate ou de sucre (pour contrer l’acidité de la tomate), et la dernière gousse d’ail hachée.",
+    "Laisser cuire encore une dizaine de minutes.",
+    "Une fois la cuisson terminée, laisser refroidir un peu, retirer les branches de thym et passer au mixeur.",
+    "Cuire les pâtes selon les indications du paquet. Ne les égouttez pas trop bien, l’eau de cuisson, pleine d’amidon, permet de mieux lier la sauce.",
+    "Verser les pâtes dans la sauce (ou transvaser dans les petits pots avant de congéler) !",
+    "Déguster tel quel, ou avec un peu de parmesan vegan ou pas !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:38:37Z"
+}

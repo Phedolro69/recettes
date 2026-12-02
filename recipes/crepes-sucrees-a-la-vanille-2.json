@@ -1,0 +1,59 @@
+{
+  "id": "crepes-sucrees-a-la-vanille-2",
+  "title": "Crêpes sucrées à la vanille",
+  "url": "https://freethepickle.fr/2022/01/31/idees-de-crepes-et-garnitures/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 2,
+  "totalTime": null,
+  "servings": 15,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/02/Crepes-Pyrex-D-2-of-5.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    }
+  ],
+  "steps": [
+    "Dans un saladier mélanger le lait et les oeufs.",
+    "Ajouter la farine, le sucre, le sucre vanillé et le sel tout en mélangeant",
+    "Ajoutez le beurre fondu.",
+    "Votre pâte devrait être parfaitement lisse. si possible, laissez la reposer 30min. Ou même toute une nuit.",
+    "Dans une poêle à crêpes bien chaude, légèrement beurrée, verser une petite louche de pâte sur la poêle. Effectuer un mouvement de rotation pour répartir la pâte sur toute la surface. Poser la poêle sur le feu (à feu moyen), retourner la crêpe après environ 1 min de cuisson. Cuire de nouveau 1 min de ce côté là et voilà, la crêpe est prête ! Répéter l’opération jusqu’à ce qu’il n’y ait plus de pâte.",
+    "Les crêpes se dégustent encore tièdes ou froides, natures ou garnies avec tout ce qui vous fera plaisir!"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:46:19Z"
+}

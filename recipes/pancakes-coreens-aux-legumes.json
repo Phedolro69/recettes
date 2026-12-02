@@ -1,0 +1,104 @@
+{
+  "id": "pancakes-coreens-aux-legumes",
+  "title": "Pancakes Coréens aux légumes",
+  "url": "https://freethepickle.fr/2023/01/05/pancakes-coreens-aux-legumes/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": null,
+  "servings": 5,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/12/pancakes-coreens-3-of-4.jpg",
+  "category": "petit-déjeuner",
+  "ingredients": [
+    {
+      "qty": 190,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "fécule de maïs"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "bicarbonate de soude"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "curcuma"
+    },
+    {
+      "qty": 360,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chou blanc"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "carottes"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "cébettes"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "eau"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre de riz"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "huile de sésame"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à soupe",
+      "name": "graines de sésame"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piment au goût"
+    }
+  ],
+  "steps": [
+    "Préparer la pâte en mélangeant tous les ingrédients.",
+    "Détailler les légumes en julienne.",
+    "Les mélanger dans la pâte.",
+    "Faire chauffer une petite poêle avec un fond d’huile. Quand elle est bien chaude, déposer suffisamment de légumes sur la poêle pour former une galette une fois que les légumes sont aplatis.",
+    "Laisser cuire env 5min puis retourner délicatement. Laisser cuire 4-5min de nouveau.",
+    "Mélanger tous les ingrédients de la sauce et servir ensemble."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:51:58Z"
+}

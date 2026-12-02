@@ -1,0 +1,85 @@
+{
+  "id": "gratin-de-blettes-haricots-blancs-et-mozzarella",
+  "title": "Gratin de blettes haricots blancs et mozzarella",
+  "url": "https://freethepickle.fr/2024/03/19/gratin-de-blettes-haricots-blancs-et-mozzarella/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 50,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/03/Gratin-blettes-haricots-mozzarella-2-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "blettes"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 3,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "paprika fumé"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "origan"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "thym"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "haricots blancs cuits ou en conserve"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "tomates concassées en conserve"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sucre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "mozzarella râpée"
+    }
+  ],
+  "steps": [
+    "Nettoyez les blettes.",
+    "Hachez-les finement.",
+    "Faites les revenir dans une poêle 10min avec l’huile d’olive(idéalement en inox ou en fonte pour pouvoir la mettre directement au four).",
+    "Pressez l’ail et ajoutez-le dans la poêle avec le paprika, l’origan et le thym. Faites revenir encore 10min.",
+    "Ajoutez les haricots égouttés, la tomate et le sucre. Salez, poivrez.",
+    "Faites mijoter à petits bouillons encore 10min.",
+    "Préchauffer le four à 210°C.",
+    "Râpez la mozzarella.",
+    "Si nécessaire, transférez la préparation dans un plat allant au four.",
+    "Répartissez la mozzarella par-dessus.",
+    "Enfournez 20min.",
+    "Servez avec du pain !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:55:29Z"
+}

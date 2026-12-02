@@ -1,0 +1,57 @@
+{
+  "id": "caviar-d-aubergine",
+  "title": "Caviar d'aubergine",
+  "url": "https://freethepickle.fr/2018/06/08/caviar-daubergine/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 45,
+  "totalTime": 55,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/08/caviar-aubergines-4-of-61.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "aubergines piquées avec une fourchette"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d'huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de jus de citron"
+    },
+    {
+      "qty": 2,
+      "unit": "branche",
+      "name": "persil plat"
+    },
+    {
+      "qty": 2,
+      "unit": "branche",
+      "name": "aneth"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel et poivre au goût"
+    }
+  ],
+  "steps": [
+    "Piquer la peau des aubergines et les enfourner entières sur une grille couverte d&#039;un papier cuisson à 200 degrés pendant 35-40min. Elles vont se friper et peut-être rendre un peu d&#039;eau.",
+    "Laisser les aubergines refroidir un peu, puis les éplucher à la main, la peau doit se retirer facilement et la chaire doit être tendre.",
+    "Mettre tous les ingrédients dans un mixeur. Mixer et ajuster l'assaisonnement si nécessaire.",
+    "Servir frais avec des gressins, du pain pita ou des petites tartines grillées !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:25:08Z"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "panna-cotta-vegan-a-la-groseille",
+  "title": "Panna Cotta Vegan à la Groseille",
+  "url": "https://freethepickle.fr/2018/07/25/panna-cotta-vegan-a-la-groseille/",
+  "source": "freethepickle.fr",
+  "prepTime": 25,
+  "cookTime": null,
+  "totalTime": 25,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/09/panna-cotta-groseilles-5-of-71.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "ml",
+      "name": "lait d’amande"
+    },
+    {
+      "qty": 2,
+      "unit": "g",
+      "name": "agar-agar"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "groseilles"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "c-à-s de jus de citron"
+    }
+  ],
+  "steps": [
+    "Verser l’agar-agar dans une casserole et délayer avec 100ml de lait d’amande. Porter à ébullition tout en mélangeant et laisser frémir quelques secondes. Couper le feu.",
+    "Hors du feu, ajouter le reste de lait et le sucre et bien mélanger.",
+    "Répartir la préparation dans des verrines ou des ramequins.",
+    "Laisser tiédir puis réserver au frais pour un temps de prise de minimum 4h.",
+    "Pendant ce temps, préparer le coulis. Dans une casserole, verser les groseilles, le sucre et le jus de citron et faire chauffer à feu moyen.",
+    "Quand les groseilles sont quasiment toutes “éclatées”, mixer le tout et filtrer le mélange pour éliminer les grains. Réserver le coulis au frais.",
+    "Au moment de servir, sortir les panna cotta et le coulis du réfrigérateur. Bien mélanger le coulis et le verser sur la panna cotta. Ajouter une petite branche de groseille pour la déco et le tour est joué !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:26:21Z"
+}

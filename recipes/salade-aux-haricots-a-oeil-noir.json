@@ -1,0 +1,96 @@
+{
+  "id": "salade-aux-haricots-a-oeil-noir",
+  "title": "Salade aux Haricots à œil noir",
+  "url": "https://freethepickle.fr/2022/07/07/salade-aux-haricots-a-oeil-noir/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 60,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/07/Salade-Mavromatika-haricots-2-of-4.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "haricots à œil noir secs"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "bicarbonate de soude"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon rouge"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "céleri"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "grosse tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron rouge"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "concombre"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 0.5,
+      "unit": "botte",
+      "name": "aneth"
+    },
+    {
+      "qty": 0.5,
+      "unit": "botte",
+      "name": "menthe"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "origan"
+    }
+  ],
+  "steps": [
+    "Faire tremper les haricots dans un grand volume d’eau avec 1 càs de bicarbonate de soude pendant au moins une nuit.",
+    "Jeter l’eau de trempage, les rincer et les mettre à cuire dans un grand volume d’eau bouillante. Surtout ne salez pas l’eau. Couvrez.",
+    "La cuisson dure environ 1h, elle varie en fonction de la taille des haricots et de la durée de trempage.",
+    "Pendant ce temps, hacher finement l’oignon, le céleri (branche et feuille), la tomate, le poivron et le concombre.",
+    "Hacher très finement les herbes.",
+    "Assembler les légumes et les haricots cuits et refroidis.",
+    "Verser le jus de citron, l’huile, le sel, le poivre et un peu d’origan par-dessus.",
+    "Bien mélanger !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:48:56Z"
+}

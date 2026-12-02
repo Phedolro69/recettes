@@ -1,0 +1,42 @@
+{
+  "id": "tartinade-de-feta-menthe-et-ail",
+  "title": "Tartinade de Fêta Menthe et Ail",
+  "url": "https://freethepickle.fr/2020/08/20/tartinade-de-feta-menthe-et-ail/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": 5,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/08/Feta-ail-citron-3-of-4.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "fêta"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "c-à-s de jus de citron"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail pressée"
+    },
+    {
+      "qty": 10,
+      "unit": "feuille",
+      "name": "menthe hachées"
+    }
+  ],
+  "steps": [
+    "Émiettez la fêta dans un bol, puis écrasez la avec une fourchette pour obtenir une consistance tartinable (nous on aime bien qu'il reste des morceaux, mais vous pouvez aussi écraser pour obtenir une consistance toute lisse).",
+    "Ajoutez le jus de citron, l'ail pressé et la menthe et bien mélanger. Goûtez et ajustez l'assaisonnement si nécessaire.",
+    "Laissez reposer un peu au frigo avant de déguster pour que les saveurs se développent !",
+    "Cette tartinade est parfaite avec des crudités, des gressins ou des petites tartines !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:37:55Z"
+}

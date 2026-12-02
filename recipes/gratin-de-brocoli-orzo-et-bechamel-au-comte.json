@@ -1,0 +1,65 @@
+{
+  "id": "gratin-de-brocoli-orzo-et-bechamel-au-comte",
+  "title": "Gratin de brocoli, orzo et béchamel au comté",
+  "url": "https://freethepickle.fr/2024/10/28/gratin-de-brocoli-orzo-et-bechamel-au-comte/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/10/Gratin-brocoli-bechamel-comte-2-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "gros brocoli"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "orzo"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 500,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "noix de muscade"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "comté râpé"
+    }
+  ],
+  "steps": [
+    "Détaillez le brocoli en fleurettes et coupez le tronc en rondelles. Faites cuire à la vapeur 15min.",
+    "Faites cuire l’orzo en suivant les indications du paquet. Réservez avec un trait d’huile d’olive.",
+    "Pour faire la béchamel au comté : faites fondre le beurre dans une casserole. Ajoutez la farine et mélangez bien pour faire un roux. Faites cuire quelques minutes pour que la farine dore et que votre béchamel n’ait pas le goût de farine crue.",
+    "Ajoutez le lait progressivement tout en mélangeant constamment.",
+    "Hors du feu, salez et poivrez. Ajoutez une généreuse pincée de muscade moulue puis les ¾ du comté.",
+    "Préchauffez le four à 180°C.",
+    "Versez le brocoli, l’orzo et la béchamel dans un grand plat et mélangez. Saupoudrez la fin du comté par-dessus et enfournez 30min."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:57:49Z"
+}

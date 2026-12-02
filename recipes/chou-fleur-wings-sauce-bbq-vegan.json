@@ -1,0 +1,78 @@
+{
+  "id": "chou-fleur-wings-sauce-bbq-vegan",
+  "title": "Chou Fleur Wings sauce BBQ (Végan)",
+  "url": "https://freethepickle.fr/2019/04/01/chou-fleur-wings-sauce-bbq-vegan/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 45,
+  "totalTime": 65,
+  "servings": 5,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/04/Chou-fleur-wings-5-of-7-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 180,
+      "unit": "ml",
+      "name": "lait végétal"
+    },
+    {
+      "qty": 60,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-c d’ail semoule"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "c-à-c de paprika"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "chou fleur"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "chapelure"
+    },
+    {
+      "qty": 250,
+      "unit": "ml",
+      "name": "sauce bbq"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 180 degrés.",
+    "Mélanger tous les ingrédients de la pâte dans un grand bol. Battre jusqu’à ce qu’il n’y ait plus de grumeaux.",
+    "Séparer les fleurets de chou fleur avec les mains.",
+    "Disposer un papier cuisson sur la plaque du four.",
+    "Tremper les morceaux de chou fleur dans la pâte pour qu’ils soient entièrement recouverts, puis les passer dans la chapelure. Les disposer sur la plaque sans qu’ils ne se touchent.",
+    "Les enfourner pour 25 min à mi-hauteur.",
+    "Mélanger la sauce bbq et l’huile dans un grand bol.",
+    "Sortir les chou fleurs du four et bien les badigeonner de sauce bbq.",
+    "Les remettre sur la plaque, et enfourner de nouveau à 180 degrés pour 20min.",
+    "Servir avec une sauce ranch vegan ou tout simplement un mayo vegan."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:31:04Z"
+}

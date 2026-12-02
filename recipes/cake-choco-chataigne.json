@@ -1,0 +1,80 @@
+{
+  "id": "cake-choco-chataigne",
+  "title": "Cake Choco-Chataîgne",
+  "url": "https://freethepickle.fr/2018/10/03/cake-choco-chataigne-vegan-et-sans-gluten/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 45,
+  "totalTime": 60,
+  "servings": 10,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/10/Cake-choco-chataigne-6-of-8.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine de châtaigne"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "poudre d’amande"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "arrot row ou fécule"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "c-à-s de sucre de coco"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "c-à-s de cacao en poudre sans sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de bicarbonate"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "c-à-s d’huile de coco fondue"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de vinaigre de cidre bio"
+    },
+    {
+      "qty": 300,
+      "unit": "ml",
+      "name": "lait de coco sans sucre ajouté"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "chocolat noir vegan concassé en pépites"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 180°C.",
+    "Dans un saladier, mélanger tous les ingrédients secs.",
+    "Faire un puits au centre et ajouter tous les ingrédients liquides. Bien mélanger.",
+    "Verser la pâte dans un moule à cake tapisser de papier cuisson.",
+    "Saupoudrer de pépites de chocolat.",
+    "Enfourner et laisser cuire 45 min, vérifier la cuisson avec la pointe d’un couteau.",
+    "Laisser refroidir avant de démouler le cake."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:28:04Z"
+}

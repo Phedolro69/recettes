@@ -1,0 +1,92 @@
+{
+  "id": "salade-de-nouilles-froides-pimentees-aux-cacahuetes-et-conco",
+  "title": "Salade de nouilles froides pimentées aux cacahuètes et concombre",
+  "url": "https://freethepickle.fr/2025/06/09/salade-de-nouilles-froides-pimentees-aux-cacahuetes-et-concombre/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 5,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/06/salade-de-nouilles-froides-pimentees-aux-cacahuetes-et-concombre-freethepickle.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "gingembre frais râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’½ citron vert"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "beurre de cacahuètes"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile de sésame"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sriracha"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre de riz"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sirop d’érable"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "flocons de piment au goût"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "nouilles à ramen"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "concombre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "cébette"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "cacahuètes"
+    }
+  ],
+  "steps": [
+    "Faites cuire les nouilles selon les indications du paquet, puis égouttez-les et plongez-les dans un saladier rempli d’eau froide.",
+    "Dans un grand bol, pressez l’ail, râpez le gingembre, puis ajoutez tous les ingrédients de la sauce. Mélangez bien.",
+    "Détaillez le demi-concombre en julienne, hachez la cébette, concassez les cacahuètes (et toastez-les si vous le souhaitez).",
+    "Égouttez les nouilles, ajoutez-les dans le bol avec la sauce, puis incorporez le concombre, la cébette et les cacahuètes. Mélangez bien et servez bien frais."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:01:36Z"
+}

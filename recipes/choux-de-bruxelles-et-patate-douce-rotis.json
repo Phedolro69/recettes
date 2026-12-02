@@ -1,0 +1,86 @@
+{
+  "id": "choux-de-bruxelles-et-patate-douce-rotis",
+  "title": "Choux de Bruxelles et patate douce rôtis 🍂",
+  "url": "https://freethepickle.fr/2024/11/29/choux-de-bruxelles-et-patate-douce-rotis-%f0%9f%8d%82/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 35,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/11/Choux-de-bruxelles-rotis-au-miso-1-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "choux de bruxelles"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "patate douce"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "tofu fumé"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "ail en poudre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "flocons de piment"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "graines de sésame"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "pâte de miso blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sirop d'érable"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "vinaigre balsamique"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à 200°C.",
+    "Nettoyez les choux de Bruxelles en retirant les feuilles extérieures abîmées et en coupant la base dure. Coupez-les en deux.",
+    "Pelez la patate douce.",
+    "Coupez la patate douce et le tofu en dés.",
+    "Étalez les patates douces, les choux de Bruxelles et le tofu sur une plaque de cuisson.",
+    "Dans un bol, mélangez tous les ingrédients de la marinade puis versez-la sur la plaque. Mélangez, puis répartissez-les uniformément sur la plaque.",
+    "Enfournez 35 minutes. Remuez à mi-cuisson.",
+    "Servez avec la feta émiettée et un filet de vinaigre balsamique."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:57:52Z"
+}

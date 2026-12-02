@@ -1,0 +1,64 @@
+{
+  "id": "classic-brownies",
+  "title": "Classic Brownies",
+  "url": "https://freethepickle.fr/2018/07/11/classic-brownies/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": 40,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/08/brownies-2-of-81.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 85,
+      "unit": "g",
+      "name": "chocolat noir en morceaux"
+    },
+    {
+      "qty": 115,
+      "unit": "g",
+      "name": "beurre doux"
+    },
+    {
+      "qty": 130,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œufs"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c d’extrait de vanille"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de sel de guérande ou 2 pincées de sel de table"
+    },
+    {
+      "qty": 85,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "noix"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 180 degrés. Tapisser un moule de 20x20cm environ avec du papier cuisson. Le démoulage se fait en 2 sec et le découpage se fait les doigts dans le nez.",
+    "Dans un cul de poule ou une petite casserole, faire fondre le chocolat et le beurre pendant 2 min. Hors du feu, mélanger jusqu’à ce que tout soit fondu.",
+    "Ajouter le sucre, puis les œufs un par un, la vanille et le sel en mélangeant à chaque fois.",
+    "Ajouter la farine et les noix (pour les nuts de la nuet mélanger avec une spatule, puis verser la préparation dans le moule et répartir uniformément.",
+    "Enfourner pendant 20-30min environ (20min pour des brownies fondants et 30min pour des brownies moelleux et aérés), vérifier la cuisson avec un cure dent ou la pointe d’un couteau au centre du brownie, ils doivent ressortir plus ou moins propre en fonction de la texture choisie.",
+    "Laisser refroidir et découper en plus ou moins gros morceaux (ça dépendra de votre niveau de gourmandise). Ils se conservent au réfrigérateur pendant quelques jours, d’ailleurs nous les préférons froids, tout droit sortis du frigo !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:25:56Z"
+}

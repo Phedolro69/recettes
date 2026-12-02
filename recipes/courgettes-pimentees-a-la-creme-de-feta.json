@@ -1,0 +1,87 @@
+{
+  "id": "courgettes-pimentees-a-la-creme-de-feta",
+  "title": "Courgettes pimentées à la crème de feta",
+  "url": "https://freethepickle.fr/2023/08/13/courgettes-pimentees-a-la-creme-de-feta/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/08/Courgette-pimentee-creme-de-feta-1-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "courgettes"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "flocons de piment"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’½ citron"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "yaourt grec"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "oignon rouge émincé finement"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques feuilles de basilic"
+    }
+  ],
+  "steps": [
+    "Rincer les courgettes et les couper en morceaux inégaux et irréguliers (ou faites des dés si vous préférez mais cela permet d’avoir des textures différentes après cuissons).",
+    "Faire chauffer une poêle à feu moyen-fort avec l’huile.",
+    "Éplucher l’ail et l’écraser grossièrement. Le faire revenir avec le piment dans la poêle 2min.",
+    "Ajouter les courgettes. Faire revenir en remuant régulièrement une dizaine de minutes.",
+    "Pendant ce temps, mettre tous les ingrédients de la crème.",
+    "Mixer jusqu’à obtenir une texture crémeuse. Goûter et ajuster l'assaisonnement. Attention cependant, l’ail va gagner en puissance.",
+    "Émincer finement l’oignon.",
+    "Étaler la crème sur une assiette et déposer les courgettes (sans oublier le fond d’huile pimentée) par-dessus. Ajouter l’oignon et le basilic ainsi qu’un peu de fleur de sel.",
+    "Déguster !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:53:34Z"
+}

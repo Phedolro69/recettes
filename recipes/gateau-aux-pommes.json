@@ -1,0 +1,84 @@
+{
+  "id": "gateau-aux-pommes",
+  "title": "Gâteau aux Pommes",
+  "url": "https://freethepickle.fr/2020/10/11/gateau-aux-pommes/",
+  "source": "freethepickle.fr",
+  "prepTime": 25,
+  "cookTime": 75,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/10/Gateau-pommes.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pommes moyennes"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "cannelle"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 240,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "levure"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": 150,
+      "unit": "ml",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 170,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 30,
+      "unit": "ml",
+      "name": "jus de pomme"
+    },
+    {
+      "qty": 1.5,
+      "unit": "c. à café",
+      "name": "extrait de vanille"
+    }
+  ],
+  "steps": [
+    "Peler, évider et couper les pommes en cubes de 1,5cm.",
+    "Dans un saladier, mélanger les pommes, la cannelle et le sucre, puis réserver.",
+    "Beurrer un moule à charnière de 24cm et réserver.",
+    "Mélanger la farine, la levure et le sel dans un grand saladier.",
+    "Dans un autre saladier, mélanger au fouet, l’huile, le jus de pomme, le sucre, la vanille et les oeufs.",
+    "Verser les ingrédients humides sur les ingrédient secs et mélanger jusqu’à incorporation.",
+    "Préchauffer le four à 175°C.",
+    "Verser la moitié de la pâte dans le moule préparé puis étaler la moitié des pommes (et leur jus) par dessus. Verser ensuite le reste de la pâte sur les pommes et terminer en disposant les pommes restantes par-dessus.",
+    "Enfourner et cuire au four pendant environ 1h15 ou jusqu'à ce qu'un testeur en ressorte propre.",
+    "Laisser refroidir complètement avant de passer un couteau entre le gâteau et le moule et démouler.",
+    "Le gâteau se conserve à température ambiante sous cloche. Il est génial le premier jour mais encore plus parfait les jours suivants."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:38:51Z"
+}

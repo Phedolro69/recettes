@@ -1,0 +1,50 @@
+{
+  "id": "fondants-au-chocolat-express",
+  "title": "Fondants au Chocolat Express",
+  "url": "https://freethepickle.fr/2019/01/09/fondants-au-chocolat-express/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 12,
+  "totalTime": 22,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/01/Fondants-choco-2-of-5-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "chocolat noir + 8 carrés"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 35,
+      "unit": "g",
+      "name": "beurre doux"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de farine"
+    }
+  ],
+  "steps": [
+    "Faire fondre le chocolat avec le beurre au bain marie, en remuant régulièrement pour former une pâte homogène et onctueuse.",
+    "Préchauffer le four à 210°C.",
+    "Dans un saladier (avec bec verseur si possible), mélanger les oeufs, le sucre et la farine.",
+    "Incorporer le chocolat et mélanger.",
+    "Remplir les ramequins au tiers et déposer deux carrés de chocolat par ramequins. Puis recouvrir en répartissant équitablement le reste de la préparation.",
+    "Enfourner pour environ 12 à 13 min, pas plus.",
+    "A déguster de préférence chauds ou tièdes."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:29:48Z"
+}

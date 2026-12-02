@@ -1,0 +1,60 @@
+{
+  "id": "sauce-aux-poivrons-rotis",
+  "title": "Sauce aux poivrons rôtis",
+  "url": "https://freethepickle.fr/2022/10/06/sauce-aux-poivrons-rotis/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 45,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/10/Sauce-poivrons-rotis-2-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "poivrons rouges"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 4,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 3,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "crème végétale ou animale"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 190°C.",
+    "Émincer grossièrement les poivrons, l'oignon et l’ail.",
+    "Les mettre dans un plat pour le four avec le thym, sel, poivre et l’huile.",
+    "Bien mélanger et enfourner 45min. Remuer à mi-cuisson.",
+    "Verser les légumes dans un mixeur avec la crème et mixer jusqu’à obtenir une consistance crémeuse.",
+    "Servir avec les pâtes de votre choix, un peu de parmesan (animal ou végétal) et de basilic.",
+    "Cette sauce se conserve parfaitement bien dans un bocal au congélateur."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:50:36Z"
+}

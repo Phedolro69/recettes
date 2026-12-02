@@ -1,0 +1,77 @@
+{
+  "id": "salade-de-courgette-crue-a-la-sauce-cacahuete",
+  "title": "Salade de Courgette Crue à la Sauce Cacahuète",
+  "url": "https://freethepickle.fr/2020/08/28/salade-de-nouilles-de-courgette-crue-a-la-sauce-cacahuete/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/08/Salade-courgette-cacahuete-2.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de beurre de cacahuète"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’huile de sésame"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de sauce soja"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de vinaigre de riz"
+    },
+    {
+      "qty": 1.5,
+      "unit": "",
+      "name": "c-à-s d’eau"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de sirop d’érable"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tours de poivre du moulin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petite carotte"
+    },
+    {
+      "qty": 5,
+      "unit": "branche",
+      "name": "coriandre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de cacahuètes crues concassées"
+    }
+  ],
+  "steps": [
+    "Commencez par préparer la sauce. Pour cela, mélangez tous les ingrédients jusqu’à ce que le beurre de cacahuète soit complètement dilué dans la sauce. Goûtez et ajustez l’assaisonnement si nécessaire.",
+    "Ensuite, réalisez les nouilles de légumes. Si vous avez un spiralizer c’est super simple ! Sinon, vous pouvez utiliser un économe pour faire des bandes de légumes.",
+    "Hachez grossièrement la coriandre (les tiges se mange sans problème !) et concassez les cacahuètes crues.",
+    "Assemblez tous les éléments, et c’est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:38:14Z"
+}

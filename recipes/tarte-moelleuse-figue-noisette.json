@@ -1,0 +1,72 @@
+{
+  "id": "tarte-moelleuse-figue-noisette",
+  "title": "Tarte Moelleuse Figue Noisette",
+  "url": "https://freethepickle.fr/2018/09/19/tarte-moelleuse-figue-noisette/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/09/Tarte-figue-2-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "poudre de noisettes"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "poudre d’amandes"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "fécule de maïs"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "miel"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "sucre complet muscovado"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "compote de pommes sans sucres ajoutés"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "grosses figues"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "une petite poignée de noisettes concassées"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 180°C.",
+    "Dans un saladier, mélanger les poudres de noisettes et d’amandes et la fécule de maïs.",
+    "Dans un bol, mélanger les oeufs, le sucre et le miel. Puis verser ce mélange dans la saladier.",
+    "Ajouter la compote de pommes et mélanger.",
+    "Verser la préparation dans un moule à charnière, préalablement chemisé ou avec un cercle de papier cuisson dans le fond.",
+    "Disposer les figues, détaillées en lamelles, en cercles. Saupoudrer de noisettes concassées.",
+    "Enfourner et cuire pendant 30 min.",
+    "Verser un filet de miel dès la sortie du four, puis laisser refroidir complètement.",
+    "Parfait à tout moment de la journée, aussi bien au petit déj, qu’au goûter ou en dessert !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:27:31Z"
+}

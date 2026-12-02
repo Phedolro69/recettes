@@ -1,0 +1,72 @@
+{
+  "id": "gaufres-toutes-roses",
+  "title": "Gaufres toutes Roses",
+  "url": "https://freethepickle.fr/2022/06/04/gaufres-toutes-roses/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 3,
+  "totalTime": null,
+  "servings": 10,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/06/Gaufres-roses-FDM-4-5-4-of-4.jpg",
+  "category": "petit-déjeuner",
+  "ingredients": [
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "fraises"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "betterave cuite"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 180,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "yaourt"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sirop d’érable"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "levure"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "extrait de vanille"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "huile végétale"
+    }
+  ],
+  "steps": [
+    "Mixer les fraises, la betterave et le jus de citron puis réserver.",
+    "Dans un grand saladier mélanger le reste des ingrédients, puis incorporer la préparation à base de fraises et de betterave, mélanger jusqu’à incorporation.",
+    "Brancher le gaufrier et laisser préchauffer quelques minutes. Lorsque les plaques sont bien chaudes, étaler un peu d’huile végétale à l’aide d’un pinceau puis verser 1 à 2 cuillères à soupe de pâte sur chaque plaque à gaufre. Cuire environ 3 à 4 minutes (où jusqu’à ce que la gaufre se décolle de la plaque supérieure).",
+    "Les gaufres se dégustent chaudes ou tiède accompagnées de sirop d'érable, de chantilly, de pâte à tartiner, de fruits… vous l’aurez compris, à peu près tout ce que vous voulez !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:48:14Z"
+}

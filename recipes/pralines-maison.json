@@ -1,0 +1,44 @@
+{
+  "id": "pralines-maison",
+  "title": "Pralines Maison",
+  "url": "https://freethepickle.fr/2020/04/11/pralines-maison/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/04/Pralines-maison-2-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "noisettes entières"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "amandes entières"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 50,
+      "unit": "ml",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Déposer les noisettes et les amandes sur une plaque recouverte de papier cuisson afin de les torréfier au four à 160°C pendant 20/25 minutes.",
+    "Attendez quelques minutes puis frotter la peau des noisettes avec un torchon, la peau s’enlève très facilement.",
+    "Dans une casserole, verser le sucre et l&#039;eau, porter le tout à ébullition, quand le sirop atteint 116 degrés verser les noisettes et les amandes.",
+    "Mélanger doucement afin d&#039;enrober les fruits secs et cuire sans cesser de remuer jusqu’à ce que le sucre caramélise et se colore.",
+    "Verser le tout sur une feuille de papier cuisson, étalez-les et laissez refroidir (environ 1h).",
+    "Une fois les pralines refroidies, vous pouvez casser le tout en morceaux et conserver dans un bocal/boîte hermétique."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:35:29Z"
+}

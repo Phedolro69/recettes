@@ -1,0 +1,48 @@
+{
+  "id": "frites-de-patate-douce-au-four",
+  "title": "Frites de Patate Douce au Four",
+  "url": "https://freethepickle.fr/2021/03/16/frites-de-patate-douce-au-four/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/03/Frites-de-patate-douce-1-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "patate douce"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "paprika"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "une pincée de piment"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à 200*C.",
+    "Épluchez la patate douce et coupez-la en frites de taille égale.",
+    "Dans un saladier, mettez les frites, les épices et l’huile. Mélangez bien.",
+    "Couvrez une plaque de cuisson avec du papier cuisson et disposez les frites dessus en essayant qu’elles ne se chevauchent pas.",
+    "Enfournez à mi-hauteur pour 30 à 40min (en fonction de la taille de vos frites). Retournez les à mi-cuisson !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:40:51Z"
+}

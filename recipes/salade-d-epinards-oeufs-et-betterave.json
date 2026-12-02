@@ -1,0 +1,91 @@
+{
+  "id": "salade-d-epinards-oeufs-et-betterave",
+  "title": "Salade d'épinards, œufs et betterave",
+  "url": "https://freethepickle.fr/2023/01/29/salade-depinards-oeufs-et-betterave/",
+  "source": "freethepickle.fr",
+  "prepTime": 18,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/01/Salade-epinards-betterave-1-of-4.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "pommes de terre cuites"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œufs durs"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "pignons de pin grillés"
+    },
+    {
+      "qty": 2,
+      "unit": "poignée",
+      "name": "pousses d'épinards"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "betterave cuite"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "céleri"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "oignon rouge"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "moutarde à grains"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile de noix"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre rouge"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "levure maltée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Faire cuire les pommes de terre à la vapeur.",
+    "Faire cuire les œufs dans de l'eau bouillante avec un peu de bicarbonate de soude pour 10min.",
+    "Eplucher les pommes de terre et les œufs, les couper. Réserver.",
+    "Dans une petit poêle, à feu vif, faire griller les pignons environ 3-4min. Attention, ils peuvent brûler vite.",
+    "Nettoyer et hacher grossièrement les épinards.",
+    "Couper la betterave.",
+    "Emincer finement le céleri et l'oignon rouge",
+    "Mélanger tous les ingrédients de la vinaigrette et assembler la salade."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:52:21Z"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "salsa-de-tomates-au-gingembre-et-coriandre",
+  "title": "Salsa de tomates au gingembre et coriandre",
+  "url": "https://freethepickle.fr/2022/08/09/salsa-de-tomates-au-gingembre-et-coriandre/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/08/Salsa-tomate-3-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "tomates bien mûres"
+    },
+    {
+      "qty": 15,
+      "unit": "g",
+      "name": "gingembre finement haché"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail finement hachées"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit oignon rouge finement émincé"
+    },
+    {
+      "qty": 0.5,
+      "unit": "botte",
+      "name": "coriandre hachée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’½ citron vert"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sucre"
+    }
+  ],
+  "steps": [
+    "Couper les tomates en petits dés.",
+    "Hacher le gingembre, l’ail, l’oignon rouge et la coriandre (tiges et feuilles).",
+    "Combiner dans un grand bol avec le jus de citron, le vinaigre et le sucre.",
+    "Bien mélanger.",
+    "Laisser reposer une trentaine de minutes (ou plus) avant de déguster avec des tortillas, des chips ou du riz !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:49:36Z"
+}

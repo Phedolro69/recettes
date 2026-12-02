@@ -1,0 +1,75 @@
+{
+  "id": "aji-a-la-colombienne",
+  "title": "Aji à la Colombienne",
+  "url": "https://freethepickle.fr/2019/06/11/aji-a-la-colombienne-condiment-vegan-et-sans-gluten/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/06/Aji-colombien-1-of-3-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "belle tomate bien mûre"
+    },
+    {
+      "qty": 1,
+      "unit": "botte",
+      "name": "coriandre fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon nouveau"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piment rouge frais"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d’huile de tournesol"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de jus de citron vert"
+    },
+    {
+      "qty": 40,
+      "unit": "ml",
+      "name": "vinaigre blanc"
+    },
+    {
+      "qty": 40,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de sucre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Hacher tous les ingrédients très finement et les mélanger dans un bol.",
+    "Laisser reposer au frais 30min minimum. Vous pouvez le conserver une petite semaine au réfrigérateur."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:32:03Z"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "tarte-soleil-aux-epinards-et-ricotta",
+  "title": "Tarte soleil aux épinards et ricotta",
+  "url": "https://freethepickle.fr/2024/06/22/tarte-soleil-aux-epinards-et-ricotta/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/06/Tarte-couronne-epinards-ricotta-4-of-5.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "épinards"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "ricotta"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "feuille de basilic"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "rouleau de pâte feuilletée"
+    }
+  ],
+  "steps": [
+    "Rincez et équeutez les épinards.",
+    "Faites-les cuire à la vapeur et laissez-les refroidir. Pressez-les entre vos mains pour en extraire le plus d’eau possible. Répétez autant que nécessaire. Hachez-les grossièrement.",
+    "Préchauffer le four à 190°C.",
+    "Dans un saladier, battez la ricotta et les œufs. Ajoutez la gousse d’ail pressée et les feuilles de basilic ciselées.",
+    "Ajoutez les épinards et mélangez.",
+    "Déroulez la pâte feuilletée sur votre plaque de cuisson et déposez un bol au centre.",
+    "Répartissez la garniture tout autour en laissant un bon centimètre de marge sur les côtés.",
+    "Rabattez les côtés sur la garniture.",
+    "Enlevez le bol et coupez le centre en étoile (vous devez obtenir 8 “triangles”). Rabattez les triangles sur la garniture.",
+    "Enfournez 25min."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:56:25Z"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "salade-de-melon-feta-et-concombre",
+  "title": "Salade de melon feta et concombre",
+  "url": "https://freethepickle.fr/2025/07/19/salade-de-melon-feta-et-concombre/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/07/salade-de-melon-feta-et-concombre-.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "melon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "concombre"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon rouge"
+    },
+    {
+      "qty": 2,
+      "unit": "poignée",
+      "name": "pistaches émondées"
+    },
+    {
+      "qty": 4,
+      "unit": "branche",
+      "name": "menthe"
+    },
+    {
+      "qty": 4,
+      "unit": "branche",
+      "name": "basilic"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre de cidre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Coupez le melon, le concombre et la feta en petits dés.",
+    "Ciselez l’oignon rouge.",
+    "Concasser les pistaches.",
+    "Hachez les herbes.",
+    "Assemblez la salade et ajoutez l’huile, le vinaigre et le sel. Laissez reposer 15min avant de servir."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:02:13Z"
+}

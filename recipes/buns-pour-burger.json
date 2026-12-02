@@ -1,0 +1,78 @@
+{
+  "id": "buns-pour-burger",
+  "title": "Buns pour Burger",
+  "url": "https://freethepickle.fr/2018/06/18/buns-pour-burger/",
+  "source": "freethepickle.fr",
+  "prepTime": 25,
+  "cookTime": 10,
+  "totalTime": 35,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/08/buns-7-of-7.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 680,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-c de levure boulangère"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "c-à-s de sucre en poudre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-c de sel"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 140,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 180,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "jaunes d'œufs"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de lait"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "graines de sésame"
+    }
+  ],
+  "steps": [
+    "Mélanger tous les ingrédients secs ensemble dans un grand saladier et réserver.",
+    "Faire chauffer l'eau et le beurre dans une casserole à feu moyen jusqu'à ce que le beurre fonde. Hors du feu, ajouter le lait. Laisser le mélange tiédir (très important pour ne pas désactiver la levure).",
+    "Ajouter le liquide tiède (moins de 50 degrédans le saladier et mélanger.",
+    "Ajouter les jaunes d'œufs un par un. Pétrir 20min avec les mains ou 10min au robot.",
+    "Former une grosse boule quand la pâte est bien élastique. Huiler un récipient et y placer la boule. Couvrir d'un film alimentaire, et laisser reposer 1h30 à température ambiante (entre 20 et 30 degrés), la pâte doit doubler de volume.",
+    "Une fois le temps de repos passé, peser la boule. Puis la diviser en 8 buns égaux.",
+    "Les disposer sur une plaque et les couvrir avec un torchon propre. Laisser reposer de nouveau pendant 1h à température ambiante.",
+    "A l&#039;aide d&#039;un pinceau, passer le lait sur les buns puis saupoudrer de graines de sésame.",
+    "Enfourner à 220 degrés pendant 12 minutes. Les buns sont prêts quand ils sont dorés !",
+    "Laisser refroidir complètement avant de les couper en deux (ce sera beaucoup plus facile)."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:25:21Z"
+}

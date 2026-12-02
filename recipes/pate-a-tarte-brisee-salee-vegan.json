@@ -1,0 +1,50 @@
+{
+  "id": "pate-a-tarte-brisee-salee-vegan",
+  "title": "Pâte à Tarte Brisée Salée Vegan",
+  "url": "https://freethepickle.fr/2019/09/30/pate-a-tarte-brisee-salee-vegan/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": 5,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/09/Pate-vegan-1-of-7-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 240,
+      "unit": "g",
+      "name": "farine de blé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de graines de moutarde"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de graines de lin"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Mélanger les ingrédients secs dans un saladier. Ajouter l’huile et l’eau, et pétrissez avec vos mains. La pâte va former une belle boule.",
+    "Vous pouvez l’étaler de l’utiliser immédiatement !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:33:03Z"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "salade-grecque",
+  "title": "Salade Grecque",
+  "url": "https://freethepickle.fr/2018/07/23/salade-grecque/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/09/salade-grecque-3-of-41.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "to mates coupées"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "concombre épluché et coupé"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "poivrons verts coupés"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon rouge coupé en lamelles"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de câpres"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-s d’olives noires"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "fêta"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’origan sec"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Mélanger tous les légumes dans un saladier, poser la fêta par dessus. Ajouter les olives, les câpres et l’origan. Verser l’huile d’olive par dessus.",
+    "Servir bien frais ! Dégustez et fermer le yeux, on croirait presque qu’on a les pieds dans la Méditerranée !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:26:18Z"
+}

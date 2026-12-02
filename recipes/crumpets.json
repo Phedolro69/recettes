@@ -1,0 +1,64 @@
+{
+  "id": "crumpets",
+  "title": "Crumpets",
+  "url": "https://freethepickle.fr/2019/11/10/crumpets/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 1,
+  "totalTime": null,
+  "servings": 12,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/11/Crumpets-2-of-9-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-s de levure de boulanger sèche"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de levure en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-s de sucre"
+    },
+    {
+      "qty": 150,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "beurre"
+    }
+  ],
+  "steps": [
+    "Chauffer le lait (pas plus de 50°C) y délayer la levure de boulanger et laisser reposer 10 min.",
+    "Mélanger la farine, le sucre, la levure en poudre, le sel et l'eau dans un grand bol jusqu'à obtention d'une pâte homogène.",
+    "Ajouter le mélange lait et levure de boulanger, mélanger de nouveau.",
+    "Laisser reposer à température ambiante pendant 1 heure.",
+    "Appliquer un peu de beurre sur les moules circulaires et les placer dans une poêle chaude (feu moyen) avec une noisette de beurre.",
+    "Verser la pâte dans les cercles et laisser cuire jusqu’à l’apparition de petites trous sur toute la surface des crumpets, retirer les cercles et retourner les crumpets. Laisser cuire encore 20/30 sec, c’est prêt ! A déguster chaud !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:33:41Z"
+}

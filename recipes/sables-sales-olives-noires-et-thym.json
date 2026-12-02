@@ -1,0 +1,62 @@
+{
+  "id": "sables-sales-olives-noires-et-thym",
+  "title": "Sablés salés Olives noires et Thym",
+  "url": "https://freethepickle.fr/2021/08/18/sables-sales-olives-noires-et-thym/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/08/sables-olive-thym-2-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 175,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "beurre doux"
+    },
+    {
+      "qty": 20,
+      "unit": "",
+      "name": "olives noires"
+    },
+    {
+      "qty": 2,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fleur de sel"
+    }
+  ],
+  "steps": [
+    "Dénoyauter les olives noires et les émincer.",
+    "Dans le bol de votre robot muni du batteur plat à bords flexible ou dans un grand saladier, mélanger la farine, le sel, le thym et les olives.",
+    "Couper le beurre en petits morceaux et ajouter l’ajouter au mélange de farine. Sabler du bout des doigts ou l’aide du robot pendant 1 ou 2 min.",
+    "Ajouter l’œuf battu de sel et mélanger jusqu’à former une boule.",
+    "Former une boule, l’aplatir légèrement, l’envelopper dans un torchon et réserver au frais environ 1h.",
+    "Préchauffer le four à 180°C.",
+    "Sur une feuille de papier cuisson légèrement fariné, abaisser la pâte jusqu’à une épaisseur de 5 à 7 mm et à l’aide d’un emporte pièce d’environ 4 cm, découper les petits sablés dans la pâte.",
+    "Transférer sur une plaque et enfourner, cuire pendant 20 min ou jusqu’à ce que les sablés soient légèrement dorés.",
+    "Laisser refroidir avant de servir. Vous pouvez les conserver jusqu’à 3 jours dans un contenant hermétique."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:43:03Z"
+}

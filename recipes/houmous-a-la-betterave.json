@@ -1,0 +1,69 @@
+{
+  "id": "houmous-a-la-betterave",
+  "title": "Houmous à la Betterave",
+  "url": "https://freethepickle.fr/2022/04/12/houmous-a-la-betterave/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 60,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/04/Houmous-betterave-1-of-4.jpg",
+  "category": "petit-déjeuner",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "betterave crue"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "pois chiche"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "tahini"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cumin"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": 50,
+      "unit": "ml",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 200°C.",
+    "Nettoyer et retirer la racine des betteraves et envelopper-les grossièrement dans du papier aluminium. Enfourner et cuire les betteraves 45 min à 1h ou jusqu'à ce qu'elles soient tendres. Une fois cuites, les laisser refroidir.",
+    "Égoutter et rincer les pois chiches.",
+    "Mettre les betteraves, les pois chiches, le tahini, l'huile d'olive, le jus de citron, l'ail, le cumin et le sel dans le bol d’un grand mixeur et mixer pendant 1 minute.",
+    "Continuer de mixer et ajouter l'eau progressivement, pour une texture plus lisse ajouter un peu plus d’eau. Le houmous est prêt !",
+    "Pour les toppings vous avez le choix, voici quelques idées : 1 poignée de persil haché, du za'atar, des radis émincés, des pignons de pin, zestes de citron, du gomasio, de la fleur de sel, de l'huile d'olive (la base)..."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:47:27Z"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "salade-epinards-agrumes-et-fenouil",
+  "title": "Salade épinards agrumes et fenouil",
+  "url": "https://freethepickle.fr/2023/02/01/salade-epinards-agrumes-et-fenouil/",
+  "source": "freethepickle.fr",
+  "prepTime": 25,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/01/Salade-epinards-pamplemouuse-fneouil-1-of-6.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "belles poignées de pousses d’épinards"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pamplemousse"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "orange"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "bulbe de fenouil"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "oignon rouge"
+    },
+    {
+      "qty": 1.5,
+      "unit": "c. à soupe",
+      "name": "pistaches émondées"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "moutarde à grains"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre de framboise"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sirop d’érable"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "levure maltée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Nettoyer et essorer les pousses d’épinards. Les hacher grossièrement.",
+    "Éplucher le pamplemousse et l’orange. Couper des tranches ou prélever les suprêmes (quartiers sans la peau).",
+    "Oter le tronc du demi fenouil.",
+    "Émincer très finement le fenouil et l’oignon rouge. Vous pouvez utiliser une mandoline.",
+    "Concasser grossièrement les pistaches.",
+    "Mélanger tous les ingrédients de la vinaigrette.",
+    "Servir dans un joli plat de présentation en assemblant tous les ingrédients."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:52:27Z"
+}

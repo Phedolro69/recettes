@@ -1,0 +1,75 @@
+{
+  "id": "salade-pasteque-halloumi-melon",
+  "title": "Salade pastèque halloumi melon",
+  "url": "https://freethepickle.fr/2025/07/24/salade-pasteque-halloumi-melon/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/07/salade-pasteque-halloumi-melon-recette.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "pastèque"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "melon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "roquette"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "olives noires"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques feuilles de basilic"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "halloumi"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’½ citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "crème de balsamique"
+    }
+  ],
+  "steps": [
+    "Coupez la pastèque et le melon en dés.",
+    "Ciseler l’échalote.",
+    "Placez la pastèque, le melon, l’échalote, la roquette, les olives et le basilic dans un saladier.",
+    "Coupez le halloumi en tranches.",
+    "Quand votre poêle est bien chaude (faites le test de la goutte d’eau si vous utilisez de l’inox), versez un filet d’huile d’olive dedans.",
+    "Faites revenir le halloumi dedans la poêle à feu moyen jusqu’à ce qu’il soit doré. Retournez-le et versez le jus de citron par-dessus.",
+    "Servez la salade avec le halloumi grillé, un filet d’huile d’olive et de crème de balsamique."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:02:16Z"
+}

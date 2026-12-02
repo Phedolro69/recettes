@@ -1,0 +1,66 @@
+{
+  "id": "veloute-de-potimarron-aux-saveurs-thai",
+  "title": "Velouté de potimarron aux saveurs thaï",
+  "url": "https://freethepickle.fr/2024/10/14/veloute-de-potimarron-aux-saveurs-thai/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 3,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/10/Veloute-potimarron-thai-4-of-4.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "potimarron"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "petits oignons jaunes"
+    },
+    {
+      "qty": 4,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 10,
+      "unit": "g",
+      "name": "gingembre frais"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "pâte de curry rouge"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un bouquet de coriandre"
+    },
+    {
+      "qty": 400,
+      "unit": "ml",
+      "name": "crème de coco"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l’eau"
+    }
+  ],
+  "steps": [
+    "Pelez (ou pas) la courge. Coupez-la en gros morceaux.",
+    "Pelez puis coupez grossièrement les oignons, l’ail et le gingembre.",
+    "Faites chauffer 1 càs d’huile neutre dans une casserole et faites-y revenir la pâte de curry avec les oignons, l’ail et le gingembre. Ajoutez les tiges de coriandre et le potimarron.",
+    "Faites revenir 5min puis ajoutez la crème de coco et de l’eau pour couvrir les légumes.",
+    "Couvrez et laissez mijoter jusqu’à ce que le potimarron soit tendre, environ 20min.",
+    "Mixez la soupe jusqu’à ce qu’elle soit parfaitement lisse et crémeuse.",
+    "Servez avec de la coriandre hachée, des flocons de piment et un trait de crème de coco.",
+    "Pour les plus gourmands vous pouvez ajoutez des vermicelles de riz cuites au préalable."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:57:43Z"
+}

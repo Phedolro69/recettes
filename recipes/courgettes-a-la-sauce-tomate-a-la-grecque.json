@@ -1,0 +1,66 @@
+{
+  "id": "courgettes-a-la-sauce-tomate-a-la-grecque",
+  "title": "Courgettes à la sauce tomate à la grecque",
+  "url": "https://freethepickle.fr/2022/10/04/courgettes-a-la-sauce-tomate-a-la-grecque/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 60,
+  "totalTime": null,
+  "servings": 5,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/10/yarni-courgettes-2-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignons jaunes"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "courgettes"
+    },
+    {
+      "qty": 1200,
+      "unit": "ml",
+      "name": "coulis de tomate ou tomates concassées"
+    },
+    {
+      "qty": 200,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "grosse càs d’origan séché"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Émincer les oignons.",
+    "Les faire revenir dans une casserole avec de l’huile d’olive pendant 7-8min.",
+    "Quand ils dorent, ajouter les courgettes coupées en grosses rondelles.",
+    "Faire revenir encore quelques minutes.",
+    "Verser le coulis de tomate, l’eau, l’origan, le sucre et le sel.",
+    "Couvrir et laisser mijoter à petits bouillons pendant 1h en mélangeant de temps en temps.",
+    "Se déguste chaud ou froid, avec la céréale de votre choix et de la feta.",
+    "C’est un plat idéal pour la congélation."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:50:33Z"
+}

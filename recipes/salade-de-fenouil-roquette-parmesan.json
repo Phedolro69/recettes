@@ -1,0 +1,76 @@
+{
+  "id": "salade-de-fenouil-roquette-parmesan",
+  "title": "Salade de fenouil roquette parmesan",
+  "url": "https://freethepickle.fr/2025/05/05/salade-de-fenouil-roquette-et-parmesan/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/04/salade-de-fenouil-roquette-et-parmesan-freethepickle.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d'1 citron"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "moutarde à grains"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "levure maltée"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail pressé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "bulbe de fenouil"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "les zestes d'1 citron"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "belles poignées de roquette"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "copeaux de parmesan"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "noix concassées"
+    }
+  ],
+  "steps": [
+    "Mélanger tous les ingrédients et réserver.",
+    "Couper le fenouil en deux et ôter le tronc. Passer une moitié à la mandoline pour obtenir de fines lamelles. Réserver avec un peu de jus de citron pour éviter qu’il ne s’oxyde.",
+    "Assembler tous les ingrédients de la salade et déguster immédiatement !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:00:49Z"
+}

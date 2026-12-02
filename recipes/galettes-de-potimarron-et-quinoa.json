@@ -1,0 +1,74 @@
+{
+  "id": "galettes-de-potimarron-et-quinoa",
+  "title": "Galettes de potimarron et quinoa",
+  "url": "https://freethepickle.fr/2025/12/09/galettes-de-potimarron-et-quinoa/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/11/galettes-de-potimarron-et-quinoa-free-the-pickleGalette-poitmarron-quinoa-5-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "potimarron"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "quinoa"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "flocons d’avoine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "levure maltée"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1.5,
+      "unit": "c. à café",
+      "name": "ail en poudre"
+    },
+    {
+      "qty": 1.5,
+      "unit": "c. à café",
+      "name": "oignon en poudre"
+    },
+    {
+      "qty": 1.5,
+      "unit": "c. à café",
+      "name": "origan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Pelez et coupez le potimarron en morceaux. Faites-le cuire à la vapeur pendant environ 15 minutes, jusqu’à ce qu’il soit tendre.",
+    "Rincez le quinoa puis faites-le cuire dans de l’eau bouillante pendant environ 15 minutes. Égouttez-le bien.",
+    "Dans un saladier, écrasez le potimarron pour obtenir une purée.",
+    "Ajoutez le quinoa et tous les autres ingrédients, mélangez bien.",
+    "Laissez reposer la préparation au moins 20 minutes pour que les flocons d’avoine gonflent et que la texture se tienne.",
+    "Préchauffez le four à 200 °C. Recouvrez une plaque de papier cuisson. Mouillez légèrement vos mains et formez 4 galettes. Déposez-les sur la plaque, arrosez d’un petit filet d’huile d’olive et enfournez pour environ 25 minutes, jusqu’à ce qu’elles soient dorées."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:03:53Z"
+}

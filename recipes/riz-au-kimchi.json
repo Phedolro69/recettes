@@ -1,0 +1,74 @@
+{
+  "id": "riz-au-kimchi",
+  "title": "Riz au Kimchi",
+  "url": "https://freethepickle.fr/2020/01/26/riz-au-kimchi-vegan-sans-gluten/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/01/Riz-kimchi-4-of-6-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "riz blanc"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d’huile végétale neutre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote émincée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit oignon rouge émincé"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ails hachées"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "kimchi"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "chou chinois frais coupé en lamelles"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’huile de sésame"
+    },
+    {
+      "qty": 2.5,
+      "unit": "",
+      "name": "c-à-s de sauce soja tamari"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Faites cuire votre riz blanc. Réserver.",
+    "Dans une poêle ou un wok, chauffer l’huile végétale à feu vif et faire revenir quelques minutes l'échalote, l'oignon et l’ail.",
+    "Ajouter le kimchi et le chou chinois. Faire revenir encore 4-5min, puis ajouter le riz, l’huile de sésame, la sauce soja et le poivre.",
+    "Faire sauter encore 5-10min.",
+    "Servir chaud, avec un peu de kimchi par dessus s’il vous en reste.",
+    "Pour ceux qui mangent des oeufs, le plat se marie très bien avec un oeuf au plat par dessus."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:34:48Z"
+}

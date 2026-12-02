@@ -1,0 +1,86 @@
+{
+  "id": "tartines-aux-asperges-feta-et-citron",
+  "title": "Tartines aux asperges feta et citron",
+  "url": "https://freethepickle.fr/2023/05/30/tartines-aux-asperges-feta-et-citron/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 12,
+  "totalTime": null,
+  "servings": 3,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/05/Tartines-asperges-feta-4-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "yaourt grec"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "feuilles de menthe"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "origan séché"
+    },
+    {
+      "qty": 9,
+      "unit": "",
+      "name": "asperges vertes"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "belles tranches de pain"
+    }
+  ],
+  "steps": [
+    "Placer tous les ingrédients dans un mixeur et mixer jusqu’à obtenir une texture lisse. Réserver.",
+    "Couper la partie dure des tiges des asperges. Les rincer.",
+    "Faire revenir les asperges dans une poêle avec l’huile d’olive à feu moyen et à couvert pendant une dizaine de minutes. Quand les asperges sont tendres, ajouter une gousse d’ail pressée et faire revenir encore 1 ou 2 min.",
+    "Saler, poivrer",
+    "Faire griller vos tranches de pain.",
+    "Étaler la crème de feta sur les tartines puis déposer 3 asperges par tartines.",
+    "Vous pouvez ajouter quelques feuilles de menthes, zeste de citron et graines de tournesol par-dessus.",
+    "Déguster les tartines tièdes ou froides."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:53:05Z"
+}

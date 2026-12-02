@@ -1,0 +1,61 @@
+{
+  "id": "houmous-au-potimarron",
+  "title": "Houmous au Potimarron",
+  "url": "https://freethepickle.fr/2018/11/09/houmous-au-potimarron/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/11/Houmous-potimarron-4-of-5.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "potimarron"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "pois chiches cuits ou en conserve"
+    },
+    {
+      "qty": 10,
+      "unit": "feuille",
+      "name": "sauge"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’½ citron jaune ou vert"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de tahini"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 190 degrés.",
+    "Eplucher et découper le potimarron en dés d’environ 1cm carré.",
+    "Etaler les dés sur une plaque préalablement recouverte de papier cuisson.",
+    "Recouvrir d’une c-à-s d’huile d’olive et saler.",
+    "Enfourner 20 min, jusqu’à ce que les dés soient bien dorés.",
+    "Dans un saladier, placer tous les aliments restants ainsi que les dés de potimarron et mixer à l’aide d’un mixeur plongeant.",
+    "Ajuster l'assaisonnement",
+    "Servir avec des pitas, des crudités ou des gressins."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:28:46Z"
+}

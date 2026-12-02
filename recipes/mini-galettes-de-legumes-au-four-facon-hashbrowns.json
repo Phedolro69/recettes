@@ -1,0 +1,66 @@
+{
+  "id": "mini-galettes-de-legumes-au-four-facon-hashbrowns",
+  "title": "Mini Galettes de Légumes au four (façon hashbrowns)",
+  "url": "https://freethepickle.fr/2021/02/15/mini-galettes-de-legumes-au-four-facon-hashbrowns/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 20,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/02/Hashbrowns-legumes-au-four-1-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit poireau"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "pommes de terre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "carottes"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œufs"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "fromage râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four à 190°C.",
+    "Nettoyez puis émincez très finement le poireau.",
+    "Épluchez, puis râpez les pommes de terre et les carottes.",
+    "Battez les œufs dans un saladier et ajoutez les légumes, la farine, le fromage, le sel et le poivre.",
+    "Mélangez bien.",
+    "Versez la préparation dans un moule à muffins ou dans des petits ramequins. N’en mettez pas trop dans chaque moule, environ 1cm ou 1.5cm pour obtenir des petites galettes.",
+    "Attention, si vos moules ne sont pas anti adhérents, pensez à les huiler légèrement en amont.",
+    "Enfournez à mi-hauteur pour 25 à 30min."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:40:31Z"
+}

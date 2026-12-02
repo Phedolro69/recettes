@@ -1,0 +1,129 @@
+{
+  "id": "pizza-arc-en-ciel-vegetarienne",
+  "title": "Pizza arc-en-ciel végétarienne",
+  "url": "https://freethepickle.fr/2022/08/05/pizza-arc-en-ciel-vegetarienne/",
+  "source": "freethepickle.fr",
+  "prepTime": 25,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/08/pizza-arc-en-ciel-7-of-7.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "oignon jaune"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petite gousse d’ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet d’huile d’olive"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "coulis de tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "eau"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "thym"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "origan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit oignon rouge"
+    },
+    {
+      "qty": 15,
+      "unit": "",
+      "name": "to mates cerises rouges"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "poivron orange"
+    },
+    {
+      "qty": 7,
+      "unit": "",
+      "name": "to mates cerises jaunes"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "poivron vert"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "rouleau de pâte à pizza"
+    },
+    {
+      "qty": 130,
+      "unit": "g",
+      "name": "mozzarella râpée"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "origan"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques feuilles de basilic"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 250°C. Il doit être très chaud. Si vous avez une pierre à pizza, enfournez-la.",
+    "Émincer très finement l’oignon et l’ail.",
+    "Faire revenir dans une casserole avec un filet d’huile d’olive à feu moyen-fort pendant 5min. Verser tous les autres ingrédients de la sauce. Remuer, baisser le feu et couvrir. Laisser mijoter 20min en remuant de temps en temps.",
+    "Couper les tomates cerises en deux et émincer les autres légumes.",
+    "Dérouler la pâte à pizza sur une plaque qui vous permettra de la déplacer.",
+    "Étaler la sauce tomate, puis la mozzarella.",
+    "Disposer les légumes en arc-en-ciel. Placer l’olive au centre.",
+    "Saupoudrer d’origan.",
+    "Enfourner.",
+    "La cuisson dure 5min si vous avez une pierre à pizza et 15-20min sans pierre.",
+    "Ajouter les feuilles de basilic avant de servir."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:49:39Z"
+}

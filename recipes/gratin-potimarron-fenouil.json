@@ -1,0 +1,78 @@
+{
+  "id": "gratin-potimarron-fenouil",
+  "title": "Gratin Potimarron Fenouil",
+  "url": "https://freethepickle.fr/2018/10/01/gratin-potimarron-fenouil/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 60,
+  "totalTime": 80,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/10/Gratin-fenouil-potimarron-6-of-7.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "potimarron épluché et coupé en tranches"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "fenouil lavé et coupé en tranches dans le sens de la largeur"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pommes de terre à chaire ferme coupées en rondelles"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bel oignon ou 2 petits oignons coupés en rondelles"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "lait de vache ou d’amande"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "fromage râpé"
+    },
+    {
+      "qty": 2,
+      "unit": "pincée",
+      "name": "romarin ou 2 branches"
+    },
+    {
+      "qty": 3,
+      "unit": "pincée",
+      "name": "thym ou 4-5 branches"
+    },
+    {
+      "qty": 3,
+      "unit": "gousse",
+      "name": "ail pressées"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel, poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 190°C.",
+    "Verser les oeufs, le lait, la moitié du fromage râpé, les herbes, l’ail et le sel et poivre dans un saladier et bien mélanger.",
+    "Préparer les légumes et les mettre dans le saladier au fur et à mesure. Mélanger les un peu pour qu’ils soient tous bien recouverts, puis commencez à former votre gratin en alternant les tranches de légumes (sous forme de cercle concentrique) dans un plat de la forme de votre choix. Ici, on a choisi un tourtière, mais un plat oval ou carré fonctionne aussi.",
+    "Verser la préparation qui reste au fond du saladier au dessus des légumes.",
+    "Enfourner à mi hauteur à 190°C pendant environ 1h. La première demi-heure, déposer un papier cuisson au-dessus du gratin. Puis, mettez les 100g de fromage restant sur le gratin pour la 2e demi-heure. Vous pouvez passer en mode grill à la fin, si le fromage n’a pas suffisamment gratiné."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:28:01Z"
+}

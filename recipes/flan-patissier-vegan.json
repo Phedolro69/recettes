@@ -1,0 +1,104 @@
+{
+  "id": "flan-patissier-vegan",
+  "title": "Flan Pâtissier Vegan",
+  "url": "https://freethepickle.fr/2020/01/26/flan-patissier-vegan/",
+  "source": "freethepickle.fr",
+  "prepTime": 40,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/01/Flan-vegan-5-of-5-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 10,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 70,
+      "unit": "ml",
+      "name": "eau ou lait végétal"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "margarine végétale"
+    },
+    {
+      "qty": 3,
+      "unit": "g",
+      "name": "agar agar"
+    },
+    {
+      "qty": 800,
+      "unit": "ml",
+      "name": "lait de soja nature"
+    },
+    {
+      "qty": 90,
+      "unit": "ml",
+      "name": "crème de soja"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "vanille"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "maïzena"
+    },
+    {
+      "qty": 170,
+      "unit": "g",
+      "name": "sucre de canne blond"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "curcuma"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "margarine végétale"
+    }
+  ],
+  "steps": [
+    "Dans un grand saladier, mélanger la farine, le sucre, et le sel.",
+    "Ajoutez la margarine et mélanger avec une fourchette ou le bout des doigts jusqu’à obtenir un crumble.",
+    "Incorporer l’eau ou le lait et mélanger jusqu’à l’obtention d’une boule de pâte.",
+    "Réserver la pâte au réfrigérateur pendant 30 min.",
+    "Préparer une plaque recouverte de papier cuisson et déposer le cercle à pâtisserie au milieu.",
+    "Abaisser la pâte à l’aide d’un rouleau puis foncer le cercle à pâtisserie.",
+    "Passer le rouleau à pâtisserie sur les bords du cercle afin d’ôter l’excédent de pâte.",
+    "Réserver le tout au réfrigérateur.",
+    "Dans un petit récipient, mélanger l’agar agar avec une petit quantité d’eau (10/15ml).",
+    "Dans une casserole, verser le lait de soja, la crème de soja, la préparation eau/agar agar et les deux gousses de vanilles fendues dans la longueur et grattées. Porter le tout à ébullition.",
+    "Dans un grand saladier, mélanger la maïzena, le sucre et la pincée de curcuma, réserver.",
+    "Lorsque le lait arrive à ébullition, retirer la casserole du feu et retirer les gousses de vanille.",
+    "Verser le lait en deux fois (⅓ puis le reste) sur le mélange de maïzena tout en fouettant vivement.",
+    "Puis reverser le tout dans la casserole et cuire l’appareil ⅔ minutes sur feu moyen en fouettant énergiquement sans arrêt. Dès que l’appareil épaissit, retirer la casserole du feu et fouetter l’appareil jusqu’à ce qu’il soit lisse et homogène.",
+    "Préchauffer le four à 180°C.",
+    "Ajouter la margarine et fouetter de nouveau jusqu’à ce qu’elle soit bien incorporé.",
+    "Verser directement l’appareil à flan dans le cercle de pâte tout juste sorti du réfrigérateur.",
+    "Lisser la surface avec une spatule ou en tapotant la plaque sur votre plan de travail.",
+    "Enfourner et cuire pendant 1h (la durée varie selon les fours) le flan est prêt lorsqu’il est très peu tremblotant, bien levé et que la surface est bien coloré (il va beaucoup gonfler durant la cuisson mais pas de panique c’est normal, il retombera à la sortie du four).",
+    "Déposer délicatement le flan sur une grille afin qu’il refroidisse, décercler au bout de 10min.",
+    "Réserver le flan au frais pendant au moins 4h (l’idéal étant de le réaliser la veille) et voilà ! Dégustez-le bien frais !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:34:51Z"
+}

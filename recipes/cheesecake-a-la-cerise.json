@@ -1,0 +1,99 @@
+{
+  "id": "cheesecake-a-la-cerise",
+  "title": "Cheesecake à la Cerise",
+  "url": "https://freethepickle.fr/2018/06/20/cheesecake-a-la-cerise/",
+  "source": "freethepickle.fr",
+  "prepTime": 40,
+  "cookTime": 55,
+  "totalTime": 95,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/08/cheesecake-cerises-6-of-71.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "biscuit thé"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre fondu"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "⁄2 c-à-c de cannelle moulue"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "cerises dénoyautées"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jus d'1/2 citron"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 125,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "cerises"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "st môret®"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "mascarpone"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "yaourt brassé"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œufs"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "1 ⁄2 c-à-s de farine"
+    }
+  ],
+  "steps": [
+    "Réduire en miettes les biscuits Thé. Utiliser un mixeur ou placer les biscuits dans un sac congélation et les écraser avec un rouleau à pâtisserie.",
+    "Dans un grand bol, mélanger les miettes de biscuit avec la cannelle puis le beurre fondu, jusqu'à obtenir une pâte homogène.",
+    "Presser la pâte contre le fond du moule (17cm de diamètre ), avec un le fond d&#x27;un verre large . Réserver au frais pendant 20min.",
+    "Dans une casserole, mettre les 300g de cerises pour le coulis, ajouter 125ml d'eau, 50g de sucre et le jus d'1/2 citron. Cuire 15min à feu moyen. Mixer et mettre au frais.",
+    "Préchauffez le four à 160 degrés.",
+    "Dans une jatte, fouetter le St Môret® avec le mascarpone et le sucre en poudre jusqu'à obtenir une préparation bien lisse.",
+    "Incorporer le yaourt, puis les œufs, un à un. Enfin verser 3 c-à-s du coulis et la farine en fouettant bien.",
+    "Disposer les 150g de cerises dénoyautées sur le fond biscuité, recouvrir avec la préparation et enfourner.",
+    "Au bout de 15 min de cuisson, baisser la température du four à 120 degrés et laisser cuire encore 40 min.",
+    "Laisser refroidir dans le four éteint puis réserver au frais pendant 24h.",
+    "Servir de jolies parts nappées du reste du coulis de cerises bien frais et décorées de cerises entières."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:25:27Z"
+}

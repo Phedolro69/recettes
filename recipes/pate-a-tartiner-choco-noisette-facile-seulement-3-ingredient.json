@@ -1,0 +1,41 @@
+{
+  "id": "pate-a-tartiner-choco-noisette-facile-seulement-3-ingredient",
+  "title": "Pâte à tartiner Choco Noisette Facile - Seulement 3 ingrédients",
+  "url": "https://freethepickle.fr/2021/02/16/pate-a-tartiner-choco-noisette/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/02/Pate-a-tartiner-3-ingredients-1-of-9.jpg",
+  "category": "petit-déjeuner",
+  "ingredients": [
+    {
+      "qty": 160,
+      "unit": "g",
+      "name": "noisette torréfiées"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "chocolat noir"
+    }
+  ],
+  "steps": [
+    "Commencer par torréfier les noisettes, en les étalant sur une plaque de cuisson, puis en les enfournant à 180° pendant 15min.",
+    "Une fois refroidie, frotter les noisettes dans un torchon pour retirer la pellicule brune qui les recouvre (parfois il en reste un peu, c’est pas bien grave). Réserver.",
+    "Préparer une plaque recouverte de papier cuisson.",
+    "Préparer ensuite un caramel à sec avec la moitié du sucre. Dans une casserole, laisser fondre le sucre à feu moyen/vif. Dès qu’il commence à fondre, mélanger doucement avec une maryse pour homogénéiser le tout. Ajouter le reste du sucre et baisser le feu. Mélanger jusqu’à ce que l’intégralité du sucre soit fondu formant un caramel. Retirer du feu.",
+    "Verser les noisettes dans la casserole et mélanger de façon à enduire toutes les noisettes de caramel. Verser les noisettes pralinées sur la plaque préalablement préparée et laisser refroidir.",
+    "Une fois bien refroidies, à l’aide d’un bon mixeur, mixer les noisettes pralinées jusqu’à obtenir une pâte liquide. Prenez votre temps, je mixe par accoup pour éviter de surchauffer le robot. Réserver.",
+    "Faire fondre le chocolat au bain marie, une fois fondu ajouter la pâte de praliné et bien mélanger.",
+    "Et voilà ! Il ne vous reste plus qu’à verser la pâte à tartiner dans un pot avec couvercle et le tour est joué. Elle se conserve très bien à température ambiante pendant 2 à 3 semaines."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:40:34Z"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "frites-au-four-gros-sel-et-romarin",
+  "title": "Frites au four - Gros Sel et Romarin",
+  "url": "https://freethepickle.fr/2018/09/27/frites-au-four-gros-sel-et-romarin/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/09/Frites-romarin-4-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1.2,
+      "unit": "kg",
+      "name": "pommes de terre à chaire ferme"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-s de gros sel"
+    },
+    {
+      "qty": 2,
+      "unit": "pincée",
+      "name": "romarin séché)"
+    }
+  ],
+  "steps": [
+    "Eplucher et couper les pommes de terre en frites d’environ 0.5 cm de côté.",
+    "Mettre les frites à tremper dans un saladier d’eau, environ 30min. Phase très importante car ça va permettre d’enlever de l’amidon, et c’est ainsi que les frites seront croustillantes.",
+    "Pendant ce temps, mettre le gros sel et le romarin dans un mortier et moudre quelques minutes, jusqu’à obtention d’une poudre grossière. Voir photo.",
+    "A l’issue des 30 min de trempage, préchauffer le four à 225 degrés.",
+    "Sécher les frites dans un torchon propre. Les remettre dans le saladier séché, et verser un filet d’huile d’olive dessus. Bien mélanger avec les mains pour qu’elles soient toutes recouvertes.",
+    "Ajouter ensuite du sel au romarin et bien mélanger.",
+    "Mettre un papier cuisson sur une plaque allant au four. Disposer les frites dessus, il ne faut pas qu’elles se touchent, sinon elles ne seront pas aussi croustillantes.",
+    "Enfourner à 220 degrés pendant 25 à 30 min."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:27:55Z"
+}

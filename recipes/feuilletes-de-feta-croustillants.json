@@ -1,0 +1,52 @@
+{
+  "id": "feuilletes-de-feta-croustillants",
+  "title": "Feuilletés de feta croustillants",
+  "url": "https://freethepickle.fr/2022/09/21/feuilletes-de-feta-croustillants/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/09/Feta-croustillante-1-of-1.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bloc de feta de 200g"
+    },
+    {
+      "qty": 4,
+      "unit": "feuille",
+      "name": "filo"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "graines de sésame"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "miel"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 200°C.",
+    "Couper le bloc de feta dans l’épaisseur, puis en deux.",
+    "Etaler une feuille de filo devant vous et la badigeonner d’huile d’olive à l’aide d’un pinceau.",
+    "Plier la feuille en 2 et poser un bloc de feta dessus.",
+    "Replier la feuille pour bien entourer le bloc de feta et former un carré.",
+    "Recommencer pour les autres blocs.",
+    "Déposer les blocs sur une plaque de cuisson et badigeonner d’huile d’olive. Saupoudrer de graines de sésame.",
+    "Enfourner 15min.",
+    "Ajouter un filet de miel sur les feuilletés avant de servir."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:50:14Z"
+}

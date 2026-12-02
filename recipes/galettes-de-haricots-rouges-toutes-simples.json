@@ -1,0 +1,80 @@
+{
+  "id": "galettes-de-haricots-rouges-toutes-simples",
+  "title": "Galettes de Haricots Rouges toutes simples",
+  "url": "https://freethepickle.fr/2022/01/03/galettes-de-haricots-rouges-toutes-simples/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 35,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/01/Galettes-haricots-rouges-carottes-1-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon rouge"
+    },
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "haricots rouges cuits"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "origan"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "paprika fumé"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "ail en poudre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cumin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "flocons d’avoine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    }
+  ],
+  "steps": [
+    "Éplucher et râper la carotte et l’oignon rouge. Verser dans un saladier avec les haricots rouges cuits et réduire en purée grossière à l’aide d’une fourchette. Casser 2 œufs et mélanger.",
+    "Ajouter les épices et les flocons d’avoine et mélanger bien. Laisser reposer au moins 30min. Vous pouvez tout à fait préparer cette base la veille et faire cuire les galettes le lendemain.",
+    "Préchauffer le four à 200°C.",
+    "Préparer une plaque de cuisson en la couvrant de papier cuisson.",
+    "Former des boules, puis des galettes assez épaisses en les écrasant entre vos mains. (8 ou 10 en fonction de la taille souhaitée).",
+    "A l’aide d’un pinceau, badigeonner généreusement le dessus des galettes avec de l’huile d’olive. Enfourner 20min. Sortir la plaque, retourner délicatement les galettes, et badigeonner l’autre face d’huile d’olive. Enfourner de nouveau pour une dizaine de minutes.",
+    "C’est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:45:41Z"
+}

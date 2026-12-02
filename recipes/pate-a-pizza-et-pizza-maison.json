@@ -1,0 +1,109 @@
+{
+  "id": "pate-a-pizza-et-pizza-maison",
+  "title": "Pâte à Pizza et Pizza maison",
+  "url": "https://freethepickle.fr/2022/02/15/pate-a-pizza-et-pizza-maison/",
+  "source": "freethepickle.fr",
+  "prepTime": 50,
+  "cookTime": 5,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/02/pizza-7-of-8-1.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "ml",
+      "name": "eau tiède"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure de boulanger sèche 4g"
+    },
+    {
+      "qty": 24,
+      "unit": "g",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de sel"
+    },
+    {
+      "qty": 540,
+      "unit": "g",
+      "name": "farine t65"
+    },
+    {
+      "qty": 110,
+      "unit": "g",
+      "name": "sauce tomate à pizza"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "champignon coupé en rondelles"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "olives"
+    },
+    {
+      "qty": 130,
+      "unit": "g",
+      "name": "mozzarella"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "parmesan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "une pincée d’origan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "une poignée de roquette"
+    }
+  ],
+  "steps": [
+    "Dans le bol de votre robot pâtissier (ou dans un saladier), verser l’eau tiède, le sucre et la levure. Mélanger pour diluer le sucre et la levure et laissez reposer 10 min.",
+    "Le mélange doit commencer à mousser, cela permet de vérifier que votre levure est bien active.",
+    "Ajoutez ensuite l’huile d’olive.",
+    "Dans un autre saladier, peser et mélanger la farine et le sel.",
+    "Mettre le robot en marche sur une vitesse moyen-fort (équipé du crochet ou de la feuille) et verser petit à petit la farine dans le liquide. Pétrissez 5 à 10 min.",
+    "La pâte doit rester collante. Elle est prête quand elle commence à se détacher des bords du bol, mais qu’elle file encore quand vous l’étiez entre deux doigts.",
+    "Incorporer la farine petit à petit au liquide.",
+    "Continuer de pétrir énergiquement pendant au moins 10-15 min.",
+    "La pâte est collante et humide c’est normal. Pétrir jusqu’à ce qu’elle commence à se détacher de vos mains, mais qu’elle file encore lorsque vous l’étirez entre deux doigts.",
+    "Huiler un saladier et y verser la pâte à l’aide d’une spatule ou d’une maryse.",
+    "Retourner la sur elle-même pour que la surface supérieure de la pâte soit huilée aussi, cela évitera qu’elle ne sèche.",
+    "Couvrir le saladier avec un torchon humide et laissez la monter au moins 1h, voire plutôt 2h. Elle doit doubler de volume.",
+    "Si vous la laissez gonfler plus longtemps, attention, elle risque de déborder. Vous pouvez la conserver au frais pour ralentir sa pousse.",
+    "Dégazer la pâte en enfonçant votre poing dedans.",
+    "Verser une généreuse couche de farine sur le plan de travail et verser la pâte par dessus.",
+    "Former une boule et saupoudrer de la farine dessus pour pouvoir la travailler.",
+    "Etaler la pâte avec vos mains (ou un rouleau à pâtisserie).",
+    "Préchauffer le four à 250°C.",
+    "Si vous avez une pierre à pizza enfournez la, plus elle est chaude et mieux ce sera",
+    "Etalez la pâte sur votre planche de transfert, ou sur une plaque de cuisson. Ce n’est pas évident de déplacer la pizza une fois qu’elle est garnie, alors, sauf si vous avez une technique infaillible, je vous conseille de vous arranger pour qu’elle soit facile à déplacer !",
+    "Etaler la sauce tomate sur la pizza.",
+    "Disposer les champignons, les olives et les fromages.",
+    "Saupoudrer d’origan.",
+    "Enfourner dans le four très chaud.",
+    "Le temps de cuisson dépend de la chaleur de votre four et de la présence ou non d’une pierre à pizza. Il faut compter entre 3min et 10min.",
+    "Sortez la pizza du four et servez iummédiatement avec la roquette."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:46:36Z"
+}

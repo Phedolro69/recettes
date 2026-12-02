@@ -1,0 +1,61 @@
+{
+  "id": "salade-endives-roquefort",
+  "title": "Salade Endives Roquefort",
+  "url": "https://freethepickle.fr/2018/10/08/salade-endives-roquefort/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/10/Salade-endives-roquefort-4-of-8.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "petites endives ou 4 grosses coupées en rondelle"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "pomme granny smith coupées en fins morceaux"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "cerneaux de noix"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "roquefort coupé en cube ou effrité à la main"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de moutarde à l’ancienne"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de vinaigre de framboise"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel, poivre"
+    }
+  ],
+  "steps": [
+    "Combiner tous les éléments de la salade dans un saladier.",
+    "Préparer la vinaigrette en mélangeant tous les ingrédients.",
+    "Verser la vinaigrette au moment de servir. C’est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:28:07Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "churros-au-four",
+  "title": "Churros au four",
+  "url": "https://freethepickle.fr/2021/02/16/churros-au-four/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 30,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/02/Churros-2-of-3.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile de tournesol"
+    }
+  ],
+  "steps": [
+    "Dans une casserole, porter l'eau avec le sel à ébullition.",
+    "Hors du feu, verser la farine et le sucre en poudre dans la casserole et mélanger avec une cuillère en bois jusqu’à obtenir une pâte homogène.",
+    "Remplir une poche à douille préparée avec un embout “étoile” ou “cannelé” avec la pâte, attention la pâte est assez compacte alors si vous avez une machine/pistolet à churros/chichi c’est le moment de vous en servir !",
+    "Préparer une plaque à pâtisserie recouverte de papier cuisson et légèrement huilée.",
+    "Préchauffer le four à 200°C.",
+    "Former les churros sur la plaque, avant d’enfourner vous pouvez ajouter un peu d’huile ou de lait au pinceau pour les faire dorer (optionnel).",
+    "Enfourner et cuire pendant 30 min à 200°C.",
+    "Une fois que les churros sont bien dorés, les sortir du four. Saupoudrer de sucre et servir sans attendre !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:40:38Z"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "cupcakes-au-kiwi",
+  "title": "Cupcakes au Kiwi",
+  "url": "https://freethepickle.fr/2019/01/16/cupcakes-au-kiwi/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 15,
+  "totalTime": 45,
+  "servings": 12,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/01/Cupcakes-kiwi-6-of-6-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 180,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de levure"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de bicarbonate alimentaire"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "c-à-c de sel"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 110,
+      "unit": "g",
+      "name": "beurre fondu"
+    },
+    {
+      "qty": 1.5,
+      "unit": "",
+      "name": "c-à-c d’extrait de vanille"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "fromage blanc"
+    },
+    {
+      "qty": 110,
+      "unit": "g",
+      "name": "beurre à température ambiante"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "margarine à température ambiante"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "kiwis réduits en purée"
+    }
+  ],
+  "steps": [
+    "Dans un saladier, mélanger la farine, la levure, le bicarbonate alimentaire, le sel et le sucre. Réserver.",
+    "Dans un autre saladier, mélanger les oeufs, le beurre fondu, la vanille et le fromage blanc.",
+    "Ajouter doucement la moitié du mélange de farine dans le mélange liquide tout en mélangeant. Répéter l’opération avec l’autre moitié du mélange de farine.",
+    "Préchauffer le four à 180°C.",
+    "Préparer les moules à muffins en déposant des caissettes en papier dans chaque trou du moule. Répartir l’appareil dans les caissettes, remplir chaque caissette un peu plus qu’à la moitié",
+    ".Enfourner et cuire pendant 14 à 16 minutes, vérifier la cuisson avec la pointe d’un couteau.",
+    "Dans un saladier, mélanger la margarine et le beurre pommade à l’aide d’un batteur électrique pendant 2 minutes, jusqu’à obtenir un appareil léger et mousseux.",
+    "Ajouter la purée de kiwi (pensez à enlever le coeur des kiwi ou assurez vous que la purée soit bien lisse sans petits morceaux) et mélanger jusqu’à incorporation.",
+    "Ajouter le sucre glace petit à petit. Battre doucement l’appareil jusqu’à ce que le sucre glace soit complètement incorporé. La crème au beurre ne doit pas être trop humide, assurez-vous d’ajouter suffisamment de sucre glace.",
+    "Transférer une partie (le plus possible) du glaçage dans une poche à douille. Tasser bien le glaçage pour enlever les susceptibles bulles d’air.",
+    "Glacer les cupcakes, en commençant par le bord extérieur vers le centre, en empilant progressivement le glaçage au fur et à mesure que vous faîtes le tour du cupcake en cercle.",
+    "Garnir le glaçage d’une petite tranche de kiwi bien frais !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:29:54Z"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "salade-de-fenouil-et-pommes",
+  "title": "Salade de Fenouil et Pommes",
+  "url": "https://freethepickle.fr/2022/07/11/salade-de-fenouil-et-pommes/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 3,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/07/salade-pomme-fenouil-4-of-4.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "gros bulbe de fenouil"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pomme granny smith"
+    },
+    {
+      "qty": 7,
+      "unit": "",
+      "name": "radis"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "noix concassées"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques brins d’aneth hachés"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’un citron jaune"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "miel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Nettoyer le fenouil. A l’aide d’une mandoline ou d’un couteau bien aiguisé, trancher de fines lamelles.",
+    "Couper la pomme en 4 puis l’épépiner. Trancher de fines lamelles.",
+    "Passer les radis à la mandoline. Attention aux doigts !",
+    "Assembler dans un saladier avec les noix concassées et l’aneth hachée.",
+    "Dans un petit bol, mélanger le jus de citron, le miel et l’huile, le sel et le poivre et verser par-dessus."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:49:00Z"
+}

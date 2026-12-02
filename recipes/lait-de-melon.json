@@ -1,0 +1,40 @@
+{
+  "id": "lait-de-melon",
+  "title": "Lait de melon",
+  "url": "https://freethepickle.fr/2025/07/16/lait-de-melon/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/07/lait-de-melon-freethepickle.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "les pépins et la pulpe centrale d’un ou 2 melons"
+    },
+    {
+      "qty": 400,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sirop d’érable"
+    }
+  ],
+  "steps": [
+    "Mettez les pépins de melon et la pulpe centrale dans le bol d’un blender.",
+    "Ajoutez l’eau et le sirop d’érable.",
+    "Mixez longuement jusqu’à obtenir un mélange homogène.",
+    "Filtrez à l’aide d’un sac à lait végétal, d’un tissu fin ou d’une passoire très fine.",
+    "Pressez bien pour extraire tout le liquide.",
+    "Versez dans une bouteille hermétique et réservez au frais.",
+    "Secouez avant de servir. À consommer bien frais dans les 2 jours."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:02:10Z"
+}

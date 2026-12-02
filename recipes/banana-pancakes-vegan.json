@@ -1,0 +1,53 @@
+{
+  "id": "banana-pancakes-vegan",
+  "title": "Banana Pancakes Vegan",
+  "url": "https://freethepickle.fr/2019/03/07/banana-pancakes-vegan/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 2,
+  "totalTime": 17,
+  "servings": 10,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/03/banana-pancakes-v2-7-of-11.jpg",
+  "category": "petit-déjeuner",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "banane bien mûre"
+    },
+    {
+      "qty": 180,
+      "unit": "ml",
+      "name": "lait d’amande sans sucre ajouté"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de sirop d’érable"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c d’huile végétale"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1.5,
+      "unit": "",
+      "name": "c-à-c de levure"
+    }
+  ],
+  "steps": [
+    "Dans un saladier, écraser la banane et ajouter le lait d’amande, le sirop d’érable et l’huile végétale. Mélanger brièvement.",
+    "Dans un autre saladier, mélanger la farine et la levure. Verser dans l’autre saladier et mélanger jusqu’à obtenir un mélange homogène. Réserver 30min.",
+    "Chauffer une poêle à feu moyen préalablement huilée avec du sopalin.",
+    "Verser une louche de pâte sur la poêle chaude et laisser cuire jusqu’à ce qu’il y ait des petites bulles qui apparaissent sur toute la surface. Avec une spatule, retourner le pancake et laisser encore cuire 1 min. Répéter l’opération avec chaque pancake (j’utilise ma poêle à crêpe et je cuis les pancakes par 3).",
+    "Empiler les pancakes, arrosez de sirop d’érable et de quelques pommes cuisinées… Miam !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:30:46Z"
+}

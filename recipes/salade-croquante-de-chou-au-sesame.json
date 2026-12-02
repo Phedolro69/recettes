@@ -1,0 +1,51 @@
+{
+  "id": "salade-croquante-de-chou-au-sesame",
+  "title": "Salade Croquante de Chou au Sésame",
+  "url": "https://freethepickle.fr/2018/10/19/salade-croquante-de-chou-au-sesame/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/10/Salade-chou-sésame-2-of-4-e1570181280361.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 0.3333333333333333,
+      "unit": "",
+      "name": "chou blanc émincés"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "carottes râpées"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-s d’huile de sésame"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de vinaigre de cidre de pommes"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de graines de sésame"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Emincer finement le chou blanc et râper grossièrement les carottes.",
+    "Mélanger le chou et les carottes dans un saladier puis ajouter l'huile, le vinaigre et le sésame, ajuster l’assaisonnement.",
+    "C’est déjà prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:28:20Z"
+}

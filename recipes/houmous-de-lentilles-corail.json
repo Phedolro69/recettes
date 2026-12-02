@@ -1,0 +1,57 @@
+{
+  "id": "houmous-de-lentilles-corail",
+  "title": "Houmous de lentilles corail",
+  "url": "https://freethepickle.fr/2024/02/10/houmous-de-lentilles-corail/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 10,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/02/houmous-de-lentilles-corail-4-of-8.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "lentilles corail"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "tahini semi-complet"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’1 citron"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cumin"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "paprika doux"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Rincez les lentilles puis faites les cuire dans un grand volume d’eau bouillante. La cuisson dure environ 10min.",
+    "Egouttez bien.",
+    "Passez tous les ingrédients au mixeur (bol ou plongeant, les deux fonctionnent) et mixez jusqu’à obtenir une texture lisse. Ajoutez un peu d’eau si nécessaire, pour ma part, je n’en ai pas eu besoin.",
+    "Servez avec un généreux filet d’huile d’olive et des graines de sésame."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:55:00Z"
+}

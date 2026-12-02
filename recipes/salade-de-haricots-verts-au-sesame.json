@@ -1,0 +1,63 @@
+{
+  "id": "salade-de-haricots-verts-au-sesame",
+  "title": "Salade de haricots verts au sésame",
+  "url": "https://freethepickle.fr/2025/06/30/salade-harcitos-verts-sesame/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 5,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/06/Salade-haricots-verts-sesame-5-of-6.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "haricots verts"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "tahini"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre de riz"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail pressée"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "graines de sésame"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "flocon de piment au goût"
+    }
+  ],
+  "steps": [
+    "Équeutez les haricots et coupez les en tronçons.",
+    "Faites-les cuire à la vapeur 5 à 10min, en fonction de vos préférences (encore croquants ou tendres).",
+    "Dans un bol, mélangez tous les autres ingrédients.",
+    "Faites refroidir les haricots puis versez-les dans la sauce.",
+    "Si possible, laissez reposer au frais 30min avant de déguster."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:01:55Z"
+}

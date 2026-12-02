@@ -1,0 +1,73 @@
+{
+  "id": "tofu-aux-echalotes",
+  "title": "Tofu aux Echalotes",
+  "url": "https://freethepickle.fr/2022/09/27/tofu-aux-echalotes/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/09/Tofu-echalotes-4-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bloc de tofu ferme"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "échalotes"
+    },
+    {
+      "qty": 10,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1.5,
+      "unit": "c. à soupe",
+      "name": "gingembre frais"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile de tournesol"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "fécule de maïs"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "sirop d’érable"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Presser le bloc de tofu pour en faire sortir l’eau. Pour cela, l’enrouler dans un torchon propre et placer quelque chose de lourd par-dessus (une casserole par exemple).",
+    "Pendant ce temps, émincer finement les échalotes, l’ail et le gingembre. Réserver.",
+    "Couper le tofu en cubes et les couvrir de fécule de maïs. Cela permet de le rendre croustillant en cuisant.",
+    "Faire chauffer une poêle avec 1 càs d’huile et y faire revenir les cubes de tofu à feu moyen jusqu’à ce qu’ils dorent (env 10min).",
+    "Réserver le tofu.",
+    "Dans la même poêle, verser 1 càs d’huile et faire revenir les échalotes, l’ail et le gingembre à feu moyen-fort jusqu’à ce que les échalotes deviennent fondantes (env 10min).",
+    "Verser la sauce soja et le sirop d’érable dans la poêle et laisser épaissir 3-4min.",
+    "Concasser grossièrement des grains de poivre et les ajouter.",
+    "Ajouter le tofu et bien mélanger.",
+    "Servir avec du riz !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:50:20Z"
+}

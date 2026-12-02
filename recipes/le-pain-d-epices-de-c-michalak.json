@@ -1,0 +1,90 @@
+{
+  "id": "le-pain-d-epices-de-c-michalak",
+  "title": "Le Pain d’épices de C. Michalak",
+  "url": "https://freethepickle.fr/2018/12/12/le-pain-depices-de-c-michalak/",
+  "source": "freethepickle.fr",
+  "prepTime": 40,
+  "cookTime": 40,
+  "totalTime": 80,
+  "servings": 10,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/12/Pain-dépices-3-of-6-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "eau"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "miel"
+    },
+    {
+      "qty": 3,
+      "unit": "g",
+      "name": "mélange 4 épices"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "zeste d’orange"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "zestes de citron vert"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "zeste de citron jaune"
+    },
+    {
+      "qty": 4,
+      "unit": "g",
+      "name": "anis étoilé ou badiane"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel fin"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine t55"
+    },
+    {
+      "qty": 5,
+      "unit": "g",
+      "name": "poudre à lever"
+    },
+    {
+      "qty": 95,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "bicarbonate de soude"
+    }
+  ],
+  "steps": [
+    "Dans une casserole, faire bouillir l’eau, le sucre, le sel et le miel.",
+    "Ajouter ensuite le mélange 4 épices, l’anis étoilé, les zestes de citron jaune, d’orange et de citrons verts. Ajouter le beurre et laisser fondre. Couvrir la casserole et laisser infuser hors du feu pendant 20 min.",
+    "Tamiser la farine, la poudre à lever et le bicarbonate de soude dans un saladier.",
+    "Préchauffer le four à 180°C.",
+    "Passer l’infusion au travers d’une passoire, puis une fois refroidie, la verser progressivement sur la farine et la poudre à lever en remuant à l’aide d’un fouet pour obtenir un mélange homogène.",
+    "Verser la préparation dans un moule à cake chemisé de papier cuisson et enfourner 40 min (ou 25 min si dans un moule à mini cake), vérifier la cuisson avec la pointe d’un couteau.",
+    "Sortir du four et laisser refroidir sur une grille."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:29:19Z"
+}

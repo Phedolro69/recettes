@@ -1,0 +1,91 @@
+{
+  "id": "briam-au-cumin",
+  "title": "Briam au cumin",
+  "url": "https://freethepickle.fr/2023/09/10/briam-de-legumes-au-cumin/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 60,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/09/Briam-cumin-Maro-3-of-5.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pommes de terre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petite aubergine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tomates"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron vert"
+    },
+    {
+      "qty": 0.5,
+      "unit": "botte",
+      "name": "persil plat"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cumin en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "piment"
+    },
+    {
+      "qty": 150,
+      "unit": "ml",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 50,
+      "unit": "ml",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à 230°C.",
+    "Epluchez l’oignon, l’ail et les pommes de terre.",
+    "Coupez finement tous les légumes. Hachez le persil.",
+    "Mettez tous les légumes et le persil dans un plat pour le four.",
+    "Ajoutez le sel et le poivre, généreusement. Puis ajoutez le cumin, l’huile et l’eau et mélangez.",
+    "Enfournez.",
+    "Au bout de 5min, baissez la température du four à 180°C et laissez cuire encore 1h.",
+    "Dégustez chaud ou froid avec du riz et de la feta ! Ce sera encore meilleur le lendemain !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:54:13Z"
+}

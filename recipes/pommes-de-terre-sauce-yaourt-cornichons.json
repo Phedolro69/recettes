@@ -1,0 +1,71 @@
+{
+  "id": "pommes-de-terre-sauce-yaourt-cornichons",
+  "title": "Pommes de terre sauce yaourt cornichons",
+  "url": "https://freethepickle.fr/2025/04/02/pommes-de-terre-sauce-yaourt-cornichons/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/03/pommes-de-terre-sauce-yaourt-cornichons-.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "pommes de terre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "oignon rouge"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "cornichons"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "câpres égouttées"
+    },
+    {
+      "qty": 15,
+      "unit": "branche",
+      "name": "ciboulette"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "moutarde"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "yaourt grec"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 200°C.",
+    "Coupez les pommes de terre en deux et déposez-les sur une plaque de cuisson.",
+    "Versez l’huile d’olive et le sel par-dessus et mélangez un peu.",
+    "Enfournez 30min.",
+    "Pendant ce temps, hachez l’oignon, les cornichons et les câpres (au mixeur ou au couteau).",
+    "Hachez la ciboulette.",
+    "Mélangez tous les ingrédients de la sauce.",
+    "Servez les pommes de terre tièdes sur la sauce."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:00:11Z"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "cake-au-citron-vegan",
+  "title": "Cake au Citron Vegan",
+  "url": "https://freethepickle.fr/2019/12/08/cake-au-citron-vegan/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 55,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/12/cake-vegan-citron-7-of-9-scaled.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 290,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-c de levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de bicarbonate de soude"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "c-à-c de sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le zeste d’un citron"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "c-à-c de curcuma en poudre"
+    },
+    {
+      "qty": 120,
+      "unit": "ml",
+      "name": "jus de citron fraîchement pressé"
+    },
+    {
+      "qty": 180,
+      "unit": "g",
+      "name": "yaourt à la noix de coco"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "huile de noix de coco"
+    }
+  ],
+  "steps": [
+    "Dans un bol, tamiser la farine. Ajouter le sucre, la levure, le bicarbonate de soude, le sel et bien mélanger.",
+    "Dans un autre bol, mélanger le jus de citron, le zeste de citron, l'huile de coco, le yaourt et le curcuma.",
+    "Ajouter les ingrédients humides au mélange sec et mélanger jusqu'à obtenir une consistance lisse.",
+    "Préchauffer le four à 180°C. Chemiser un moule à cake.",
+    "Verser lentement la pâte dans le moule chemisé.",
+    "Cuire au four pendant 55 minutes ou jusqu'à ce que la pointe d’un couteau enfoncé au centre en ressorte propre.",
+    "Laisser refroidir le gâteau environ 10 minutes dans le moule, puis le démouler et le laisser refroidir complètement ! Bon appétit !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:34:07Z"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "pates-aux-tomates-cerises-ail-et-burrata",
+  "title": "Pâtes aux tomates cerises, ail et burrata",
+  "url": "https://freethepickle.fr/2022/08/08/pates-aux-tomates-cerises-ail-et-burrata/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/08/Pates-tomate-ail-2-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "tomates cerises"
+    },
+    {
+      "qty": 4,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "pâtes"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "feuilles de basilic"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boule de burrata"
+    }
+  ],
+  "steps": [
+    "Couper la courgette en dés.",
+    "Dans une poêle à feu moyen, verser l’huile et faire fondre le beurre.",
+    "Y faire revenir les tomates cerises entières et les dés de courgette pendant 10min.",
+    "Faire cuire vos pâtes selon l’indication du paquet. Égoutter et réserver avec un filet d’huile.",
+    "Ajouter les gousses d’ail pressées dans la poêle et faire revenir encore quelques minutes.",
+    "Verser les pâtes égouttées dans la poêle.",
+    "Servir avec de la burrata et des feuilles de basilic ciselées."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:49:42Z"
+}

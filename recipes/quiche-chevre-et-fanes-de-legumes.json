@@ -1,0 +1,59 @@
+{
+  "id": "quiche-chevre-et-fanes-de-legumes",
+  "title": "Quiche chèvre et fanes de légumes",
+  "url": "https://freethepickle.fr/2022/07/26/quiche-chevre-et-fanes-de-legumes/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 50,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/07/MB-Quiche-fanes-chevre-1-of-1.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "fanes aux choix"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "œufs"
+    },
+    {
+      "qty": 30,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "bûche de chèvre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "emmental râpé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte brisée"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 180°C.",
+    "Couper les fanes et les nettoyer (dans une essoreuse à salade par exemple). Si vous utilisez des fanes de carottes, ôter les grosses tiges très dures.",
+    "Sécher, puis hacher grossièrement les fanes.",
+    "Dans un saladier, mélanger les œufs, la crème, le sel, poivre et l’emmental râpé. Y ajouter les fanes et bien mélanger.",
+    "Dérouler la pâte dans un plat à tarte. Verser le mélange sur la pâte et répartir la bûche de chèvre coupée en morceaux par-dessus.",
+    "Enfourner 50min."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:49:26Z"
+}

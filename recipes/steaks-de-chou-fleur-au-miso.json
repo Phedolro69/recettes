@@ -1,0 +1,69 @@
+{
+  "id": "steaks-de-chou-fleur-au-miso",
+  "title": "Steaks de chou-fleur au miso",
+  "url": "https://freethepickle.fr/2025/04/29/steaks-de-chou-fleur-au-miso/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 45,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/04/steaks-de-chou-fleur-au-miso-freethepicke.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "chou-fleur"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre de vin"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "paprika fumé"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "miso blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "graines de tournesol"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "thym"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à 180 °C.",
+    "Mixez tous les ingrédients de la marinade jusqu’à obtenir une préparation lisse.",
+    "Détaillez le chou-fleur en steaks : tranchez au centre du tronc, puis découpez un steak de chaque côté. Réservez le reste du chou-fleur pour une autre préparation.",
+    "Déposez les steaks sur une plaque allant au four et badigeonnez-les généreusement de marinade sur les deux faces et la tranche.",
+    "Enfournez pour 45 min, jusqu’à ce qu’ils soient bien dorés.",
+    "Servez chaud, nappez de la marinade restante, idéalement sur une purée de carottes à l’orange !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:00:31Z"
+}

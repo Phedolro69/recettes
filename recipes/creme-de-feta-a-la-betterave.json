@@ -1,0 +1,55 @@
+{
+  "id": "creme-de-feta-a-la-betterave",
+  "title": "Crème de feta à la betterave",
+  "url": "https://freethepickle.fr/2023/06/01/creme-de-feta-a-la-betterave/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/05/Creme-feta-betterave-3-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 130,
+      "unit": "g",
+      "name": "betterave cuite"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 3,
+      "unit": "branche",
+      "name": "persil plat"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "aneth séché"
+    }
+  ],
+  "steps": [
+    "Mettre tous les ingrédients dans un mixeur et mixer.",
+    "Servir à l’apéro avec un peu d’huile d’olive et de graines de sésame !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:53:08Z"
+}

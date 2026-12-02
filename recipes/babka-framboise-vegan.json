@@ -1,0 +1,66 @@
+{
+  "id": "babka-framboise-vegan",
+  "title": "Babka Framboise Vegan",
+  "url": "https://freethepickle.fr/2020/10/20/babka-framboise-vegane/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 40,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/10/babka-framboise-2.jpg",
+  "category": "petit-déjeuner",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "ml",
+      "name": "lait d’amande"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure de boulanger déshydratée"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 290,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "margarine"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "ou 4 càs de confiture de framboise"
+    }
+  ],
+  "steps": [
+    "Chauffer le lait d’amande entre 40°C et 50°C (pas plus sinon vous risquez de “tuer” la levure).",
+    "Ajouter la levure et 1 cuillère à soupe de sucre (prélevée dans les 40g de sucre). Réserver et laisser agir pendant 10 min (le mélange doit devenir mousseux).",
+    "Dans le bol de votre robot ou dans un grand saladier, mélanger la farine, le reste du sucre et le sel, faire un puits au milieu.",
+    "Ajouter le mélange de levure ainsi que la margarine. Si vous avez un robot, mélanger et pétrir la pâte avec le crochet pétrisseur pendant 10 min. Sinon mélanger avec une cuillère en bois jusqu'à ce que le mélange forme une boule puis continuer à pétrir pendant environ 15 minutes, jusqu'à ce qu'une pâte lisse et élastique se forme.",
+    "Placer la pâte dans un grand bol graissé, couvrir d'une serviette et laisser reposer dans un endroit chaud pendant 1 heure ou jusqu'à ce qu'elle ait doublé de volume.",
+    "Poser ensuite la pâte sur une surface légèrement farinée et pétrissez-la pendant un court instant pour faire expulser l'air. Abaisser le tout sur du papier cuisson jusqu’à obtenir un rectangle régulier de 30x40 cm.",
+    "Étaler la garniture sur le dessus, en laissant une bordure de 1,5 cm tout autour.",
+    "Rouler la pâte pour former un rouleau de 40 cm de long. Entourer le rouleau avec du papier cuisson et placer au congélateur pendant 30min.",
+    "Après 30 min, sortir le rouleau de pâte du congélateur et couper délicatement le rouleau dans le sens de la longueur. Placer les côtés avec la confiture vers le haut, les croiser au milieu en formant un X puis les tresser des deux côtés. Presser doucement les extrémités l'une contre l'autre pour les sceller.",
+    "Transférer soigneusement la tresse dans un moule à cake (minimum de 27 cm) chemisé avec du papier cuisson et couvrir avec un torchon. Laisser reposer dans un endroit chaud pendant encore 45 minutes, la pâte doit doubler de volume.",
+    "Préchauffez le four à 180 °C (chaleur tournante).",
+    "Badigeonner le pain d'un peu de lait et faites-le cuire pendant 40 minutes, jusqu'à ce qu'il soit doré. Attention, il faudra sûrement couvrir la babka de papier sulfurisé à mi cuisson pour éviter qu’elle ne dore trop justement.",
+    "Sortir du four et laisser refroidir dans le moule pendant 10 minutes avant de démouler. C’est prêt ! La babka se consomme de préférence fraîche, sinon vous pouvez la conserver au réfrigérateur pendant 3 jours et la réchauffer au four ou au grille pain."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:38:54Z"
+}

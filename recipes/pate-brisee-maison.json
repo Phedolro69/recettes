@@ -1,0 +1,47 @@
+{
+  "id": "pate-brisee-maison",
+  "title": "Pâte brisée maison",
+  "url": "https://freethepickle.fr/2018/05/23/pate-brisee-maison/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": null,
+  "image": "",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "beurre ramolli coupé en cube"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 30,
+      "unit": "ml",
+      "name": "eau fraîche"
+    }
+  ],
+  "steps": [
+    "Mélanger la farine et le beurre dans un saladier du bout des doigts jusqu'à obtenir une texture de crumble.",
+    "Faire un puits et y mettre l'oeuf, le sel et l'eau puis continuer à malaxer avec les mains. Une fois que la consistance est homogène et qu'une boule commence à se former, étirer la pate avec la paume de la main 4 ou 5 fois.",
+    "Former une boule, la mettre dans un film plastique ou un torchon propre et réserver au réfrigérateur au moins 30 min pendant que vous préparez la garniture de votre tarte ou quiche.",
+    "Vous n'aurez plus qu'à abaisser la pâte (l'étaler avec un rouleau à patisseriet le tour est joué !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:24:49Z"
+}

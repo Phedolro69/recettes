@@ -1,0 +1,100 @@
+{
+  "id": "soupe-facon-pastina",
+  "title": "Soupe façon Pastina",
+  "url": "https://freethepickle.fr/2025/02/12/soupe-facon-pastina-italienne/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/02/soupe-pastina-3-of-4.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "céleri"
+    },
+    {
+      "qty": 4,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": 1,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "concentré de tomate"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "petites pâtes"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "tomates concassées en conserve"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "croûte de parmesan"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouillon cube"
+    },
+    {
+      "qty": 1.5,
+      "unit": "l",
+      "name": "eau environ"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "parmesan râpé"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel et poivre"
+    }
+  ],
+  "steps": [
+    "Hachez finement l’oignon, la carotte, le céleri et l’ail à l’aide d’un couteau ou pour aller plus vite, d’un mixeur.",
+    "Dans une grande casserole, chauffez l’huile d’olive à feu moyen. Ajoutez les légumes hachés, la branche de thym et la feuille de laurier. Faites revenir 7-8min, jusqu’à ce que les légumes commencent à dorer.",
+    "Incorporez le concentré de tomates et faites cuire encore 3 à 4 min.",
+    "Versez les pâtes, les tomates en conserve, l’eau, le bouillon cube, et ajoutez la croûte de parmesan si vous en avez.",
+    "Mélangez bien et laissez cuire à petits bouillons pendant 10-15 min, jusqu’à ce que les pâtes soient al dente. Elles vont continuer à cuire dans la soupe chaude, donc pas la peine d’attendre qu’elles soient fondantes pour éteindre le feu.",
+    "Ajoutez le parmesan râpé, mélangez et ajustez l’assaisonnement avec du sel et du poivre.",
+    "Servez la soupe bien chaude, avec un filet d’huile d’olive et une bonne dose de parmesan râpé."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:59:01Z"
+}

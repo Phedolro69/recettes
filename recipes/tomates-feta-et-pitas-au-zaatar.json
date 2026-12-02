@@ -1,0 +1,75 @@
+{
+  "id": "tomates-feta-et-pitas-au-zaatar",
+  "title": "Tomates feta et pitas au zaatar",
+  "url": "https://freethepickle.fr/2024/08/28/tomates-feta-et-pitas-au-zaatar/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/08/Tomate-creme-de-feta-pita-grillee-au-zaatar-2-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pitas"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "zaatar"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "yaourt grec"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu d’eau"
+    },
+    {
+      "qty": 7,
+      "unit": "",
+      "name": "tomates"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "olives kalamata"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à 200°C.",
+    "Ouvrez les pitas en deux.",
+    "Déposez-les sur une plaque de cuisson et couvrez-les de zaatar.",
+    "Versez un généreux filet d’huile d’olive sur chaque pita et enfournez 15°C.",
+    "Dans un bol, mélangez le yaourt, la feta émiettée et les gousses d’ail pressées. Mélangez. Délayez avec un peu d’eau si nécessaire",
+    "Étalez la crème de feta sur les assiettes.",
+    "Coupez les tomates et déposez-les sur la feta, avec les olives, le thym et les pitas cassées en petits morceaux."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:56:48Z"
+}

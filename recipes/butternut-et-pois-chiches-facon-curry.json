@@ -1,0 +1,105 @@
+{
+  "id": "butternut-et-pois-chiches-facon-curry",
+  "title": "Butternut et pois chiches façon Curry",
+  "url": "https://freethepickle.fr/2024/12/02/butternut-et-de-pois-chiches-facon-curry/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 40,
+  "totalTime": null,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/12/butternut-curry-3-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "butternut"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "carottes"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 10,
+      "unit": "g",
+      "name": "gingembre frais"
+    },
+    {
+      "qty": 4,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "clous de girofle"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "moutarde"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "badianes"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "cumin"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "curcuma"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "fenugrec"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piment en poudre ou en flocons"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile végétale"
+    },
+    {
+      "qty": 400,
+      "unit": "ml",
+      "name": "lait de coco"
+    },
+    {
+      "qty": 200,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "pois chiche en conserve ou déjà cuits"
+    }
+  ],
+  "steps": [
+    "Pelez les carottes et la butternut, puis coupez-les en gros morceaux.",
+    "Passez l'oignon, le gingembre et l'ail dans un mixeur pour obtenir une pâte.",
+    "Faites chauffer une casserole avec 3 càs d'huile végétale et déposez-y la badiane, les clous de girofle et les graines de moutarde. Ajoutez la pâte d'oignon, gingembre, ail et toutes les épices.",
+    "Faites revenir le tout pendant 5 minutes à feu moyen.",
+    "Ajoutez la courge et la carotte, puis versez le lait de coco et l'eau. Mélangez bien et couvrez. Laissez mijoter jusqu'à ce que les légumes soient tendres, environ 35 minutes.",
+    "Rincez et égouttez les pois chiches, puis ajoutez-les au curry. Laissez mijoter encore une dizaine de minutes.",
+    "Servez avec du riz et de la coriandre fraîche."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:57:58Z"
+}

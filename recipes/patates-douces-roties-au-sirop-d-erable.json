@@ -1,0 +1,59 @@
+{
+  "id": "patates-douces-roties-au-sirop-d-erable",
+  "title": "Patates Douces Rôties au Sirop D'Érable",
+  "url": "https://freethepickle.fr/2021/11/17/patates-douces-au-sirop-derable/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/11/Patate-douce-rotie-sirop-derable-2-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "patates douces moyennes"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "noix de muscade moulue"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "cannelle moulue"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sirop d’érable"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 200°C.",
+    "Nettoyer les patates douces puis les couper en 2 dans le sens de la longueur.",
+    "A l’aide d’un petit couteau, faire des quadrillages dans la chair de la patate douce.",
+    "Dans un petit bol, mélanger l’huile, les épices, le sel et le poivre.",
+    "Enduire entièrement et généreusement les patates douces avec cette préparation.",
+    "Préparer une plaque de cuisson en la couvrant de papier cuisson.",
+    "Déposer les patates douces sur la plaque, face coupée vers le bas.",
+    "Au bout de 20min, sortir la plaque. Retourner les patates douces et versez du sirop d’érable sur la face coupée.",
+    "Enfourner de nouveau pendant 10min.",
+    "Vérifier que les patates douces sont cuites en enfonçant un couteau dedans.",
+    "Servir chaud ou tiède."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:44:30Z"
+}

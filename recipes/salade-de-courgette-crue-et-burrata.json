@@ -1,0 +1,76 @@
+{
+  "id": "salade-de-courgette-crue-et-burrata",
+  "title": "Salade de courgette crue et burrata",
+  "url": "https://freethepickle.fr/2023/09/15/salade-de-courgette-crue-et-burrata/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/09/Salade-courgette-crue-burrata-6-of-6.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "pignon de pin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit oignon rouge"
+    },
+    {
+      "qty": 2,
+      "unit": "poignée",
+      "name": "roquette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boule de burrata"
+    },
+    {
+      "qty": 15,
+      "unit": "feuille",
+      "name": "basilic"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "vinaigre balsamique"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Faites des rubans de courgette avec un spiralizer ou un simple économe.",
+    "Vous pouvez congeler le tronc pour l’utiliser dans une soupe plus tard.",
+    "Déposez les rubans de courgette dans une passoire avec une pincée de sel. Mélangez et laissez-les dégorger 30min au frais.",
+    "Grillez les pignons dans une poêle quelques minutes. Retirez du feu quand ils dorent et réserver.",
+    "Émincez l'oignon.",
+    "Pressez les rubans de courgettes dans vos mains pour en extraire l’eau puis assemblez la salade.",
+    "Assaisonner généreusement avec l’huile, le vinaigre, le sel et le poivre.",
+    "Servez immédiatement."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:54:16Z"
+}

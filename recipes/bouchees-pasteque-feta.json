@@ -1,0 +1,42 @@
+{
+  "id": "bouchees-pasteque-feta",
+  "title": "Bouchées pastèque fêta",
+  "url": "https://freethepickle.fr/2022/07/14/3-bouchees-aperitives-speciales-canicule/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/07/3-bouchees-aperitives-1-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "carrés de pastèque"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "carrés de fêta"
+    },
+    {
+      "qty": 6,
+      "unit": "feuille",
+      "name": "basilic"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet de vinaigre balsamique"
+    }
+  ],
+  "steps": [
+    "Couper des tranches de pastèque en carré.",
+    "Couper un bloc de fêta en carrés de la même taille.",
+    "Poser un carré de fêta sur chaque carré de pastèque.",
+    "Verser un filet de vinaigre balsamique par-dessus et enfin une feuille de basilic."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:49:13Z"
+}

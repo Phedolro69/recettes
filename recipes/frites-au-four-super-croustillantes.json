@@ -1,0 +1,68 @@
+{
+  "id": "frites-au-four-super-croustillantes",
+  "title": "Frites au four super croustillantes",
+  "url": "https://freethepickle.fr/2022/05/08/frites-au-four-super-croustillantes/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/05/frites-au-four-1-of-1.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "pommes de terre à chair ferme"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": 0.25,
+      "unit": "c. à café",
+      "name": "poivre noir"
+    },
+    {
+      "qty": 0.25,
+      "unit": "c. à café",
+      "name": "paprika doux"
+    },
+    {
+      "qty": 0.25,
+      "unit": "c. à café",
+      "name": "ail semoule"
+    },
+    {
+      "qty": 0.25,
+      "unit": "c. à café",
+      "name": "thym"
+    },
+    {
+      "qty": 0.25,
+      "unit": "c. à café",
+      "name": "origan"
+    }
+  ],
+  "steps": [
+    "Éplucher les pommes de terre et les détailler en frites.",
+    "Les rincer puis les faire tremper dans l’eau pendant au moins 30min pour ôter l’amidon.",
+    "Préchauffer le four à 225°C.",
+    "Dans un petit bol, mélanger le sel et toutes les épices.",
+    "Égoutter puis sécher les frites dans un torchon propre.",
+    "Quand elles sont bien sèches, les mettre dans un saladier, verser l’huile et 1 càc (ou plus au goût) de sel aux herbes. Bien mélanger.",
+    "Transférer sur une plaque recouverte d’un papier cuisson.",
+    "Bien répartir les frites pour qu’elles ne se chevauchent pas.",
+    "Enfourner 25 min.",
+    "Servir immédiatement avec du sel aux herbes et une mayo vegan !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:47:47Z"
+}

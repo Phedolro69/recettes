@@ -1,0 +1,70 @@
+{
+  "id": "aubergines-a-la-sauce-tomate-a-la-grecque",
+  "title": "Aubergines à la sauce tomate à la grecque",
+  "url": "https://freethepickle.fr/2023/07/04/aubergines-a-la-sauce-tomate-a-la-grecque/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 60,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/07/Aubergines-sauce-tomate-a-la-grecque-yarni-2-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "aubergines"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignons jaunes"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 140,
+      "unit": "g",
+      "name": "concentré de tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "origan séché"
+    },
+    {
+      "qty": 700,
+      "unit": "ml",
+      "name": "coulis de tomate"
+    },
+    {
+      "qty": 400,
+      "unit": "ml",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Couper les aubergines en gros dés.",
+    "Émincer les oignons en lamelles.",
+    "Faire chauffer l’huile dans une cocotte en fonte (ou une grande casserole). Y faire revenir les oignons à feu moyen pendant 5min puis ajouter les aubergines et faire revenir encore 5min.",
+    "Ajouter le concentré, le sucre, l’origan et le sel et faire revenir 5min.",
+    "Enfin, ajouter le coulis et l’eau. Bien mélanger. Porter à ébullition puis couvrir et baisser le feu à doux.",
+    "Laisser mijoter 45-50min en remuant de temps en temps. C’est cuit quand les aubergines sont complètement molles et tombent en morceaux.",
+    "Servir avec du riz et de la feta."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:53:11Z"
+}

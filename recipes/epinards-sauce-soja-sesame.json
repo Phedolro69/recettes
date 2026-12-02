@@ -1,0 +1,54 @@
+{
+  "id": "epinards-sauce-soja-sesame",
+  "title": "Épinards sauce soja & sésame",
+  "url": "https://freethepickle.fr/2025/05/14/epinards-sauce-soja-sesame/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 3,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/04/epinards-sauce-soja-7-of-8.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "graines de sésame"
+    },
+    {
+      "qty": 4,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 800,
+      "unit": "g",
+      "name": "épinards frais"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile de tournesol"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile de sésame"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "sauce soja tamari"
+    }
+  ],
+  "steps": [
+    "Dans une grande poêle ou un wok bien chaud, faites griller les graines de sésame quelques minutes à sec. Réservez.",
+    "Versez l’huile de tournesol dans la poêle, ajoutez l’ail pressé. Faites revenir 2 min à feu moyen.",
+    "Ajoutez les épinards lavés et égouttés. Faites-les sauter jusqu’à ce qu’ils réduisent.",
+    "Hors du feu, ajoutez l’huile de sésame et la sauce soja. Mélangez bien.",
+    "Parsemez les graines de sésame grillées et servez chaud.",
+    "Servez avec du riz et, si vous le souhaitez, un œuf au plat par personne."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:01:06Z"
+}

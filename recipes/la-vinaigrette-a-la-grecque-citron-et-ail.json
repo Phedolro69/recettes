@@ -1,0 +1,49 @@
+{
+  "id": "la-vinaigrette-a-la-grecque-citron-et-ail",
+  "title": "La vinaigrette à la grecque (citron et ail)",
+  "url": "https://freethepickle.fr/2022/02/22/notre-top-de-vinaigrettes-originales/",
+  "source": "freethepickle.fr",
+  "prepTime": null,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/02/Salade-dressing-citron-1-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petite gousse d’ail pressée"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "moutarde fine"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "origan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Tout mélanger. C’est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:46:46Z"
+}

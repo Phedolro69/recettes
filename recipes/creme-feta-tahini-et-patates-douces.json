@@ -1,0 +1,98 @@
+{
+  "id": "creme-feta-tahini-et-patates-douces",
+  "title": "Crème feta tahini et patates douces",
+  "url": "https://freethepickle.fr/2023/01/19/creme-feta-tahini-et-patates-douces/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 35,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/01/Feta-au-tahini-frites-de-patates-douces-3-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "patate douce"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cumin en poudre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "graines de sésame"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "ail semoule"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "paprika fumé"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "piment"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "tahini semi complet"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’un citron"
+    },
+    {
+      "qty": 50,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "menthe séchée"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cumin en poudre"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 200°C.",
+    "Éplucher puis couper la patate douce en frites.",
+    "Dans un grand bol, mélanger les frites, l’huile et les épices. Répartir sur une plaque de cuisson recouverte de papier cuisson, pendant 35min.",
+    "Mettre tous les ingrédients dans un mixeur et mixer jusqu'à obtenir une consistance qui vous plaît. Goûter et ajuster l’assaisonnement.",
+    "Mettre la crème sur une assiette puis déposer les frites tièdes par-dessus ! Tout simple !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:52:18Z"
+}

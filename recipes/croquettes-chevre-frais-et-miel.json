@@ -1,0 +1,65 @@
+{
+  "id": "croquettes-chevre-frais-et-miel",
+  "title": "Croquettes chèvre frais et miel",
+  "url": "https://freethepickle.fr/2025/08/12/croquettes-chevre-frais-miel/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 5,
+  "totalTime": null,
+  "servings": 16,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/07/Boulettes-chevre-miel-6-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "chèvre frais"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "ail en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "chapelure"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sésame"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile de friture"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "miel de rhododendron"
+    }
+  ],
+  "steps": [
+    "Coupez le chèvre en 16 parts égales.",
+    "Roulez chaque part entre vos mains pour en faire une boulette.",
+    "Sortez 3 assiettes creuses. Dans la première, mélangez la farine et l’ail semoule. Dans la seconde, battez l'œuf (vous aurez besoin de 2 œufs si vous voulez faire une double panure). Dans la troisième assiette, mélangez la chapelure et le sésame.",
+    "Passez chaque boulette dans la farine, puis dans l'œuf, puis dans la chapelure.",
+    "Pour des croquettes encore plus croustillantes, faites-une double panure : repassez chaque boulette dans l'œuf puis la chapelure.",
+    "Faites frire les boulettes 3 à 5min dans de l’huile de friture.",
+    "Servez immédiatement avec un filet de miel."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:02:28Z"
+}

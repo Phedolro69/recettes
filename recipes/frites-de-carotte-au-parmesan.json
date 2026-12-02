@@ -1,0 +1,59 @@
+{
+  "id": "frites-de-carotte-au-parmesan",
+  "title": "Frites de carotte au parmesan",
+  "url": "https://freethepickle.fr/2025/05/11/frites-de-carotte-au-parmesan/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/04/frites-de-carotte-au-parmesan.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "carottes"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "fécule de maïs"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "parmesan râpé"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "paprika fumé"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "ail semoule"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 190°C",
+    "Éplucher et couper les carottes en bâtonnets.",
+    "Les placer dans un bol avec la fécule et mélanger avec les mains pour bien les enduire.",
+    "Ajouter le reste des ingrédients et bien mélanger.",
+    "Déposer les bâtonnets sans qu’ils ne se touchent sur une plaque recouverte de papier cuisson et enfourner pour 30min.",
+    "Déguster immédiatement avec la sauce de votre choix !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:00:55Z"
+}

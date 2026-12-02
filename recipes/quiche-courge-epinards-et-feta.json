@@ -1,0 +1,67 @@
+{
+  "id": "quiche-courge-epinards-et-feta",
+  "title": "Quiche courge épinards et feta",
+  "url": "https://freethepickle.fr/2025/10/29/quiche-courge-epinards-feta/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 45,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/10/Quiche-potimarron-epinards-feta-7-of-7.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "potimarron"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "épinards"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte à tarte"
+    }
+  ],
+  "steps": [
+    "Ciselez l’oignon.",
+    "Taillez le potimarron en dés.",
+    "Faites chauffer une poêle, versez-y un filet d’huile d’olive et faites-y revenir l’oignon, le potimarron et les épinards (personnellement je les ajoute encore congelés).",
+    "Baissez le feu et couvrez.",
+    "Laissez mijoter 15min environ en remuant régulièrement.",
+    "Préchauffer le four à 190°C.",
+    "Pendant ce temps, dans un saladier, mélangez la crème et les œufs. Salez, poivrez.",
+    "Ajoutez les légumes et la feta en dés. Mélangez.",
+    "Versez la préparation sur votre pâte à tarte et enfournez 45-50min."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:03:38Z"
+}

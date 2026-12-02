@@ -1,0 +1,72 @@
+{
+  "id": "salade-concombre-ecrase-feta-et-aneth",
+  "title": "Salade concombre écrasé feta et aneth",
+  "url": "https://freethepickle.fr/2023/07/14/salade-concombre-ecrase-feta-et-aneth/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/07/Salade-concombre-aneth-feta-2-of-4.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "grand concombre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "oignon rouge"
+    },
+    {
+      "qty": 0.5,
+      "unit": "botte",
+      "name": "aneth"
+    },
+    {
+      "qty": 4,
+      "unit": "branche",
+      "name": "menthe"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "pistache"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’1 citron jaune"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tours de poivre du moulin"
+    }
+  ],
+  "steps": [
+    "Couper un concombre en tronçons, puis en 2 dans la longueur.",
+    "Poser le couteau à plat et taper sur les concombres avec votre poing pour les écraser légèrement. Cela permet de créer des petites crevasses dans le concombre pour que la sauce rentre dedans.",
+    "Puis couper les concombres en morceaux. J’aime bien faire des morceaux inégaux.",
+    "Émincer finement l’oignon.",
+    "Hacher l’aneth et les feuilles de menthe.",
+    "Concasser les pistaches.",
+    "Assembler la salade dans un saladier.",
+    "Pour la sauce : émietter la feta puis ajouter le jus de citron, l’huile et le poivre. Mélanger.",
+    "Verser sur la salade et déguster !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:53:21Z"
+}

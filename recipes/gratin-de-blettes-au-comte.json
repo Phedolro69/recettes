@@ -1,0 +1,99 @@
+{
+  "id": "gratin-de-blettes-au-comte",
+  "title": "Gratin de blettes au comté",
+  "url": "https://freethepickle.fr/2023/05/09/gratin-de-blettes-au-comte/",
+  "source": "freethepickle.fr",
+  "prepTime": 40,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 5,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/05/gratin-blette-comte-2-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "blettes"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 300,
+      "unit": "ml",
+      "name": "coulis de tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sucre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "pommes de terre à chair ferme"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 400,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "muscade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 160,
+      "unit": "g",
+      "name": "comté râpé"
+    }
+  ],
+  "steps": [
+    "Émincer l’oignon.",
+    "Émincer les côtes de blettes et hacher grossièrement les feuilles.",
+    "Dans une poêle (idéalement qui va au four), faire chauffer l’huile et y faire revenir le thym, l’oignon et les côtes. Faire revenir quelques minutes puis ajouter le coulis de tomate, le sucre, sel et poivre.",
+    "Couvrir et laisser mijoter une quinzaine de minutes à feu moyen.",
+    "Couper les pommes de terre en très fines lamelles.",
+    "Ajouter les pommes de terre et les feuilles de blettes et faire cuire encore 7-8min.",
+    "Faire fondre le beurre dans une petite casserole. Ajouter la farine et mélanger pour obtenir un roux. Verser le lait petit à petit en mélangeant constamment avec un fouet jusqu’à incorporation complète. La béchamel doit être épaisse et lisse. Compter environ 7-8min.",
+    "Ajouter la muscade, sel, poivre et la moitié du comté.",
+    "Préchauffer le four à 190°C.",
+    "Ajouter la béchamel aux blettes et bien mélanger. Si votre poêle ne passe pas au four, transvaser dans un plat adapté.",
+    "Répartir la fin du comté sur le gratin et enfourner pour 30min."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:52:50Z"
+}

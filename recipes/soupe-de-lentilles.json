@@ -1,0 +1,67 @@
+{
+  "id": "soupe-de-lentilles",
+  "title": "Soupe de lentilles",
+  "url": "https://freethepickle.fr/2019/01/30/soupe-de-lentilles/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 40,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/01/Soupe-lentilles-4-of-4.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "échalotes émincées"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "carottes épluchées coupées en petits cubes"
+    },
+    {
+      "qty": 3,
+      "unit": "branche",
+      "name": "céleri branches émincés"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail émincées"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": 4,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de fenugrec en poudre"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "lentilles vertes"
+    },
+    {
+      "qty": 1.2,
+      "unit": "l",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Faire revenir tous les ingrédients (sauf les lentilles et l’eau) dans l’huile d’olive dans une casserole à feu moyen pendant 5-7 min.",
+    "Rincer les lentilles sous l’eau clair.",
+    "Ajouter les lentilles dans la casserole et laisser cuire 3-4 min. Puis ajouter l’eau et monter le feu à moyen-fort et laisser cuire 30 min avec un couvercle.",
+    "Quand les lentilles sont fondantes, c’est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:30:13Z"
+}

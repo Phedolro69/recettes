@@ -1,0 +1,78 @@
+{
+  "id": "sauce-au-poivre-inratable",
+  "title": "Sauce au poivre inratable",
+  "url": "https://freethepickle.fr/2024/08/18/sauce-au-poivre-inratable/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/08/Sauce-au-poivre-3-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 170,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "bouillon cube de légumes"
+    },
+    {
+      "qty": 50,
+      "unit": "ml",
+      "name": "cognac"
+    },
+    {
+      "qty": 10,
+      "unit": "g",
+      "name": "poivre en grains"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "fécule de maïs"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Émincer l’échalote très finement.",
+    "Faire fondre le beurre dans une petite casserole et y faire revenir l’échalote avec le sel à feu moyen.",
+    "Faire bouillir les 170lm d’eau et y dissoudre le demi bouillon cube.",
+    "Quand l'échalote est fondante (env 5min), verser le bouillon et le cognac.",
+    "Mélanger et laisser réduire de moitié environ (à petits bouillons). Ça prend environ 10min.",
+    "Concasser grossièrement les grains de poivre à l’aide d’un pilon.",
+    "Les verser dans la casserole avec la crème et laisser frémir 5 min.",
+    "Mélanger la fécule dans une càs d’eau et l’ajouter à la casserole.",
+    "Remuer jusqu'à ce que la sauce épaississe (env 2-3min).",
+    "Et voilà !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:56:45Z"
+}

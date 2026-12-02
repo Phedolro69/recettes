@@ -1,0 +1,70 @@
+{
+  "id": "granola-croquant-vanille-coco",
+  "title": "Granola Croquant Vanille Coco",
+  "url": "https://freethepickle.fr/2021/08/31/granola-croquant-vanille-coco/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/08/Granolas-facile-coco-vanille-1-of-3.jpg",
+  "category": "petit-déjeuner",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "flocons d’avoine"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "noix de macadamia"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "noix de cajou"
+    },
+    {
+      "qty": 40,
+      "unit": "ml",
+      "name": "huile de coco"
+    },
+    {
+      "qty": 50,
+      "unit": "ml",
+      "name": "sirop d’érable"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "vanille"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sésame blond"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "noix de coco râpé"
+    }
+  ],
+  "steps": [
+    "Dans un grand saladier, mélanger les flocons d’avoine, les noix concassées grossièrement.",
+    "Dans une casserole, chauffer l’huile de coco, le sirop d'érable, les graines de vanille et le sel pendant 3 minutes. Verser cette préparation au mélange avec les flocons d’avoine et mélanger bien jusqu’à ce que tous les ingrédients soient complètement enrobés.",
+    "Préchauffer le four à 160 degrés.",
+    "Étaler le tout sur une plaque de cuisson préalablement recouverte de papier cuisson.",
+    "Enfourner et cuire pendant 20 min en remuant régulièrement. Après 20 min ajouter les copeaux de noix de coco et le sésame blond et enfourner de nouveau pendant 5 min.",
+    "Sortir du four et laisser refroidir complètement avant de transvaser dans un pot hermétique.",
+    "Déguster avec du yaourt ou du skyr et plein de fruits frais !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:43:12Z"
+}

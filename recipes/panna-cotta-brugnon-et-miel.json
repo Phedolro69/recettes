@@ -1,0 +1,62 @@
+{
+  "id": "panna-cotta-brugnon-et-miel",
+  "title": "Panna Cotta Brugnon et Miel",
+  "url": "https://freethepickle.fr/2023/07/10/panna-cotta-compote-de-brugnons-et-miel/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 12,
+  "totalTime": null,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/07/Panna-cottas-brugnons-5-of-6.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "ml",
+      "name": "lait d’amande"
+    },
+    {
+      "qty": 2,
+      "unit": "g",
+      "name": "agar-agar équivalent à 1 c-à-c"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "brugnons"
+    },
+    {
+      "qty": 30,
+      "unit": "ml",
+      "name": "ou 2 cas de miel d’acacia"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "jus de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "miel d’acacia"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques tranches de brugnon"
+    }
+  ],
+  "steps": [
+    "Verser l’agar-agar dans une casserole et délayer avec 100ml de lait d’amande. Porter à ébullition tout en mélangeant et laisser frémir quelques secondes. Couper le feu. Hors du feu, ajouter le reste de lait et le sucre et bien mélanger.",
+    "Déposer un peu de miel d’Acacia dans le fond de vos verrines et laisser couler quelques filets sur les bords. Verser la panna cotta et laisser tiédir puis réserver au frais pour un temps de prise de minimum 4h.",
+    "Pendant ce temps, préparer la compoté. Dans une casserole, cuire à feu moyen-doux les brugnons découpés en dés avec le jus de citron pendant environ 10min. Hors du feu ajouter le miel et mixer. Laisser refroidir et réserver au frais.",
+    "Au moment de servir, sortir les panna cotta et la purée du réfrigérateur. Déposer la purée de brugnon sur la panna cotta. Ajouter des tranches de brugnon et quelques filets de miel d’Acacia."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:53:15Z"
+}

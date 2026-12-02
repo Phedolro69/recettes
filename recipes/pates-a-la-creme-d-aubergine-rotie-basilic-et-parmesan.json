@@ -1,0 +1,65 @@
+{
+  "id": "pates-a-la-creme-d-aubergine-rotie-basilic-et-parmesan",
+  "title": "Pâtes à la Crème d’Aubergine Rôtie, Basilic et Parmesan",
+  "url": "https://freethepickle.fr/2021/05/15/pates-a-la-creme-daubergine-rotie-basilic-et-parmesan/",
+  "source": "freethepickle.fr",
+  "prepTime": null,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 6,
+  "image": "",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "belle aubergine coupée en deux"
+    },
+    {
+      "qty": 75,
+      "unit": "ml",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "jus de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "une vingtaine de feuilles de basilic frais"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "pignons grillés"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "parmesan râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à 200°C.",
+    "Coupez l’aubergine en deux et posez-la face coupée sur une plaque de cuisson recouverte d’un papier cuisson. Piquez la peau avec une fourchette.",
+    "Enfournez pour 30-40min. La peau doit être fripée et l’aubergine molle quand vous la sortez du four.",
+    "Faites griller les pignons dans une poêle, à feu vif, 2-3min. Attention, ils grillent rapidement.",
+    "Sortez les aubergines du four, et raclez la chair avec une cuillère.",
+    "Mettez la chair et tous les autres ingrédients dans un mixeur et mixez jusqu’à obtenir une texture crémeuse. Goûtez et ajustez l’assaisonnement.",
+    "Servez avec des pâtes (chaudes ou froides), gardez un peu d’eau de cuisson pour apporter plus de crémeux."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:41:37Z"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "butternut-panee-croustillante-sans-friture",
+  "title": "Butternut panée croustillante sans friture",
+  "url": "https://freethepickle.fr/2024/10/07/butternut-panee-croustillante-sans-friture/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 45,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/10/Butternut-panees-7-of-10.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 90,
+      "unit": "ml",
+      "name": "lait végétal ou animal"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "paprika fumé"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "ail en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "oignon en poudre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "belles pincées de sel"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "chapelure"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "levure maltée"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "origan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez la butternut en rondelles de 2cm.",
+    "Dans une assiette creuse, mélangez tous les ingrédients de la pâte. Dans une autre assiette, ceux de la panure.",
+    "Préchauffez le four à 200°C.",
+    "Trempez les rondelles dans la pâte puis dans la panure et déposez-les sur une plaque de cuisson.",
+    "Enfournez 45min. A mi-cuisson, sortez la plaque du four et badigeonnez légèrement les rondelles d’huile sur les deux faces.",
+    "Servez avec du riz et la sauce de votre choix. Ici, c’est une sauce forestière."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:57:37Z"
+}

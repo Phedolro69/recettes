@@ -1,0 +1,64 @@
+{
+  "id": "feta-grillee-au-four",
+  "title": "Fêta grillée au four",
+  "url": "https://freethepickle.fr/2019/07/09/feta-grillee-au-four/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 20,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/07/Feta-grillée-4-of-7-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "fêta"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "poivron vert coupé en petits dés"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "to mate coupée en petits dés"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c d’origan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piment concassé au goût"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre au goût"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un filet de miel"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 200-220 degrés en mode grill.",
+    "Disposer la tranche de fêta dans un petit plat qui va au four. Ajouter le poivron et la tomate au dessus et autour.",
+    "Verser l’huile d’olive et les épices. Pas besoin de saler, la fêta l’est déjà, qui plus est la cuisson fera ressortir le goût de la fêta.",
+    "Enfourner en haut du four pour une vingtaine de minutes. Adapter la température du four en fonction de la puissance de votre grill.",
+    "Sortez du four lorsque la fêta commence à être dorée. Ajouter le filet de miel.",
+    "Servir à l’apéro. Picorez directement dans le plat !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:32:22Z"
+}

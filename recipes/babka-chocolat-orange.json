@@ -1,0 +1,106 @@
+{
+  "id": "babka-chocolat-orange",
+  "title": "Babka Chocolat Orange",
+  "url": "https://freethepickle.fr/2019/01/23/babka-chocolat-orange/",
+  "source": "freethepickle.fr",
+  "prepTime": 35,
+  "cookTime": 30,
+  "totalTime": 65,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/01/Babka-3-of-6-e1573636769218-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 35,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "eau tiède"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de levure de boulanger sèche"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de sel"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "huile neutre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le zeste d’une ½ orange"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "beurre doux"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "chocolat pâtissier"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 15,
+      "unit": "g",
+      "name": "cacao cru en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’une ½ orange"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "sucre"
+    }
+  ],
+  "steps": [
+    "Verser la levure dans l’eau tiède et laisser reposer 10 min.",
+    "Pendant ce temps, zester la surface d’une demi orange et réserver.",
+    "Dans un saladier ou directement votre bol de robot (muni du pétrin), verser l’ensemble des ingrédients et pétrir jusqu’à obtenir une boule bien lisse qui se décolle sans effort. A la main, j’ai pétri 15 minutes. N’hésitez pas à ajouter un peu de farine (toujours avec parcimonie) si la pâte colle.",
+    "Placer la boule dans un saladier huilé, couvrir et laisser reposer 1h30 à température ambiante (elle doit doubler de volume).",
+    "Faire fondre le chocolat et le beurre au bain marie.",
+    "Hors du feu, ajouter le sucre et le cacao en poudre, bien mélanger et réserver.",
+    "Préparer le sirop en portant à ébullition le jus d’orange et le sucre, laisser bouillir à petits bouillons pendant 5 minutes.",
+    "Verser dans un petit bol, laisser refroidir et réserver.",
+    "Une fois la pâte bien gonflée, la déposer sur le plan de travail fariné et la dégazer en appuyant bien dessus.",
+    "Étaler la pâte pour former un grand rectangle (environ 20x45) d’une épaisseur de 3-5 mm.",
+    "Répartir la garniture sur l’ensemble de pâte et rouler la pâte sur sa longueur.",
+    "Envelopper le rouleau dans du papier cuisson et placer le tout au congélateur pendant 30 min.",
+    "Une fois le rouleau bien froid, le couper en deux dans la longueur. Torsader les deux morceaux avec le chocolat visible vers le haut.",
+    "Placer la torsade dans le moule préalablement tapissé de papier cuisson (voir photo). Couvrir et laisser reposer encore 1h30.",
+    "Préchauffer le four à 160°C.",
+    "Enfourner et laisser cuire 30 min.",
+    "Badigeonner la babka de sirop à l’orange dès la sortie du four.",
+    "A déguster encore chaude ou dans les 2 jours."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:30:03Z"
+}

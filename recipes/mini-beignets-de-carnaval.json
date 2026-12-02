@@ -1,0 +1,66 @@
+{
+  "id": "mini-beignets-de-carnaval",
+  "title": "Mini Beignets (de Carnaval)",
+  "url": "https://freethepickle.fr/2020/02/23/mini-beignet-de-carnaval/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 1,
+  "totalTime": null,
+  "servings": 50,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/02/Beignets-2-of-6-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure de boulanger"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 200,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile neutre)"
+    }
+  ],
+  "steps": [
+    "Mélanger la levure de boulanger dans le lait tiède et réserver 10 min.",
+    "Dans un grand saladier mélanger la farine, le sucre, le sel, les œufs, le beurre ramolli, et enfin le lait et la levure.",
+    "Former une boule et travailler la pâte en ajoutant un peu de farine si la pâte est trop collante. Pétrir la pâte pendant 10 min.",
+    "Former de nouveau une boule et la déposer dans un saladier huilé et couvrir d’un torchon et laisser reposer pendant 1h, 1h30.",
+    "Une fois que la pâte a doublé de volume, dégazer le pâton et abaisser en un rectangle de 1 à 2 cm d’épaisseur.",
+    "Faire des ronds dans la pâte à l’aide d’un emporte pièce (5 ou 6 cm), les déposer sur une plaque recouverte de papier cuisson et laisser reposer 1 heure. Si vous souhaitez fourrer les beignets, vous pouvez emporte-piècer des ronds plus larges, y déposer un carré de chocolat au milieu et refermer la pâte autour pour former une boule.",
+    "Chauffer de l’huile dans un wok ou une poêle à bords hauts et cuire les beignets, la cuisson est assez rapide pour des mini beignets (environ 1 min).",
+    "Une fois cuits, débarrasser les beignets sur un papier absorbant et saupoudrer de sucre en poudre. Et voilà, c’est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:35:04Z"
+}

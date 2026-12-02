@@ -1,0 +1,119 @@
+{
+  "id": "soupe-aux-deux-lentilles-et-ras-al-hanout",
+  "title": "Soupe aux deux lentilles et ras al hanout",
+  "url": "https://freethepickle.fr/2024/03/13/soupe-aux-deux-lentilles-et-ras-al-hanout/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 60,
+  "totalTime": null,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/03/soupe-lentilles-ras-al-hanout-4-of-6.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "carottes"
+    },
+    {
+      "qty": 2,
+      "unit": "branche",
+      "name": "céleri"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à café",
+      "name": "ras al hanout"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "paprika fumé"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "cumin"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "graines de cumin"
+    },
+    {
+      "qty": 140,
+      "unit": "g",
+      "name": "concentré de tomate"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "lentilles corail"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "lentilles vertes"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "tomate concassée en conserve"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "à 1.5l d’eau"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sucre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "bouquet de coriandre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "bouquet de persil plat"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Émincez finement l’oignon, les carottes, le céleri et l’ail.",
+    "Les faire revenir dans une casserole ou un faitout avec l’huile, la feuille de laurier et toutes les épices pendant 10min.",
+    "Ajoutez le concentré de tomate et faites revenir encore 5min.",
+    "Rincez les lentilles et ajoutez-les.",
+    "Versez la conserve de tomate, l’eau et le sucre et laissez cuire à couvert à petits bouillons pour 45min.",
+    "Avant de servir, salez et ajoutez la coriandre et le persil haché."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:55:19Z"
+}

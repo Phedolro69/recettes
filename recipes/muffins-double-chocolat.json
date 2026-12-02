@@ -1,0 +1,82 @@
+{
+  "id": "muffins-double-chocolat",
+  "title": "Muffins Double Chocolat",
+  "url": "https://freethepickle.fr/2019/03/01/muffins-double-chocolat/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 12,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/03/Muffins-choco-3-of-5-scaled.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 240,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "cacao en poudre"
+    },
+    {
+      "qty": 2.5,
+      "unit": "",
+      "name": "c-à-c de levure"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de bicarbonate"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de sel"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs + 1 jaune d’oeuf"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-s d’extrait de vanille"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "huile neutre végétale"
+    },
+    {
+      "qty": 360,
+      "unit": "g",
+      "name": "fromage blanc"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "pépites de chocolat"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 190°C et préparer les moules à muffins en déposant les caissettes à muffins dans chaque moule.",
+    "Dans un saladier, mélanger la farine, le cacao en poudre, la levure, le bicarbonate et le sel. Réserver.",
+    "Dans un autre saladier, à l’aide d’un batteur électrique, battre les oeufs puis incorporer le sucre petit à petit jusqu’à ce que le mélange blanchisse et forme comme des rubans lorsqu’on soulève le batteur.",
+    "Ajouter l’huile en continuant de battre jusqu’à incorporation. Puis ajouter le fromage blanc et la vanille jusqu’à ce que l’appareil soit homogène.",
+    "Ajouter les ingrédients secs et mélanger doucement à l’aide d’une maryse jusqu’à ce que seuls quelques points de farine soient visibles. Ajouter les pépites de chocolat et mélanger doucement (gardez en un peu pour le dessus des muffins).",
+    "Répartir l’appareil uniformément dans les moules et saupoudrer de pépites de chocolat.",
+    "Enfourner les muffins et cuire pendant 10 min puis baisser la température à 175°C et cuire encore 5 à 10 min jusqu’à ce qu’un cure dent (ou la pointe d’un couteau) enfoncé au centre d’un muffin ressorte propre (avec peut-être un peu de chocolat fondu).",
+    "Sortir les muffins du four et les laisser refroidir 15 minutes avant de les transférer sur une grille afin qu’ils refroidissent complètement.",
+    "Régalez-vous ! Vous pouvez les conserver dans une boîte hermétique à température ambiante ou au réfrigérateur si vous souhaitez les conserver plus longtemps."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:30:40Z"
+}

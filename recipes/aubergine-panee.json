@@ -1,0 +1,73 @@
+{
+  "id": "aubergine-panee",
+  "title": "Aubergine panée",
+  "url": "https://freethepickle.fr/2024/05/27/aubergine-panee/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 45,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/05/Aubergine-panee-2-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "aubergine"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "paprika fumé"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "ail semoule"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": 80,
+      "unit": "ml",
+      "name": "lait végétal"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "chapelure"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "levure maltée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l’huile de friture"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 210°C.",
+    "Piquez la peau de l’aubergine avec une fourchette et enfournez 40min.",
+    "Laissez refroidir puis pelez l’aubergine avec les mains.",
+    "Dans une assiette creuse, mélangez la farine, le paprika, l’ail, le sel et le lait.",
+    "Dans une autre assiette, mélangez la chapelure et la levure maltée.",
+    "A l’aide d’une fourchette, aplatissez l’aubergine, sans couper le pédoncule.",
+    "Faites chauffez 2cm d’huile dans une poêle à bords",
+    "Enduisez-la de pâte sur les deux côtés. Puis passez-la dans la chapelure.",
+    "Faites-la frire des deux côtés jusqu’à ce qu’elle soit dorée, environ 6min de chaque côté.",
+    "Dégustez sur une sauce tomate aux herbes."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:56:04Z"
+}

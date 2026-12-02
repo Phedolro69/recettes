@@ -1,0 +1,77 @@
+{
+  "id": "caviar-d-aubergine-au-tahini-baba-ganoush",
+  "title": "Caviar d’aubergine au tahini (baba ganoush)",
+  "url": "https://freethepickle.fr/2023/08/18/caviar-daubergine-au-tahini-baba-ganoush/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 50,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/08/Caviar-a-legyptienne-4-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "aubergines"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon nouveau"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "petites gousses d’ail"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de jus de citron"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-s de tahini"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de cumin"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "paprika fumé"
+    },
+    {
+      "qty": 1,
+      "unit": "botte",
+      "name": "persil haché"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 200°C.",
+    "Lavez les aubergines, puis piquez la peau avec une fourchette.",
+    "Enfournez-les sur une plaque de cuisson pour 50min.",
+    "Optionnel : En fin de cuisson, allumez le grill de votre four et laissez la peau griller quelques minutes.",
+    "Epluchez les aubergines.",
+    "Placez les dans votre mixeur avec tous les autres ingrédients. Mixer jusqu’à obtenir une consistance lisse et légèrement mousseuse.",
+    "Ajustez l’assaisonnement.",
+    "Laissez le caviar reposer au moins 1h au frais avant de le servir avec des pitas, du pain ou des crudités.",
+    "Vous pouvez aussi le déguster dans un sandwich."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:53:51Z"
+}

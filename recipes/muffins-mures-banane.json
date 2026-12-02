@@ -1,0 +1,84 @@
+{
+  "id": "muffins-mures-banane",
+  "title": "Muffins Mûres Banane",
+  "url": "https://freethepickle.fr/2019/10/06/muffins-mures-banane-sans-gluten/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 35,
+  "totalTime": null,
+  "servings": 12,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/10/muffins-mure-7-of-10-scaled.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine de riz"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "fécule de maïs"
+    },
+    {
+      "qty": 45,
+      "unit": "g",
+      "name": "fécule de manioc ou tapioca"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de bicarbonate de soude"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 240,
+      "unit": "ml",
+      "name": "lait végétal"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "banane écrasée"
+    },
+    {
+      "qty": 125,
+      "unit": "ml",
+      "name": "huile de coco fondue ou d’huile de colza"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "mûres"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-c d’extrait de vanille"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "granola"
+    }
+  ],
+  "steps": [
+    "Dans un saladier, mélanger la farine, les fécules, le bicarbonate de soude et la levure et réserver.",
+    "Dans un grand saladier, mélanger le sucre, l'huile, la banane, l'extrait de vanille et le lait. Verser le mélange de farine au sur le mélange humide et utiliser une fourchette pour bien mélanger. Incorporer délicatement les mûres.",
+    "Préchauffer le four à 170 degrés et préparer les moules à muffins (j’utilise des moules en silicone que je ne graisse pas).",
+    "Verser la pâte dans les moules à muffins (environ au ¾). Saupoudrer chaque muffin de granola.",
+    "Cuire au four jusqu'à ce que les muffins deviennent brun doré et qu'un cure-dent puisse être inséré et en ressortir propre, environ 35 minutes (cela dépends de la taille de vos moules, si vos moules sont plutôt petit, cela peut prendre moins longtemps).",
+    "Retirer les muffins du four. Laisser refroidir les muffins de 5 à 10 minutes avant de les déguster !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:33:09Z"
+}

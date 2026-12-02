@@ -1,0 +1,63 @@
+{
+  "id": "crumble-aux-coing",
+  "title": "Crumble aux Coing",
+  "url": "https://freethepickle.fr/2020/11/14/crumble-aux-coings/",
+  "source": "freethepickle.fr",
+  "prepTime": 25,
+  "cookTime": 35,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/11/crumble-coings-4.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "gros coings"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "beurre doux"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "cassonade"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre doux froid"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "cassonade"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "amande effilées"
+    }
+  ],
+  "steps": [
+    "Éplucher et couper en quartier les coings. Les cuire 15 min dans l’eau bouillante.",
+    "Une fois pré-cuit, retirer le centre du coing et les découper en morceaux grossiers.",
+    "Dans une poêle, faire fondre 25g de beurre et ajouter les morceaux de coings et le sucre. Faire revenir à feu moyen-doux pendant 25 à 30 minutes.",
+    "Pendant ce temps, dans un saladier mélanger tous les ingrédients sauf beurre",
+    "Couper le beurre en petits morceaux et l’ajouter au mélange, mélanger du bout des doigts jusqu’à obtenir un crumble.",
+    "Préchauffer le four à 175°C.",
+    "Disposer les coings dans un moule et répartir le crumble sur la garniture.",
+    "Enfourner à mi-hauteur et cuire environ 35 à 40 min jusqu’à ce que le dessus soit un peu doré.",
+    "Retirer du four et laisser refroidir.",
+    "Servir tiède accompagné de glace à la vanille, d’un yaourt grec ou de crème fraîche épaisse."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:39:25Z"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "oeufs-cocotte-en-courgette",
+  "title": "Œufs cocotte en courgette",
+  "url": "https://freethepickle.fr/2023/09/22/oeufs-cocotte-en-courgette/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/09/Courgette-ronde-oeuf-cocotte-2-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "courgettes rondes"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "fromage frais"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "ciboulette hachée"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 2,
+      "unit": "tranche",
+      "name": "pain grillé"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 180°C.",
+    "Coupez les capuchons des courgettes et videz-les en ne laissant qu’environ 1cm de chair.",
+    "Gardez l’intérieur des courgettes au congélateur pour une soupe ou une sauce.",
+    "Placez les courgettes évidées dans un plat et salez. Enfournez 15min.",
+    "Sortez-les du four.",
+    "Déposez dans chaque courgette une càc de crème, une càc de fromage frais et une càc de ciboulette. Puis un œuf par-dessus.",
+    "Salez, poivrez, enfournez 15min.",
+    "Dégustez avec du pain grillé !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:54:22Z"
+}

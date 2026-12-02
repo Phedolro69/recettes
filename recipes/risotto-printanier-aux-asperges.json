@@ -1,0 +1,86 @@
+{
+  "id": "risotto-printanier-aux-asperges",
+  "title": "Risotto Printanier aux Asperges",
+  "url": "https://freethepickle.fr/2018/06/03/risotto-printanier-aux-asperges/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/08/risotto-asperges-8-of-101.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 15,
+      "unit": "",
+      "name": "asperges"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "petit pois"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "bouillon"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "oignons grelots émincés"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail hachées"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d'huile d'olive"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "riz arborio"
+    },
+    {
+      "qty": 15,
+      "unit": "cl",
+      "name": "vin blanc sec"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "belles c-à-s de ricotta"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "grana padano"
+    }
+  ],
+  "steps": [
+    "Éplucher les asperges et les couper à 3 cm de la tête.",
+    "Cuire à la vapeur les têtes d'asperges et les petits pois pendant 10 min. Réserver.",
+    "Faire bouillir un bon litre d'eau et ajouter le bouillon cube.",
+    "Émincer les oignons et hacher l'ail.",
+    "Couper les queues des asperges en rondelles d'un cm environ.",
+    "Dans une poêle à bords hauts faire revenir les oignons et l'ail dans un mélange d'huile d'olive et de beurre à feu moyen.",
+    "Baissez le feu à moyen/doux et ajouter les queues des asperges et le riz puis faire revenir jusqu'à ce que le riz soit translucide.",
+    "Ajouter le vin blanc tout en remuant sans arrêt jusqu'à ce qu'il soit complètement absorbé.",
+    "Puis verser une première louche de bouillon sur le riz, dès que le bouillon est quasi absorbé répéter l'opération. La cuisson prendra environ 20min. Remuer sans arrêt pour éviter que le riz n’accroche, cela garanti également une cuisson uniforme du riz.",
+    "Quand le riz est cuit, retirez du feu et ajouter les petits pois, la ricotta et le parmesan en mélangeant bien. Saler, poivrer.",
+    "Dans une poêle avec un peu de beurre, faire revenir les têtes d'asperges pendant 2 ou 3 min.",
+    "Servir le risotto, de préférence dans une assiette creuse, et disposer (joliment) les têtes d’asperges dessus.",
+    "Le petit plus : faites une huile au basilic ! Un petit filet de cette huile infusée apportera une touche originale et parfumée à ce risotto."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:24:58Z"
+}

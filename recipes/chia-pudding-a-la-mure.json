@@ -1,0 +1,46 @@
+{
+  "id": "chia-pudding-a-la-mure",
+  "title": "Chia Pudding à la Mûre",
+  "url": "https://freethepickle.fr/2018/10/10/chia-pudding-a-la-mure-vegan-et-sans-gluten/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/10/Chia-pudding-3-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "mûres + 25g pour la déco"
+    },
+    {
+      "qty": 240,
+      "unit": "ml",
+      "name": "lait d’amande"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "graines de chia"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de sirop d’érable ou d'agave"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-c d’amandes concassées"
+    }
+  ],
+  "steps": [
+    "Dans un saladier, écraser les mûres en utilisant une fourchette jusqu’à obtenir une purée.",
+    "Ajouter le lait, les graines de chia et le sirop d’érable. Mélanger et réserver au frais toute la nuit.",
+    "Servir dans une verrine ou un verre (en fonction de la quantité voulue). Saupoudrer d’amandes concassées (j’ai oublié cette étape avant de prendre les photos…) et déposer quelques mûres par dessus. Voilà !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:28:10Z"
+}

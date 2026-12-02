@@ -1,0 +1,50 @@
+{
+  "id": "pesto-de-roquette",
+  "title": "Pesto de Roquette",
+  "url": "https://freethepickle.fr/2018/10/12/pesto-de-roquette/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/10/Pesto-roquette-3-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "poignée",
+      "name": "roquette"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "amandes"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "parmesan"
+    },
+    {
+      "qty": 3,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 60,
+      "unit": "ml",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel, poivre"
+    }
+  ],
+  "steps": [
+    "Mixer tous les éléments ensemble jusqu’à obtenir la texture souhaitée (plus ou moins lisse).",
+    "C’est prêt ! Reserver au frais. Vous pouvez conserver le pesto quelques jours au frais."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:28:13Z"
+}

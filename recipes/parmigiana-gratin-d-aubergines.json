@@ -1,0 +1,90 @@
+{
+  "id": "parmigiana-gratin-d-aubergines",
+  "title": "Parmigiana (gratin d'aubergines)",
+  "url": "https://freethepickle.fr/2025/06/11/parmigiana-gratin-d-aubergines/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/06/parmigiana-gratin-daubergines.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "aubergines"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "origan"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "origan séché"
+    },
+    {
+      "qty": 700,
+      "unit": "g",
+      "name": "passata"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "vinaigre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "mozzarella"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "parmesan"
+    },
+    {
+      "qty": 10,
+      "unit": "feuille",
+      "name": "basilic"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à 210°C.",
+    "Coupez les aubergines en tranches d’environ 1,5 cm d’épaisseur.",
+    "Disposez-les sur des plaques de cuisson, arrosez-les d’un filet d’huile d’olive et saupoudrez d’origan.",
+    "Enfournez 25 min.",
+    "Pendant ce temps, émincez l’oignon et l’ail.",
+    "Faites-les revenir dans une casserole avec de l’huile d’olive pendant une dizaine de minutes à feu moyen, jusqu’à ce qu’ils deviennent translucides.",
+    "Ajoutez la passata, un petit verre d’eau, le vinaigre, un filet d’huile d’olive et du sel. Mélangez et laissez mijoter à feu doux pendant 15 min.",
+    "Cassez la mozzarella en morceaux dans un saladier. Râpez le parmesan, hachez le basilic, puis mélangez le tout.",
+    "Baissez le four à 200°C.",
+    "Dans un plat allant au four, étalez une couche de sauce tomate, une couche d’aubergines rôties, une couche de mélange de fromages, et recommencez jusqu’en haut du plat. Terminez par une couche de fromage.",
+    "Enfournez à 200°C pendant 30 min.",
+    "Laissez reposer quelques minutes avant de servir."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:01:38Z"
+}

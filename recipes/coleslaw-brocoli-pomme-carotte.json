@@ -1,0 +1,73 @@
+{
+  "id": "coleslaw-brocoli-pomme-carotte",
+  "title": "Coleslaw brocoli pomme carotte",
+  "url": "https://freethepickle.fr/2024/02/14/coleslaw-brocoli-pomme-carotte/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/02/Coleslaw-brocoli-4-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit brocoli ou 3 troncs de brocolis"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit oignon rouge"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques brins de ciboulette"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "graines de courge"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "mayonnaise ou de vegannaise"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "moutarde à grains"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "vinaigre de cidre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Pelez les troncs de brocolis si nécessaire (je ne pèle que les gros troncs).",
+    "Râpez le brocolis (fleurettes et troncs), la carotte et la pomme.",
+    "Émincez finement l’oignon et la ciboulette.",
+    "Mélangez dans un saladier avec le reste des ingrédients.",
+    "Et voilà !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:55:03Z"
+}

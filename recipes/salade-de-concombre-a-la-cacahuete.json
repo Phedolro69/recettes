@@ -1,0 +1,69 @@
+{
+  "id": "salade-de-concombre-a-la-cacahuete",
+  "title": "Salade de concombre à la cacahuète",
+  "url": "https://freethepickle.fr/2024/05/31/salade-de-concombre-a-la-cacahuete/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/05/Salade-concombre-cacahuete-4-of-4.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre de riz"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile de sésame"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "flocons de piment"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "grosse càs de beurre de cacahuète"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "concombre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "cébettes"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "cacahuètes crues"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "graines de sésame"
+    }
+  ],
+  "steps": [
+    "Mélangez tous les ingrédients de la sauce.",
+    "Émincez le concombre en très fines rondelles à l’aide d’une mandoline ou d’un couteau.",
+    "Emincez les cébettes (vert et blanc).",
+    "Faites griller les cacahuètes quelques minutes dans une poêle chaude. Puis concassez-le.",
+    "Assemblez tous les ingrédients de la salade.",
+    "Servez bien frais."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:56:13Z"
+}

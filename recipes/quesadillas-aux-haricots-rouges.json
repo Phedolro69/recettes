@@ -1,0 +1,82 @@
+{
+  "id": "quesadillas-aux-haricots-rouges",
+  "title": "Quesadillas aux Haricots Rouges",
+  "url": "https://freethepickle.fr/2018/09/04/quesadillas-vegetariennes/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/09/img_6783.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tortillas au maïs"
+    },
+    {
+      "qty": 2,
+      "unit": "poignée",
+      "name": "cheddar râpé"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "haricots rouges cuits"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron rouge ou jaune ou moitié, moitié en lamelles"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "oignon en lamelles"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail hachée"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-c de cumin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de paprika"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de piment"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "c-à-s d'eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel, poivre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jus d'1/2 citron vert"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques branches de coriandre"
+    }
+  ],
+  "steps": [],
+  "tags": [],
+  "addedAt": "2026-12-02T15:27:11Z"
+}

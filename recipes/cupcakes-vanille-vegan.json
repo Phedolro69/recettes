@@ -1,0 +1,86 @@
+{
+  "id": "cupcakes-vanille-vegan",
+  "title": "Cupcakes Vanille Vegan",
+  "url": "https://freethepickle.fr/2021/07/14/cupcakes-vanille-vegan/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 12,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/07/Cupcakes-14-juillet-3.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 260,
+      "unit": "ml",
+      "name": "lait d’amande"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "vinaigre de cidre"
+    },
+    {
+      "qty": 220,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 180,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "levure"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": 80,
+      "unit": "ml",
+      "name": "huile neutre"
+    },
+    {
+      "qty": 1.5,
+      "unit": "",
+      "name": "extrait de vanille"
+    },
+    {
+      "qty": 180,
+      "unit": "g",
+      "name": "mascarpone"
+    },
+    {
+      "qty": 250,
+      "unit": "ml",
+      "name": "crème liquide entière 30%mg"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fruits rouges"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 175°C et disposer des caissettes en papier dans un moule à muffin (j’ai investi dans un moule à 12 muffins, c’est trop cool).",
+    "Dans un bol, mélanger le lait d’amande et le vinaigre de cidre de pomme. Réserver pendant quelques minutes, le mélange va épaissir.",
+    "Dans un saladier, mélanger la farine, le sucre, la levure chimique et le sel.",
+    "Verser ensuite le mélange lait/vinaigre, l'huile de colza et la vanille. Mélanger jusqu'à ce que tout soit bien incorporé.",
+    "Remplir les moules aux ¾, enfourner et cuire au four pendant 20 minutes, ou jusqu'à ce qu'un cure-dent en ressorte propre.",
+    "Dans un cul de poule (petite astuce, mettre le cul de poule 15/20min au congélateur avant de préparer la chantilly) mélanger la crème liquide bien froide avec le mascarpone froid et le sucre glace. Le but étant de délayer le mascarpone dans la crème.",
+    "A l’aide d’un batteur électrique ou dans d’un robot, monter la chantilly, doucement au début et plus rapidement lorsqu’elle commence à épaissir. La chantilly est prête lorsqu’elle est bien épaisse et qu’elle forme un bec au bout du fouet. Réserver au frais.",
+    "Laisser refroidir complètement, puis garnir avec de la chantilly ou le glaçage végane de votre choix, décorer avec des fruits rouges frais."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:42:40Z"
+}

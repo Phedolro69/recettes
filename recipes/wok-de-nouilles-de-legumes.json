@@ -1,0 +1,100 @@
+{
+  "id": "wok-de-nouilles-de-legumes",
+  "title": "Wok de Nouilles de Légumes",
+  "url": "https://freethepickle.fr/2018/09/17/wok-de-nouilles-de-legumes/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 10,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/09/Wok-nouilles-légumes-2-of-5.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "nouille soba"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "patate douce de taille moyenne/grosse"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "carottes"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "belle courgette ou 2 petites"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c de sésame"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet de jus de citron verts"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit oignon nouveau émincé"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "piment concassé"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s beurre de cacahuète"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de miel"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-s sauce soja"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’huile de sésame"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de gingembre frais"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’un citron vert"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "petites gousse d’ail"
+    }
+  ],
+  "steps": [
+    "Pour la sauce : mettre tous les ingrédients dans un mixeur. Mixer jusqu’à ce que la sauce soit lisse et ajuster l'assaisonnement avec la sauce soja.",
+    "Faire cuire les nouilles dans grand volume d’eau bouillante, une minute de moins que les indications du paquet. Egoutter et passer sous l’eau froide pour stopper la cuisson. Réserver.",
+    "A l’aide d’un spiraliseur, faire des spaghetti de courgette, patate douce et de carotte.",
+    "Dans un wok, à feu vif, cuire les spaghetti de patate douce avec un splash d’eau environ 6/7 minutes en les remuant délicatement tout du long. Ils doivent commencer à être tendre.",
+    "Ajouter les carottes, mélanger et 1 min après la courgette. Laisser cuire environ 2min. Les légumes doivent être tendre et croquant à la fois.",
+    "Ajouter les nouilles soba dans le wok ainsi que la sauce puis mélanger et éteindre le feu.",
+    "Servir immédiatement et garnir d’oignons, de sésame et de piment (pour les plus chauds d’entre vous) avec un petit filet de citron vert !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:27:28Z"
+}

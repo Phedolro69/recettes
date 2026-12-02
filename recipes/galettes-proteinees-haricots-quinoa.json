@@ -1,0 +1,78 @@
+{
+  "id": "galettes-proteinees-haricots-quinoa",
+  "title": "Galettes protéinées haricots quinoa",
+  "url": "https://freethepickle.fr/2023/09/23/galettes-proteinees-haricots-quinoa/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/09/Galettes-haricots-rouges-quinoa-poivrons-3-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit oignon"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "poivron rouge 70g"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "paprika fumé"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cumin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "haricots rouges"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "quinoa"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "chapelure"
+    }
+  ],
+  "steps": [
+    "Passez l’oignon, le demi poivron et l’ail au mixeur. Puis faire revenir dans une poêle à feu moyen avec l’huile d’olive.",
+    "Ajouter les épices et faire revenir 10min. Ajouter les haricots rouges puis retirer du feu.",
+    "Faire cuire le quinoa en suivant les instructions du paquet. Égoutter.",
+    "Dans un saladier, mélanger tous les ingrédients et former 4 galettes.",
+    "Faire chauffer une poêle avec un généreux fond d’huile et y faire cuire les galettes 5min de chaque côté."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:54:25Z"
+}

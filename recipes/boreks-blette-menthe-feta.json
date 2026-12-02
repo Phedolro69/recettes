@@ -1,0 +1,73 @@
+{
+  "id": "boreks-blette-menthe-feta",
+  "title": "Boreks blette menthe feta",
+  "url": "https://freethepickle.fr/2024/04/27/boreks-blette-menthe-feta/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 15,
+  "totalTime": null,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/04/Borek-blette-feta-menthe-6-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "blettes"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 4,
+      "unit": "branche",
+      "name": "menthe"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": 3,
+      "unit": "feuille",
+      "name": "filo"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l’huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "miel"
+    }
+  ],
+  "steps": [
+    "Émincez très finement les blettes.",
+    "Faites-les revenir 10 à 15min dans une poêle avec 1 càs d’huile et la gousse d’ail pressée.",
+    "Hachez les feuilles de menthe.",
+    "Dans un bol, mélangez l'œuf, la feta émiettée et la menthe.",
+    "Ajoutez les blettes cuites et mélangez bien.",
+    "Préchauffez le four à 190°C.",
+    "Coupez les feuilles de filo en deux dans la largeur.",
+    "À l’aide d’un pinceau, badigeonnez la moitié du rectangle avec de l’huile. Repliez la feuille de filo sur elle-même, l’huile au milieu.",
+    "Posez le rectangle devant vous. Le côté le plus petit vers vous.",
+    "Déposez la farce sur un extrémité à 1cm du bord environ.",
+    "Pliez les côtés latéraux puis roulez le borek.",
+    "Déposez les boreks sur la plaque de cuisson et passez le pinceau d’huile dessus.",
+    "Saupoudrez de graines de sésame.",
+    "Enfournez 15min.",
+    "Versez un filet de miel sur les boreks avant de servir."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:55:57Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "crepes-a-la-biere",
+  "title": "Crêpes à la bière",
+  "url": "https://freethepickle.fr/2021/02/01/crepes-a-la-biere/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 2,
+  "totalTime": null,
+  "servings": 10,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/01/Crepes-1-of-6.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sucre"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "beurre salé fondu"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 120,
+      "unit": "ml",
+      "name": "bière"
+    },
+    {
+      "qty": 200,
+      "unit": "ml",
+      "name": "lait"
+    }
+  ],
+  "steps": [
+    "Dans un grand saladier mélanger la farine, le sucre et le beurre.",
+    "Ajouter les oeufs un à un en mélangeant bien. Puis ajouter la bière toujours en mélangeant bien.",
+    "Enfin verser le lait petit à petit en mélangeant à chaque fois pour éviter que des grumeaux se forment.",
+    "Dans une poêle anti adhésive bien chaude, verser un mini filet d’huile ou une mini noisette de beurre (ou rien) et étaler. Verser un peu moins d’une louche de pâte et bien répartir sur toute la surface.",
+    "Baisser à feu moyen et laisser cuire environ 1 minute, puis retourner la crêpe et cuire encore 1 minute.",
+    "Et de une ! Répéter l’opération jusqu’à ce qu’il n’y ait plus de pâte. Les crêpes sont prêtes !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:40:19Z"
+}

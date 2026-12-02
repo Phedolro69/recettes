@@ -1,0 +1,72 @@
+{
+  "id": "sauce-sweet-chili-maison",
+  "title": "Sauce Sweet Chili Maison",
+  "url": "https://freethepickle.fr/2021/11/29/sauce-sweet-chili-maison/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 10,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/11/Sweet-Chili-Sauce-5-of-8.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "poivron rouge ou de piment rouge doux"
+    },
+    {
+      "qty": 6,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "piment concassé"
+    },
+    {
+      "qty": 30,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 80,
+      "unit": "ml",
+      "name": "vinaigre de riz"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "sucre de fleur de palmier de kampong speu"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "fécule de maïs ou de tapioca"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Coupez le poivron grossièrement. Epluchez et coupez grossièrement les gousses d’ail.",
+    "Mixez le poivron, l’ail, le piment et l’eau par à-coups. Vous devez vous arrêter avant d’avoir une texture lisse. On cherche plutôt à avoir des morceaux de la taille d’une graine de poivron.",
+    "Transférez la préparation dans une casserole. Faites chauffer jusqu’à avoir des petits bouillons, puis versez le vinaigre, le sel et le sucre de fleurs de palmier.",
+    "Laissez cuire à petits bouillons 5 min.",
+    "Mélangez la fécule avec 2 càs d’eau froide. Versez dans la casserole et mélangez.",
+    "Laissez encore cuire à petits bouillons pendant une à 2min. Quand la préparation commence à épaissir, retirer du feu.",
+    "Laissez refroidir et versez dans un bocal.",
+    "Se conserve plusieurs semaines dans un bocal fermé hermétiquement au frais.",
+    "Cette sauce sweet chili peut accompagner vos fritures, nems, onions rings, riz etc…"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:44:24Z"
+}

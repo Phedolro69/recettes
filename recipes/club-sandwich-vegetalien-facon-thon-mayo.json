@@ -1,0 +1,90 @@
+{
+  "id": "club-sandwich-vegetalien-facon-thon-mayo",
+  "title": "Club Sandwich Végétalien façon thon/mayo",
+  "url": "https://freethepickle.fr/2019/09/02/club-sandwich-vegan-facon-thon-mayo/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/09/Club-sandwich-vegan-8-of-8-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "pois chiches cuits et égouttés"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit oignon rouge"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "c-à-s de mayo vegan"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-c de moutarde à l’ancienne"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de vinaigre de cidre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c d’aneth fraîche hachée finement"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-c de câpres hachées finement"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c-à-c de cornichons hachés finement"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 4,
+      "unit": "tranche",
+      "name": "pain de mie complet toastées"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tomate coupée en rondelle"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "avocat en tranches"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "oignon rouge coupé en fines rondelles"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques feuilles de salade"
+    }
+  ],
+  "steps": [
+    "Écraser grossièrement les pois chiches dans un bol. Ajouter tous les autres ingrédients et bien mélanger. Goûter, et ajuster l'assaisonnement.",
+    "Vous pouvez à présent monter votre sandwich !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:32:38Z"
+}

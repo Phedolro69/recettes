@@ -1,0 +1,62 @@
+{
+  "id": "compotee-de-cerise",
+  "title": "Compotée de Cerise",
+  "url": "https://freethepickle.fr/2020/06/21/compotee-de-cerise/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 10,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/06/Compotée-cerises-5-of-5-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 675,
+      "unit": "g",
+      "name": "cerises dénoyautées"
+    },
+    {
+      "qty": 60,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 130,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 1.5,
+      "unit": "c. à soupe",
+      "name": "fleur de maïs"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "extrait de vanille"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "extrait d’amande amère"
+    }
+  ],
+  "steps": [
+    "Dénoyauter vos cerises avec dénoyauteur ou à la main !",
+    "Dans une grande casserole, verser les cerises, l’eau, le jus de citron, la fleur de maïs et le sel. Mélanger et porter à ébullition sur feu moyen moyen, puis baisser le feu. Laisser mijoter 10 à 15 minutes à feu doux, tout en mélangeant fréquemment.",
+    "Retirer du feu et ajouter les extraits de vanille et d’amande, mélanger.",
+    "C’est prêt ! Transvaser dans des pots de confiture ou des bocaux en verre. Se conserve au réfrigérateur une bonne semaine. Sinon vous pouvez en faire des conserves en les stérilisant."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:36:59Z"
+}

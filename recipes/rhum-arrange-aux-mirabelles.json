@@ -1,0 +1,43 @@
+{
+  "id": "rhum-arrange-aux-mirabelles",
+  "title": "Rhum arrangé aux mirabelles",
+  "url": "https://freethepickle.fr/2025/08/23/rhum-arrange-mirabelles/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/08/Rhum-arrange-mirabelles-1-of-1.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "mirabelles"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "vanille"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "sucre de canne"
+    },
+    {
+      "qty": 75,
+      "unit": "cl",
+      "name": "rhum blanc minimum 50°"
+    }
+  ],
+  "steps": [
+    "Dénoyautez les mirabelles.",
+    "Versez le sucre et le rhum dans une bouteille et mélangez pour dissoudre le sucre.",
+    "Ajoutez les mirabelles et la vanille.",
+    "Fermez la bouteille.",
+    "Laissez reposer au moins 3 mois avant de déguster."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:02:54Z"
+}

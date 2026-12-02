@@ -1,0 +1,72 @@
+{
+  "id": "sauce-tomate-maison-aux-tomates-fraiches",
+  "title": "Sauce tomate maison aux tomates fraîches",
+  "url": "https://freethepickle.fr/2025/10/07/sauce-tomate-maison-aux-tomates-fraiches/",
+  "source": "freethepickle.fr",
+  "prepTime": null,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 10,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/10/sauce-tomate-maison-aux-tomates-fraiches-free-the-pickleSauce-tomate-maison-tomates-fraiches-1-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "kg",
+      "name": "tomates fraîches mûres"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oignons"
+    },
+    {
+      "qty": 5,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "origan sec"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques branches de basilic frais"
+    }
+  ],
+  "steps": [
+    "Coupez les tomates en gros morceaux.",
+    "Passez l’oignon et l’ail au mixeur.",
+    "Faites chauffer un faitout avec l’huile d’olive.",
+    "Faites-y revenir l’oignon et l’ail avec le laurier pendant 7-8min.",
+    "Ajoutez les tomates, le sucre, l’origan et le sel. Remuez puis couvrez.",
+    "Laissez mijoter 45min à feu doux, mélangez de temps en temps.",
+    "Quand les tomates sont complètement défaites, enlevez les feuilles de laurier puis mixez la préparation à l’aide d’un mixeur plongeant.",
+    "Ajoutez les feuilles de basilic et laissez mijoter encore quelques minutes.",
+    "C’est prêt."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:03:26Z"
+}

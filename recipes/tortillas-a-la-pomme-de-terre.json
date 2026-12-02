@@ -1,0 +1,44 @@
+{
+  "id": "tortillas-a-la-pomme-de-terre",
+  "title": "Tortillas à la Pomme de Terre",
+  "url": "https://freethepickle.fr/2020/03/26/tortillas-a-la-pomme-de-terre-vegan/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/03/Tortillas-pommedeterre-4-of-5-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "farine de blé"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu d’huile végétale pour la cuisson"
+    }
+  ],
+  "steps": [
+    "Éplucher et couper les pommes de terre en morceaux et les faire cuire à la vapeur (ou à l’eau bouillante) jusqu’à ce qu’elles soient tendres (environ 20min).",
+    "Laisser refroidir, puis réduire les pommes de terre en purée bien fine, ajouter le sel.",
+    "Ajoutez progressivement la farine et pétrissez à la main jusqu’à ce qu’une boule se forme. La pâte ne doit plus coller. Nous avons utilisé environ 80g de farine, mais ajustez la quantité en fonction de la texture de vos pommes de terre.",
+    "Formez 6 boules de pâtes de taille identique, puis étalez-les (en forme de disque) à l’aide d’un rouleau à pâtisserie.",
+    "Faire chauffer une poêle à feu moyen fort (7/10), y verser un peu d’huile et y faire cuire votre première tortilla, environ 3min de chaque côté. Recommencer !",
+    "Gardez les tortillas ainsi cuites dans un torchon propre afin qu’elles ne sèchent pas."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:35:20Z"
+}

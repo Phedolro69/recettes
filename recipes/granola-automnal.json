@@ -1,0 +1,89 @@
+{
+  "id": "granola-automnal",
+  "title": "Granola Automnal",
+  "url": "https://freethepickle.fr/2019/11/03/granola-automnal/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 50,
+  "totalTime": null,
+  "servings": 12,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/11/Granola-automne-8-of-10-scaled.jpg",
+  "category": "petit-déjeuner",
+  "ingredients": [
+    {
+      "qty": 270,
+      "unit": "g",
+      "name": "flocons d’avoine"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "graines de courge"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "graines de tournesol"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "quinoa"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "noix de pécan"
+    },
+    {
+      "qty": 1.5,
+      "unit": "",
+      "name": "c-à-c de cannelle"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "c-à-c de noix de muscade"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "c-à-c de gingembre moulu"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "c-à-c de clous de girofle moulus"
+    },
+    {
+      "qty": 60,
+      "unit": "ml",
+      "name": "sirop d’érable"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "compote de pomme"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d’huile de coco fondue"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "optionnel chips de pomme en morceaux"
+    }
+  ],
+  "steps": [
+    "Dans un grand saladier, mélanger tous les ingrédients secs.",
+    "Ajouter ensuite le sirop d’érable, la compote et l’huile de coco liquide et bien mélanger.",
+    "Préchauffer le four à 150°C.",
+    "Etaler le granola sur une plaque allant au four recouverte de papier cuisson.",
+    "Enfourner et cuire pendant 50 min à 1h, en mélangeant toutes les 15min. Le granola doit être sec et croustillant.",
+    "Une fois cuit, laisser refroidir le granola et y ajouter les morceaux de chips de pomme. Le granola se conserve dans des pots hermétique."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:33:31Z"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "buns-vegans-a-la-patate-douce",
+  "title": "Buns Vegans à la Patate Douce",
+  "url": "https://freethepickle.fr/2020/08/21/buns-vegans-a-la-patate-douce/",
+  "source": "freethepickle.fr",
+  "prepTime": 40,
+  "cookTime": 17,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/08/Buns-patate-douce-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 270,
+      "unit": "g",
+      "name": "patate douce"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure boulangère sèche"
+    },
+    {
+      "qty": 180,
+      "unit": "ml",
+      "name": "lait d’amande tiède"
+    },
+    {
+      "qty": 550,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-c de sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de lait d’amande"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de graines de sésame"
+    }
+  ],
+  "steps": [
+    "Épluchez et coupez la patate douce en dés et faites la cuire à la vapeur une bonne vingtaine de minute (ou jusqu’à ce qu’elle soit bien molle). La réduire en purée bien lisse.",
+    "Laissez refroidir.",
+    "Délayer la levure avec le sucre dans le lait tiède (ni trop chaud ni trop froid). Couvrir avec un torchon propre et laissez reposer 10 min. La levure va mousser.",
+    "Dans le bol de votre robot pâtissier ou dans un saladier, verser la farine, le sel et l&#039;huile. Mélanger. Puis la purée de patate douce et lancez le robot (équipé du crochet) à faible vitesse et ajoutez progressivement le mix de levure.",
+    "Pétrissez à vitesse moyenne 5min, puis à plus grande vitesse 5 min de plus. Si vous pétrissez à la main, comptez une quinzaine de minutes de pétrissage énergique.",
+    "La pâte est assez mouillée, c’est normal. Décollez la pâte des parois et ramenez la vers le centre. Couvrir avec le torchon et laissez reposer 2h dans un endroit sec et chaud.",
+    "Couvrir une plaque de cuisson avec du papier cuisson.",
+    "Dégazer la pâte avec le repliant 2 fois sur elle-même. Puis séparez la en 8 pâtons égaux.",
+    "Formez de belles boules, et disposez les sur la plaque et couvrir avec le torchon.",
+    "Laissez pousser encore 1h.",
+    "Préchauffez le four à 200 degrés.",
+    "Avec un pinceau, badigeonnez le dessus des buns avec du lait d’amande puis saupoudrez de graines de sésame.",
+    "Enfournez à mi-hauteur 17min."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:37:58Z"
+}

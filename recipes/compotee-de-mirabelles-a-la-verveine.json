@@ -1,0 +1,47 @@
+{
+  "id": "compotee-de-mirabelles-a-la-verveine",
+  "title": "Compotée de mirabelles à la verveine",
+  "url": "https://freethepickle.fr/2025/08/25/compotee-mirabelles-verveine/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/08/Compotee-mirabelle-verveine-7-of-8.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "mirabelles"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "verveine"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Dénoyautez les mirabelles et mettez-les dans une casserole avec le sucre, le jus de citron, les branches de verveine si vous en utilisez et l’eau.",
+    "Faites mijoter à petit feu pendant 30 minutes jusqu’à ce que les fruits se défassent.",
+    "Mettez la compotée en bocaux.",
+    "Vous pouvez la congeler ou la conserver au réfrigérateur et la consommer dans les 2 à 3 semaines."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:02:40Z"
+}

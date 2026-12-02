@@ -1,0 +1,88 @@
+{
+  "id": "galettes-de-tomate-facon-tomatokeftedes",
+  "title": "Galettes de tomate façon tomatokeftedes",
+  "url": "https://freethepickle.fr/2024/06/25/galettes-de-tomate-facon-tomatokeftedes/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 10,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/06/Tomatokeftedes-aneth-1-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "tomates"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "oignon rouge"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit piment"
+    },
+    {
+      "qty": 10,
+      "unit": "branche",
+      "name": "aneth"
+    },
+    {
+      "qty": 10,
+      "unit": "branche",
+      "name": "persil plat"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "origan"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": 160,
+      "unit": "g",
+      "name": "yaourt grec"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": 5,
+      "unit": "branche",
+      "name": "aneth"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Détaillez les tomates, l’oignon et le piment en petits dés. Hachez finement les herbes.",
+    "Dans un saladier, mélangez tous les ingrédients des galettes. Ajustez la quantité de farine en fonction de la consistance de votre mélange. Il doit être suffisamment collant pour ne pas se défaire quand vous en prélèvez une grosse cuillère à soupe.",
+    "Préparez la sauce : mélangez le yaourt, la feta émiettée, l’ail pressé et l’aneth haché.",
+    "Faites chauffer ½ cm d’huile dans une poêle. Y déposer une grosse cuillère à soupe de préparation et aplatissez-la avec le dos de la cuillère. Répétez l’opération en fonction de la taille de votre poêle. Retournez les galettes quand elles sont bien dorées (comptez env 5-6min).",
+    "Servez immédiatement avec la sauce."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:56:28Z"
+}

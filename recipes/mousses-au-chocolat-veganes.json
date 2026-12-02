@@ -1,0 +1,38 @@
+{
+  "id": "mousses-au-chocolat-veganes",
+  "title": "Mousses au Chocolat Véganes",
+  "url": "https://freethepickle.fr/2019/06/16/mousses-au-chocolat-veganes/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/01/mousse-chocolat-aquafaba-3-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "aquafaba"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat noir vegan"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Faire fondre le chocolat au bain marie. Attention le chocolat ne doit pas trop chauffer pour ne pas devenir grumeleux. L’eau du bain marie ne doit pas bouillir, seulement être bien chaude.",
+    "Monter l’aquafaba en neige avec un batteur électrique (comme pour des blanc d’oeufs). Cela prend un peu plus longtemps que pour des oeufs, environ 10min et l’aquafaba montée en niege ne sera pas aussi compacte que les blancs d’oeufs. Elle sera bien mousseuse.",
+    "Le chocolat fondu doit être tiède quand vous faites le mélange.",
+    "Incorporer petit à petit et avec précaution l’aquafaba dans le chocolat. Remuer doucement en faisant attention de ne pas “casser” les bulles de l’aquafaba. Le mélange parait assez liquide, c’est normal.",
+    "Verser la préparation dans 4 pots (à yaourt ou des verres) et mettre au frigo au minimum 1h. Cela permet une bonne prise des mousses !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:32:06Z"
+}

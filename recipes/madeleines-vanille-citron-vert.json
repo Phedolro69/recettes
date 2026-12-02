@@ -1,0 +1,90 @@
+{
+  "id": "madeleines-vanille-citron-vert",
+  "title": "Madeleines Vanille Citron Vert",
+  "url": "https://freethepickle.fr/2018/09/28/madeleines-vanille-citron-vert/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 10,
+  "totalTime": 25,
+  "servings": 24,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/09/Madeleines-3-of-5.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 135,
+      "unit": "g",
+      "name": "beurre doux"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 140,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 5,
+      "unit": "g",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c rase de fleur de sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’huile de tournesol"
+    },
+    {
+      "qty": 50,
+      "unit": "ml",
+      "name": "lait végétal"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-c de zestes de citron vert"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de jus de citron vert"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de miel liquide"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "c-à-c de poudre de gousse de vanille ou 1 gousse de vanille"
+    }
+  ],
+  "steps": [
+    "Faire fondre le beurre et le laisser tiédir.",
+    "Dans un saladier, battez les oeufs avec le sucre jusqu’à obtenir un début d'émulsion.",
+    "Ajouter la farine tamisée avec la levure et la fleur de sel et mélanger juste assez pour incorporer la farine.",
+    "Ajouter l’huile, puis le lait et mélanger.",
+    "Ajouter ensuite les zestes et le jus de citron vert, le miel, les graines de gousse de vanille et mélanger.",
+    "Ajouter le beurre fondu et tiédi puis mélanger.",
+    "Déposer du film étirable sur la surface du mélange et réserver au frais pendant une nuit ou idéalement 24h.",
+    "Beurrer les moules (si en métal, pas la peine pour des moules en silicone).",
+    "Remplir les moules à 90% puis réserver de nouveau au frais pendant 1 heure.",
+    "Préchauffer votre four à 180°C.",
+    "Enfourner et laisser cuire 10-12 min.",
+    "Démouler immédiatement sur une grille."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:27:58Z"
+}

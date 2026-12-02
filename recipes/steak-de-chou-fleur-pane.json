@@ -1,0 +1,82 @@
+{
+  "id": "steak-de-chou-fleur-pane",
+  "title": "Steak de Chou-Fleur pané",
+  "url": "https://freethepickle.fr/2022/11/10/steak-de-chou-fleur-pane/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 60,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/11/Steak-de-chou-fleur-pane-1-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "belles tranches de chou fleur"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "paprika fumé"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "ail en poudre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "oignon en poudre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "belles pincées de sel"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "chapelure"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "levure maltée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 190°C et préparer une plaque de cuisson en la couvrant de papier cuisson.",
+    "Mélanger tous les ingrédients de la pâte dans un petit saladier.",
+    "Mélanger les ingrédients de la panure dans un bol et transférer dans une assiette creuse.",
+    "Enlever les feuilles du chou-fleur, puis le retourner pour voir son tronc.",
+    "Couper 2 tranches d’environ 1cm d’épaisseur (ou un peu plus) dans le centre du chou-fleur. Pour que les “steaks” tiennent, il faut les couper dans le tronc.",
+    "Recouvrir complètement les steaks d’une grosse couche de pâte, puis les passer dans la panure. Ils doivent être complètement recouverts.",
+    "Les déposer sur la plaque de cuisson et enfourner à mi-hauteur pour 30min.",
+    "Sortir la plaque du four puis badigeonner les 2 faces d’huile d’olive à l’aide d’un pinceau. Retourner les steaks et enfourner à nouveau pour 30min.",
+    "Servir avec l’accompagnement et la sauce de votre choix !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:51:00Z"
+}

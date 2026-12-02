@@ -1,0 +1,58 @@
+{
+  "id": "fava-grecque-puree-de-pois-casses",
+  "title": "Fava grecque (purée de pois cassés)",
+  "url": "https://freethepickle.fr/2022/07/23/fava-grecque-puree-de-pois-casses/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 45,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/07/Fava-2-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "pois cassés secs"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "bicarbonate de soude"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon jaune"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": 700,
+      "unit": "ml",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Faire tremper les pois cassés dans un grand volume d’eau avec une càc de bicarbonate de soude pendant minimum 4h, idéalement toute une nuit.",
+    "Jeter l’eau de trempage et rincer les pois.",
+    "Hacher grossièrement l’oignon et le faire revenir dans une casserole avec l’huile d’olive et le thym pendant 3-4min.",
+    "Ajouter les pois cassés et l’eau.",
+    "Porter à ébullition, puis baisser le feu pour obtenir de petits bouillons. Couvrir.",
+    "Laisser cuire entre 40min et 1h. Le temps de cuisson dépend de la taille des pois et de la durée de trempage. C’est prêt quand les pois sont tendres.",
+    "Ajouter de l’eau en cours de cuisson si nécessaire.",
+    "Une fois que les pois sont cuits, il ne devrait pas rester beaucoup d’eau.",
+    "Mixer avec un mixeur plongeant jusqu’à obtenir une texture lisse.",
+    "Vous pouvez déguster la fava avec un peu d’huile d’olive, d’oignon rouge et de câpres."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:49:20Z"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "tarte-fine-tomate-halloumi",
+  "title": "Tarte fine tomate halloumi",
+  "url": "https://freethepickle.fr/2024/07/02/tarte-fine-tomate-halloumi/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/07/Tarte-fine-tomate-halloumi-8-of-8.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "tomates"
+    },
+    {
+      "qty": 225,
+      "unit": "g",
+      "name": "halloumi"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "rouleau de pâte feuilletée"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "tapenade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "origan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sésame"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques feuilles de basilic"
+    }
+  ],
+  "steps": [
+    "Coupez les tomates et le halloumi en fines rondelles.",
+    "Préchauffer le four à 190°C.",
+    "Déroulez la pâte sur une plaque de cuisson.",
+    "Répartissez la tapenade sur le fond, en laissant environ 1cm de bords.",
+    "Déposez les tomates et le halloumi par-dessus.",
+    "Versez un filet d’huile d’olive.",
+    "Saupoudrez d’origan et de sésame.",
+    "Enfournez 25min.",
+    "Laissez refroidir.",
+    "Servez tiède ou froid avec quelques feuilles de basilic."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:56:39Z"
+}

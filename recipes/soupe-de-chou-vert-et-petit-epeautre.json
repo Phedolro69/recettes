@@ -1,0 +1,87 @@
+{
+  "id": "soupe-de-chou-vert-et-petit-epeautre",
+  "title": "Soupe de Chou Vert et Petit Epeautre",
+  "url": "https://freethepickle.fr/2021/12/26/soupe-de-chou-vert-et-petit-epeautre/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 40,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/12/Soupe-chou-vert-epautre-1-of-3.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "chou vert"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "carottes"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "céleri"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 200,
+      "unit": "ml",
+      "name": "coulis de tomate"
+    },
+    {
+      "qty": 800,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouillon cube"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sucre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "petit épeautre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron jaune"
+    }
+  ],
+  "steps": [
+    "Faites bouillir un grand volume d’eau avec une pincée de gros sel pour faire blanchir le chou et le rendre plus digeste.",
+    "Commencez par retirer la tige centrale du chou, puis coupez le en morceaux et émincez le assez finement.",
+    "Plongez le chou dans la casserole et le faire blanchir pendant 4min.",
+    "Egouttez, réservez.",
+    "Emincez l’oignon, les carottes et la branche de céleri.",
+    "Dans la même casserole, faire chauffer l’huile d’olive et y faire revenir les légumes émincées pendant 5min.",
+    "Ajoutez le chou, le coulis de tomate, l’eau, le bouillon cube, le sucre et le petit épeautre.",
+    "Portez à ébullition puis baissez le feu et couvrez. Laissez cuire 40min. C’est prêt quand l’épeautre est tendre.",
+    "Servez avec un filet de jus de citron et un filet d’huile d’olive."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:45:37Z"
+}

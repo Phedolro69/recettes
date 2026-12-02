@@ -1,0 +1,75 @@
+{
+  "id": "tomatoes-feta-and-crispy-zaatar-pitas",
+  "title": "Tomatoes, Feta and crispy Zaatar Pitas",
+  "url": "https://freethepickle.fr/en/2024/09/05/feta-tomatoes-and-crispy-zaatar-pitas/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/09/Tomate-creme-de-feta-pita-grillee-au-zaatar-2-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pitas"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "zaatar"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "olive oil"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "greek yogurt"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "feta cheese"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "cloves garlic"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "a little water"
+    },
+    {
+      "qty": 7,
+      "unit": "",
+      "name": "tomatoes"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "kalamata olives"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thyme"
+    }
+  ],
+  "steps": [
+    "Preheat oven to 200°C.",
+    "Cut the pitas in half.",
+    "Place on a baking sheet and cover with zaatar.",
+    "Drizzle a generous amount of olive oil over each pita and place in the oven at 15°C.",
+    "Mix the yoghurt, crumbled feta and pressed garlic cloves in a bowl. Mix well. Dilute with a little water if necessary.",
+    "Spread the feta cream on the plates.",
+    "Slice the tomatoes and place them on top of the feta, along with the olives, thyme and broken pitas."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:56:51Z"
+}

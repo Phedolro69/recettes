@@ -1,0 +1,75 @@
+{
+  "id": "veloute-d-asperges-blanches-super-cremeux",
+  "title": "Velouté d’asperges blanches super crémeux",
+  "url": "https://freethepickle.fr/2023/05/11/veloute-dasperges-blanches-super-cremeux/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/05/Veloute-asperges-blanches-2-of-2.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 700,
+      "unit": "g",
+      "name": "asperges blanches"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "pommes de terre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "échalotes"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "bouillon cube de légumes"
+    },
+    {
+      "qty": 300,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 75,
+      "unit": "ml",
+      "name": "crème végétale"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques branches de ciboulette"
+    }
+  ],
+  "steps": [
+    "Rincer les asperges. Couper la partie dure de la tige. Éplucher les tiges des asperges. Les couper en tronçons et réserver les têtes des asperges.",
+    "Éplucher et couper les échalotes, l’ail et les pommes de terre en dés.",
+    "Faire chauffer l’huile d’olive dans une petite casserole et y faire revenir tous les légumes pendant 5min.",
+    "Ajouter le bouillon cube et l’eau, couvrir et laisser mijoter à feu doux une vingtaine de minutes. Ajouter la crème liquide et mixer jusqu’à obtenir une consistance lisse et onctueuse. Saler, poivrer.",
+    "Pendant ce temps, porter une casserole d’eau à ébullition. Saler. Y faire cuire les têtes d’asperges 10 à 12min (jusqu’à ce qu’elles soient tendres). Réserver.",
+    "Hacher la ciboulette.",
+    "Servir le velouté avec les têtes d’asperges, un peu de ciboulette et un trait d’huile d’olive."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:52:56Z"
+}

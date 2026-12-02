@@ -1,0 +1,59 @@
+{
+  "id": "gratin-de-potimarron-au-st-nectaire",
+  "title": "Gratin de potimarron au St Nectaire",
+  "url": "https://freethepickle.fr/2025/02/26/gratin-de-potimarron-au-st-nectaire/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/02/gratin-de-potimarron-au-st-nectaire-freethepickel.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "potimarron"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "pommes de terre"
+    },
+    {
+      "qty": 1,
+      "unit": "botte",
+      "name": "ciboulette"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "st-nectaire"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Pelez et passez la courge et les pommes de terre à la mandoline.",
+    "Préchauffer le four à 200°C.",
+    "Mettez les légumes dans un saladier avec la ciboulette hachée, l’ail pressé et les 2 tiers du St-Nectaire en morceaux.",
+    "Ajoutez la crème, le sel et le poivre et mélangez.",
+    "Transvaser dans un plat pour le four. Coupez la fin du St-Nectaire en tranches et mettez-les sur le plat.",
+    "Enfournez 40min."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:59:18Z"
+}

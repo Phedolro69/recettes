@@ -1,0 +1,32 @@
+{
+  "id": "huile-d-olive-au-basilic",
+  "title": "Huile d'olive au basilic",
+  "url": "https://freethepickle.fr/2018/06/04/huile-dolive-au-basilic/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": 5,
+  "servings": 30,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/08/huile-basilic-1-of-11.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 30,
+      "unit": "cl",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "feuilles de basilic (sans les tigegrossièrement coupées à la main"
+    }
+  ],
+  "steps": [
+    "Porter l'huile à ébullition et retirer du feu tout de suite.",
+    "Ajouter les feuilles de basilic et remuer un peu.",
+    "Laisser refroidir. Mixer. C'est prêt !",
+    "Vous pouvez la conserver quelques jours au réfrigérateur et l'utiliser à votre gré !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:25:01Z"
+}

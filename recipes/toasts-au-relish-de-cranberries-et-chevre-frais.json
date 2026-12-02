@@ -1,0 +1,75 @@
+{
+  "id": "toasts-au-relish-de-cranberries-et-chevre-frais",
+  "title": "Toasts au Relish de Cranberries et Chèvre Frais",
+  "url": "https://freethepickle.fr/2019/12/03/toasts-vegetarien-au-relish-de-cranberries-et-chevre-frais/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 10,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/12/Toasts-cranberries-2-of-8-scaled.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 60,
+      "unit": "ml",
+      "name": "vin rouge"
+    },
+    {
+      "qty": 50,
+      "unit": "ml",
+      "name": "sirop d’érable"
+    },
+    {
+      "qty": 30,
+      "unit": "ml",
+      "name": "jus d’orange"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bâton de cannelle"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "to urs de poivre du moulin"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "fleur de sel"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "cranberries émincées en petits lamelles"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "petit oignon rouge émincé en dés"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le pain de votre choix"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "fromage de chèvre frais"
+    }
+  ],
+  "steps": [
+    "Pour réaliser ces toasts, on commence par préparer le relish de cranberries.",
+    "Dans une petite poêle, faire chauffer le vin et le sirop d’érable à feu moyen-fort, jusqu’à ce que le mélange fasse de petits bouillons et qu’il s’épaississe et devienne sirupeux.",
+    "Ajouter ensuite le jus d’orange, la cannelle, le sel et le poivre, remuer et laisser épaissir de nouveau 5min environ.",
+    "Ajouter les cranberries en rondelles et laissez les cuire dans le jus 2-3min.",
+    "Retirer du feu et reserver dans un bol.",
+    "Préparer vos toast en les tartinant de chèvre frais, puis au dernier moment, mélanger l’oignon dans le relish de cranberries et ajouter une belle cuillère au dessus de vos toast.",
+    "C’est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:34:04Z"
+}

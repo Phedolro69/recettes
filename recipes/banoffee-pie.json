@@ -1,0 +1,77 @@
+{
+  "id": "banoffee-pie",
+  "title": "Banoffee Pie",
+  "url": "https://freethepickle.fr/2020/04/26/banoffee-pie/",
+  "source": "freethepickle.fr",
+  "prepTime": 25,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/04/banoffee-2-of-3-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 140,
+      "unit": "g",
+      "name": "biscuits thé"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "cassonade"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "beurre doux"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "c-à-c de cannelle"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "c-à-c de gingembre moulu"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "dulce de leche"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "bananes"
+    },
+    {
+      "qty": 460,
+      "unit": "ml",
+      "name": "crème liquide entière"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "chocolat noir pour la déco"
+    }
+  ],
+  "steps": [
+    "Mixer les biscuits thé jusqu’à obtenir une poudre et faire fondre le beurre.",
+    "Dans un saladier mélanger les biscuits en poudre, le sucre, le beurre fondu, la cannelle et le gingembre.",
+    "Dans un moule à charnière (23 cm) tapissé de papier cuisson (le fond avec 1 cm sur les côtés), presser sur le fond et les côtés le mélange de biscuits et de beurre. Surtout bien presser !",
+    "Placer le moule à charnière au congélateur pendant 15 minutes.",
+    "Après 15 min, étaler soigneusement le dulce de leche sur la croûte et garnir délicatement de tranches de bananes. Réserver au réfrigérateur.",
+    "Fouetter la crème liquide avec le sucre glace jusqu’à obtenir une belle chantilly avec des pics fermes.",
+    "Sortir le moule du réfrigérateur et recouvrir doucement les bananes de crème fouettée.",
+    "Placer ensuite au frais pendant minimum 3h.",
+    "Au moment de servir, saupoudrer de chocolat noir râpé !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:35:50Z"
+}

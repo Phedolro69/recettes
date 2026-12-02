@@ -1,0 +1,75 @@
+{
+  "id": "veloute-de-carottes-coco-et-gingembre",
+  "title": "Velouté de carottes coco et gingembre",
+  "url": "https://freethepickle.fr/2025/03/01/veloute-de-carottes-coco-et-gingembre/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 40,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/02/veloute-de-carottes-coco-et-gingembre-freethepickle.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "carottes"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon jaune"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile neutre"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 10,
+      "unit": "g",
+      "name": "gingembre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouillon cube de légumes"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "lentilles corail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": 300,
+      "unit": "ml",
+      "name": "lait de coco en conserve"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit bouquet de coriandre"
+    }
+  ],
+  "steps": [
+    "Éplucher et couper grossièrement les carottes, l’oignon, l’ail et le gingembre.",
+    "Faire chauffer l’huile dans une grande casserole et y faire revenir les légumes 5 à 10min. Ils doivent commencer à dorer.",
+    "Ajouter le bouillon cube et les lentilles rincées. Verser de l’eau jusqu’à ce qu’elle dépasse d’environ 1cm la surface des légumes.",
+    "Couvrir et laisser mijoter 30min. Les carottes doivent être tendres.",
+    "Ajouter le lait de coco et mixer longuement pour obtenir une texture lisse. Si besoin, ajouter un peu d’eau. Ajuster l'assaisonnement.",
+    "Servir avec de la coriandre fraîche hachée et les toppings de votre choix.",
+    "Bon app !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:59:24Z"
+}

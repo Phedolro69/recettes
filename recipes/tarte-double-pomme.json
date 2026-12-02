@@ -1,0 +1,76 @@
+{
+  "id": "tarte-double-pomme",
+  "title": "Tarte double pomme",
+  "url": "https://freethepickle.fr/2025/10/12/tarte-double-pomme/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 40,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/10/tarte-double-pomme-free-the-pickleTarte-double-pomme-5-of-8.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre à température ambiante"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pommes"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "pommes"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "scure"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "beurre"
+    }
+  ],
+  "steps": [
+    "Dans un saladier, versez la farine, le sucre et le sel, puis le beurre en petits morceaux.",
+    "Mélangez jusqu’à avoir incorporé le beurre et obtenir une consistance de crumble.",
+    "Ajoutez l'œuf et pétrissez jusqu’à obtenir une boule lisse.",
+    "Placez dans un bol, couvrez et réservez au frais au moins 30min.",
+    "Pelez puis épépinez les pommes.",
+    "Coupez-les en gros morceaux et faites-les cuire à la vapeur environ 10-15min.",
+    "Une fois que les pommes sont tendres, reduisez-les en purée.",
+    "Abaissez la pâte et placez-la dans un moule.",
+    "Préchauffez le four à 200°C.",
+    "Pelez, épépinez et coupez les pommes en lamelles.",
+    "Étalez la compote sur la pâte, puis placez les lamelles de pommes.",
+    "Saupoudrez de sucre et répartissez des petits morceaux de beurre sur les pommes.",
+    "Enfournez 40min."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:03:29Z"
+}

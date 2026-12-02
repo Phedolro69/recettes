@@ -1,0 +1,78 @@
+{
+  "id": "wok-d-aubergines-et-haricots-verts-au-gingembre",
+  "title": "Wok d’aubergines et haricots verts au gingembre",
+  "url": "https://freethepickle.fr/2022/09/12/wok-daubergines-et-haricots-verts-au-gingembre/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/09/Wok-aubergines-gingembre-Cristel-3-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "aubergines"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "haricots verts"
+    },
+    {
+      "qty": 15,
+      "unit": "g",
+      "name": "gingembre"
+    },
+    {
+      "qty": 7,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "pâte de miso blanc"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "sauce soja shoyu"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "piment"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "bouquet de coriandre fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "graines de sésame"
+    }
+  ],
+  "steps": [
+    "Couper les aubergines en 2 dans la largeur, puis en bâtonnets d’1/2cm. Les mettre à tremper dans un grand bol d’eau avec le sel.",
+    "Pendant ce temps, équeuter les haricots.",
+    "Faire chauffer un wok à feu moyen fort avec 1 càs d’huile de tournesol. Y faire revenir les haricots 7-8min en remuant. Les haricots doivent commencer à dorer et à friper. Réserver.",
+    "Égoutter les aubergines.",
+    "Les faire revenir dans le wok avec 1 càs d’huile de tournesol pendant une quinzaine de minutes en remuant régulièrement. Quand elles sont molles, les réserver avec les haricots verts.",
+    "Hacher très finement l’ail et le gingembre.",
+    "Dans un petit bol, mélanger le miso et la sauce soja.",
+    "Verser une nouvelle càs d’huile dans le wok et faire revenir l’ail et le gingembre 2min puis ajouter les aubergines et les haricots.",
+    "Verser le mélange de miso et de sauce soja et faire revenir à feu moyen-fort encore quelques minutes.",
+    "Servir avec de la coriandre fraîche hachée et des graines de sésame."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:50:04Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "gnocchis-maison",
+  "title": "Gnocchis Maison",
+  "url": "https://freethepickle.fr/2018/10/26/gnocchis-maison/",
+  "source": "freethepickle.fr",
+  "prepTime": 75,
+  "cookTime": 2,
+  "totalTime": 77,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/10/Gnocchis-3-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "pommes de terre à chaire ferme cuites à la vapeur"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "noix de muscade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Faire cuire les pommes de terre à la vapeur et les écraser en purée bien lisse avec le beurre.",
+    "Dans un saladier, battre l’oeuf avec l’huile, la muscade et le sel et poivre.",
+    "Ajouter la purée et la farine et former une pâte bien lisse en pétrissant avec les mains. On peut avoir l’impression qu’il y a beaucoup de farine mais il faut persévérer et tout incorporer sinon la pâte sera trop collante et ce sera impossible de former des gnocchis.",
+    "Séparer la pâte en 6-7 parts et former des rouleaux longs et fins (environ 1cm de diamètre).",
+    "Couper des tronçons d’environ 1.5cm. Former des petites boules et leur donner la forme du gnocchis comme sur les photos. On peut ajouter de la farine si ça colle un peu.",
+    "Disposer les gnocchis sur un plat sans qu’ils se touchent.",
+    "Cuisez les dans un grand volume d’eau salée bouillante. Quand les gnocchis flottent à la surface, ils sont cuits (environ 2 min). Egoutter et mélanger au pesto, servir dans la foulée."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:28:30Z"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "tartelettes-asperges-feta-menthe-et-pistaches",
+  "title": "Tartelettes asperges, feta, menthe et pistaches",
+  "url": "https://freethepickle.fr/2025/05/22/tartelettes-asperges-feta-menthe-pistaches/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 10,
+  "image": "https://freethepickle.fr/wp-content/uploads/2025/05/Tartelettes-asperge-1-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "pistaches"
+    },
+    {
+      "qty": 3,
+      "unit": "branche",
+      "name": "menthe"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "yaourt grec"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’½ citron jaune"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "rouleau de pâte feuilletée"
+    },
+    {
+      "qty": 9,
+      "unit": "",
+      "name": "asperges vertes"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "miel"
+    }
+  ],
+  "steps": [
+    "Émiettez la feta dans un bol. Concassez les pistaches, hachez la menthe, pressez la gousse d’ail.",
+    "Ajoutez le yaourt grec, le jus de citron, l’ail, la menthe et les pistaches à la feta. Mélangez.",
+    "Préchauffez le four à 190°C.",
+    "Coupez la pâte feuilletée en 9 à 10 longues bandelettes.",
+    "Étalez un peu de crème de feta sur chaque bandelette.",
+    "Coupez la base dure des asperges, puis déposez-en une sur chaque bandelette.",
+    "Badigeonnez les asperges d’un peu d’huile d’olive à l’aide d’un pinceau.",
+    "Enfournez 25 minutes.",
+    "À la sortie du four, ajoutez un peu de pistaches concassées, de menthe fraîche et un filet de miel sur chaque tartelette."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:01:11Z"
+}

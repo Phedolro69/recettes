@@ -1,0 +1,72 @@
+{
+  "id": "crumble-pommes-miel-et-noix-de-pecan",
+  "title": "Crumble Pommes Miel et Noix de Pécan",
+  "url": "https://freethepickle.fr/2018/10/22/crumble-pommes-miel-et-noix-de-pecan/",
+  "source": "freethepickle.fr",
+  "prepTime": 25,
+  "cookTime": 45,
+  "totalTime": 70,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/10/Crumble-pomme-pecan-2-of-4.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "cassonade"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "c-à-c de cannelle moulue"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "c-à-c de fleur de sel"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "noix de pécan grossièrement hachés"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "beurre doux froid en cubes"
+    },
+    {
+      "qty": 850,
+      "unit": "g",
+      "name": "pommes"
+    },
+    {
+      "qty": 75,
+      "unit": "ml",
+      "name": "miel liquide"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de maïzena"
+    }
+  ],
+  "steps": [
+    "Eplucher, épépiner et couper les pommes en morceaux.",
+    "Les mettre dans un saladier et ajouter le miel et la maïzena, bien mélanger. Réserver.",
+    "Préchauffer le four à 175°C.",
+    "Dans un saladier, mélanger tous les ingrédients sauf le beurre.",
+    "Couper le beurre en petits morceaux et l’ajouter au mélange, mélanger du bout des doigts jusqu’à obtenir un crumble.",
+    "Disposer les pommes dans un moule et répartir le crumble sur la garniture.",
+    "Enfourner à mi-hauteur et cuire environ 40 à 45 min jusqu’à ce que le dessus soit un peu doré.",
+    "Retirer du four et laisser un peu refroidir.",
+    "Servir accompagné de glace au caramel ou à la vanille !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:28:23Z"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "bao-petits-pains-a-la-vapeur",
+  "title": "Bao, Petits Pains à la Vapeur",
+  "url": "https://freethepickle.fr/2020/07/08/bao-petits-pains-a-la-vapeur/",
+  "source": "freethepickle.fr",
+  "prepTime": 30,
+  "cookTime": 10,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/07/Gua-Baos-5-of-13-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 5,
+      "unit": "g",
+      "name": "levure boulangère"
+    },
+    {
+      "qty": 15,
+      "unit": "g",
+      "name": "sucre blanc"
+    },
+    {
+      "qty": 180,
+      "unit": "ml",
+      "name": "eau tiède"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "farine t65"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    }
+  ],
+  "steps": [
+    "Il est indispensable d’avoir une casserole vapeur pour faire cette recette. Je n’ai pas de panier vapeur en osier, et j’ai utilisé ma casserole en inox habituel, et c’était parfait !!",
+    "Délayez la levure et le sucre dans l’eau tiède (ni trop chaude ni trop froide, vraiment tiède). Couvrir avec un torchon propre et laissez reposer 10min. La levure doit commencer à mousser. Si ce n’est pas le cas, la levure n’est sûrement plus active et il vaut mieux recommencer.",
+    "Dans le bol de votre robot pâtissier, ou dans un saladier, versez la farine, le mix de levure, le sel et 1 c-à-s d’huile et pétrissez 5 min à vitesse moyenne, puis 5 min à vitesse plus élevée (si vous le faites à la main, comptez au minimum 12 min de pétrissage, idéalement 15 min si vous en avez la force !)",
+    "La pâte doit former une belle boule lisse et élastique.",
+    "Badigeonnez les parois du bol avec la c-à-s d’huile restante, couvrez avec le torchon et laissez la pâte reposer 2h dans un endroit chaud et sec.",
+    "Préparez 12 carrés de papier sulfurisé de 10cmx10cm.",
+    "Dégazer la pâte (enlevez le gaz en la pétrissant un peu), puis divisez le en 6 pâtons (de 75-80g chacun normalement).",
+    "Formez 6 belles boules.",
+    "Puis, sans fariner le plan de travail, étalez les pâtons un à un pour former un oval.",
+    "Posez un carré de papier sur la moitié du oval, et repliez l’autre moitié par dessus. Déposez le pâton sur un carré de papier sur une plaque. Faites de même pour les 6 autres pâtons. Puis couvrez la plaque avec le torchon et laissez reposer encore 1h.",
+    "Faites bouillir de l’eau dans votre casserole vapeur. En fonction de la taille de la casserole, déterminez combien de pain vous pouvez cuire en même temps sans qu’ils ne se touchent. Pour ma part, je les ai cuits 2 par 2.",
+    "Pour la cuisson, une fois que l’eau boue, déposer vos pains (avec les carrés de papier) dans le panier vapeur, couvrez. La cuisson dure 10min. Pensez à soulever le couvercle une ou deux pendant la cuisson pour évacuer un peu de vapeur, cela permettra aux pains de mieux gonfler.",
+    "Et voilà !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:37:10Z"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "tartines-avocat-et-oeuf-mollet",
+  "title": "Tartines Avocat et Oeuf Mollet",
+  "url": "https://freethepickle.fr/2019/01/26/tartines-avocat-et-oeuf-mollet/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 5,
+  "totalTime": 15,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/01/Tartines-avocat-oeuf-4-of-6.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "belles tranches de pain de campagne"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "avocat"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de jus de citron vert"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "piment concassé"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-s de ciboulette hachées"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel, poivre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œufs"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques pincées de graines de tournesol"
+    }
+  ],
+  "steps": [
+    "Faites cuire les œufs dans de l'eau bouillante pour 5 minutes. (Astuce : mettre un c-à-s de bicarbonate de soude dans l'eau, cela rendra l'épluchage des œufs encore plus simple.)",
+    "Retirer les œufs de la casserole et les plonger dans un bol d'eau froide pour stopper la cuisson.",
+    "Mettre l'avocat dans un bol, avec le citron, le piment, la ciboulette et le sel et le poivre. Faire une purée (plus ou moins lisse suivant vos goûts).",
+    "Faites griller les tranches de pain au grille pain ou dans le four (en mode grill).",
+    "Disposer la purée d'avocat sur les tartines. Éplucher les œufs, mettez-les sur les tartines et les couper en deux (si vous le faites dans l'autre sens, tout le jaune va s'échapper).",
+    "Saupoudrer de graines de tournesol et d’un peu de la ciboulette.",
+    "Déguster immédiatement !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:30:06Z"
+}

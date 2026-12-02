@@ -1,0 +1,89 @@
+{
+  "id": "muffins-poireaux-mimolette-vegetariens",
+  "title": "Muffins Poireaux Mimolette (Végétariens)",
+  "url": "https://freethepickle.fr/2020/01/23/muffins-poireaux-mimolette-vegetariens/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 25,
+  "totalTime": 45,
+  "servings": 10,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/01/Muffins-poireaux-mimolette-3-of-8-scaled.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "beau poireau lavé et émincé"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "échalotes émincées"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "noix de beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "une pincée de sel"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "vin blanc"
+    },
+    {
+      "qty": 70,
+      "unit": "ml",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de moutarde à l’ancienne"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "mimolette coupée en fines lamelles"
+    }
+  ],
+  "steps": [
+    "Faire chauffer le beurre et l’huile dans une poêle à feu moyen. Y faire revenir l'échalote et le poireau pendant 10min, jusqu’à ce que le poireau soit tendre. Réserver.",
+    "Préchauffer le four à 180 degrés.",
+    "Dans un grand bol, mélanger les ingrédients secs. Ajouter les oeufs, le vin et l’huile et mélanger avec un fouet pour obtenir un préparation bien lisse.",
+    "Ajouter la moutarde, les poireaux et la mimolette, bien mélanger.",
+    "Verser la préparation dans vos moules à muffins, et enfourner à mi-hauteur pour 20-25min. Vérifiez la cuisson avec un cure dent.",
+    "Sortir du four, laisser tiédir, puis démouler les muffins. A déguster tiède ou froid."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:34:41Z"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "ragout-de-chataignes-a-la-grecque",
+  "title": "Ragoût de Châtaignes à la Grecque",
+  "url": "https://freethepickle.fr/2022/01/09/ragout-de-chataignes-a-la-grecque/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 35,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/01/Ragout-de-chataignes-1-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "petites échalotes"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "châtaignes cuites et épluchées"
+    },
+    {
+      "qty": 1,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "thym"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cannelle"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 200,
+      "unit": "ml",
+      "name": "coulis de tomate"
+    },
+    {
+      "qty": 200,
+      "unit": "ml",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Epluchez les échalotes mais ne les coupez pas.",
+    "Epluchez la gousse d’ail et coupez-la grossièrement.",
+    "Faites chauffer l’huile d’olive dans un faitout. Faites revenir les échalotes entières et l'ail pendant 7-8 min à feu moyen-fort.",
+    "Ajoutez 3 ou 4 châtaignes dans le faitout (on utilisera le reste plus tard).",
+    "Puis versez les herbes, la cannelle et les épices, ainsi que le coulis de tomate et l’eau.",
+    "Faire revenir à feu moyen une vingtaine de minutes. Les châtaignes vont se dissoudre et la sauce va épaissir.",
+    "Ajoutez les châtaignes restantes et laissez cuire encore 5min.",
+    "C’est prêt !",
+    "Vous pouvez servir le ragoût avec du riz, des pommes de terre vapeur ou de la purée !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:45:44Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "sauce-forestiere-la-sauce-de-l-automne",
+  "title": "Sauce forestière : la sauce de l’automne",
+  "url": "https://freethepickle.fr/2024/10/20/sauce-forestiere-la-sauce-de-lautomne/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/10/sauce-forestiere-champignons-1-of-1.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "champignons de paris"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "échalotes"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 150,
+      "unit": "ml",
+      "name": "vin blanc sec"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "poudre de bouillon de légumes"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "levure maltée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Émincez les champignons et les échalotes.",
+    "Faites les revenir dans une càs d’huile d’olive avec l’ail grossièrement écrasé.",
+    "Quand ils sont bien dorés, environ 10min, ajoutez le vin blanc et décollez les sucs.",
+    "Ajoutez le bouillon cube et laissez le vin s’évaporer.",
+    "Ajoutez ensuite la crème et la levure maltée et faites cuire à petits bouillons une petite dizaine de minutes.",
+    "Salez, poivrez."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:57:46Z"
+}

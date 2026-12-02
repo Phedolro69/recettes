@@ -1,0 +1,66 @@
+{
+  "id": "salade-de-chou-rouge-carotte-et-cacahuete",
+  "title": "Salade de chou rouge, carotte et cacahuète",
+  "url": "https://freethepickle.fr/2025/11/21/salade-automne-chou-rouge-carotte-cacahuete/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 4,
+  "image": "",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "chou rouge"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "grosse carotte"
+    },
+    {
+      "qty": 0.5,
+      "unit": "botte",
+      "name": "coriandre"
+    },
+    {
+      "qty": 2,
+      "unit": "poignée",
+      "name": "cacahuètes crues"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile de sésame"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "sauce soja légère"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre de riz"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "gingembre frais râpé"
+    }
+  ],
+  "steps": [
+    "Coupez le chou rouge en fines lamelles à l’aide d’un robot ou d’une mandoline. Vous pouvez aussi le faire au couteau.",
+    "Râpez la carotte.",
+    "Hachez la coriandre.",
+    "Faites griller les cacahuètes dans une poêle chaude, sans matière grasse, jusqu’à ce qu’elles soient légèrement dorées.",
+    "Laissez-les tiédir puis concassez-les grossièrement.",
+    "Dans un grand saladier, réunissez le chou, la carotte, la coriandre et les cacahuètes.",
+    "Dans un petit bol, mélangez tous les ingrédients de la vinaigrette : huile de sésame, sauce soja, vinaigre de riz et gingembre râpé.",
+    "Versez la vinaigrette sur la salade, mélangez bien et servez."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T16:03:44Z"
+}

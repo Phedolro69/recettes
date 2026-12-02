@@ -1,0 +1,80 @@
+{
+  "id": "pancakes-vegan-au-matcha",
+  "title": "Pancakes Vegan au Matcha",
+  "url": "https://freethepickle.fr/2019/05/11/pancakes-vegan-au-matcha/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 10,
+  "totalTime": 25,
+  "servings": 12,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/05/pancakes-matcha-3-of-5-scaled.jpg",
+  "category": "petit-déjeuner",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de graines de lin"
+    },
+    {
+      "qty": 2.5,
+      "unit": "",
+      "name": "c-à-s d’eau chaude"
+    },
+    {
+      "qty": 160,
+      "unit": "ml",
+      "name": "lait d’amande"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c d’extrait de vanille"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de vinaigre de cidre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de levure"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "c-à-c de bicarbonate"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "c-à-c de sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de poudre de matcha"
+    }
+  ],
+  "steps": [
+    "Dans un saladier, mélanger les graines de lin moulues et l’eau chaude, laisser reposer pendant 10 min.",
+    "Ajouter le lait d’amande, l’extrait de vanille, le vinaigre de cidre et l’huile d’olive, bien mélanger et réserver.",
+    "Dans un saladier à part, mélanger la farine, la levure, le bicarbonate de soude, le sel et la poudre de matcha, bien mélanger.",
+    "Ajouter le mélange liquide et mélanger doucement, arrêter dès la disparition des derniers morceaux de farine (il faut éviter de trop mélanger).",
+    "Pour la cuisson des pancakes, chauffer une poêle à feu moyen (la poêle ne doit pas être trop chaude) avec une petite quantité d’huile neutre.",
+    "Verser un peu de pâte sur la poêle et laisser cuire jusqu’à ce qu’il y est des petites bulles qui apparaissent sur toute la surface du pancake (environ 4 min), puis retourner le pancake. Laisser cuire encore 4 à 5 min jusqu’à ce que le pancake soit bien cuit.",
+    "C’est prêt, servir chauds accompagnés de sirop d’érable et de fruits frais, ici de bonnes fraises de saison :)"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:31:31Z"
+}

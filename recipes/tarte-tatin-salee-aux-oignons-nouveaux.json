@@ -1,0 +1,55 @@
+{
+  "id": "tarte-tatin-salee-aux-oignons-nouveaux",
+  "title": "Tarte Tatin Salée aux Oignons Nouveaux",
+  "url": "https://freethepickle.fr/2020/08/03/tarte-tatin-salee-aux-oignons-nouveaux/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 50,
+  "totalTime": 70,
+  "servings": 1,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/07/Tatin-oignons-4-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "oignons nouveaux"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c d’huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "branche",
+      "name": "thym frais"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de sirop d’érable"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte à tarte brisée"
+    }
+  ],
+  "steps": [
+    "Nettoyez les oignons, et garder environ 5cm de la tige. Coupez les en 2 dans le sens de la longueur.",
+    "Faire fondre le beurre dans une poêle et ajouter une c-à-s d’huile. Cela évitera que le beurre ne brûle ou ne noircisse.",
+    "Mettre les oignons et le thym à cuire à feu moyen. Faites attention quand vous les retournez à ne pas trop les défaire, ça serait moins joli dans la tarte après.",
+    "Laisser cuire 25min en les retournant de temps en temps. Ajoutez le sirop à mi-cuisson.",
+    "Préchauffez le four à 200 degrés.",
+    "Disposez les oignons dans le fond d’un moule à tarte de 20 cm. Versez le “caramel restant par dessus”. Disposez un rond de pâte d’environ 22cm de diamètre par dessus et enfoncez les bords de la pâte contre les parois du moule.",
+    "Enfournez à mi-hauteur pour 25min."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:37:29Z"
+}

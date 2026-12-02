@@ -1,0 +1,44 @@
+{
+  "id": "quesadillas-tomate-mozzarella-express",
+  "title": "Quesadillas tomate mozzarella express",
+  "url": "https://freethepickle.fr/2023/08/22/quesadillas-tomate-mozzarella-express/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 10,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/08/Quesadillas-tomate-mozza-2-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petite tomate"
+    },
+    {
+      "qty": 160,
+      "unit": "g",
+      "name": "mozzarella râpée"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "feuilles de basilic"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tortillas de 20cm"
+    }
+  ],
+  "steps": [
+    "Épépinez puis coupez la tomate en petits dés.",
+    "Faire chauffer votre crêpière à feu moyen et y déposer une tortilla.",
+    "La couvrir de mozzarella râpé et de dés de tomate.",
+    "Ajouter quelques feuilles de basilic et un peu de fleur de sel.",
+    "Quand la mozzarella a fondu, plier la tortilla en deux. Laissez-la cuire encore 2-3min de chaque côté.",
+    "Déguster immédiatement !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:54:00Z"
+}

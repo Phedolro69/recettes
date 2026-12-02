@@ -1,0 +1,71 @@
+{
+  "id": "tarte-fine-courgette-et-burrata",
+  "title": "Tarte fine courgette et burrata",
+  "url": "https://freethepickle.fr/2023/05/28/tarte-fine-courgette-et-burrata/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/05/Tarte-fine-courgette-burrata-4-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "ricotta"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "basilic frais + qq feuilles supplémentaires"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "courgettes"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "rouleau de pâte feuilletée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "burrata"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "vinaigre balsamique"
+    }
+  ],
+  "steps": [
+    "Hacher l’ail et le basilic et le mélanger à la ricotta. Saler, poivrer.",
+    "Préchauffer le four à 190°C.",
+    "A l’aide d’une mandoline, trancher les courgettes en fines lamelles.",
+    "Étaler la pâte feuilletée sur une plaque de cuisson et répartir la ricotta par-dessus.",
+    "Disposer les rondelles de courgettes et verser un filet d’huile d’olive par-dessus.",
+    "Enfourner 25min.",
+    "A la sortie du four, déposer la boule de burrata au centre et ajouter un peu de vinaigre balsamique, de fleur de sel et les feuilles de basilic restantes.",
+    "Déguster tiède ou froid."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:52:59Z"
+}

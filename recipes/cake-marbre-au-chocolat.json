@@ -1,0 +1,80 @@
+{
+  "id": "cake-marbre-au-chocolat",
+  "title": "Cake Marbré au Chocolat",
+  "url": "https://freethepickle.fr/2019/02/21/cake-marbre-au-chocolat/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 60,
+  "totalTime": 80,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/02/Marbré-4-of-7.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "cassonade"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "crème liquide entière"
+    },
+    {
+      "qty": 220,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-c de levure"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre de doux"
+    },
+    {
+      "qty": 2,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 50,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 15,
+      "unit": "g",
+      "name": "sucre"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 165°C.",
+    "Beurrer et fariner un moule à cake.",
+    "Dans un saladier, mélanger 2 oeufs avec la moitié du sucre (100g). Dans un second saladier, mélanger le reste du sucre et les 2 oeufs restants.",
+    "Dans chaque saladier, ajouter la moitié de la crème (60g). Puis la moitié de la farine (110g), la moitié de la levure et le sel, bien mélanger.",
+    "Dans un saladier, ajouter la moitié du beurre fondu et tiédi (50g) et mélanger à nouveau.",
+    "Faire fondre le chocolat au bain-marie avec le reste du beurre. L’incorporer dans le bol restant et mélanger.",
+    "Verser dans le moule à cake, un tiers de la pâte nature et lisser à l’aide d’une spatule. Ajouter la moitié de la pâte au chocolat et lisser à nouveau. Ajouter encore un tiers de pâte nature et lisser. Puis ajouter les reste de la pâte au chocolat et lisser la surface. Enfin, terminer par le restant de la pâte nature.",
+    "Enfourner et laisser cuire 50 à 60 min (dans mon four j’ai laissé 60 min), la pointe d’un couteau doit ressortir sèche.",
+    "Environ 15 min avant la fin de la cuisson, porter à ébullition l’eau pour le sirop. Ajouter le sucre et mélanger pour obtenir un sirop.",
+    "Dès la sortie du four, badigeonner la surface du cake de sirop à l’aide d’un pinceau.",
+    "Laisser tiédir votre cake 30 min puis le démouler sur une grille.",
+    "A déguster au goûter accompagné d’un bon thé ou d’un café, et pourquoi pas au petit déjeuner pour les plus gourmands d’entre vous."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:30:34Z"
+}

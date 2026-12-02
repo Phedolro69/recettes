@@ -1,0 +1,92 @@
+{
+  "id": "salade-de-pois-chiches-blettes-et-feta",
+  "title": "Salade de pois chiches blettes et feta",
+  "url": "https://freethepickle.fr/2024/04/15/salade-de-pois-chiches-blettes-et-feta/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://freethepickle.fr/wp-content/uploads/2024/04/Salade-blette-pois-chiche-feta-4-of-4.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "feuilles de blettes"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "pois chiches égouttés"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte râpée"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "oignon rouge finement émincé"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "feta émiettée"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "roquette"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "câpres"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre de vin"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "graines de chanvre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "levure maltée"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "graines de tournesol"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à soupe",
+      "name": "moutarde à grains"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Hachez grossièrement les feuilles de blettes et faites-les cuire à la vapeur 5-6min. Réservez.",
+    "Préparez les autres ingrédients de la salade et mettez tout dans un saladier.",
+    "Mélangez tous les ingrédients de la vinaigrette et versez sur la salade.",
+    "Mélangez et c’est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:55:48Z"
+}

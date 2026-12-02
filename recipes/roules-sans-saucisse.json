@@ -1,0 +1,99 @@
+{
+  "id": "roules-sans-saucisse",
+  "title": "Roulés sans saucisse",
+  "url": "https://freethepickle.fr/2022/12/20/roules-sans-saucisse-vegan/",
+  "source": "freethepickle.fr",
+  "prepTime": 40,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 45,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/12/Roules-sans-saucisse-2-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "lentilles"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "céleri"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": 3,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 250,
+      "unit": "",
+      "name": "champignons"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "noix concassées"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "levure maltée"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "moutarde"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "rouleaux de pâte feuilletée"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "lait végétal"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "graines de sésame"
+    }
+  ],
+  "steps": [
+    "Faire cuire les lentilles dans de l’eau bouillante. Égoutter. Réserver.",
+    "Émincer finement l’oignon et le céleri.",
+    "Les faire revenir avec l’huile dans une poêle à feu moyen avec le thym. Ajouter les gousses d’ail pressées. Faire revenir 5 min.",
+    "Détailler les champignons en petits dés. Les ajouter à la poêle et faire revenir 20min.",
+    "Ajouter la sauce soja et bien mélanger. Retirer du feu.",
+    "Ajouter les lentilles cuites, les noix concassées, la levure maltée et la moutarde. Mélanger et laisser refroidir.",
+    "Couper 2 rectangles dans chaque rouleau de pâte (laissez la pâte au frais le plus longtemps possible, la pâte feuilletée devient difficile à travailler en se réchauffant).",
+    "Préchauffer le four à 200°C.",
+    "Faire un boudin de farce sur chaque rectangle et rabattre la pâte. Couper en rondelles. Les déposer sur une plaque de cuisson.",
+    "Badigeonner de lait végétal et saupoudrer de graines de sésame.",
+    "Enfourner à mi-hauteur 20min"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:51:38Z"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "mocktail-rafraichissant-sober-rum-concombre",
+  "title": "Mocktail rafraîchissant Sober Rum Concombre",
+  "url": "https://freethepickle.fr/2022/05/17/mocktail-rafraichissant-sober-rum-concombre/",
+  "source": "freethepickle.fr",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": 3,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/05/Mocktail-concombre-Sober-Rhum-2-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "concombre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’un citron vert"
+    },
+    {
+      "qty": 6,
+      "unit": "cl",
+      "name": "sirop d’orgeat"
+    },
+    {
+      "qty": 9,
+      "unit": "cl",
+      "name": "sober rum"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l’eau pétillante"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "glaçons"
+    }
+  ],
+  "steps": [
+    "Peler le concombre. Garder éventuellement quelques rubans de concombre pour la décoration. Vous pouvez utiliser un économe ou une mandoline.",
+    "Couper le reste du concombre en dés. Bien mixer le concombre. Passer la bouillie de concombre dans un torchon propre pour séparer le jus et la pulpe.",
+    "Presser le citron vert.",
+    "Mélanger le sirop d’orgeat et le sober rhum.",
+    "Répartir dans 3 verres.",
+    "Ajouter beaucoup de glaçons.",
+    "Répartir le jus de citron et le jus de concombre puis compléter avec de l’eau pétillante.",
+    "Déguster bien frais !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:47:57Z"
+}

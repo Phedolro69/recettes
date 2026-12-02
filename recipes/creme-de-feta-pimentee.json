@@ -1,0 +1,60 @@
+{
+  "id": "creme-de-feta-pimentee",
+  "title": "Crème de feta pimentée",
+  "url": "https://freethepickle.fr/2022/08/22/creme-de-feta-pimentee/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/08/Creme-de-feta-au-piment-2-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "feta"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "yaourt grec"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "origan"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "paprika doux"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "flocons de piment"
+    }
+  ],
+  "steps": [
+    "Dans le bol de votre mixeur, émietter la feta puis ajouter tous les autres ingrédients. Mixer jusqu'à obtenir une consistance assez lisse. Goûter et ajuster l'assaisonnement.",
+    "Servez en dip à l'apéro ou en tartinade !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:49:45Z"
+}

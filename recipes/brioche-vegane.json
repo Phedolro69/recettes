@@ -1,0 +1,76 @@
+{
+  "id": "brioche-vegane",
+  "title": "Brioche Végane",
+  "url": "https://freethepickle.fr/2019/05/26/brioche-vegane/",
+  "source": "freethepickle.fr",
+  "prepTime": 40,
+  "cookTime": 30,
+  "totalTime": 70,
+  "servings": 12,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/05/Brioche-vegan-3-of-6-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 260,
+      "unit": "ml",
+      "name": "lait végétal"
+    },
+    {
+      "qty": 7,
+      "unit": "g",
+      "name": "levure de boulanger déshydratée"
+    },
+    {
+      "qty": 450,
+      "unit": "g",
+      "name": "farine t55 ou t45"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 5,
+      "unit": "g",
+      "name": "sel fin"
+    },
+    {
+      "qty": 70,
+      "unit": "ml",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sucre en grains"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "zestes d’orange"
+    }
+  ],
+  "steps": [
+    "Chauffer le lait jusqu’à ce qu’il soit à peine tiède (attention le lait ne doit pas être trop chaud, 50 degrés max, sinon vous risquez de tuer la levure et la brioche ne gonflera pas)et y délayer la levure, laisser ensuite reposer 10/15 min.",
+    "Dans le bol de votre robot ou dans un récipient (si vous réaliser cette recette à la main), mélanger la farine, le sucre et le sel puis ajouter l’huile et mélanger de nouveau.",
+    "Pétrir la pâte à l&#x27;aide d&#x27;une grande cuillère (car la pâte est assez collante) ou au robot à vitesse moyenne durant 5 min en y incorporant petit à petit le mélange lait+levure, une fois les 5 premières minutes de pétrissage écoulées, laisser encore pétrir 5 min supplémentaires à vitesse rapide (à la fin du pétrissage la pâte est assez collante, c’est normal).",
+    "Recouvrir la cuve de votre batteur ou le récipient contenant la pâte avec un torchon proche.",
+    "Laisser pousser la pâte à température ambiante jusqu’à ce qu’elle double de volume environ 1h30.",
+    "Lorsque le temps de pousse est écoulé, dégazer la pâte de sorte à ce qu’elle revienne à son volume initiale. Si vous souhaitez façonner la brioche en tresse, alors commencez par diviser votre pâte en 3 boules de taille égale (environ 250 g chacune).",
+    "Former 3 boules sur le plan de travail légèrement fariné.",
+    "Aplatir les boules au rouleau (ou en vous aidant de la paume de votre main).",
+    "Plier une extrémité au centre et faites de même pour l’autre.",
+    "Plier en deux et soudez avec la paume de la main.",
+    "Rouler ensuite avec les mains de manière à obtenir des boudins longs et réguliers.",
+    "Rassembler et souder l’extrémité du haut des trois boudins ensemble en appuyant légèrement dessus.",
+    "Pour les brioches cuites directement sur une plaque, tresser la brioche directement sur la plaque de cuisson recouverte de papier cuisson. Il ne faut pas trop serrer la tresse et attention à ne pas trop tirer sur la pâte. Finir en soudant l’autre l’extrémité, vous pouvez replier l’extrémité vers l’interieur sous la tresse. Pour les brioches cuites dans un moule, transvaser délicatement la tresse dans le moule chemisé (avec de l’huile ou du papier cuisson au choix).",
+    "Couvrir avec un torchon propre et laissez pousser durant 1h à 1h30, la brioche doit avoir doublé de volume.",
+    "Préchauffer le four à 160°C.",
+    "A l’aide d’un pinceau, badigeonner la brioche de lait et parsemer éventuellement la surface de sucre en grains.",
+    "Enfourner pour 30 à 35 minutes.",
+    "Déposer délicatement la brioche sur une grille afin qu’elle refroidisse."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:31:43Z"
+}

@@ -1,0 +1,130 @@
+{
+  "id": "lasagnes-aux-blettes",
+  "title": "Lasagnes aux Blettes",
+  "url": "https://freethepickle.fr/2022/03/28/lasagnes-aux-blettes/",
+  "source": "freethepickle.fr",
+  "prepTime": 60,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/03/Lasagnes-blettes-2-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "blettes"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignons"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "coulis de tomate"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "origan séché"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "thym séché"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "sucre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 800,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "noix de muscade moulue"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "parmesan râpé"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "mozzarella râpée"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "emmental râpé"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "feuilles de lasagne crues"
+    }
+  ],
+  "steps": [
+    "Nettoyer et émincer les blettes (côtes et feuilles).",
+    "Éplucher et émincer les oignons.",
+    "Faire revenir les oignons et les blettes dans un faitout avec l’huile d’olive, à feu moyen-fort pendant 7-8min.",
+    "Quand les blettes ont rejeté leur eau, ajouter le reste des ingrédients. Bien mélanger.",
+    "Baisser le feu pour avoir de petits bouillons et couvrir.",
+    "Laisser mijoter 35 min en remuant de temps en temps.",
+    "Dans une casserole, faire fondre le beurre à feu moyen.",
+    "Verser la farine dans le beurre et mélanger. Vous obtiendrez une pâte appelée “roux”.",
+    "Verser le lait petit à petit tout en mélangeant avec un fouet.",
+    "La béchamel va épaissir petit à petit.",
+    "Une fois tout le lait incorporé, laisser épaissir un peu si nécessaire.",
+    "Ajouter la muscade, le sel, le poivre et le parmesan.",
+    "Mélanger bien.",
+    "Préchauffer le four à 190°C.",
+    "Dans un grand bol, mélanger la mozzarella et l’emmental.",
+    "Verser une louche de sauce tomate au fond de votre plat, puis tapisser avec des feuilles de lasagnes non cuites.",
+    "Verser de nouveau une généreuse couche de sauce tomate, puis un tiers du fromage.",
+    "Recommencer : une couche de lasagne, une couche de sauce, une couche de fromage.",
+    "Déposer ensuite une dernière couche de lasagne, de sauce tomate, puis de béchamel et la fin du fromage.",
+    "Enfourner à mi-hauteur pour 30min.",
+    "Si nécessaire, vous pouvez griller le dessus des lasagnes en mode grill pendant 5min pour obtenir un fromage bien croustillant.",
+    "Pour une tenue idéale, il est préférable de laisser les lasagnes refroidir complètement puis de les réchauffer avant de déguster !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:47:13Z"
+}

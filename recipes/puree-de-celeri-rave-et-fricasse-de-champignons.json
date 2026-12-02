@@ -1,0 +1,80 @@
+{
+  "id": "puree-de-celeri-rave-et-fricasse-de-champignons",
+  "title": "Purée de céleri rave et fricassé de champignons",
+  "url": "https://freethepickle.fr/2023/01/08/puree-de-celeri-rave-et-fricasse-de-champignons/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2023/01/Puree-de-celeri-rave-champignon-3-of-4.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "céleri rave"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "pommes de terre à purée"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 50,
+      "unit": "ml",
+      "name": "lait végétal"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "noix de muscade"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "échalotes"
+    },
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "champignons de paris"
+    },
+    {
+      "qty": 2,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    }
+  ],
+  "steps": [
+    "Couper les légumes en morceaux et les faire cuire à la vapeur ou, à défaut, dans de l’eau bouillante jusqu’à ce qu’ils soient tendres. Environ 25min.",
+    "Les réduire en purée avec les autres ingrédients de la purée. Goûter et ajuster l’assaisonnement.",
+    "Émincer les échalotes.",
+    "Couper les champignons en 2 ou 4 en fonction de leur taille.",
+    "Les faire revenir dans une poêle avec l’huile et le thym à feu moyen jusqu’à ce que les champignons commencent à dorer. Environ 20min.",
+    "Ajouter la sauce soja, mélanger et retirer du feu immédiatement.",
+    "Servir la purée avec du poivre du moulin (au goût) et les champignons par-dessus."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:52:05Z"
+}

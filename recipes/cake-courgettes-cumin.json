@@ -1,0 +1,82 @@
+{
+  "id": "cake-courgettes-cumin",
+  "title": "Cake Courgettes Cumin",
+  "url": "https://freethepickle.fr/2019/09/16/cake-courgettes-cumin-sans-gluten/",
+  "source": "freethepickle.fr",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 50,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2019/09/Cake-courgette-SG-2-of-7-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "courgettes"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon rouge râpé"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "farine de pois chiche"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "maizena"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c-à-c de cumin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre au goût"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 90,
+      "unit": "ml",
+      "name": "lait végétal"
+    },
+    {
+      "qty": 40,
+      "unit": "ml",
+      "name": "huile d’olive"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 180 degrés.",
+    "Préparer un moule à cake en le tapissant de papier cuisson. N'omettez pas cette étape, un cake à la farine de pois chiche colle bien plus qu’un cake à la farine de blé !",
+    "Utiliser de préférences des courgettes bio pour pouvoir laisser la peau.",
+    "Couper les courgettes en très fines lamelles (avec une mandoline si vous en avez une), râper l’oignon et réserver.",
+    "Dans un saladier, mélanger les ingrédients secs, puis y ajouter les oeufs, le lait et l’huile et bien mélanger pour obtenir un mélange bien lisse.",
+    "Ajouter l’oignon râpé et les courgettes et bien mélanger.",
+    "Verser dans le moule à cake.",
+    "Enfourner à 180 degrés pour 50min à 1h (vérifier la cuisson avec un couteau).",
+    "Laisser refroidir avant de démouler."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:32:51Z"
+}

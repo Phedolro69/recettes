@@ -1,0 +1,100 @@
+{
+  "id": "sandwich-pois-chiche-mayo",
+  "title": "Sandwich Pois Chiche Mayo",
+  "url": "https://freethepickle.fr/2022/04/14/sandwich-pois-chiche-mayo/",
+  "source": "freethepickle.fr",
+  "prepTime": null,
+  "cookTime": null,
+  "totalTime": null,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2022/04/Sandwich-au-thon-de-pois-chiche-1-of-2.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "feuille",
+      "name": "nori"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "pois chiches cuits"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à café",
+      "name": "câpres"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon rouge"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "mayonnaise"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "miso blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "moutarde fine"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "eau des câpres"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œufs"
+    },
+    {
+      "qty": 2,
+      "unit": "feuille",
+      "name": "salade romaine"
+    },
+    {
+      "qty": 0.3333333333333333,
+      "unit": "",
+      "name": "concombre"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "mayonnaise"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "belles tranches de pain de campagne"
+    }
+  ],
+  "steps": [
+    "Portez de l’eau à ébullition avec un peu de bicarbonate de soude. Plongez-y les œufs et les faire cuire 8 à 10min.",
+    "Plongez-les dans l’eau froide pour les refroidir avant d’ôter la coquille.",
+    "Casser les feuilles de nori en petits morceaux et les mettre dans le bol de votre mixeur. Mixer jusqu’à obtenir des grosses paillettes.",
+    "Égoutter les pois chiches (vous pouvez garder le jus, appelé aquafaba) pour réaliser une mayo vegan et zéro déchet. Suivez cette recette.",
+    "Écraser grossièrement les pois chiches dans un grand bol à l’aide d’une fourchette.",
+    "Hachez finement les câpres et la moitié de l’oignon rouge. Conservez l’autre moitié pour la garniture des sandwichs.",
+    "Ajoutez-les aux pois chiches avec la mayo, le miso, la moutarde, l’eau des câpres et un peu de sel, poivre.",
+    "Mélangez, goûtez et ajustez l’assaisonnement si nécessaire.",
+    "Coupez finement le demi oignon restant et le concombre (à la mandoline ou avec un couteau bien aiguisé).",
+    "Coupez les œufs durs en rondelles.",
+    "Étalez la mayonnaise sur 3 tranches de pain puis garnissez les avec les légumes, œufs et pois chiche.",
+    "Refermez et dégustez !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:47:23Z"
+}

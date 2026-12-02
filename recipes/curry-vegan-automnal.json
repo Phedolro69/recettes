@@ -1,0 +1,112 @@
+{
+  "id": "curry-vegan-automnal",
+  "title": "Curry Vegan Automnal",
+  "url": "https://freethepickle.fr/2018/11/19/curry-vegan-automnal/",
+  "source": "freethepickle.fr",
+  "prepTime": 45,
+  "cookTime": 45,
+  "totalTime": 90,
+  "servings": 8,
+  "image": "",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 800,
+      "unit": "g",
+      "name": "la courge de votre choix"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "c-à-s d’huile végétale de votre choix"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de graines de moutarde"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "anis étoilées"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "clous de girofle"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 6,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de gingembre frais"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c + 1 c-à-c de cumin"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c-à-c + 1 c-à-c de curcuma"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c cannelle"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-c de paprika"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piment au goût"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "conserves de lait de coco"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "pois chiches en conserve ou cuits au préalable"
+    },
+    {
+      "qty": 2,
+      "unit": "poignée",
+      "name": "épinards"
+    },
+    {
+      "qty": 1,
+      "unit": "poignée",
+      "name": "noix de cajou crue"
+    }
+  ],
+  "steps": [
+    "Eplucher et couper la citrouille en cubes d’environ 1cmx1cm.",
+    "Les mettre dans un saladier et ajouter 3 c-à-s d’huile, ½ c-à-c de cumin, ½ c-à-c de curcuma, sel et poivre. Bien mélanger, puis les disposer sur une plaque (préalablement recouverte de papier cuisson).",
+    "Enfourner à 210 degrés pour 25 min.",
+    "Eplucher et mixer l’oignon, l’ail et le gingembre pour obtenir une sorte de pâte.",
+    "Dans une grande sauteuse ou une cocotte, verser les 2 c-à-s d’huile restante, et faire chauffer à feu moyen. Quand l’huile est chaude, ajouter les graines de moutarde, les anis étoilées et les clous de girofle.",
+    "Laisser chauffer 2-3 min (les graines de moutarde vont commencer à “poper”) puis ajouter la pâte oignon/gingembre/ail, ainsi que le reste des épices. Faire revenir 5 min en remuant souvent jusqu’à ce que le mélange soit bien odorant.",
+    "Ajouter le lait de coco, couvrir et laisser mijoter 10 min pour que toutes les saveurs se mélangent.",
+    "Ajouter les pois chiches et laisser mijoter encore 10 min. Ajuster l'assaisonnement. Éteindre le feu, ajouter les épinards et les cubes de citrouille rôtis.",
+    "Servir avec du riz et saupoudrer de noix de cajou concassée."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:28:55Z"
+}

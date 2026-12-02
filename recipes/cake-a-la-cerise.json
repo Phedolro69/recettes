@@ -1,0 +1,74 @@
+{
+  "id": "cake-a-la-cerise",
+  "title": "Cake à la Cerise",
+  "url": "https://freethepickle.fr/2021/06/14/cake-a-la-cerise/",
+  "source": "freethepickle.fr",
+  "prepTime": 25,
+  "cookTime": 60,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/06/Cake-cerises-1-of-3.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 160,
+      "unit": "g",
+      "name": "beurre doux"
+    },
+    {
+      "qty": 160,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "extrait de vanille"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "fromage blanc"
+    },
+    {
+      "qty": 260,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "levure"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "cerises dénoyautées"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sucre cassonade"
+    }
+  ],
+  "steps": [
+    "Chemiser un moule à cake avec du papier cuisson.",
+    "Dénoyauter et couper les cerises en deux. Réserver.",
+    "Battre le beurre mou et le sucre jusqu'à ce que le mélange devienne pâle.",
+    "Ajouter l'extrait de vanille, les œufs et le yaourt (le tout à température ambiante pour ne pas faire trancher le beurre). Battre pour incorporer le tout.",
+    "Dans un autre saladier, mélanger la farine et la levure chimique.Verser le mélange de farine progressivement sur le mélange liquide en mélangeant pour incorporer.",
+    "Ajouter les 2/3 des cerises et mélanger doucement avec une maryse.",
+    "Préchauffer le four à 180°C.",
+    "Transférer la pâte dans le moule à cake préparé.",
+    "Répartir le reste des cerises sur le dessus du gâteau et saupoudrer de cassonade.",
+    "Enfourner et cuire au four pendant 55 à 65 minutes ou jusqu'à ce qu'un(e) cure-dent/pointe de couteau inséré(e) au centre du gâteau en ressorte propre (le temps de cuisson dépend du four, alors assurez-vous de vérifier la cuisson à partir de 50 à 55 min).",
+    "Sortir et laisser le cake refroidir dans le moule pendant environ 15 à 20 minutes. Puis le transférer sur une grille pour qu'il refroidisse complètement."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:42:18Z"
+}

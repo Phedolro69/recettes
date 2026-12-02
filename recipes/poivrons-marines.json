@@ -1,0 +1,48 @@
+{
+  "id": "poivrons-marines",
+  "title": "Poivrons Marinés",
+  "url": "https://freethepickle.fr/2018/08/24/poivrons-marines/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://freethepickle.fr/wp-content/uploads/2018/08/poivrons-marinecc81s-3-of-4-e1568714961282.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "poivrons"
+    },
+    {
+      "qty": 3,
+      "unit": "gousse",
+      "name": "ail pressées"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "c-à-s d’huile d’olive"
+    },
+    {
+      "qty": 1.5,
+      "unit": "",
+      "name": "c-à-s de vinaigre de vin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Rincer les poivrons et les enfourner entiers en haut du four à 200 degrés sur une grille recouverte d’un papier cuisson.",
+    "Les poivrons vont roussir et se friper au bout de 20-30min. Les retirer du four et les mettre tout de suite dans un récipient hermétique fermé ou dans un sac plastique. Les laisser refroidir ainsi. Cela rendra l’épluchage des poivrons beaucoup plus facile.",
+    "Une fois le poivrons suffisamment froids pour les toucher, les éplucher et retirer les graines.",
+    "Les couper en lamelles et les disposer dans un plat creux, ajouter les autres ingrédients et bien mélanger.",
+    "Réserver au frais 3 à 4 heures avant de servir. Se conserve 3 à 4 jours au réfrigérateur dans un récipient bien fermé."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T15:26:49Z"
+}
