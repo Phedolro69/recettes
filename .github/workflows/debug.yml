@@ -13,7 +13,11 @@ jobs:
         run: |
           curl -sL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36" "$URL" -o page.html
           wc -c page.html
-          echo "== ld+json"; grep -o 'application/ld+json[^>]*>.\{0,1500\}' page.html | head -5
-          echo "== itemprop"; grep -o 'itemprop="[^"]*"' page.html | sort | uniq -c | head -30
-          echo "== ingredients context"; grep -n -i -o '.\{0,300\}ingr[ée]dients.\{0,1500\}' page.html | head -4
-          echo "== links"; grep -o 'href="[^"]*"' page.html | grep -i 'recipe\|recette' | sort -u | head -40
+          python3 - <<'PY'
+          import re
+          h=open('page.html',encoding='utf-8',errors='replace').read()
+          for key in ['a_fa_ingredients','panier-grid','pr\u00e9paration','Pr\u00e9paration','temps','personnes']:
+              for m in list(re.finditer(key,h))[:2]:
+                  print('=====',key,m.start())
+                  print(h[m.start()-200:m.start()+2500])
+          PY
