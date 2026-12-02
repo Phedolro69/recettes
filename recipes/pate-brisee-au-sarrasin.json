@@ -53,5 +53,23 @@
     "Réserver au frais 30min avant de l’abaisser."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 75
+  },
+  "comments": [
+    {
+      "author": "Christine",
+      "text": "Enfin une recette sans gluten , très très bonne",
+      "rating": 5.0,
+      "date": "2026-07-26"
+    },
+    {
+      "author": "Nato",
+      "text": "Parfaite aussi pour une tarte au chocolat !",
+      "rating": 5.0,
+      "date": "2025-10-27"
+    }
+  ],
   "addedAt": "2026-12-02T16:03:35Z"
 }

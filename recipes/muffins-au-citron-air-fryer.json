@@ -96,5 +96,47 @@
     "Les muffins se conservent 2 jours à température ambiante ou 4 jours au réfrigérateur dans un contenant hermétique dans les 2 cas."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 99
+  },
+  "comments": [
+    {
+      "author": "Lyne dit :",
+      "text": "Combien d’œufs s.v.p. ? Merci pour la réponse rapide, Lyne 😉 Chargement…",
+      "rating": null,
+      "date": "2022-04-27"
+    },
+    {
+      "author": "Daniela dit :",
+      "text": "Bonjour, c’est 2 oeufs ! Je mets à jour de suite la recette, désolée ! Chargement…",
+      "rating": null,
+      "date": "2022-04-27"
+    },
+    {
+      "author": "Lyne dit :",
+      "text": "Un gros merci, ils sortent du four … c’est tellement bon, un délice ! P.S. Je l’ai fait au four traditionnel 350f pour 30 min. à refaire 😋 Chargement…",
+      "rating": null,
+      "date": "2022-04-27"
+    },
+    {
+      "author": "Daniela dit :",
+      "text": "Top !! Merci beaucoup pour ton retour 🙂 Chargement…",
+      "rating": null,
+      "date": "2022-04-28"
+    },
+    {
+      "author": "Decarlis dit :",
+      "text": "Bonjour Peut-on mettre de la levure à la place du bicarbonate et quelle quantité Merci Chargement…",
+      "rating": null,
+      "date": "2024-11-30"
+    },
+    {
+      "author": "Daniela dit :",
+      "text": "Bonjour, oui c’est possible, il faut mettre la même quantité ! Chargement…",
+      "rating": null,
+      "date": "2025-01-06"
+    }
+  ],
   "addedAt": "2026-12-02T15:47:00Z"
 }

@@ -82,5 +82,17 @@
     "Placer tous les ingrédients dans un mixeur et mixer jusqu’à obtenir une consistance lisse."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 116
+  },
+  "comments": [
+    {
+      "author": "Christelle",
+      "text": "Testée ce midi. La recette a été un succès. Comme d'habitude avec Free the Pickle 🥰",
+      "rating": 5.0,
+      "date": "2025-02-01"
+    }
+  ],
   "addedAt": "2026-12-02T15:51:41Z"
 }

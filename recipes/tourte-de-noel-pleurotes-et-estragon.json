@@ -140,5 +140,41 @@
     "Vous pouvez la préparer la veille et la conserver au frais. Pour la réchauffer, la mettre au four à 150°C pour 20-30min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 52
+  },
+  "comments": [
+    {
+      "author": "rebecca",
+      "text": "tooop testé et approuvée",
+      "rating": 5.0,
+      "date": "2026-01-04"
+    },
+    {
+      "author": "chloe",
+      "text": "Excellente recette ! Tout le monde s'est régalé à Noël ! Je l'ai accompagnée de la sauce aux airelles de votre blog (mais n'ayant pas trouvé d'airelles j'ai remplacé par des cranberries) et d'une purée de potimarron rôti c'était parfait ! Merci :)",
+      "rating": 5.0,
+      "date": "2025-12-27"
+    },
+    {
+      "author": "Bresson",
+      "text": "Excellent ! N’aimant pas le céleri je l’ai remplacé par du poireau et tout le monde s’est régalé",
+      "rating": 5.0,
+      "date": "2025-01-01"
+    },
+    {
+      "author": "Karine",
+      "text": "Excellente recette ! c’est original et savoureux. La présentation est très chic. Ma seule petite remarque, mais c’est une question de goût : la prochaine fois, je ne mettrai que 2 ou 3 brins d’estragon car c’est une herbe au goût puissant.",
+      "rating": 5.0,
+      "date": "2024-12-28"
+    },
+    {
+      "author": "Sylvie M",
+      "text": "Une tuerie !! Toute la famille est tombée d'accord -végétariens et mangeurs de viande- cette tourte est excellente, très parfumée et très agréable avec le croustillant des feuilles de brick (pas trouvé de feuilles de filo). Recette à garder précieusement. Merci beaucoup !",
+      "rating": 5.0,
+      "date": "2023-12-26"
+    }
+  ],
   "addedAt": "2026-12-02T15:51:32Z"
 }

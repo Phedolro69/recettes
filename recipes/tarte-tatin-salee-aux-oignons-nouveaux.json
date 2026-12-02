@@ -8,7 +8,7 @@
   "totalTime": 70,
   "servings": 1,
   "image": "https://freethepickle.fr/wp-content/uploads/2020/07/Tatin-oignons-4-of-4.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 400,
@@ -51,5 +51,35 @@
     "Enfournez à mi-hauteur pour 25min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.7,
+    "count": 65
+  },
+  "comments": [
+    {
+      "author": "Jessica dit :",
+      "text": "Humm oui on attend ta tatin Daniela 😁😁. Et vive la tarte épinard fêta Natacha 😉 Chargement…",
+      "rating": null,
+      "date": "2020-08-03"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Hahaha 😉 merci Jess 💕 Chargement…",
+      "rating": null,
+      "date": "2020-08-03"
+    },
+    {
+      "author": "Nina dit :",
+      "text": "Cette tarte me fait immensément envie ! Ça fait quelques temps aussi que je vois beaucoup de recettes de tartes tatin fleurir de partout (notamment au fenouil, ça a l’air délicieux aussi) mais j’ai jamais sauté le pas, il faudrait vraiment que je teste Merci pour le partage de cette recette en tout cas, je vais essayer de la faire un de ces quatre en version 100% végétale 🙂 Chargement…",
+      "rating": null,
+      "date": "2020-08-03"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Oui j’ai vu celles au fenouil aussi mais je n’ai pas osé ! Hahaha ! Tu peux te baser sur la recette des tatins aux poivrons pour ta version végétal 🙂 Chargement…",
+      "rating": null,
+      "date": "2020-08-03"
+    }
+  ],
   "addedAt": "2026-12-02T15:37:29Z"
 }

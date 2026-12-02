@@ -71,5 +71,23 @@
     "Coupez les tomates et déposez-les sur la feta, avec les olives, le thym et les pitas cassées en petits morceaux."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 67
+  },
+  "comments": [
+    {
+      "author": "Bosha",
+      "text": "Un délice cette association, ça va faire fureur cet été, car trop facile et rapide à préparer ... Et puis c'est tellement bon et gourmand, Bravo",
+      "rating": 5.0,
+      "date": "2025-06-10"
+    },
+    {
+      "author": "Anne",
+      "text": "Nous avons adoré ! Bon équilibre entre toutes les saveurs ! La Grèce dans votre assiette ! Merci beaucoup pour cette bonne idée !",
+      "rating": 5.0,
+      "date": "2024-09-05"
+    }
+  ],
   "addedAt": "2026-12-02T15:56:48Z"
 }

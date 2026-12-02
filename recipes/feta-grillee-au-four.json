@@ -60,5 +60,29 @@
     "Servir à l’apéro. Picorez directement dans le plat !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 100
+  },
+  "comments": [
+    {
+      "author": "Lysiane Servais",
+      "text": "Recette excellente.",
+      "rating": 5.0,
+      "date": "2021-11-07"
+    },
+    {
+      "author": "Valerie",
+      "text": "Quel type de piment utilisez vous ? Merci",
+      "rating": 4.0,
+      "date": "2021-09-11"
+    },
+    {
+      "author": "Mathilde",
+      "text": "Testé et approuvé ! Juste une précision : ne pas trop recouvrir la fêta avec les légumes pour lui laisser le loisir de griller... Recette simple et délicieuse !",
+      "rating": 5.0,
+      "date": "2021-04-11"
+    }
+  ],
   "addedAt": "2026-12-02T15:32:22Z"
 }

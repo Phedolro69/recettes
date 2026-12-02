@@ -57,5 +57,17 @@
     "Servir avec des pitas, des crudités ou des gressins."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 51
+  },
+  "comments": [
+    {
+      "author": "Sophie Torga",
+      "text": "Bonjour, J’ai eu l’occasion de tester une recette similaire à votre houmous potimaron, petite astuce pour le rendre plus léger, j’ai ajouté le jus des pois chiches monté en neige:)",
+      "rating": 4.0,
+      "date": "2025-11-15"
+    }
+  ],
   "addedAt": "2026-12-02T15:28:46Z"
 }

@@ -69,5 +69,17 @@
     "Servez avec du riz."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 56
+  },
+  "comments": [
+    {
+      "author": "Aude",
+      "text": "Simple mais très bon; Le lait de coco sublime la blette;",
+      "rating": 4.0,
+      "date": "2025-04-07"
+    }
+  ],
   "addedAt": "2026-12-02T15:55:54Z"
 }

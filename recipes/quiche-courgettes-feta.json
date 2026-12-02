@@ -101,5 +101,41 @@
     "Laisser refroidir un peu avant de servir !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 115
+  },
+  "comments": [
+    {
+      "author": "Gronio",
+      "text": "Délicieux !",
+      "rating": 5.0,
+      "date": "2024-01-09"
+    },
+    {
+      "author": "Mahikorana",
+      "text": "Excellente recette, merci à vous deux. J'ai juste regretté qu'on ne sente pas plus la menthe, alors qu'elle venait d'être cueillie dans mon jardin : pourquoi ne pas l'ajouter fraîche au mélange aux œufs au lieu de la faire cuire avec les courgettes ? Je crois que j'essaierai ça la prochaine fois. Car il y aura une prochaine fois :))",
+      "rating": 5.0,
+      "date": "2023-06-12"
+    },
+    {
+      "author": "Pauline",
+      "text": "Un délice... Ça fait 2 ou 3 fois que je la fais, ma nouvelle recette de quiche préférée !!",
+      "rating": 5.0,
+      "date": "2022-08-23"
+    },
+    {
+      "author": "Louise",
+      "text": "Testé la semaine dernière ! Un régale !",
+      "rating": 5.0,
+      "date": "2021-07-12"
+    },
+    {
+      "author": "Colleen",
+      "text": "Vraiment très bon !",
+      "rating": 5.0,
+      "date": "2021-03-20"
+    }
+  ],
   "addedAt": "2026-12-02T15:37:42Z"
 }

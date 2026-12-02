@@ -63,5 +63,23 @@
     "Assembler tous les éléments de la salade et déguster !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 72
+  },
+  "comments": [
+    {
+      "author": "Clara",
+      "text": "Wouaouh vivement cette automne pour préparer cette salade, j'en salive d'avance !",
+      "rating": 5.0,
+      "date": "2023-08-20"
+    },
+    {
+      "author": "Volle",
+      "text": "Je ne suis pas adepte de laisser des commentaires sur quoi que ce soit et en même temps, cette salade est parfaite ! Déjà réalisée plusieurs fois, l'assaisonnement a régalé nos papilles. Et avec quelques morceaux d'avocats en plus, douceur et croquants assurés. Merci à vous",
+      "rating": 5.0,
+      "date": "2022-11-15"
+    }
+  ],
   "addedAt": "2026-12-02T15:50:46Z"
 }

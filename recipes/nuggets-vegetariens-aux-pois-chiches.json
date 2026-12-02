@@ -70,5 +70,41 @@
     "Servez avec un peu de ketchup maison ou une sauce au yaourt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 141
+  },
+  "comments": [
+    {
+      "author": "sandrine",
+      "text": "merci beaucoup pour cette recette! j'adore. hyper rapide et super bon! :-)",
+      "rating": 5.0,
+      "date": "2025-08-16"
+    },
+    {
+      "author": "Romy",
+      "text": "Excellente recette et très simple",
+      "rating": 5.0,
+      "date": "2025-04-10"
+    },
+    {
+      "author": "guillaume fagot",
+      "text": "Super génial vos nuggets, j’adore !!",
+      "rating": 5.0,
+      "date": "2025-02-15"
+    },
+    {
+      "author": "Marie",
+      "text": "Merci beaucoup pour la recette , tester et approuvée",
+      "rating": 5.0,
+      "date": "2024-04-08"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Sympa ces nuggets !",
+      "rating": 4.0,
+      "date": "2021-04-20"
+    }
+  ],
   "addedAt": "2026-12-02T15:41:15Z"
 }

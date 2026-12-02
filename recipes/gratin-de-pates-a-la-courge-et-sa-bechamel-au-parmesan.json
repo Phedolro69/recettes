@@ -99,5 +99,23 @@
     "Enfourner à mi-hauteur environ 25min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.7,
+    "count": 47
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera dit :",
+      "text": "Il est bien appétissant ce gratin ! Chargement…",
+      "rating": null,
+      "date": "2019-11-26"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Merci ! Dis nous s’il t’a plu si tu le fais ! Chargement…",
+      "rating": null,
+      "date": "2019-11-26"
+    }
+  ],
   "addedAt": "2026-12-02T15:34:01Z"
 }

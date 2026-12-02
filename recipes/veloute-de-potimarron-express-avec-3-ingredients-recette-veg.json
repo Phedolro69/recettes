@@ -1,6 +1,6 @@
 {
   "id": "veloute-de-potimarron-express-avec-3-ingredients-recette-veg",
-  "title": "Velouté de Potimarron Express avec 3 ingrédients (recette vegan, simplissime)",
+  "title": "Velouté de Potimarron Express avec 3 ingrédients",
   "url": "https://freethepickle.fr/2021/01/04/veloute-de-potimarron-express-avec-3-ingredients-recette-vegan-simplissime/",
   "source": "freethepickle.fr",
   "prepTime": 5,
@@ -44,5 +44,23 @@
     "C’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 37
+  },
+  "comments": [
+    {
+      "author": "Sammy",
+      "text": "Voila je recommence cette soupe ce soir elle est trop bonne",
+      "rating": 5.0,
+      "date": "2021-02-01"
+    },
+    {
+      "author": "Sammy Georges",
+      "text": "Absolument délicieuse et tellement simple et rapide à réaliser On s'est régalé Merçi !!!! j'ai utilisé de la creme végétale coco c'est parfait",
+      "rating": 4.0,
+      "date": "2021-01-12"
+    }
+  ],
   "addedAt": "2026-12-02T14:50:02Z"
 }

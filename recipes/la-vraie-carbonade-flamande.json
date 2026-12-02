@@ -102,5 +102,59 @@
     "cuisine mijotée",
     "plats traditionnels"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 725
+  },
+  "comments": [
+    {
+      "author": "eps 64",
+      "text": "On a beaucoup aimé. Recette à refaire et à conseiller !",
+      "rating": 5.0,
+      "date": "2026-11-04"
+    },
+    {
+      "author": "Sév Cookies",
+      "text": "Super bonne… Un régal Conseil ne pas trop laisser cuire sinon la viande se transforme en pulled beef…",
+      "rating": 5.0,
+      "date": "2025-04-27"
+    },
+    {
+      "author": "Amanda Valadoo",
+      "text": "Attention rajouter de l'eau avant de laisser mijoter",
+      "rating": 2.0,
+      "date": "2024-12-31"
+    },
+    {
+      "author": "olivier cornu",
+      "text": "J ai rajouté de la moutarde sur le pain comme cela se fait traditionnellement dans le Nord. Mais la recette est très bien",
+      "rating": 5.0,
+      "date": "2024-02-08"
+    },
+    {
+      "author": "Julie Daret",
+      "text": "excellent ! la vraie recette !",
+      "rating": 5.0,
+      "date": "2024-02-04"
+    },
+    {
+      "author": "cricri",
+      "text": "Très bonne recette, très goûteuse",
+      "rating": 5.0,
+      "date": "2024-02-03"
+    },
+    {
+      "author": "sandrivU",
+      "text": "au top! perso je préfère avec de la bière ambrée, une petite goudale passe très bien",
+      "rating": 5.0,
+      "date": "2022-10-18"
+    },
+    {
+      "author": "Louloushou",
+      "text": "La carbonade se mange avec des frites !!! ;-)",
+      "rating": 4.0,
+      "date": "2022-02-05"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:04Z"
 }

@@ -54,5 +54,17 @@
     "Saupoudrer de sucre glace et c'est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 118
+  },
+  "comments": [
+    {
+      "author": "Coutant annie",
+      "text": "Avec des poires comice juste à point, c'est un vrai delice. Appetissant, léger, miam... Merci Daniela.",
+      "rating": 5.0,
+      "date": "2020-11-07"
+    }
+  ],
   "addedAt": "2026-12-02T15:35:17Z"
 }

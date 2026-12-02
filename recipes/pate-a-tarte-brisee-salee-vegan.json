@@ -46,5 +46,35 @@
     "Vous pouvez l’étaler de l’utiliser immédiatement !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 85
+  },
+  "comments": [
+    {
+      "author": "Nelisiane",
+      "text": "Super recette ! Je l'ai testé en rajoutant une cuillère à soupe de sucre pour une tarte aux pommes et testée nature pour une tarte poireaux! Je valide à 100% cette recette de pâte brisée !",
+      "rating": 5.0,
+      "date": "2025-01-23"
+    },
+    {
+      "author": "Caro",
+      "text": "Recette nickel merci beaucoup pas sèche ou quoi on a adoré",
+      "rating": 5.0,
+      "date": "2023-08-11"
+    },
+    {
+      "author": "Éloïse",
+      "text": "En effet la quantité de liquide (200mL) est beaucoup trop importante pour 240g de farine… J’ai mis 100mL d’eau et 50grammes d’huile d’olive et c’était parfait.",
+      "rating": 3.0,
+      "date": "2022-03-03"
+    },
+    {
+      "author": "Sophie",
+      "text": "Parfait 👌🏼",
+      "rating": 5.0,
+      "date": "2020-11-28"
+    }
+  ],
   "addedAt": "2026-12-02T15:33:03Z"
 }

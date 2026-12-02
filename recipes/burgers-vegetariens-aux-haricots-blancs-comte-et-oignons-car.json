@@ -121,5 +121,29 @@
     "Assembler vos burgers !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 140
+  },
+  "comments": [
+    {
+      "author": "Juliette",
+      "text": "Faite aujourd'hui à des amis et ils se sont extasiés. Mes premieres galettes végé et je ne suis pas déçue, je les referai !!! Merci pour la recette :)",
+      "rating": 5.0,
+      "date": "2024-11-11"
+    },
+    {
+      "author": "Lisa",
+      "text": "Recette testée et mille fois approuvée ! La texture des galettes est fondante, le comté apporte une touche gourmande à ne pas négliger. Elles se tiennent à la cuisson et se conservent quelques jours au frigo sans problème.",
+      "rating": 5.0,
+      "date": "2021-01-15"
+    },
+    {
+      "author": "Stephanie Marien",
+      "text": "These taste as good as they look!! The patties have a wonderful flavour and crisp up so well.",
+      "rating": 5.0,
+      "date": "2020-08-29"
+    }
+  ],
   "addedAt": "2026-12-02T15:38:05Z"
 }

@@ -87,5 +87,17 @@
     "Étalez la sauce sur une assiette. Déposez les artichauts par-dessus avec la feta, les câpres et l’oignon rouge."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 81
+  },
+  "comments": [
+    {
+      "author": "coco",
+      "text": "mais euh.... à la cocotte c'est pas roti du coup ?",
+      "rating": 1.0,
+      "date": "2025-04-22"
+    }
+  ],
   "addedAt": "2026-12-02T15:56:22Z"
 }

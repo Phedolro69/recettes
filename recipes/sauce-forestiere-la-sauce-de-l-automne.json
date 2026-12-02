@@ -60,5 +60,17 @@
     "Salez, poivrez."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 72
+  },
+  "comments": [
+    {
+      "author": "Schuller",
+      "text": "Avec des pâtes fraîches et des haricots verts. Une recette vraiment délicieuse.",
+      "rating": 5.0,
+      "date": "2025-01-29"
+    }
+  ],
   "addedAt": "2026-12-02T15:57:46Z"
 }

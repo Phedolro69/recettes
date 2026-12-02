@@ -97,5 +97,17 @@
     "Enfournez à mi-hauteur pour 18 à 20min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 45
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera",
+      "text": "Mais quelle chouette idée ces pizza pockets !",
+      "rating": 5.0,
+      "date": "2021-11-01"
+    }
+  ],
   "addedAt": "2026-12-02T15:44:09Z"
 }

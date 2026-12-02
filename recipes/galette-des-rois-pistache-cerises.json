@@ -8,7 +8,7 @@
   "totalTime": 70,
   "servings": 8,
   "image": "https://freethepickle.fr/wp-content/uploads/2019/01/Galette-pistache-cerise-1-of-7-scaled.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 2,
@@ -103,5 +103,10 @@
     "14. Sortir la galette du four et admirez les reflets sublimes de votre galette maison ! Je n’ai plus qu’à vous souhaiter une bonne galette !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 95
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:29:42Z"
 }

@@ -80,5 +80,10 @@
     "Serve with crumbled feta and a drizzle of balsamic vinegar."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 64
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:57:55Z"
 }

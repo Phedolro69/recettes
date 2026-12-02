@@ -8,7 +8,7 @@
   "totalTime": 55,
   "servings": 6,
   "image": "https://freethepickle.fr/wp-content/uploads/2019/09/Tatin-poivrons-1-of-9-scaled.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": null,
@@ -58,5 +58,17 @@
     "Enfourner pour 25min. Attendre 5-10min avant de démouler les tartelettes en les retournant. Servir tiède ou froid avec une salade."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 116
+  },
+  "comments": [
+    {
+      "author": "Tyler Waringo",
+      "text": "bravo! c'est simple et c'est bon!",
+      "rating": 5.0,
+      "date": "2020-08-01"
+    }
+  ],
   "addedAt": "2026-12-02T15:33:06Z"
 }

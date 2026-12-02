@@ -86,5 +86,17 @@
     "Sortir le chou du four et le couvrir de sauce ! Bon appétit !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 82
+  },
+  "comments": [
+    {
+      "author": "Camille",
+      "text": "Je viens de finir mon assiette et je me demande déjà quand je vais refaire cette recette ! Chaleur, douceur et réconfort, une petite merveille !",
+      "rating": 5.0,
+      "date": "2025-12-04"
+    }
+  ],
   "addedAt": "2026-12-02T15:29:51Z"
 }

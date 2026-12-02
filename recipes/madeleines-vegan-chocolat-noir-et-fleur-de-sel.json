@@ -87,5 +87,17 @@
     "C’est prêt ! Déguster de préférence le jour même. Vous pouvez néanmoins les conserver environ 2 jours dans un bocal hermétique à température ambiante."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 90
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera",
+      "text": "Très jolies tes madeleines !",
+      "rating": 4.0,
+      "date": "2021-01-24"
+    }
+  ],
   "addedAt": "2026-12-02T15:40:11Z"
 }

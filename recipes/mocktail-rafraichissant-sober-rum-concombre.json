@@ -52,5 +52,17 @@
     "Déguster bien frais !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 119
+  },
+  "comments": [
+    {
+      "author": "Marie-Laure",
+      "text": "Bonjour, Ce cocktail a l'air délicieux et ultra rafraîchissant ! Je vais commander le sober rum de suite. Je sui une adepte de votre site depuis plusieurs années, j'en profite d'ailleurs pour vous dire que j'ai fait hier la tarte aux oignons et chèvre et c'est un vrai régal. De même que la brioche vegan en hiver.... Un grand merci à vous pour nous faire partager toutes ces merveilleuses recettes.",
+      "rating": 5.0,
+      "date": "2022-05-17"
+    }
+  ],
   "addedAt": "2026-12-02T15:47:57Z"
 }

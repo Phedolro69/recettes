@@ -160,5 +160,29 @@
     "Servez les paupiettes avec la sauce au cidre et des légumes de votre choix !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 140
+  },
+  "comments": [
+    {
+      "author": "Paul",
+      "text": "Bonjour, je viens d'essayer la recette et le goût était délicieux ! Je trouvais la texture de la partie extérieure un peu molle, et comme dans plusieurs autres commentaires, lors de la cuisson les feuilles de riz se sont un peu désintégrées après une heure dans le fond d'eau/beurre très chaud... Est-ce que tu avais une technique pour que les tiennes se tiennent bien ? Jusqu'à 30 mins environ, la forme était encore à peu près correcte mais ensuite elles se sont vraiment aplaties/effondrées. Merci par avance ! Tes recettes sont vraiment inspirantes :)",
+      "rating": 5.0,
+      "date": "2026-11-03"
+    },
+    {
+      "author": "Axel",
+      "text": "Hey, Merci pour la recette c'était franchement super bon, un vrai régal !! Malheureusement les feuilles de riz se sont complètement désagrégé dans le four, avez vous une idée de pourquoi ? Je ne suis pas sur de quoi changer pour la prochaine fois ! merci encore",
+      "rating": 5.0,
+      "date": "2024-12-15"
+    },
+    {
+      "author": "Bosha",
+      "text": "Voilà ma recette pour le jour de l'An !!! Je ne mettais pas arrêté à cette recette, pensant que c'était du seitan, ERREUR ! Quelle fabuleuse idée, et j'adore le Miso ;o)) J'ai lue et relue ta recette, c'est vraiment exceptionnel, que du végétal, je trouve cela ébouriffant, Sincères Félicitations Bien sur, j'ai des questions : Nous serons 6 pers, penses-tu qu'il soit possible de les préparer en avance et de les congeler dans une boîte hermétique avec vide d'air ? Perso, je retire la ficelle pour les mettre dans l'assiette, faut-il ôter les feuilles de riz ? Ou cela n'est pas dérangeant ? Je…",
+      "rating": 5.0,
+      "date": "2021-12-26"
+    }
+  ],
   "addedAt": "2026-12-02T15:44:02Z"
 }

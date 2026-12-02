@@ -55,5 +55,29 @@
     "Servir chaud ou tiède."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 127
+  },
+  "comments": [
+    {
+      "author": "Farah dit :",
+      "text": "Bonjour, combien de patates douces pour cette recette ? Et de quelle taille environ ? Merci pour ce super blog ! Chargement…",
+      "rating": null,
+      "date": "2022-01-24"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Hello Farah ! J’ai effectivement oublié de mentioner le nombre de patates douces !!! Hahaha merci pour ton commentaire ! Je viens de l’ajouter, c’est pour 2 patates douces (=4 personnes, une demi patate douce par personne), de taille moyenne. Après tu peux utiliser de grosses patates douces mais tu devrais sûrement augmenter le temps de cuisson ! Chargement…",
+      "rating": null,
+      "date": "2022-01-25"
+    },
+    {
+      "author": "Evelyne dit :",
+      "text": "Super facile et délicieux!!. Chargement…",
+      "rating": null,
+      "date": "2024-12-03"
+    }
+  ],
   "addedAt": "2026-12-02T15:44:30Z"
 }

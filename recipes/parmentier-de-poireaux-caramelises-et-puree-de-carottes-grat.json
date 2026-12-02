@@ -22,8 +22,8 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "pièces poireaux"
+      "unit": "pièce",
+      "name": "poireaux"
     },
     {
       "qty": 600,
@@ -42,8 +42,8 @@
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce oignon jaune"
+      "unit": "pièce",
+      "name": "oignon jaune"
     },
     {
       "qty": 30,
@@ -52,8 +52,8 @@
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce ail"
+      "unit": "pièce",
+      "name": "ail"
     },
     {
       "qty": 50,
@@ -75,5 +75,7 @@
     "Passez le plat 2 min sous le gril si nécessaire pour parfaire la croûte. Parsemez du reste des graines de tournesol juste avant de servir. Dégustez ce parmentier bien chaud accompagné d'une salade verte !"
   ],
   "tags": [],
+  "rating": null,
+  "comments": [],
   "addedAt": "2026-12-02T10:43:41Z"
 }

@@ -78,5 +78,23 @@
     "Servir chaud !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 73
+  },
+  "comments": [
+    {
+      "author": "Laura",
+      "text": "Bonjour, je viens tout juste de déguster cette recette, je me suis régalée et je n'ai eu aucun mal à la faire, c'était très clair ! Merci beaucoup :)",
+      "rating": 5.0,
+      "date": "2024-08-17"
+    },
+    {
+      "author": "Carole",
+      "text": "Ma 1ere recette de l'année 2024, tout simplement excellente, j'ai adoré merci et très bonne année 🤗",
+      "rating": 5.0,
+      "date": "2024-01-01"
+    }
+  ],
   "addedAt": "2026-12-02T15:30:37Z"
 }

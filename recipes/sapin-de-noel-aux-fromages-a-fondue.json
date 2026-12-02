@@ -120,5 +120,29 @@
     "Servir immédiatement !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 86
+  },
+  "comments": [
+    {
+      "author": "Litzler",
+      "text": "On a adoré, très facile à réaliser et tellement original. La prochaine fois je testerai en mettant des fromages différents dans certaines boules ; )",
+      "rating": 5.0,
+      "date": "2021-01-04"
+    },
+    {
+      "author": "Stephanie",
+      "text": "This recipe should come with a warning. Prepare for groups of 10 or more. LOL. What five people ate was shameful, it's soooo good!!",
+      "rating": 5.0,
+      "date": "2020-12-11"
+    },
+    {
+      "author": "Christelle",
+      "text": "Il est magnifiquement réussi ce sapin !! Et sans aucun doute délicieux !!",
+      "rating": 5.0,
+      "date": "2020-11-29"
+    }
+  ],
   "addedAt": "2026-12-02T15:39:34Z"
 }

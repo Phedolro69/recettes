@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 8,
   "image": "https://freethepickle.fr/wp-content/uploads/2020/05/banana-bread-vegan-5-of-8-scaled.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 3,
@@ -94,5 +94,59 @@
     "Je vous conseille de le laisser refroidir complètement (si vous y arrivez) avant de le déguster (pour laisser infuser toutes les saveurs). Le cake se conserve plusieurs jours dans un contenant hermétique."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.7,
+    "count": 147
+  },
+  "comments": [
+    {
+      "author": "Emma Duval",
+      "text": "“This vegan banana bread recipe with chocolate chunks looks absolutely divine! I especially loved how you explained the science behind using both baking soda and baking powder—it really elevates the texture and lightness of the loaf. I also appreciate the tip about covering the top mid-bake to prevent over-browning—that’s a game-changer! I can’t wait to try it out this weekend. Do you have a favorite plant-based spread or topping that you recommend pairing with it for an extra-special treat?”",
+      "rating": 4.0,
+      "date": "2025-08-30"
+    },
+    {
+      "author": "Amandine",
+      "text": "Absolument parfait! La recette à garder en favori et à faire goûter à tout le monde! :) Il est si gourmand, je suis bluffée! Merci!",
+      "rating": 5.0,
+      "date": "2025-06-05"
+    },
+    {
+      "author": "Elodie",
+      "text": "Meilleur gâteau jamais réalisé ! Je remplace les bananes par 3 compotes pomme-châtaigne, et je mets 50g de sucre. C’est un pur délice ! Un grand merci pour cette fabuleuse combinaison d’ingrédients :)",
+      "rating": 5.0,
+      "date": "2024-04-26"
+    },
+    {
+      "author": "Claire",
+      "text": "Il est tout simplement excellent !!! Mes deux amies qui ne sont pas vegan ont adoré et je compte bien le refaire rapidement pour régaler d'autres convives.",
+      "rating": 5.0,
+      "date": "2023-06-25"
+    },
+    {
+      "author": "Cé",
+      "text": "Recette testée, énorme succès! Le gâteau est parti rapidement et tout le monde a aimé. Merci!",
+      "rating": 5.0,
+      "date": "2023-05-28"
+    },
+    {
+      "author": "Amélie",
+      "text": "Testé et approuvé ! Délicieux, super texture bref un régal. Merci",
+      "rating": 5.0,
+      "date": "2023-03-14"
+    },
+    {
+      "author": "Celia",
+      "text": "Pour avoir testée la recette, je confirme, elle est délicieuse !",
+      "rating": 5.0,
+      "date": "2023-02-08"
+    },
+    {
+      "author": "Jeanne",
+      "text": "Recette finalisée pour cet après-midi :) Un bon gouter de prévu, merci pour cette recette !",
+      "rating": 5.0,
+      "date": "2022-12-08"
+    }
+  ],
   "addedAt": "2026-12-02T15:36:14Z"
 }

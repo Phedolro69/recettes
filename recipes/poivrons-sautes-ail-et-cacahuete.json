@@ -64,5 +64,17 @@
     "À déguster en accompagnement ou simplement avec du riz et un œuf au plat."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 121
+  },
+  "comments": [
+    {
+      "author": "stephanie",
+      "text": "Super facile et très bon!! je sais quoi faire de mes poivrons verts maintenant!! Merci pour cette recette!",
+      "rating": 5.0,
+      "date": "2025-10-06"
+    }
+  ],
   "addedAt": "2026-12-02T16:03:00Z"
 }

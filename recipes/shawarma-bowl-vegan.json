@@ -193,5 +193,23 @@
     "Enjoy !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 131
+  },
+  "comments": [
+    {
+      "author": "Diana",
+      "text": "Enorme découverte les pleurotes façon shawarma! Bluffant! J'ai modifié un peu les garnitures mais c'était quand même un délice, merci",
+      "rating": 5.0,
+      "date": "2022-01-31"
+    },
+    {
+      "author": "Bosha",
+      "text": "J'adore les Pickles !!! et les Buddha Bowl, donc là, c'est le Graal ... Merci Natacha, pour ta cuisine de rêve, tu as embellie notre fin d'année, (je vais te rendre compte à chaque recettes réalisées) Je vais faire ce shawarma bowl vegan, dès que les pickles seront à notre goût. J'aime l'esprit de tes réalisations, en plus c'est toujours Sublime",
+      "rating": 5.0,
+      "date": "2022-01-20"
+    }
+  ],
   "addedAt": "2026-12-02T15:46:01Z"
 }

@@ -70,5 +70,10 @@
     "Servez avec du riz et la sauce de votre choix. Ici, c’est un aji colombien."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 91
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:57:33Z"
 }

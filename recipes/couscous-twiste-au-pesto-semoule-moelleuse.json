@@ -42,8 +42,8 @@
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce oignon jaune"
+      "unit": "pièce",
+      "name": "oignon jaune"
     },
     {
       "qty": 2,
@@ -62,8 +62,8 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "traits huile d'olive"
+      "unit": "trait",
+      "name": "huile d'olive"
     },
     {
       "qty": 2,
@@ -79,5 +79,7 @@
     "Vérifiez la cuisson des légumes. Ils doivent être fondants, prolongez un peu la cuisson si besoin.Servez la semoule dans des assiettes creuses avec les légumes, parsemez de pesto et de graines de courge."
   ],
   "tags": [],
+  "rating": null,
+  "comments": [],
   "addedAt": "2026-12-02T10:43:32Z"
 }

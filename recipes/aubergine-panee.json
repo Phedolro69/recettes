@@ -69,5 +69,35 @@
     "Dégustez sur une sauce tomate aux herbes."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 112
+  },
+  "comments": [
+    {
+      "author": "Waelchli Monique",
+      "text": "Testé ce soir avec les aubergines de mon jardin Super bonne recette les aubergines sont très tendres et bien croustillantes avec la pâte j’y ai ajouté un peu d’origan et servit style piccata milanaise et un quartier de citron À faire et à refaire Merci pour cette bonne idée",
+      "rating": 5.0,
+      "date": "2026-07-20"
+    },
+    {
+      "author": "Sandra",
+      "text": "Testé et approuvé pour moi aussi, et cela m'a fait manger de l'aubergine alors que ce légume me rebutait un peu. Merci ! J'ai déjà hâte de refaire cette recette.",
+      "rating": 5.0,
+      "date": "2025-05-28"
+    },
+    {
+      "author": "Aurélia",
+      "text": "Recette testée et approuvée! Je n'ai pas rencontré de difficultés, les quantités sont justes et on obtient en effet une aubergine fondante à l'intérieur et bien croustillante à l'extérieur. Une réussite! Merci Natacha",
+      "rating": 5.0,
+      "date": "2024-08-03"
+    },
+    {
+      "author": "helene",
+      "text": "Vraiment très bon, ici, toute la famille a aimé ! Facile et assez rapide à faire.",
+      "rating": 5.0,
+      "date": "2024-07-08"
+    }
+  ],
   "addedAt": "2026-12-02T15:56:04Z"
 }

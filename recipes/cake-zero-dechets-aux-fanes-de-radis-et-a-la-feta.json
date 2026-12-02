@@ -8,7 +8,7 @@
   "totalTime": 60,
   "servings": null,
   "image": "https://freethepickle.fr/wp-content/uploads/2019/04/Cake-fanes-radis-5-of-5-scaled.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 180,
@@ -77,5 +77,47 @@
     "Se mange tiède, ou même froid !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 135
+  },
+  "comments": [
+    {
+      "author": "Lola",
+      "text": "Grâce à vous j'achète les bananes pour la peau, et les légumes pour les fanes ! J'avais des fenouil donc j'ai fais avec les fanes + du mais en boîte car ça va bien ensemble. J'ai eu la flemme de faire la croute mais c'était quand même délicieux, un nouveau basique de ma cuisine. Ma mère adore mon \"cake au pastis\". Merci !",
+      "rating": 5.0,
+      "date": "2025-06-30"
+    },
+    {
+      "author": "Stav",
+      "text": "Très simple et rapide à faire, vraiment bon ! Pour le côté croustillant j'ai mélangé le reste de la fêta avec du parmesan. Merci 🙏☺️",
+      "rating": 5.0,
+      "date": "2022-06-29"
+    },
+    {
+      "author": "De la Poulpiniere",
+      "text": "J ai modifié en enlevant le lait, j avais assez de liquide et ça fonctionne très bien.",
+      "rating": 4.0,
+      "date": "2022-06-12"
+    },
+    {
+      "author": "Séverine",
+      "text": "Je valide à 100% ! Économique avec le côté \"anti-gaspi\", mais surtout très bon !",
+      "rating": 5.0,
+      "date": "2021-05-24"
+    },
+    {
+      "author": "Gigike20",
+      "text": "J'estime que le cake doit être \"freestyle\" et nous débarrasser des restes. Ainsi, je l'ai fait avec de la mozzarella et du vrai lait. Franchement, top!",
+      "rating": 5.0,
+      "date": "2021-05-04"
+    },
+    {
+      "author": "Maud",
+      "text": "&lt;3",
+      "rating": 5.0,
+      "date": "2020-07-05"
+    }
+  ],
   "addedAt": "2026-12-02T15:31:22Z"
 }

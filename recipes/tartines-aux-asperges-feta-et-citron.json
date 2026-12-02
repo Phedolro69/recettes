@@ -82,5 +82,17 @@
     "Déguster les tartines tièdes ou froides."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 72
+  },
+  "comments": [
+    {
+      "author": "yvette guyot",
+      "text": "Moi qui n'aime pas les asperges blanches j'ai adoré votre recette et ne manquerai pas de la refaire !",
+      "rating": 5.0,
+      "date": "2026-04-16"
+    }
+  ],
   "addedAt": "2026-12-02T15:53:05Z"
 }

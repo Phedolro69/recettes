@@ -8,7 +8,7 @@
   "totalTime": 95,
   "servings": 8,
   "image": "https://freethepickle.fr/wp-content/uploads/2018/08/cheesecake-cerises-6-of-71.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 100,
@@ -95,5 +95,10 @@
     "Servir de jolies parts nappées du reste du coulis de cerises bien frais et décorées de cerises entières."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 54
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:25:27Z"
 }

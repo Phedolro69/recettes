@@ -126,5 +126,23 @@
     "Servir tiède ou froid !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 103
+  },
+  "comments": [
+    {
+      "author": "Claire Lintos",
+      "text": "Merci pour cette délicieuse recette ! J'ai remplacé la pomme par la betterave car j'ai vu trop tard que je n'avais plus de pomme.. et c'était tout de même un délice!",
+      "rating": 5.0,
+      "date": "2025-11-11"
+    },
+    {
+      "author": "Stephanie",
+      "text": "Loved this, was fiercely proud of my carrot bacon. The look and the taste was super!!",
+      "rating": 5.0,
+      "date": "2022-01-13"
+    }
+  ],
   "addedAt": "2026-12-02T15:44:33Z"
 }

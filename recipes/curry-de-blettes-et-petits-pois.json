@@ -93,5 +93,59 @@
     "Servir avec du riz ou des naans !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 79
+  },
+  "comments": [
+    {
+      "author": "Thelma",
+      "text": "Je n'ai pas aimé du tout. Il y a trop de concentré de tomates à mon goût, ce qui dénature le goût,on ne sent pas le lait de coco.",
+      "rating": 1.0,
+      "date": "2026-03-18"
+    },
+    {
+      "author": "Lina",
+      "text": "Très facile et très bon.",
+      "rating": 5.0,
+      "date": "2026-01-09"
+    },
+    {
+      "author": "Emilie",
+      "text": "Quel délice ! J'ai respecté à la lettre la recette et on s'est tous régalés, même mon petit bonhomme qui a du mal avec les légumes. Merci :)",
+      "rating": 5.0,
+      "date": "2025-11-03"
+    },
+    {
+      "author": "Lurette",
+      "text": "Bonjour, J'ai une interrogation sur le curry jaune de la recette. S'agit-il de pâte de curry jaune ou d'autre chose ? C'est en tout cas ce que j'ai mis, pas de badiane, je n'en avais hélas pas et c'était délicieux (alors qu'en temps ordinaire, je n'apprécie pas outre mesure les currys) ! J'ai \"découvert\" cette année les blettes, un peu beaucoup grâce à vous et j'adore ça ! Prochaine recette, la tarte à la mimolette de votre livre ou les gnudis, toujours avec des blettes, bien sûr !",
+      "rating": 5.0,
+      "date": "2025-06-04"
+    },
+    {
+      "author": "Laurence",
+      "text": "Délicieux. C'est devenu ma recette fétiche de blettes. merci!",
+      "rating": 5.0,
+      "date": "2025-05-03"
+    },
+    {
+      "author": "anouk",
+      "text": "Super ! Délicieux et vegan quoi de mieux !!",
+      "rating": 5.0,
+      "date": "2025-04-26"
+    },
+    {
+      "author": "Babelou",
+      "text": "Incroyable 🤩 hélas pas de blettes chez mon primeur ce matin, j’ai pris des épinards à la place, sinon j’ai suivi la recette, petits pois frais, et j’ai accompagné avec du riz blanc. On se régale !",
+      "rating": 5.0,
+      "date": "2025-04-25"
+    },
+    {
+      "author": "Caroline",
+      "text": "Merci pour ce partage !Recette essayée vavec du poisson ( filet de merlan) et des lentilles corail Délicieux ! J'avais mis moins de crème de coco ( 400ml) et c'était suffisant pour parfumer",
+      "rating": 5.0,
+      "date": "2025-04-16"
+    }
+  ],
   "addedAt": "2026-12-02T15:53:44Z"
 }

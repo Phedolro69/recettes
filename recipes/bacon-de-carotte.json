@@ -50,5 +50,23 @@
     "Sortir du four et déposer sur une grille de refroidissement, le lamelles de carottes vont durcir un peu plus en refroidissant."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 56
+  },
+  "comments": [
+    {
+      "author": "Stéphane",
+      "text": "Aussi délicieux que surprenant, une excellente idée pour convertir un éleveur porcin en jardinier !",
+      "rating": 5.0,
+      "date": "2022-10-06"
+    },
+    {
+      "author": "Bosha",
+      "text": "Quelle bonne idée, par contre la carotte est déjà sucrée, je vais donc tester sans sirop d'érable. Mais je suppose que le sirop est là pour facilité le bronzage des tranches de carotte !!! Ici on est pas bec sucré ...",
+      "rating": 5.0,
+      "date": "2021-11-19"
+    }
+  ],
   "addedAt": "2026-12-02T15:44:36Z"
 }

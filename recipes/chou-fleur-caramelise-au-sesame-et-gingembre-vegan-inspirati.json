@@ -117,5 +117,59 @@
     "Vous pouvez servir le chou fleur avec du riz, un peu de sésame et des rondelles d’oignon nouveau."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 209
+  },
+  "comments": [
+    {
+      "author": "Abi",
+      "text": "Incroyablement bon et facile à faire ! Toute la famille s'est régalée. Merci pour cette super recette !",
+      "rating": 5.0,
+      "date": "2026-02-17"
+    },
+    {
+      "author": "L'Or",
+      "text": "Merci pour ce dossier spécial chou fleur c'est vrai que le prix est très bas en ce moment et je commençais à me lasser de la crème Dubarry, du gratin et en dips..Je sens que l'on va redécouvrir ce légume.",
+      "rating": 5.0,
+      "date": "2025-12-17"
+    },
+    {
+      "author": "Elo92",
+      "text": "La pâte devait être trop liquide car elle s'est répandue sur la plaque de cuisson Mais la sauce est excellente !",
+      "rating": 3.0,
+      "date": "2025-10-05"
+    },
+    {
+      "author": "Lmj",
+      "text": "Depuis que j’ai découvert cette recette, toute la famille adore manger du chou fleur 😉",
+      "rating": 5.0,
+      "date": "2025-09-07"
+    },
+    {
+      "author": "Julie",
+      "text": "Excellent! Mon compagnon carnivore en deviendrait presque végétarien 😃 il s’est resservi 3x par gourmandise !",
+      "rating": 5.0,
+      "date": "2025-01-26"
+    },
+    {
+      "author": "Sophie",
+      "text": "Mais quelle recette incroyable!! Mais surtout: comment se fait-il que je ne découvre votre site qu'en 2024??? 😊 Quelle mine d'or, je sens qu'il va devenir ma référence! Merci pour vos partages, je trépigne d'impatience d'essayer plein d'autres recettes 😄 Vive les Veggies!!",
+      "rating": 5.0,
+      "date": "2024-08-07"
+    },
+    {
+      "author": "Anais",
+      "text": "Recette testée et approuvée avec le chou fleur mais également testée avec du tofu. Miam miam. Cette sauce est une dinguerie Merci",
+      "rating": 5.0,
+      "date": "2024-05-29"
+    },
+    {
+      "author": "Séverine",
+      "text": "Enfin testé ce soir et c'était un délice ! Merci pour cette recette surprenante que je referai sans aucun doute.",
+      "rating": 5.0,
+      "date": "2024-05-26"
+    }
+  ],
   "addedAt": "2026-12-02T15:36:24Z"
 }

@@ -42,5 +42,17 @@
     "Déguster !!"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 120
+  },
+  "comments": [
+    {
+      "author": "Lamia dit :",
+      "text": "Hello Il y a eu une erreur d’impression : la recette de la salsa fraise coriandre est celle des bâtonnets (donc recette doublée) malheureusement. Peut-on avoir la « bonne » recette de sa salsa please ? Un grand merci d’avance. Chargement…",
+      "rating": null,
+      "date": "2025-04-26"
+    }
+  ],
   "addedAt": "2026-12-02T15:49:23Z"
 }

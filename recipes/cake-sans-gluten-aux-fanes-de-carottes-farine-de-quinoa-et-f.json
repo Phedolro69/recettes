@@ -8,7 +8,7 @@
   "totalTime": 70,
   "servings": null,
   "image": "https://freethepickle.fr/wp-content/uploads/2020/06/cake-fanes-carottes-3-of-3-scaled.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 60,
@@ -91,5 +91,17 @@
     "Bon appétit !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 55
+  },
+  "comments": [
+    {
+      "author": "Lisa",
+      "text": "Bravo, excellent! J‘ai fait le recette sous forme de muffins en réduisant le temps de cuisson (environ 35-40 min.) et servis chauds après les 10 minutes de repos après cuisson. Délicieux, ! Se congèlent et réchauffent très bien: environ 30 min à 180 degrés, démarrage four froid. Merci de l’idée. Je vais essayer avec une botte de fanes congelées, ce sera top pour les hacher😀 et je mettrai en ligne mon commentaire sur le résultat (j‘augmenterai de 5 - 10 ml la quantité de lait pour compenser la dessiccation due à la congélation).",
+      "rating": 5.0,
+      "date": "2024-10-17"
+    }
+  ],
   "addedAt": "2026-12-02T15:36:52Z"
 }

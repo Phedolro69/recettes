@@ -62,5 +62,17 @@
     "Servir frais accompagné de gressins, tartines de pain grillées ou de bâtonnets de légumes."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 43
+  },
+  "comments": [
+    {
+      "author": "Masto dit :",
+      "text": "Une merveille Chargement…",
+      "rating": null,
+      "date": "2018-06-15"
+    }
+  ],
   "addedAt": "2026-12-02T15:25:17Z"
 }

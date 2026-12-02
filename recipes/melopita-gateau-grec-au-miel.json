@@ -60,5 +60,10 @@
     "Servez la melopita avec une bonne dose de miel et de cannelle."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 41
+  },
+  "comments": [],
   "addedAt": "2026-12-02T16:10:56Z"
 }

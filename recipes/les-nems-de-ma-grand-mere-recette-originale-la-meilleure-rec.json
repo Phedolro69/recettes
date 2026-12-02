@@ -1,6 +1,6 @@
 {
   "id": "les-nems-de-ma-grand-mere-recette-originale-la-meilleure-rec",
-  "title": "Les nems de ma grand mère (recette originale) : la meilleure recette",
+  "title": "Les nems de ma grand mère",
   "url": "https://www.marmiton.org/recettes/recette_les-nems-de-ma-grand-mere-recette-originale_38800.aspx",
   "source": "marmiton.org",
   "prepTime": 15,
@@ -84,5 +84,10 @@
     "champignon",
     "vermicelles de riz"
   ],
+  "rating": {
+    "value": 4.7,
+    "count": 175
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:12Z"
 }

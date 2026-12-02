@@ -64,5 +64,10 @@
     "C’est encore meilleur le lendemain !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 73
+  },
+  "comments": [],
   "addedAt": "2026-12-02T16:03:14Z"
 }

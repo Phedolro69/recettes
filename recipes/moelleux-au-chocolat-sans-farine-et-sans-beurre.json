@@ -8,7 +8,7 @@
   "totalTime": 40,
   "servings": 10,
   "image": "",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 250,
@@ -83,5 +83,23 @@
     "Dans la même petite casserole, faire chauffer la crème avec le chocolat et le sucre glace. Bien remuer jusqu&#039;à ce que le mélange soit bien lisse. Sortir du feu et laisser refroidir 15min. Puis nappez votre gâteau !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 120
+  },
+  "comments": [
+    {
+      "author": "Constance",
+      "text": "Exquis",
+      "rating": 5.0,
+      "date": "2023-01-14"
+    },
+    {
+      "author": "joel marusic",
+      "text": "Une tuerie ! Un des meilleurs gâteaux au chocolat que j'ai pu faire !",
+      "rating": 5.0,
+      "date": "2020-07-27"
+    }
+  ],
   "addedAt": "2026-12-02T15:35:23Z"
 }

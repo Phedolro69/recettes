@@ -98,5 +98,59 @@
     "mijoté de légumes",
     "robot"
   ],
+  "rating": {
+    "value": 4.6,
+    "count": 26
+  },
+  "comments": [
+    {
+      "author": "Mary Dorsy",
+      "text": "Dans le descriptif des ingrédients il manque le vin blanc. Très bonne recette",
+      "rating": 4.0,
+      "date": "2023-07-28"
+    },
+    {
+      "author": "cyr",
+      "text": "Mettre 25cl de vin blanc",
+      "rating": 5.0,
+      "date": "2026-11-19"
+    },
+    {
+      "author": "Lillisa",
+      "text": "Rapide et délicieux ! J'ai ajouté des blancs de poireaux émincés dans la cuve en même temps que les carottes et l'oignon. En fin de cuisson, j'ai ajouté des champignons de Paris cuits préalablement. Accompagné de riz, d'une pomme de terre vapeur ou de quinoa. Succès garanti !",
+      "rating": 5.0,
+      "date": "2026-11-10"
+    },
+    {
+      "author": "Philippe HENRY",
+      "text": "Très bonne recette, je la réalise souvent.",
+      "rating": 4.0,
+      "date": "2026-08-29"
+    },
+    {
+      "author": "Mamis 70",
+      "text": "Il n' est pas indiqué la quantité de vin blanc",
+      "rating": 4.0,
+      "date": "2026-03-02"
+    },
+    {
+      "author": "Carolfr45",
+      "text": "Super",
+      "rating": 5.0,
+      "date": "2026-01-24"
+    },
+    {
+      "author": "Elodiecuisine",
+      "text": "Avec des tagliatelles fraîche top",
+      "rating": 4.0,
+      "date": "2025-11-15"
+    },
+    {
+      "author": "Delphine Mouret",
+      "text": "Ok",
+      "rating": 5.0,
+      "date": "2025-10-27"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:11Z"
 }

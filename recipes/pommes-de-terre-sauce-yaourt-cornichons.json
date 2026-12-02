@@ -67,5 +67,17 @@
     "Servez les pommes de terre tièdes sur la sauce."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 83
+  },
+  "comments": [
+    {
+      "author": "Corinne",
+      "text": "Recette testée aujourd'hui, un régal... Le goût neutre des pommes de terre au four est relevé par la sauce pleine de saveurs, j'adore !!!",
+      "rating": 5.0,
+      "date": "2025-04-13"
+    }
+  ],
   "addedAt": "2026-12-02T16:00:11Z"
 }

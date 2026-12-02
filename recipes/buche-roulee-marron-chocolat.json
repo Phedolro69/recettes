@@ -8,7 +8,7 @@
   "totalTime": 65,
   "servings": 8,
   "image": "https://freethepickle.fr/wp-content/uploads/2018/12/Buche-3-of-4-scaled.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 4,
@@ -88,5 +88,17 @@
     "Réserver au frais jusqu’au moment de servir."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 66
+  },
+  "comments": [
+    {
+      "author": "Annhilde Quichaud",
+      "text": "Délicieux !!!! Pas trop difficile à réaliser et belle présentation. Je la fais pour Noël !",
+      "rating": 5.0,
+      "date": "2021-12-15"
+    }
+  ],
   "addedAt": "2026-12-02T15:29:27Z"
 }

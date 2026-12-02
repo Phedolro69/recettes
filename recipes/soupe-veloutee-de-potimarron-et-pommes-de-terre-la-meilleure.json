@@ -1,6 +1,6 @@
 {
   "id": "soupe-veloutee-de-potimarron-et-pommes-de-terre-la-meilleure",
-  "title": "Soupe veloutée de potimarron et pommes de terre : la meilleure recette",
+  "title": "Soupe veloutée de potimarron et pommes de terre",
   "url": "https://www.marmiton.org/recettes/recette_soupe-veloutee-de-potimarron-et-pommes-de-terre_41161.aspx",
   "source": "marmiton.org",
   "prepTime": 15,
@@ -83,5 +83,10 @@
     "ail",
     "crème fraîche"
   ],
+  "rating": {
+    "value": 4.9,
+    "count": 298
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:15Z"
 }

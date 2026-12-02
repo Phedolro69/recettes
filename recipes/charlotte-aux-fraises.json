@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 8,
   "image": "https://freethepickle.fr/wp-content/uploads/2018/08/charlotte-fraises-8-of-10.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 500,
@@ -62,5 +62,23 @@
     "Et pour ceux qui sont plus cerises que fraises, il y a aussi ce génialissime cheesecake à la cerise !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 43
+  },
+  "comments": [
+    {
+      "author": "Delphine dit :",
+      "text": "Gélatine plus agar agar ça fait pas un peu beaucoup ??? Merci 😉 Chargement…",
+      "rating": null,
+      "date": "2019-04-14"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Bonjour Delphine ! En fait, il faut utiliser l’un OU l’autre comme indiqué dans les ingrédients 😉 nous expliquons simplement comment utiliser l’une des deux options ensuite, mais évidemment, n’utilisez pas les deux !! Ça risque d’être très compact sinon ! Chargement…",
+      "rating": null,
+      "date": "2019-04-15"
+    }
+  ],
   "addedAt": "2026-12-02T15:25:36Z"
 }

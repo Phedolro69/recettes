@@ -82,5 +82,29 @@
     "Laissez tiédir avant de déguster."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 60
+  },
+  "comments": [
+    {
+      "author": "Maury dit :",
+      "text": "Bonjour et merci pour vos super recettes et votre blog génial ! Est ce que la recette fonctionnerait avec de la purée de courge butternut ? Merci ! Chargement…",
+      "rating": null,
+      "date": "2026-02-15"
+    },
+    {
+      "author": "Natacha dit :",
+      "text": "Merci à vous !! Oui sans prob ! Chargement…",
+      "rating": null,
+      "date": "2026-02-19"
+    },
+    {
+      "author": "Milounette dit :",
+      "text": "Rien que de les voir, j’ai envie de croquer dedans ! Le potimarron apporte toujours tellement de moelleux aux recettes… et l’association avec le chocolat est une valeur sûre ! Chargement…",
+      "rating": null,
+      "date": "2026-02-23"
+    }
+  ],
   "addedAt": "2026-12-02T16:11:00Z"
 }

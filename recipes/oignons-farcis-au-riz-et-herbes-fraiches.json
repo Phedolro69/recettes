@@ -108,5 +108,23 @@
     "N."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 103
+  },
+  "comments": [
+    {
+      "author": "Licoeurne",
+      "text": "Délicieux, je me suis régalée!!! J'ai fait un mix avec des oignons rouges et jaunes, mais je trouve ça meilleur avec les jaunes. Je referais très certainement cette recette, même pour des invités. En outre, cela ouvre la possibilité à de nombreuses possibilités de variantes au niveau de la garniture. Merci pour votre recette et votre site, très intéressant et de qualité. Le récit de votre histoire (pour les 100k abonnés je crois) était plein d'émotions et m'a beaucoup plu. Bonne continuation !",
+      "rating": 5.0,
+      "date": "2023-04-25"
+    },
+    {
+      "author": "Bosha",
+      "text": "J'adore cette recette, donc déjà notée et je vais les préparer pour ce weekend. On va pensé à toi, car nous sommes tous follement addicts au oignons farcis !!! Je vais donc découvrir ta version avec grand plaisir ! Mille Mercis",
+      "rating": 5.0,
+      "date": "2023-03-10"
+    }
+  ],
   "addedAt": "2026-12-02T15:52:37Z"
 }

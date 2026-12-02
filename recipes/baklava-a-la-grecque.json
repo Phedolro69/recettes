@@ -94,5 +94,17 @@
     "Enjoy !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 124
+  },
+  "comments": [
+    {
+      "author": "Stéphane Davesne",
+      "text": "Beaucoup trop bon 😅",
+      "rating": 5.0,
+      "date": "2022-01-18"
+    }
+  ],
   "addedAt": "2026-12-02T15:45:58Z"
 }

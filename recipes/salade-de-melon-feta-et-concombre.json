@@ -69,5 +69,23 @@
     "Assemblez la salade et ajoutez l’huile, le vinaigre et le sel. Laissez reposer 15min avant de servir."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 80
+  },
+  "comments": [
+    {
+      "author": "Rehoboth dit :",
+      "text": "Wonderful salade Chargement…",
+      "rating": null,
+      "date": "2025-07-19"
+    },
+    {
+      "author": "Rehoboth dit :",
+      "text": "Nice salade Chargement…",
+      "rating": null,
+      "date": "2025-07-23"
+    }
+  ],
   "addedAt": "2026-12-02T16:02:13Z"
 }

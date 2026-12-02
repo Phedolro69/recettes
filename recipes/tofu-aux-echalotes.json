@@ -69,5 +69,23 @@
     "Servir avec du riz !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 76
+  },
+  "comments": [
+    {
+      "author": "Sophie",
+      "text": "Dé-li-cieux! Servi avec une purèe de choufleur, extra!",
+      "rating": 5.0,
+      "date": "2024-08-21"
+    },
+    {
+      "author": "Anne",
+      "text": "Cette recette est devenue un must chez moi, souvent servie à mes invités qui disent déguster enfin du tofu avec du goût (c'est eux qui commencent à avoir du goût surtout ;). Je ne mets pas de sirop d'érable, je reste sur une ligne salée. Et surtout, cette recette me sert de base : depuis je décline à l'envi mon tofu dès lors qu'il est bien pressé et roulé dans de la fécule. Ensuite, toutes les sauces, les accommodements sont possibles. Tamari, orange, citron, gingembre, coriandre, herbes à foison., miso et autres condiments coréens ... Sky is the limit et tofu is un petit nuage !",
+      "rating": 5.0,
+      "date": "2024-03-14"
+    }
+  ],
   "addedAt": "2026-12-02T15:50:20Z"
 }

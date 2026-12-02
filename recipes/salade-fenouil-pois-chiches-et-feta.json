@@ -52,5 +52,17 @@
     "C’est prêt ! Effort minimum, fraîcheur maximum 🌵🍋"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.8,
+    "count": 97
+  },
+  "comments": [
+    {
+      "author": "spiritnet",
+      "text": "Une salade fraiche quand c'est la canicule",
+      "rating": 5.0,
+      "date": "2026-10-05"
+    }
+  ],
   "addedAt": "2026-12-02T16:12:42Z"
 }

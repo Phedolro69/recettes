@@ -59,5 +59,29 @@
     "Servir immédiatement !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 121
+  },
+  "comments": [
+    {
+      "author": "Evelyne",
+      "text": "Très bonne recette. Je la sers lors des apéritifs dinatoires. Tout le monde adore",
+      "rating": 5.0,
+      "date": "2026-05-02"
+    },
+    {
+      "author": "Patricia",
+      "text": "C'est beau, c'est bon, et si vite fait ! Merci pour cette chouette recette que j'ai servie en accompagnement d'un émincé de poulet...",
+      "rating": 5.0,
+      "date": "2025-03-29"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Très sympathiques ces champignons farcis !",
+      "rating": 5.0,
+      "date": "2023-01-07"
+    }
+  ],
   "addedAt": "2026-12-02T15:52:01Z"
 }

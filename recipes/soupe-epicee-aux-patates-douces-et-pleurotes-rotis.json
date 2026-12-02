@@ -88,5 +88,23 @@
     "Servez la soupe bien chaude avec les pleurotes rôtis par-dessus et parsemez de graines de sésame."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 35
+  },
+  "comments": [
+    {
+      "author": "Lo",
+      "text": "Incroyable ! L'impression de manger au resto, sans grande prise de tête puisque la recette est, en plus, facile. J'ai utilisé de la crème de coco à la place du lait végétal, pour un résultat plus riche, très crémeux, qui allie la douceur aux épices. Merci pour cette pépite !",
+      "rating": 5.0,
+      "date": "2026-03-04"
+    },
+    {
+      "author": "Bosha",
+      "text": "Voilà une soupe que je vais vite réaliser, pour la découvrir !!! J'aimerai juste une précision : tu emploi du gochujang en flocons ou en pâte ? Je ne sais pas si c'est vraiment différent de l'un à l'autre. Perso, j'emploi les flocons pour mes fermentations de Kimchi J'ai hâte de goûté cette merveille, Mille Mercis",
+      "rating": 5.0,
+      "date": "2025-03-30"
+    }
+  ],
   "addedAt": "2026-12-02T15:59:56Z"
 }

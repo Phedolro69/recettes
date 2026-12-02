@@ -94,5 +94,23 @@
     "Mettre la crème sur une assiette puis déposer les frites tièdes par-dessus ! Tout simple !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 92
+  },
+  "comments": [
+    {
+      "author": "Flo de La Rochelle",
+      "text": "La sauce à la feta fut une révélation. Très très onctueuse et succulente. Recette à conserver absolument. J'ai voulu la refaire quelques jours plus tard, de tête...pfff grossière erreur... j'ai utilisé de la crème d'amande à la place du tahini... beaucoup moins bon!!! snifff!! Merci, continuez à nous inspirer. Je trouve que des supers sauces comme celle-ci permettent d'agrémenter des légumes qui parfois nous lassent un peu. Pourriez-vous nous en trouver une à base de beurre de cacahouète? Bien crémeuse sans être écœurante? Ce serait top!!!",
+      "rating": 5.0,
+      "date": "2023-02-12"
+    },
+    {
+      "author": "Caroline",
+      "text": "Toute la famille a adoré ! Et la sauce est une tuerie!",
+      "rating": 5.0,
+      "date": "2023-01-19"
+    }
+  ],
   "addedAt": "2026-12-02T15:52:18Z"
 }

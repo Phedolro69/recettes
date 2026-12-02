@@ -1,6 +1,6 @@
 {
   "id": "falafel-croquettes-de-pois-chiches-la-meilleure-recette",
-  "title": "Falafel (croquettes de pois chiches) : la meilleure recette",
+  "title": "Falafel (croquettes de pois chiches)",
   "url": "https://www.marmiton.org/recettes/recette_falafel-croquettes-de-pois-chiches_23038.aspx",
   "source": "marmiton.org",
   "prepTime": 60,
@@ -89,5 +89,10 @@
     "ail",
     "persil"
   ],
+  "rating": {
+    "value": 4.1,
+    "count": 33
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:19Z"
 }

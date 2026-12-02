@@ -96,5 +96,35 @@
     "Déguster tiède. Vous pouvez la servir avec une boule de glace à la vanille ou toute seule pour les puristes !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 116
+  },
+  "comments": [
+    {
+      "author": "Corinne Bellocq dit :",
+      "text": "Bonjour, Que votre tarte est belle, c’est du grand art, bravo! Un plaisir des yeux, assurément! Bonne journée Chargement…",
+      "rating": null,
+      "date": "2018-06-08"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Bonjour, mille mercis pour votre commentaire 😊 nous espérons que les prochaines recettes vous plairont autant ! Chargement…",
+      "rating": null,
+      "date": "2018-06-08"
+    },
+    {
+      "author": "Annette dit :",
+      "text": "Excusez-moi mais je ne comprends pas la phrase:: préparer un morceau de papier cuisson et le placer. sur une assiette …. pour y déposer la pâte Posez-vous ensuite le papier dans un moule à tarte? Directement sur une plaque à pâtisserie? Est-ce l’assiette qui sert de moule? Auquel cas elle doit pouvoir être utilisée dans un four… Cordialement Chargement…",
+      "rating": null,
+      "date": "2024-03-14"
+    },
+    {
+      "author": "Daniela dit :",
+      "text": "Bonjour Annette, vous avez tout à fait raison, ce n’était pas très compréhensible. Bien sûr que je voulais dire une plaque de cuisson pour une forme libre de la tarte rustique ou un moule pour une forme plus régulière. Merci, grâce à vous j’ai mis à jour l’article. Bonne journée 🙂 Chargement…",
+      "rating": null,
+      "date": "2024-03-18"
+    }
+  ],
   "addedAt": "2026-12-02T15:25:04Z"
 }

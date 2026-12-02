@@ -62,5 +62,35 @@
     "Pour les plus gourmands vous pouvez ajoutez des vermicelles de riz cuites au préalable."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 86
+  },
+  "comments": [
+    {
+      "author": "Lougraou",
+      "text": "Excellente. Faite avec une pâte de curry sans piment pour les petits palais. On s’est régalés. Merci !",
+      "rating": 5.0,
+      "date": "2025-12-15"
+    },
+    {
+      "author": "caroline",
+      "text": "Simplissime et extra bon! Je valide à 100% cette recette automnale. Merci beaucoup!",
+      "rating": 5.0,
+      "date": "2025-11-03"
+    },
+    {
+      "author": "Laure",
+      "text": "Un délice!",
+      "rating": 5.0,
+      "date": "2024-11-04"
+    },
+    {
+      "author": "Laure",
+      "text": "Un délice!",
+      "rating": 5.0,
+      "date": "2024-11-04"
+    }
+  ],
   "addedAt": "2026-12-02T15:57:43Z"
 }

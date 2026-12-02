@@ -60,5 +60,41 @@
     "Mélangez tout ! C’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 98
+  },
+  "comments": [
+    {
+      "author": "Yodie",
+      "text": "Chouette recette. Ma fille s'est régalée. Merci.",
+      "rating": 5.0,
+      "date": "2025-01-20"
+    },
+    {
+      "author": "Ankou",
+      "text": "Bonjour, tu peux essayer d'y rajouter une pomme grany smith, bio si possible et sinon bien lavee, en fines tranches, en conservant la peau pour la couleur et tu changes le citron pour du vinaigre de cidre. Si ça te plaît, tu peux progressivement augmenter la proportion betterave pomme-de-terre à 50 % jusqu'à aimer les betteraves. Tu peux ensuite essayer de remplacer l'echalote par de l'ail (toujours bonjour l'haleine !). Ta santé ne s'en pleindra pas. Et su tu n'aimes pas, tu reviens à ta recette initiale. Cordialement. Ankou",
+      "rating": 4.0,
+      "date": "2024-09-25"
+    },
+    {
+      "author": "Léonie",
+      "text": "Super recette, je referai !",
+      "rating": 5.0,
+      "date": "2022-03-05"
+    },
+    {
+      "author": "Résé",
+      "text": "essaie un jour, de couper les betteraves rouges en rondelles hyper fines à la mandoline ........ tu vas être bluffée !! c'est mon entrée favorite ♥♥♥",
+      "rating": 5.0,
+      "date": "2022-01-11"
+    },
+    {
+      "author": "thenaisy",
+      "text": "j'adore cette salade moi aussi souvenir d'enfance et moi pour le midi j'aime rajouté un oeuf mollet !!!! bisous",
+      "rating": 5.0,
+      "date": "2022-01-11"
+    }
+  ],
   "addedAt": "2026-12-02T15:45:51Z"
 }

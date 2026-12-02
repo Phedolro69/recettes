@@ -79,5 +79,17 @@
     "Servir avec du riz, ou l’accompagnement de votre choix !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 118
+  },
+  "comments": [
+    {
+      "author": "Stephanie",
+      "text": "This dish is a nice warm hug on a cool fall day, so aromatic!",
+      "rating": 5.0,
+      "date": "2020-10-18"
+    }
+  ],
   "addedAt": "2026-12-02T15:33:12Z"
 }

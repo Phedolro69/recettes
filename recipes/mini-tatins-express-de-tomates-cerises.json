@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 6,
   "image": "https://freethepickle.fr/wp-content/uploads/2024/09/Mini-tatin-tomate-cerise-6-of-6.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 450,
@@ -56,5 +56,23 @@
     "Déposez un peu de feta émiettée sur chaque tatin, un peu de crème de balsamique et de feuilles de basilic. C’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 124
+  },
+  "comments": [
+    {
+      "author": "emmanuelle",
+      "text": "rapides à préparer, et le résultat est à tomber !",
+      "rating": 5.0,
+      "date": "2024-09-12"
+    },
+    {
+      "author": "spiritnet",
+      "text": "Parfait pour l'apéro !",
+      "rating": 5.0,
+      "date": "2024-09-06"
+    }
+  ],
   "addedAt": "2026-12-02T15:56:54Z"
 }

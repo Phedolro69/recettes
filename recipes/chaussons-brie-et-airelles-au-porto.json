@@ -63,5 +63,23 @@
     "Enfourner 25min à mi-hauteur. Les chaussons sont à déguster dès leur sortie du four !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 110
+  },
+  "comments": [
+    {
+      "author": "cohen dit :",
+      "text": "Bonjour Je n’ai pas encore testé cette recette qui a l’air délicieuse mais je me demande combien il faut de rouleau de pate feuilletée pour réaliser les 12 chaussons svp ? Merci. Chargement…",
+      "rating": null,
+      "date": "2020-12-11"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Bonsoir ! C’est vrai que j’ai oublié de noter cette information cruciale ! Il faut 3 rouleaux ! Chargement…",
+      "rating": null,
+      "date": "2020-12-11"
+    }
+  ],
   "addedAt": "2026-12-02T15:29:30Z"
 }

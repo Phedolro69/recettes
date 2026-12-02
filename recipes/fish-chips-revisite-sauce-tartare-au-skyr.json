@@ -32,8 +32,8 @@
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce citron"
+      "unit": "pièce",
+      "name": "citron"
     },
     {
       "qty": 40,
@@ -52,8 +52,8 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "traits huile d'olive"
+      "unit": "trait",
+      "name": "huile d'olive"
     },
     {
       "qty": 2,
@@ -69,5 +69,7 @@
     "Servez le poisson doré, la sauce tartare et les brocolis, ajoutez les pommes de terre pour les enfants !"
   ],
   "tags": [],
+  "rating": null,
+  "comments": [],
   "addedAt": "2026-12-02T10:43:27Z"
 }

@@ -70,5 +70,10 @@
     "Serve with rice and the sauce of your choice. Here, it's a forest sauce."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 47
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:57:39Z"
 }

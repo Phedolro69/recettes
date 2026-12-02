@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 8,
   "image": "https://freethepickle.fr/wp-content/uploads/2022/05/Barres-de-granolas-brasse-vegetal-andros-4-of-7.jpg",
-  "category": "petit-déjeuner",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 150,
@@ -79,5 +79,10 @@
     "Déguster au petit-déjeuner ou au goûter !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 38
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:48:07Z"
 }

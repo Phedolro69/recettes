@@ -68,5 +68,17 @@
     "Parfait à tout moment de la journée, aussi bien au petit déj, qu’au goûter ou en dessert !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 34
+  },
+  "comments": [
+    {
+      "author": "Florence",
+      "text": "Super recette! Un régale et vraiment facile à faire",
+      "rating": 5.0,
+      "date": "2023-09-16"
+    }
+  ],
   "addedAt": "2026-12-02T15:27:31Z"
 }

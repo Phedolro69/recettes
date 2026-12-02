@@ -40,5 +40,17 @@
     "Déguster immédiatement !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 89
+  },
+  "comments": [
+    {
+      "author": "Rehoboth",
+      "text": "Nice post",
+      "rating": 5.0,
+      "date": "2023-09-03"
+    }
+  ],
   "addedAt": "2026-12-02T15:54:00Z"
 }

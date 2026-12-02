@@ -70,5 +70,17 @@
     "Servir avec du tzatziki ou la sauce au yaourt de votre choix."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 90
+  },
+  "comments": [
+    {
+      "author": "Céline",
+      "text": "Excellente !!merci beaucoup !",
+      "rating": 4.0,
+      "date": "2024-04-30"
+    }
+  ],
   "addedAt": "2026-12-02T15:50:10Z"
 }

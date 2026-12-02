@@ -70,5 +70,23 @@
     "Sortir les aubergines du four, et les badigeonner de nouveau de marinade. Saupoudrer de graines de sésame et de ciboulette hachée. Servir chaud ou tiède avec un bol de riz !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 66
+  },
+  "comments": [
+    {
+      "author": "Nayrolles",
+      "text": "On s'est régalé et la recette est bien expliquée et les proportions de marinades parfaites. Merci",
+      "rating": 5.0,
+      "date": "2025-06-08"
+    },
+    {
+      "author": "Elen",
+      "text": "Et voilà ! Une enieme recette absolument délicieuse ! Merci merci merci ! Et hyper simple en plus !",
+      "rating": 5.0,
+      "date": "2023-07-22"
+    }
+  ],
   "addedAt": "2026-12-02T15:32:57Z"
 }

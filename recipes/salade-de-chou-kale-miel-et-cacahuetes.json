@@ -89,5 +89,17 @@
     "Mélangez tous les ingrédients de la vinaigrette. Versez dans le saladier et mélangez. Laissez reposer 15 à 20 minutes avant de servir pour que le kale s'attendrisse encore plus."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 49
+  },
+  "comments": [
+    {
+      "author": "Verigoude",
+      "text": "Je l'ai essayé pour Pâques ! Cétait délicieux ! Merci beaucoup !",
+      "rating": 5.0,
+      "date": "2025-04-23"
+    }
+  ],
   "addedAt": "2026-12-02T16:00:43Z"
 }

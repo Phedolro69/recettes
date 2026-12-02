@@ -8,7 +8,7 @@
   "totalTime": 80,
   "servings": 6,
   "image": "https://static.750g.com/images/1200-675/7649b29066577c743f7db4852763aacc/buche-pavlova-img-2637.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 4,
@@ -139,5 +139,10 @@
     "crème chantilly",
     "gâteau roulé"
   ],
+  "rating": {
+    "value": 5.0,
+    "count": 2
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:54:54Z"
 }

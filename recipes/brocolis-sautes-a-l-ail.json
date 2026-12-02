@@ -58,5 +58,41 @@
     "poêlée de légumes",
     "brocolis a la poele"
   ],
+  "rating": {
+    "value": 4.9,
+    "count": 155
+  },
+  "comments": [
+    {
+      "author": "Josifa Josianne",
+      "text": "Je n'ai mis que 4 étoile car une erreur dans l'intitulé déroulement de la recette : Le point 6 \"plonger dans l'eau glacé vient après le point 3.. Il est évident qu'une fois les brocolis sautés avec l'ail, il ne faut surtout pas les mettre dans l'eau !.. Un peu de jugeote est de mise pour ne pas manger des brocolis détraqués comme certaines ont fait..",
+      "rating": 4.0,
+      "date": "2024-10-19"
+    },
+    {
+      "author": "Religieuse café",
+      "text": "ENCORE une recette écrite à la va vite ! Qui aurait l'idée de plonger dans l'eau glacée des légumes déjà poêlés ??? Cette anomalie déjà signalée à maintes reprises n'a toujours pas été corrigée ! Bravo 750g :((( De plus 1mn de cuisson dans l'eau bouillante est bcp trop peu",
+      "rating": 2.0,
+      "date": "2026-01-13"
+    },
+    {
+      "author": "Marie-Christine Le Boursicot",
+      "text": "J’ai réalisé cette recette en accompagnement d’aiguillettes de canard….",
+      "rating": 5.0,
+      "date": "2025-02-04"
+    },
+    {
+      "author": "Louis",
+      "text": "elle va devenir une de mes recettes préférées avec des brocolis.",
+      "rating": 5.0,
+      "date": "2024-09-04"
+    },
+    {
+      "author": "Pilou63",
+      "text": "j'ai testé cette recette et les brocolis n'étaient pas assez cuits (les queues étaient dures voire très dure), j'ai prolongé la cuisson mas le résultat était bon pas top quant au fait de les passer ou non sous l'eau glacée car la vidéo dit pas la peine de les laisser refroidir et la recette parle de les passer sous l'eau glacée ???",
+      "rating": 3.0,
+      "date": "2024-04-11"
+    }
+  ],
   "addedAt": "2026-12-02T14:54:43Z"
 }

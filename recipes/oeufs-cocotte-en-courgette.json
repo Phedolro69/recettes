@@ -57,5 +57,17 @@
     "Dégustez avec du pain grillé !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 91
+  },
+  "comments": [
+    {
+      "author": "emmanuelle",
+      "text": "Quel régal ! On refera cela fréquemment. La ciboulette fait toute la différence. J'ai juste remplacé le fromage frais par du gruyère.",
+      "rating": 5.0,
+      "date": "2024-08-07"
+    }
+  ],
   "addedAt": "2026-12-02T15:54:22Z"
 }

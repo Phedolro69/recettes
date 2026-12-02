@@ -96,5 +96,29 @@
     "Servir chaud."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 133
+  },
+  "comments": [
+    {
+      "author": "Coralie",
+      "text": "Je viens de les tester et j'ai adoré ! Bluffant. Merci bcp !",
+      "rating": 5.0,
+      "date": "2026-01-27"
+    },
+    {
+      "author": "Laurie",
+      "text": "Délicieux! Les 18 boulettes sont parties trop vite. On metrra un poil de gingembre en moins pour les plus sensibles mais sinon texture extra et recette vraiment explicite. Merci beaucoup pour cette recette fantastique.",
+      "rating": 5.0,
+      "date": "2025-01-26"
+    },
+    {
+      "author": "CECILE HERRAMHOF",
+      "text": "Bonjour, cette recette me tente vraiment ! Penses-tu qu'on puisse les cuire au four ou directement à la poêle ? Car je n'ai pas moyen de faire une cuisson vapeur. Merci !",
+      "rating": 5.0,
+      "date": "2021-08-05"
+    }
+  ],
   "addedAt": "2026-12-02T15:42:57Z"
 }

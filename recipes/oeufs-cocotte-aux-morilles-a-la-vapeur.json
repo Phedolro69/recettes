@@ -73,5 +73,10 @@
     "Déguster tout de suite !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 43
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:45:21Z"
 }

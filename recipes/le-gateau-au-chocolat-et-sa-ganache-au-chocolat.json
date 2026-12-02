@@ -93,5 +93,29 @@
     "Se conserve quelques jours sous cloche."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 52
+  },
+  "comments": [
+    {
+      "author": "Belle",
+      "text": "Sous son air peu lourd et bourru se cache un trésor ...il s'avère d'une légèreté et d'une délicatesse sans pareil : fondant en bouche avec un délicieux goût de chocolat.... papilles fremissantes....je suis fan absolu !! Ganache indispensable de mon mont de vue ! Et il supporte très bien la congélation (nous ne sommes que 2)",
+      "rating": 5.0,
+      "date": "2025-08-06"
+    },
+    {
+      "author": "Speedeur",
+      "text": "Sûrement le meilleur gâteau aju chocolat que j'ai jamais réalisé ! Pour les amoureux du goût, ça éclate en bouche et il est bien moelleux.",
+      "rating": 5.0,
+      "date": "2021-05-13"
+    },
+    {
+      "author": "Nathalie",
+      "text": "Ce gâteau est tout simplement une pure merveille !!! Moelleux à souhait, le chocolat fond dans la bouche, c'est juste magique ! Ça faisait longtemps que je cherchais LA recette et là, pas de doute, je l'ai trouvée :-)",
+      "rating": 5.0,
+      "date": "2021-02-28"
+    }
+  ],
   "addedAt": "2026-12-02T15:30:58Z"
 }

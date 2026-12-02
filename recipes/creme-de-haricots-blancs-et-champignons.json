@@ -58,5 +58,23 @@
     "Servir sur des toasts et décorer avec les champignons restants."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 98
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera dit :",
+      "text": "Plutôt sympathique cette crème ! Chargement…",
+      "rating": null,
+      "date": "2020-02-10"
+    },
+    {
+      "author": "thenaisy dit :",
+      "text": "merci pour cette recette que je vais tester, ce samedi j’ai organisé un atelier yoga et naturo avec dégustation le thème s’était les huiles essentielles, j’ai fait du houmous à la betterave et justement j’ai remplacé les pois chiches par des haricots blancs un pur délice et un autre avec des carottes rôties au four idem, recette du livre ma cuisine végan au thermomix mais que j’ai revisité ! avec les haricots plus digeste et plus doux pour les intestins belle journée Véronique Chargement…",
+      "rating": null,
+      "date": "2020-02-11"
+    }
+  ],
   "addedAt": "2026-12-02T15:34:54Z"
 }

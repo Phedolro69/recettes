@@ -96,5 +96,17 @@
     "Servez les brochettes dans une pita avec du tzatziki, de la feta émiettée, de l’oignon rouge émincé, de la roquette et un filet de jus de citron."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.7,
+    "count": 87
+  },
+  "comments": [
+    {
+      "author": "Marion",
+      "text": "Testée au barbecue, une dinguerie cette recette !! Et approuvé par les non-végé ;) merci !",
+      "rating": 5.0,
+      "date": "2025-07-02"
+    }
+  ],
   "addedAt": "2026-12-02T16:01:20Z"
 }

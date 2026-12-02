@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 6,
   "image": "https://freethepickle.fr/wp-content/uploads/2025/02/clafoutis-pommes-caramelisees-et-lait-de-coco.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 330,
@@ -74,5 +74,10 @@
     "Sortir du four et laisser refroidir 15min avant de saupoudrer de sucre glace (et d’un filet de sirop d’érable pour les plus gourmands)."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 82
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:59:34Z"
 }

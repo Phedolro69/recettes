@@ -1,6 +1,6 @@
 {
   "id": "oeufs-mimosa-la-meilleure-recette",
-  "title": "Oeufs mimosa : la meilleure recette",
+  "title": "Oeufs mimosa",
   "url": "https://www.marmiton.org/recettes/recette_oeufs-mimosa_28602.aspx",
   "source": "marmiton.org",
   "prepTime": 25,
@@ -82,5 +82,10 @@
     "laitue",
     "persil"
   ],
+  "rating": {
+    "value": 4.6,
+    "count": 56
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:20Z"
 }

@@ -70,5 +70,23 @@
     "Préchauffez le four à 200 °C. Recouvrez une plaque de papier cuisson. Mouillez légèrement vos mains et formez 4 galettes. Déposez-les sur la plaque, arrosez d’un petit filet d’huile d’olive et enfournez pour environ 25 minutes, jusqu’à ce qu’elles soient dorées."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 94
+  },
+  "comments": [
+    {
+      "author": "Aurelie",
+      "text": "Un vrai délice pour toute la famille. C'est la troisième recette de votre site que je teste et le troisième franc succès. Un grand merci!",
+      "rating": 5.0,
+      "date": "2026-01-23"
+    },
+    {
+      "author": "Laure",
+      "text": "Ou acheter un tamis plus fin en métal qui pourra vous servir pour des cuissons vapeur ou mettre un morceau d'etamine ou de tissu très fin pour éviter de perdre le quinoa",
+      "rating": 5.0,
+      "date": "2025-12-09"
+    }
+  ],
   "addedAt": "2026-12-02T16:03:53Z"
 }

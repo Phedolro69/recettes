@@ -87,5 +87,29 @@
     "Dégustez chaud ou froid avec du riz et de la feta ! Ce sera encore meilleur le lendemain !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 105
+  },
+  "comments": [
+    {
+      "author": "Stéphanie",
+      "text": "Je l'ai déjà faite plusieurs fois et j'adore ! Merci pour toutes vos super recettes et votre humour !",
+      "rating": 5.0,
+      "date": "2024-09-26"
+    },
+    {
+      "author": "nadia",
+      "text": "mais on adore les légumes d'été au four en dose indusrielle! Perso je rajoute des carottes car mes enfants en rafolent mais je ne connaissais pas l'option cumin. J'accompagne les légumes d'été de semoule complète c'est parfait . merci pour ce blog, quelle source d'inspiration :)",
+      "rating": 5.0,
+      "date": "2023-09-12"
+    },
+    {
+      "author": "Sabine",
+      "text": "Bonjour, j’ai découvert votre site /blog et je savoure dans tous les sens du terme chacune de vos publications. Je n’ai qu’un tout petit regret, c’est qu’aucune photo ne se trouve dans la version imprimable. bravo à vous et merci de votre partage",
+      "rating": 5.0,
+      "date": "2023-09-11"
+    }
+  ],
   "addedAt": "2026-12-02T15:54:13Z"
 }

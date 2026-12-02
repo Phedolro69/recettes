@@ -69,5 +69,10 @@
     "Et voilà !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 74
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:55:03Z"
 }

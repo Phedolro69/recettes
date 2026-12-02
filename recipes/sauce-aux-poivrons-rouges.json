@@ -69,5 +69,17 @@
     "Déguster tel quel, ou avec un peu de parmesan vegan ou pas !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 57
+  },
+  "comments": [
+    {
+      "author": "Arineange",
+      "text": "Un vrai régal ! On a dégusté la sauce avec des pâtes orecchiette, et de l'échalion à défaut d'un oignon. Facile à faire, très crémeuse comme promis ! A refaire pour mettre en pot, c'est une très bonne suggestion. Merci beaucoup d'avoir partagé avec nous cette recette.",
+      "rating": 5.0,
+      "date": "2020-10-24"
+    }
+  ],
   "addedAt": "2026-12-02T15:38:37Z"
 }

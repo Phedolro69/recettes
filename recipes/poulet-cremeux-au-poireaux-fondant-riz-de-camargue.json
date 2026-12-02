@@ -8,7 +8,7 @@
   "totalTime": 25,
   "servings": 4,
   "image": "https://media.lescommis.com/9704_Poulet_Crmeux_Poireaux_Fondants_r_bo_12c88023f6.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 400,
@@ -17,8 +17,8 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "pièces blanc de poireau"
+      "unit": "pièce",
+      "name": "blanc de poireau"
     },
     {
       "qty": 300,
@@ -37,13 +37,13 @@
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce bouillon de poule"
+      "unit": "pièce",
+      "name": "bouillon de poule"
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "pièces ail"
+      "unit": "pièce",
+      "name": "ail"
     },
     {
       "qty": 800,
@@ -52,8 +52,8 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "traits huile d'olive"
+      "unit": "trait",
+      "name": "huile d'olive"
     },
     {
       "qty": 2,
@@ -69,5 +69,7 @@
     "Répartissez le riz et les poireaux fondants dans les assiettes. Déposez un blanc de poulet entier sur chaque portion puis nappez généreusement de sauce."
   ],
   "tags": [],
+  "rating": null,
+  "comments": [],
   "addedAt": "2026-12-02T10:43:39Z"
 }

@@ -56,5 +56,17 @@
     "Et voilà !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 94
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera",
+      "text": "Comme ils me tentent ces beaux chaussons !",
+      "rating": 5.0,
+      "date": "2021-09-01"
+    }
+  ],
   "addedAt": "2026-12-02T15:43:09Z"
 }

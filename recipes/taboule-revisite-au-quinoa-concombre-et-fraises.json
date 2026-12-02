@@ -70,5 +70,10 @@
     "La salade se déguste le jour même mais vous pouvez la conserver 24h au réfrigérateur sans assaisonnement."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 122
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:41:43Z"
 }

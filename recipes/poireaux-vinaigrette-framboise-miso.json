@@ -63,5 +63,10 @@
     "Mangez tiède ou froid."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 49
+  },
+  "comments": [],
   "addedAt": "2026-12-02T16:00:05Z"
 }

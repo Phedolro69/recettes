@@ -65,5 +65,17 @@
     "Servez chaud, nappez de la marinade restante, idéalement sur une purée de carottes à l’orange !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 74
+  },
+  "comments": [
+    {
+      "author": "lou dit :",
+      "text": "Je ne sais pas ce que j’ai mal fait à cette recette qui semblait si savoureuse, mais la marinade a complètement cramée, et ce bien avant les 45 minutes de cuisson… Chargement…",
+      "rating": null,
+      "date": "2026-03-24"
+    }
+  ],
   "addedAt": "2026-12-02T16:00:31Z"
 }

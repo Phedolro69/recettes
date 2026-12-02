@@ -62,5 +62,41 @@
     "C’est un plat idéal pour la congélation."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 54
+  },
+  "comments": [
+    {
+      "author": "Jean-Charles",
+      "text": "Je n'avais pas d'origan, j'ai utilisé du cumin. C'est également excellent. Merci pour cette recette.",
+      "rating": 5.0,
+      "date": "2025-09-03"
+    },
+    {
+      "author": "Marine.R",
+      "text": "Recette testée hier soir. Encore un essais réussi 👌. J'ai découvert votre site à la suite de la sortie de votre livre. J'en suis à la 6e et c'est parfait à chaque fois. Simple a exécuter et savoureux à déguster.",
+      "rating": 5.0,
+      "date": "2024-06-14"
+    },
+    {
+      "author": "Marie",
+      "text": "Oh la la je viens de finir de manger mon plat, un véritable régal 😍 Merci beaucoup pour le partage de cette superbe recette ❤️",
+      "rating": 5.0,
+      "date": "2024-05-18"
+    },
+    {
+      "author": "Charlotte",
+      "text": "Nous y avons rajouté des olives noires en plus pour vider le frigo, rapide et délicieux, un régale !!!",
+      "rating": 5.0,
+      "date": "2022-10-13"
+    },
+    {
+      "author": "Elena",
+      "text": "Super facile et délicieux!!! Merci pour la recette",
+      "rating": 5.0,
+      "date": "2022-10-11"
+    }
+  ],
   "addedAt": "2026-12-02T15:50:33Z"
 }

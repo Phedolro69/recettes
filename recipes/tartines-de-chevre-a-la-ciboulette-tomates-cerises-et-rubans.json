@@ -60,5 +60,17 @@
     "Dégustez immédiatement."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 75
+  },
+  "comments": [
+    {
+      "author": "Christelle dit :",
+      "text": "De belles tartines qui font envie et qui ne demandent qu’à être testées 😉 Chargement…",
+      "rating": null,
+      "date": "2020-09-24"
+    }
+  ],
   "addedAt": "2026-12-02T15:38:26Z"
 }

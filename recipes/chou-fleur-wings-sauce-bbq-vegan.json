@@ -74,5 +74,23 @@
     "Servir avec une sauce ranch vegan ou tout simplement un mayo vegan."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 68
+  },
+  "comments": [
+    {
+      "author": "Ju",
+      "text": "Une TUERIE ! Incroyable, super long à faire mais ça vaut vraiment le coup.",
+      "rating": 5.0,
+      "date": "2024-07-08"
+    },
+    {
+      "author": "Arineange",
+      "text": "Quelle surprise pour nous deux ! On a testé la recette l'autre jour, et dès la première bouchée, les textures rappellent immédiatement des wings de poulet ! N'étant pas une grande fan de chou fleur, à cause du classique gratin à la béchamel, je craignais d'être mitigée mais préparé comme ça, le chou fleur est vraiment bon ! Son goût et sa texture moelleuse se prêtent bien à la recette. Sûrement idéal pour faire manger du chou à des enfants. :) Je serais tentée de refaire la recette en ajoutant des épices et du piment dans la sauce BBQ. D'ailleurs pour la sauce, est-il nécessaire de mettre…",
+      "rating": 5.0,
+      "date": "2020-11-28"
+    }
+  ],
   "addedAt": "2026-12-02T15:31:04Z"
 }

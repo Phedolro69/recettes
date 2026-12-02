@@ -81,5 +81,47 @@
     "Servez la soupe avec de la fêta, des olives et du pain !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 77
+  },
+  "comments": [
+    {
+      "author": "BONNET Bénédicte et Gilles",
+      "text": "Nous avons suivi scrupuleusement la recette et nous nous sommes régalés ! Merci pour cette belle découverte.",
+      "rating": 5.0,
+      "date": "2025-11-10"
+    },
+    {
+      "author": "nico",
+      "text": "Super bon, et comme votre cousin j'en fais toute les semaines maintenant :)",
+      "rating": 5.0,
+      "date": "2024-04-02"
+    },
+    {
+      "author": "Carole",
+      "text": "Juste excellent, je fais régulièrement cette recette. Merci ☺",
+      "rating": 5.0,
+      "date": "2023-10-14"
+    },
+    {
+      "author": "Pilar",
+      "text": "Un des basiques hebdomadaires à la maison. Tout le monde adore. Merci !",
+      "rating": 5.0,
+      "date": "2023-05-09"
+    },
+    {
+      "author": "Richard",
+      "text": "Une superbe recette, je me suis régalé, rien à changer, c'est parfait. Même une amie un peu difficile a adoré. Merci",
+      "rating": 5.0,
+      "date": "2022-10-23"
+    },
+    {
+      "author": "Anna Bergman",
+      "text": "C'est excellent !!! On s'est régalés ! Merci pour un site fantastique et très inspirant :-)",
+      "rating": 5.0,
+      "date": "2022-01-24"
+    }
+  ],
   "addedAt": "2026-12-02T15:45:54Z"
 }

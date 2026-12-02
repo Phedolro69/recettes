@@ -72,5 +72,29 @@
     "Enfournez 40min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 98
+  },
+  "comments": [
+    {
+      "author": "Béatrice",
+      "text": "Bonjour, j'ai fait cette tarte pour un théâtre appart chez des amis. Ça faisait des années que je n'avais pas fait de pate. Elle est très bonne. Au fond, j'ai mis compote pommes et framboises. Elle a eu beaucoup de succès. Je garde votre recette. Je vais visiter régulièrement votre site.",
+      "rating": 5.0,
+      "date": "2025-11-11"
+    },
+    {
+      "author": "julia",
+      "text": "Un régal! Tout est parfait et mention spéciale à la compote de pomme vapeur.",
+      "rating": 5.0,
+      "date": "2025-10-19"
+    },
+    {
+      "author": "Viviane / Quoi qu'on mange ?",
+      "text": "Délicieux souvenir de l'enfance gourmande, maman la préparait plus ou moins comme cela, toujours les pommes couchées sur de la compote de pommes. Un régal que vos photos mettent si joliment en valeur. Bon dimanche à vous. Viviane",
+      "rating": 5.0,
+      "date": "2025-10-12"
+    }
+  ],
   "addedAt": "2026-12-02T16:03:29Z"
 }

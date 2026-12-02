@@ -99,5 +99,17 @@
     "Servez avec du riz ou la céréale de votre choix."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 55
+  },
+  "comments": [
+    {
+      "author": "Griet",
+      "text": "Je viens de faire la recette...et elle a eu des superbes réactions. Vraiment très bon ...en plus avec le croquant du tofu!! J'ai juste augmenté la quantité des blettes. Merci beaucoup!!!",
+      "rating": 5.0,
+      "date": "2026-03-31"
+    }
+  ],
   "addedAt": "2026-12-02T16:11:40Z"
 }

@@ -106,5 +106,53 @@
     "laurence",
     "videos"
   ],
+  "rating": {
+    "value": 4.9,
+    "count": 294
+  },
+  "comments": [
+    {
+      "author": "AM44",
+      "text": "Excellent mais la cuisson ne demande pas 2h30 comme conseillé !",
+      "rating": 4.0,
+      "date": "2026-11-19"
+    },
+    {
+      "author": "Christopher Games",
+      "text": "Très très bonne recette, je la recommande",
+      "rating": 5.0,
+      "date": "2024-07-22"
+    },
+    {
+      "author": "Grieu Suzy",
+      "text": "Cette recette me semblait compliquée, en fin de compte, beaucoup de vaisselle. Le résultat est délicieux. À refaire. Ps : j’ai rajouté, une cuillère de moutarde à l’ancienne et champignon. Avec un riz blanc, parfait. Merci",
+      "rating": 5.0,
+      "date": "2024-04-19"
+    },
+    {
+      "author": "bonbon",
+      "text": "Facile à faire et excellente tous les convives ont adoré merci",
+      "rating": 5.0,
+      "date": "2024-03-27"
+    },
+    {
+      "author": "guytou",
+      "text": "Très surpris de ne pas faire dorer la viande et démarrer à l'eau mais le résultat est super. Très bonne recette. J'ai rajouter un peu de champignons de Paris",
+      "rating": 5.0,
+      "date": "2024-03-26"
+    },
+    {
+      "author": "Marie-Helene PELLETIER",
+      "text": "Excellente recette de pro malgré des informations manquantes",
+      "rating": 5.0,
+      "date": "2024-02-25"
+    },
+    {
+      "author": "Nicole Champey",
+      "text": "Excellente recette merci",
+      "rating": 5.0,
+      "date": "2024-01-15"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:05Z"
 }

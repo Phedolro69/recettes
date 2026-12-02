@@ -8,7 +8,7 @@
   "totalTime": 65,
   "servings": 10,
   "image": "https://freethepickle.fr/wp-content/uploads/2019/01/Banana-bread-6-of-12.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 3,
@@ -75,5 +75,41 @@
     "Faire cuire entre 50 min et 1h (jusqu'à ce que la pointe d'un couteau ressorte propre). Laisser refroidir 10 min avant de le démouler. A déguster sans modération à tout moment de la journée !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 122
+  },
+  "comments": [
+    {
+      "author": "Guillemine",
+      "text": "Excellente recette, tout le monde s'est régalé ! J'ai remplacé la poudre d'amandes par une cuillère à soupe de graines de chia mises à gonfler dans la pesée de lait d'avoine, pour une version sans allergène noix, et c'était super",
+      "rating": 5.0,
+      "date": "2025-02-21"
+    },
+    {
+      "author": "lautrelouise",
+      "text": "J'ai dû tester cette recette une bonne dizaine de fois, au bas mot, et le résultat et toujours génial ! j'ai essayé d'autres recettes mais celle ci est la seule qui donne autant de moelleux 🤩 Un must vraiment !!",
+      "rating": 5.0,
+      "date": "2021-04-29"
+    },
+    {
+      "author": "Soraya",
+      "text": "Recette anti-gaspi aussi ! Testée avec du 5 épices et du whisky. + un peu moins de sucre dans la recette et du sucre parsemé sur les bananes-déco pour un dessus caramélisé. Beaucoup de plaisir, merci !",
+      "rating": 5.0,
+      "date": "2020-12-30"
+    },
+    {
+      "author": "Caroline",
+      "text": "Merci pour cette recette ! Un régal ! J'ai juste mis un peu moins de sucre (130g), et j'ai mis 150g de farine et 40g de maïzena. Un cake juste ce qu'il faut de croustillant à l'extérieur, et bien moelleux à l'intérieur. Délicieusement parfumé avec l'association banane-cannelle ! Un banana bread parfait, je vais noter cette recette dans mon carnet ! :)",
+      "rating": 5.0,
+      "date": "2020-07-11"
+    },
+    {
+      "author": "Maud",
+      "text": "Succes garanti et recette anti gaspi !",
+      "rating": 5.0,
+      "date": "2020-07-05"
+    }
+  ],
   "addedAt": "2026-12-02T15:29:39Z"
 }

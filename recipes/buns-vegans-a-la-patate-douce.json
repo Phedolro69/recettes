@@ -72,5 +72,29 @@
     "Enfournez à mi-hauteur 17min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 95
+  },
+  "comments": [
+    {
+      "author": "dumont",
+      "text": "super, les pains sont parfaits ! Ils se sont un peu affaissés mais super molleux, on s'est régalés",
+      "rating": 5.0,
+      "date": "2025-04-26"
+    },
+    {
+      "author": "Arineange",
+      "text": "J'ai adoré ces petits buns ! Ils étaient savoureux, avec votre galette de lentilles corail et carottes, et la crème de yaourt végé qui va avec (l'ail râpé dedans, quel régal ! ). L'occasion de réaliser mes premiers burgers vegans grâce à vos délicieuses recettes ! Petit bémol, le côté collant de la pâte (bien que prévu dans votre recette). Mon compagnon m'a suggéré après coup d'utiliser de la farine pour pouvoir séparer la pâte car elle collait tellement aux mains qu'on ne pouvait pas former des boules bien définies. Comment faire, avez-vous des suggestions ? Bien que plus plats que prévus,…",
+      "rating": 4.0,
+      "date": "2020-11-18"
+    },
+    {
+      "author": "Stephanie",
+      "text": "These beautiful orange buns were such a crowd pleaser, and a little healthier to boot!!",
+      "rating": 5.0,
+      "date": "2020-08-30"
+    }
+  ],
   "addedAt": "2026-12-02T15:37:58Z"
 }

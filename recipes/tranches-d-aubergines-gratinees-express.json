@@ -45,5 +45,47 @@
     "Déguster immédiatement."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 72
+  },
+  "comments": [
+    {
+      "author": "Incognita",
+      "text": "Excellent",
+      "rating": 5.0,
+      "date": "2026-06-30"
+    },
+    {
+      "author": "veronique",
+      "text": "j'ai fais la cuisson en 2 temps ,1)aubergine huilées un peu + herbes 10/15mn puis j'ai mis le fromage au four pour gratiner",
+      "rating": 5.0,
+      "date": "2025-08-11"
+    },
+    {
+      "author": "veronique",
+      "text": "Vraiment délicieuse très rapide à réaliser merci",
+      "rating": 5.0,
+      "date": "2025-08-10"
+    },
+    {
+      "author": "Cindy",
+      "text": "Top ! Le fondant de l aubergine avec le croustillant du fromage grillé, un regal ! Et très très rapide ! Merci",
+      "rating": 5.0,
+      "date": "2024-05-13"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Une chouette idée ces tranches d'aubergine....",
+      "rating": 5.0,
+      "date": "2023-08-12"
+    },
+    {
+      "author": "Rehoboth",
+      "text": "Nice recipe",
+      "rating": 5.0,
+      "date": "2023-08-12"
+    }
+  ],
   "addedAt": "2026-12-02T15:53:31Z"
 }

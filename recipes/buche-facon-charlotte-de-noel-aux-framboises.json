@@ -8,7 +8,7 @@
   "totalTime": 120,
   "servings": 8,
   "image": "https://static.750g.com/images/1200-675/867b1a65d97a9689b12cd522f796d2ce/buche-charlotte-img-2810.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 10,
@@ -131,5 +131,10 @@
     "noël",
     "desserts de noël"
   ],
+  "rating": {
+    "value": 5.0,
+    "count": 4
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:54:51Z"
 }

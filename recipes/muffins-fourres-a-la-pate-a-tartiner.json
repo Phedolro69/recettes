@@ -72,5 +72,23 @@
     "Tadaaam c’est prêt ! Les muffins sont délicieux tels quels mais libre à vous de les recouvrir de pâte à tartiner et de les saupoudrer de noisettes concassées pour les rendre encore plus gourmands !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 63
+  },
+  "comments": [
+    {
+      "author": "cynthia",
+      "text": "Pas de chance pour ma première! Ma pâte à tartiner était trop liquide du coup elle s’est mélangée à la pâte et le dessus à gonflé que d’un côté bref ils ne ressemblent à rien mais par contre ils sont super bons 😋",
+      "rating": 5.0,
+      "date": "2021-04-14"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Gourmands ces muffins !",
+      "rating": 5.0,
+      "date": "2021-03-11"
+    }
+  ],
   "addedAt": "2026-12-02T15:40:44Z"
 }

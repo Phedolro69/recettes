@@ -57,5 +57,23 @@
     "Enfourner 45min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 126
+  },
+  "comments": [
+    {
+      "author": "Girault-Daussan Josette",
+      "text": "Sitôt vu... Sitôt cuisinée avec une salade de mache ! Un régal pour les yeux et les papilles !! MERCI",
+      "rating": 5.0,
+      "date": "2022-11-17"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Une tarte bien sympathique...",
+      "rating": 5.0,
+      "date": "2022-11-17"
+    }
+  ],
   "addedAt": "2026-12-02T15:51:09Z"
 }

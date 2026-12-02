@@ -56,5 +56,23 @@
     "air fryer",
     "poulet rôti"
   ],
+  "rating": {
+    "value": 5.0,
+    "count": 4
+  },
+  "comments": [
+    {
+      "author": "Isbelle Renrd",
+      "text": "super le poulet est moelleux à l'intérieur et bien cuit",
+      "rating": 5.0,
+      "date": "2025-01-05"
+    },
+    {
+      "author": "Odile Laurent",
+      "text": "un régal, cuit à point avec une peau bien croustillante?",
+      "rating": 5.0,
+      "date": "2024-11-27"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:12Z"
 }

@@ -85,5 +85,23 @@
     "Saupoudrez du persil haché et des graines de baies roses !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 83
+  },
+  "comments": [
+    {
+      "author": "flokiwill",
+      "text": "EXCELLENTE recette ! Nous nous sommes tous régalés. Et puis çà a eu son petit effet Waouh cette joile forme !",
+      "rating": 5.0,
+      "date": "2022-12-25"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Sympa ces sapins feuilletés !",
+      "rating": 5.0,
+      "date": "2021-12-23"
+    }
+  ],
   "addedAt": "2026-12-02T15:45:34Z"
 }

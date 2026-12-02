@@ -62,5 +62,23 @@
     "Laisser refroidir 5 min dans le moule puis complètement sur une grille."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 97
+  },
+  "comments": [
+    {
+      "author": "Jessica",
+      "text": "Très bonne recette, un muffin incroyablement moelleux. Le coeur caramel n'est pas évident mais je vais y travailler. J'ajoute de la cannelle, des zestes de citron et du rhum (vive les Antilles ^^). Merci pour le partage.",
+      "rating": 5.0,
+      "date": "2026-02-18"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Avec ce caramel qui coule, c'est irrésistible !",
+      "rating": 5.0,
+      "date": "2022-03-01"
+    }
+  ],
   "addedAt": "2026-12-02T15:46:54Z"
 }

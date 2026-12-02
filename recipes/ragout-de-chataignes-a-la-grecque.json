@@ -73,5 +73,35 @@
     "Vous pouvez servir le ragoût avec du riz, des pommes de terre vapeur ou de la purée !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 85
+  },
+  "comments": [
+    {
+      "author": "Brigitte BARDET",
+      "text": "excellente recette, surprenante mais très savoureuse. Très facile à réaliser. J'ai respecté à la lettre les consignes. Un vrai régal pour tous les convives. J'ai servi ce plat avec un riz basmati.",
+      "rating": 5.0,
+      "date": "2025-09-28"
+    },
+    {
+      "author": "Gwendoline",
+      "text": "Absolument délicieux et compatible avec un régime anti-inflammatoire 🥰",
+      "rating": 5.0,
+      "date": "2023-03-18"
+    },
+    {
+      "author": "Lucie Leveque",
+      "text": "J'étais curieuse lorsque j'ai essayé cette recette mais je ne savais pas trop à quoi m'attendre, en particulier pour les échalottes entières. Le résultat était très savoureux, tout le monde a aimé.",
+      "rating": 5.0,
+      "date": "2022-04-03"
+    },
+    {
+      "author": "SImone",
+      "text": "Quel plaisir cette recette !",
+      "rating": 5.0,
+      "date": "2022-01-27"
+    }
+  ],
   "addedAt": "2026-12-02T15:45:44Z"
 }

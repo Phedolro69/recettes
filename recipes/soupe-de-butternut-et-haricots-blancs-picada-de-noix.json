@@ -93,5 +93,23 @@
     "Dans un mixeur, mixez tous les ingrédients."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 75
+  },
+  "comments": [
+    {
+      "author": "isabelle",
+      "text": "J'ai adoré ! Et la picada fait toute la différence :-) J'ai juste mis un peu moins de concentré de tomates",
+      "rating": 5.0,
+      "date": "2025-10-09"
+    },
+    {
+      "author": "Marie",
+      "text": "Aussi tôt la recette vue aussi tôt faite, pour le souper avec une tartine de pain au levain maison un peu de fromage trop bon. Je la referai quand les enfants viendront.",
+      "rating": 5.0,
+      "date": "2025-01-23"
+    }
+  ],
   "addedAt": "2026-12-02T15:58:29Z"
 }

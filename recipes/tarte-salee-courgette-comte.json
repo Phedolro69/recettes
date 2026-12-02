@@ -94,5 +94,17 @@
     "Laisser refroidir un peu avant de servir !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 164
+  },
+  "comments": [
+    {
+      "author": "Cristina dit :",
+      "text": "Délicieux, j ai rajouté de la truite fumée. Excellent Chargement…",
+      "rating": null,
+      "date": "2025-06-01"
+    }
+  ],
   "addedAt": "2026-12-02T15:27:35Z"
 }

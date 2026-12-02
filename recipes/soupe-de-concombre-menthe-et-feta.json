@@ -41,5 +41,29 @@
     "Réserver au frais. Sortir juste avant de servir, c’est délicieux quand c’est bien froid."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 100
+  },
+  "comments": [
+    {
+      "author": "Isabelle dit :",
+      "text": "Je n’avais pas assez de feta, j’ai complété avec de la ricotta, donc une petite vairante qui fonctionne bien. Délicieux, on se régale sans passer des heures en cuisine. Magique! Chargement…",
+      "rating": null,
+      "date": "2018-09-09"
+    },
+    {
+      "author": "Lefebvre dit :",
+      "text": "Bonjour ! Peut on préparer la veille ? Chargement…",
+      "rating": null,
+      "date": "2020-08-04"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Oui tout à fait ! Puis conserver au frigo et mélanger avant de servir ! Chargement…",
+      "rating": null,
+      "date": "2020-08-09"
+    }
+  ],
   "addedAt": "2026-12-02T15:26:05Z"
 }

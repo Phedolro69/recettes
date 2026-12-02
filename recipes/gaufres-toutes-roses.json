@@ -68,5 +68,17 @@
     "Les gaufres se dégustent chaudes ou tiède accompagnées de sirop d'érable, de chantilly, de pâte à tartiner, de fruits… vous l’aurez compris, à peu près tout ce que vous voulez !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 116
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera",
+      "text": "Très tentantes ces gaufres !",
+      "rating": 5.0,
+      "date": "2022-06-04"
+    }
+  ],
   "addedAt": "2026-12-02T15:48:14Z"
 }

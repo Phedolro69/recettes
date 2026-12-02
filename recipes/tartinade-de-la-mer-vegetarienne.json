@@ -59,5 +59,47 @@
     "Servir sur des toasts !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 126
+  },
+  "comments": [
+    {
+      "author": "Juliette",
+      "text": "Je viens de préparer cette recette. J'ai goûté avant de mettre le bol au frigo et c'est bluffant, on dirait de vraies rillettes de poisson. Hâte de voir demain quand les saveurs se seront développées !",
+      "rating": 5.0,
+      "date": "2026-03-26"
+    },
+    {
+      "author": "Pauline",
+      "text": "À tomber! C'est exactement ça ! Fait ce Noël et le goût est totalement bleuffant, cela ressemble à un toast saumon fumé) crème/ citron! Validé par tous et particulièrement les non végé. Merci!!!!",
+      "rating": 5.0,
+      "date": "2023-12-29"
+    },
+    {
+      "author": "Lecomte",
+      "text": "Je les ai mises en entrée pour Noël, avec des blinis, une rondelle de citron ou des baies roses en deco. C'était délicieux et ça a bluffé ma famille (pas très veggie en général). Merci !",
+      "rating": 5.0,
+      "date": "2023-12-28"
+    },
+    {
+      "author": "Anaïs",
+      "text": "Un grand merci pour cette délicieuse recette. Le goût est bleufant avec la touche iodée c'est parfait. On s'est régalé !!",
+      "rating": 5.0,
+      "date": "2023-01-03"
+    },
+    {
+      "author": "Christine",
+      "text": "Facile à faire, cette recette est un pur délice, un très grand merci !",
+      "rating": 5.0,
+      "date": "2022-12-27"
+    },
+    {
+      "author": "Marine",
+      "text": "Végétarienne depuis environ un an et demi, j&rsquo;ai découvert cette recette l&rsquo;année dernière à l&rsquo;approche des fêtes de Noël. J&rsquo;étais à la recherche d&rsquo;idées qui me permettraient de rester dans l&rsquo;esprit &laquo; poisson &raquo;, pour ne pas être totalement à contre-courant du reste de ma famille qui allait manger du saumon. Au final, j&rsquo;ai tellement aimé cette recette que je l&rsquo;ai refaite au moins 10 fois depuis décembre 2020, et il était donc grand temps que je laisse un commentaire pour partager ma gratitude. Mille mercis !",
+      "rating": 5.0,
+      "date": "2021-11-09"
+    }
+  ],
   "addedAt": "2026-12-02T15:39:37Z"
 }

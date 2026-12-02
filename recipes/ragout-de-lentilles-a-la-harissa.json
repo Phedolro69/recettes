@@ -93,5 +93,10 @@
     "Servez avec du riz ou une autre céréale."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 83
+  },
+  "comments": [],
   "addedAt": "2026-12-02T16:11:12Z"
 }

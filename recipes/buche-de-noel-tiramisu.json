@@ -8,7 +8,7 @@
   "totalTime": 60,
   "servings": 6,
   "image": "https://static.750g.com/images/1200-675/cb9b62bcd5f242908544f67236c1a052/buche-tiramisu-img-2615.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 380,
@@ -111,6 +111,60 @@
     "gâteaux de noël",
     "mascarpone",
     "desserts de noël"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 13
+  },
+  "comments": [
+    {
+      "author": "thewhite",
+      "text": "C est une base de semifredo mais avec gélatine et pris au réfrigérateur. En revanche il manque de la vanille dans votre recette... Pour mélanger les différentes bases la maryse c est mieux , et le mouvement part du fond vers le haut délicatement pour ne pas casser les blancs monté ou la crème montée.",
+      "rating": 5.0,
+      "date": "2024-12-28"
+    },
+    {
+      "author": "thewhite",
+      "text": "D0nc j ai eu ma réponse. Démoulage 2h avant et finition parfaite. Au moment de servir le saupoudrage.. texture légèrement mousseuse dans grumeaux. Mais cela tient au fait de bien incorporer les appareils à températures ambiante : mascarpone gélatine/ mascarpone œuf sucre. Tres bonne recette.",
+      "rating": 5.0,
+      "date": "2025-01-01"
+    },
+    {
+      "author": "thewhite",
+      "text": "A noter que dans la recette écrite il a 3 œufs alors que dans la vidéo il y en a 4! Pourriez vous rectifier et nous donner les bonne quantités..je viens de la faire avec 3 œufs. A voir au démoulage et après finition le rendu. Peut ont réaliser la crème chantilly mascarpone à l avance? Et Peut on démouler la buche et faire la finition 2 à 3 h avant dégustation Merci de nous apporter vos précisions",
+      "rating": 5.0,
+      "date": "2024-12-31"
+    },
+    {
+      "author": "Mamurs",
+      "text": "Malgré 2 tentatives, en raison de la gélatine dissoute à incorporer à la mascarpone restante majoritaire, des grumeaux se forment inévitablement Pour contrer sortir et laisser la mascarpone à température ambiante",
+      "rating": 2.0,
+      "date": "2024-12-28"
+    },
+    {
+      "author": "vdeschamps266",
+      "text": "Il est très très bon , il se tient parfaitement bien, il fait un effet Whaou !!!",
+      "rating": 5.0,
+      "date": "2024-12-26"
+    },
+    {
+      "author": "Boulette",
+      "text": "Texture granuleuse",
+      "rating": 1.0,
+      "date": "2024-12-23"
+    },
+    {
+      "author": "Boulette",
+      "text": "Texture granuleuse",
+      "rating": 1.0,
+      "date": "2024-12-23"
+    },
+    {
+      "author": "FRANCOISE NEAU",
+      "text": "c'est un tres bonne recette ;miam miam!!",
+      "rating": 5.0,
+      "date": "2024-12-09"
+    }
   ],
   "addedAt": "2026-12-02T14:54:55Z"
 }

@@ -105,5 +105,17 @@
     "Sortez la pizza du four et servez iummédiatement avec la roquette."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 85
+  },
+  "comments": [
+    {
+      "author": "Estelle dit :",
+      "text": "Bonjour Pourriez vous partager votre modèle de planche de transfert ? Je n’en ai pas trouvé Chargement…",
+      "rating": null,
+      "date": "2022-02-15"
+    }
+  ],
   "addedAt": "2026-12-02T15:46:36Z"
 }

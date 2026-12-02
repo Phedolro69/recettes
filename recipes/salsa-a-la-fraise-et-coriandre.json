@@ -48,5 +48,17 @@
     "Assembler tous les ingrédients dans un saladier et déguster avec des tortillas !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 124
+  },
+  "comments": [
+    {
+      "author": "sylvie Deconninck",
+      "text": "Recette très sympa. J'ai testé avec un filet de sirop d'Agave et j'ai tout mis dans la tortilla que j'ai ensuite roulée (avec un petit peu de crème fraîche épaisse). Trop bon!",
+      "rating": 4.0,
+      "date": "2022-07-07"
+    }
+  ],
   "addedAt": "2026-12-02T15:48:44Z"
 }

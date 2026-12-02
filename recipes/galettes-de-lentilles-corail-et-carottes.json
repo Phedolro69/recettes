@@ -110,5 +110,41 @@
     "Servir avec la sauce au yaourt et l’accompagnement de votre choix (crudités, légumes, riz etc…)"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 107
+  },
+  "comments": [
+    {
+      "author": "Irina",
+      "text": "Bonjour, merci pour cette recette. J'ai bien aimé et la sauce est super bonne. Par contre, je n'avais pas lu attentivement la recette avant et j'ai mis l'huile dans ma préparation, je n'avais pas vu que c'était pour la cuisson (ça me fait bizarre que l'huile de cuisson soit précisée dans les ingrédients). :] En tout cas c'était bon.",
+      "rating": 4.0,
+      "date": "2023-01-01"
+    },
+    {
+      "author": "Ouahiba",
+      "text": "Bonjour, je confirme pour la cuisson au four ! Personnellement je les ai fait cuire 25 minutes à 190 degrés, tout juste bien dorées, un pur délice ! Merci pour cette recette très simple et healthy",
+      "rating": 5.0,
+      "date": "2021-04-27"
+    },
+    {
+      "author": "Olivia",
+      "text": "Merci pour cette super recette adaptée pour petits et grands. Mon fils de 3 ans a beaucoup aimé. Je cherchais une recette de galette sur Google lorsque par hasard, je suis arrivée sur votre site et j'adore... Bravo! N'ayant plus de lentilles corail en stock, j'ai donc opté pour des lentilles jaunes et ça a été une réussite, de plus, pas de cumin et donc remplacé par de la cardamome.",
+      "rating": 5.0,
+      "date": "2021-04-17"
+    },
+    {
+      "author": "Stephanie",
+      "text": "I bought my first bag of red lentils, what have I been missing?? These were so delicious, they cooked up perfectly and everyone loved them. Good thing I bought a large bag!",
+      "rating": 5.0,
+      "date": "2020-11-24"
+    },
+    {
+      "author": "Arineange",
+      "text": "Merci pour cette recette ! J'avais peur que les galettes ne tiennent pas bien en place, mais ça a très bien marché. Elles étaient un peu fragiles, mais c'était gérable. J'ai remplacé les graines de chia par des graines de lin comme suggéré. Un délice ! Je recommande un peu de piment séché dans la galette pour les amateurs de plats relevés. :) La crème de yaourt allait vraiment très bien avec. Super !",
+      "rating": 5.0,
+      "date": "2020-11-18"
+    }
+  ],
   "addedAt": "2026-12-02T15:35:26Z"
 }

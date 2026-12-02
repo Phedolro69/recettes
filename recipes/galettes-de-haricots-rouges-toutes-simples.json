@@ -76,5 +76,23 @@
     "C’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 95
+  },
+  "comments": [
+    {
+      "author": "Renée Gingras",
+      "text": "Très bon! Quelle sauce suggérez-vous en accompagnement?",
+      "rating": 5.0,
+      "date": "2025-11-19"
+    },
+    {
+      "author": "carole",
+      "text": "très bon et rapide à faire, en revanche après 30 min seulement je trouve que les flocons d'avoine restent trop durs, la prochaine fois je laisserai poser une nuit. merci!",
+      "rating": 4.0,
+      "date": "2022-01-07"
+    }
+  ],
   "addedAt": "2026-12-02T15:45:41Z"
 }

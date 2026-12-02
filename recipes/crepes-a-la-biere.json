@@ -50,5 +50,47 @@
     "Et de une ! Répéter l’opération jusqu’à ce qu’il n’y ait plus de pâte. Les crêpes sont prêtes !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 121
+  },
+  "comments": [
+    {
+      "author": "Noemie",
+      "text": "Les crêpes sont très pâteuses et malgré que j'aie suivi les instructions, il y a beaucoup de grumeaux. Je ne referai pas! Dommage! Mais contente d'avoir essayé.",
+      "rating": 2.0,
+      "date": "2021-12-11"
+    },
+    {
+      "author": "Stephanie",
+      "text": "Delicious, if I ever find vanilla sugar(or make it), I will try the others!!",
+      "rating": 5.0,
+      "date": "2021-02-17"
+    },
+    {
+      "author": "veronique",
+      "text": "merci belle fin de journée Véronique",
+      "rating": 5.0,
+      "date": "2021-02-02"
+    },
+    {
+      "author": "veronique",
+      "text": "merci pour la réponse",
+      "rating": 5.0,
+      "date": "2021-02-02"
+    },
+    {
+      "author": "thenaisy",
+      "text": "coucou merci pour la recette, j'ai fait des crêpes ce week une normale et une sans gluten et sans lactose. petite question peut-on remplacer la bière par de l'eau gazeuse car je n'ai jamais de bière à la maison et je n'aime pas trop le gout ? magnifiques photos belle journée Véronique",
+      "rating": 5.0,
+      "date": "2021-02-02"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Ces photos sont irrésistibles !",
+      "rating": 5.0,
+      "date": "2021-02-01"
+    }
+  ],
   "addedAt": "2026-12-02T15:40:19Z"
 }

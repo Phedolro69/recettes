@@ -44,5 +44,23 @@
     "Réserver au frais 3 à 4 heures avant de servir. Se conserve 3 à 4 jours au réfrigérateur dans un récipient bien fermé."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 35
+  },
+  "comments": [
+    {
+      "author": "richardson dit :",
+      "text": "Trés joli cette façon de les présenter roulés ,bonne idée . Merci Chargement…",
+      "rating": null,
+      "date": "2019-05-13"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Merci 🙂 C’est un peu fastidieux 😉 Mais esthétiquement satisfaisant ! Chargement…",
+      "rating": null,
+      "date": "2019-05-20"
+    }
+  ],
   "addedAt": "2026-12-02T15:26:49Z"
 }

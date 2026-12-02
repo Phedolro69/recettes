@@ -102,5 +102,53 @@
     "A déguster encore chaude ou dans les 2 jours."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 69
+  },
+  "comments": [
+    {
+      "author": "Emma dit :",
+      "text": "Hello ! Cette recette a l’air top je suis en train de la faire mais pour l’organisation c’est possible de faire toutes les étapes la veille et juste la cuire le lendemain matin ? Je laisse reposer 1h30 puis ensuite je la met au frigo jusqu’au lendemain ? Merci bcp Emma Chargement…",
+      "rating": null,
+      "date": "2021-01-30"
+    },
+    {
+      "author": "Daniela dit :",
+      "text": "Hello! Je pense que ça doit pouvoir être possible. Je pense que je réserverais au frais directement après le montage. Le lendemain matin, je sortirais la brioche et la laisserai à température ambiante pendant 1h avant d’enfourner. J’espère que ça ne va pas trop l’assécher, couvre la bien avant de réserver au frais 😉 !!! Tiens moi au courant ! Bonne soirée 🙂 Chargement…",
+      "rating": null,
+      "date": "2021-01-30"
+    },
+    {
+      "author": "Emma dit :",
+      "text": "Okay, je vais tenter ça ! Je te tiens au courant ! Merci bcp Bonne soirée ! Chargement…",
+      "rating": null,
+      "date": "2021-01-30"
+    },
+    {
+      "author": "Emma dit :",
+      "text": "Bon j’ai suivi tes instructions mais ma brioche n’a pas gonflé au four et après 30 min au four elle n’est pas assez cuite. Je l’ai remise au four en espérant que ça réussisse à cuire… Chargement…",
+      "rating": null,
+      "date": "2021-01-31"
+    },
+    {
+      "author": "Aurélie dit :",
+      "text": "Bonjour, j ai testé la recette de brioche et la pâte n a pas levé. Je suis en train de faire cette recette. J ai encore la pâte qui n à pas levé en respectant le temps de 1h30. J ai décidé de laisser ma pâte toute la nuit dans le saladier. Aujourd’hui elle a levé ! Ça fait beaucoup plus de 12h de levée , non? Comment l’ expliquer? Merci Chargement…",
+      "rating": null,
+      "date": "2023-03-03"
+    },
+    {
+      "author": "Daniela dit :",
+      "text": "Bonjour Aurélie, Effectivement c’est long, après le temps de levée est toujours différent en fonction d d’la température. En été, je laisse ma pâte lever à température ambiante et en 1h ou 1h30 elle a doublé de volume mais en hiver il fait super froid dans ma cuisine alors je fais lever la pâte dans mon four à 30 degrés ou alors je laisse toute une nuit comme vous avez fait. Lorsque la pâte ne lève pas du tout il s’agit souvent d’une levure qui est périmée… ça m’est déjà arrivé plusieurs fois 😕😕 je vérifie tjs la date de péremption de mes levures mnt et puis surtout je m’assure qu’elle mousse…",
+      "rating": null,
+      "date": "2023-03-03"
+    },
+    {
+      "author": "Aurélie dit :",
+      "text": "Merci, mes sachets ne sont pas périmés. Mon four ne descend pas en dessous de 50 degrés donc je ne peux pas l utiliser pour l activation de la levure. La babka est au four actuellement, je vais voir le résultat dans moins de 15 minutes. Chargement…",
+      "rating": null,
+      "date": "2023-03-03"
+    }
+  ],
   "addedAt": "2026-12-02T15:30:03Z"
 }

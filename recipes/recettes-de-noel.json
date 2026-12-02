@@ -65,5 +65,10 @@
     "vin",
     "morilles"
   ],
+  "rating": {
+    "value": 4.9,
+    "count": 119
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:41Z"
 }

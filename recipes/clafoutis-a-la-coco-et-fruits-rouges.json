@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": null,
   "image": "https://freethepickle.fr/wp-content/uploads/2022/06/Clafouti-fruits-rouges-2-of-3.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 330,
@@ -60,5 +60,35 @@
     "Sortir du four et laisser refroidir 15min avant de saupoudrer de sucre glace (et d’un filet de sirop d’érable pour les plus gourmands)."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 39
+  },
+  "comments": [
+    {
+      "author": "Thouraine dit :",
+      "text": "S’il vous plaît on ne dit pas à la coco mais à la noix de coco… Chargement…",
+      "rating": null,
+      "date": "2022-06-27"
+    },
+    {
+      "author": "Natacha dit :",
+      "text": "Bonjour Thouraine, je ne savais pas. Pourquoi faut-il dire comme cela ? Chargement…",
+      "rating": null,
+      "date": "2022-07-01"
+    },
+    {
+      "author": "Ghislaine dit :",
+      "text": "Bonjour, effectivement l’on dit la noix de coco et LE coco. Par contre super recette à la noix de coco 😂😂 Chargement…",
+      "rating": null,
+      "date": "2022-07-07"
+    },
+    {
+      "author": "Pauline dit :",
+      "text": "Bonjour free the pickles, pouvez vous préciser à quelle température doit être le four? Merci beaucoup ! Chargement…",
+      "rating": null,
+      "date": "2022-07-19"
+    }
+  ],
   "addedAt": "2026-12-02T15:48:50Z"
 }

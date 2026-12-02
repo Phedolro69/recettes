@@ -107,5 +107,47 @@
     "Enfournez à 190°C pour 45min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 49
+  },
+  "comments": [
+    {
+      "author": "Patricia dit :",
+      "text": "Oh oui je suis abonnée à ce magazine que j’adore !!! et j’ai vu passé la recette, un régal !! Bonne soirée Chargement…",
+      "rating": null,
+      "date": "2021-04-27"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Merci 🙂 🙂 Chargement…",
+      "rating": null,
+      "date": "2021-04-28"
+    },
+    {
+      "author": "Julien dit :",
+      "text": "Il ne manquerait pas la recette de la garniture. À essayer quand les tomates locales arriveront 🙂 Chargement…",
+      "rating": null,
+      "date": "2021-04-27"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Oupppps !! Merci ! Je viens de l’ajouter ! Chargement…",
+      "rating": null,
+      "date": "2021-04-28"
+    },
+    {
+      "author": "thenaisy dit :",
+      "text": "coucou merci pour cette recette mais il y a un petit souci il manque le reste de la recette. il y a seulement que la pâte au quinoa. belle journée Véronique Chargement…",
+      "rating": null,
+      "date": "2021-04-28"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Bonjour Véronique ! Merci bcp de m’avoir prévenue, je viens de rectifier cet oubli ! Chargement…",
+      "rating": null,
+      "date": "2021-04-28"
+    }
+  ],
   "addedAt": "2026-12-02T15:41:18Z"
 }

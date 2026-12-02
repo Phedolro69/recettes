@@ -64,5 +64,35 @@
     "Dans un petit bol, mélanger le jus de citron, le miel et l’huile, le sel et le poivre et verser par-dessus."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 125
+  },
+  "comments": [
+    {
+      "author": "Hanane",
+      "text": "Trop trop bonne !",
+      "rating": 5.0,
+      "date": "2026-04-05"
+    },
+    {
+      "author": "WeroD",
+      "text": "Frais et léger avec le croquant qui pense le tout. N'ayant pas de radis j'ai remplacé par une carottes en fines rondelles. Merciiiiiii, le fenouil prendra plus souvent place dans mes courses !",
+      "rating": 5.0,
+      "date": "2025-10-29"
+    },
+    {
+      "author": "Valérie",
+      "text": "Délicieux 😋 ❤️",
+      "rating": 5.0,
+      "date": "2025-09-17"
+    },
+    {
+      "author": "Ellana",
+      "text": "Everyone loved it. I added some tabasco and salted with a herbamare special green .",
+      "rating": 5.0,
+      "date": "2025-06-28"
+    }
+  ],
   "addedAt": "2026-12-02T15:49:00Z"
 }

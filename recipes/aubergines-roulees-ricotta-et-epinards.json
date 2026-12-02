@@ -135,5 +135,29 @@
     "Se conserve 4 à 5 jours au frais."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 126
+  },
+  "comments": [
+    {
+      "author": "ika",
+      "text": "je viens de préparer ce plat pour aller chez une amie, j'ai goûté, semble délicieux - juste que la prochaine fois je laisserai moins longtemps et moins chaud le four pour cuire les tranches d'aubergines - merci pour cette bonne recette réalisée avec des épinards frais !",
+      "rating": 5.0,
+      "date": "2023-05-10"
+    },
+    {
+      "author": "Elodie",
+      "text": "Délicieux et très joli sur la table !",
+      "rating": 5.0,
+      "date": "2022-07-09"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Vraiment très sympa ces aubergines roulées...",
+      "rating": 5.0,
+      "date": "2022-05-05"
+    }
+  ],
   "addedAt": "2026-12-02T15:47:43Z"
 }

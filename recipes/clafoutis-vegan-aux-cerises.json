@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 6,
   "image": "https://freethepickle.fr/wp-content/uploads/2019/07/Clafoutis-cerises-vegan-5-of-6-scaled.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 400,
@@ -49,5 +49,23 @@
     "Sortir du four et laisser refroidir avant de réserver le clafoutis au frais pendant 2 heures minimum."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 129
+  },
+  "comments": [
+    {
+      "author": "Don-Bosco GRANT",
+      "text": "Super bon et très facile., un peu plus de temps au four et grillé un peu en ramequins. Nous avons fait avec prunes et aussi figues et lait d'avoine et du T80 bio.",
+      "rating": 5.0,
+      "date": "2022-08-29"
+    },
+    {
+      "author": "Mathilde",
+      "text": "Vraiment très bon , bluffant avec l’agar-agar, les proportions sont parfaites 😃 👍j’avais testé plusieurs recettes végane mais celle-là sera celle que je garderai et referai. Merci du partage",
+      "rating": 5.0,
+      "date": "2021-10-10"
+    }
+  ],
   "addedAt": "2026-12-02T15:32:34Z"
 }

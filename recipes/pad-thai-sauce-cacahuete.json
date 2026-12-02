@@ -22,8 +22,8 @@
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce citron vert"
+      "unit": "pièce",
+      "name": "citron vert"
     },
     {
       "qty": 100,
@@ -32,13 +32,13 @@
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce cébette"
+      "unit": "pièce",
+      "name": "cébette"
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce sauce soja salée bio"
+      "unit": "pièce",
+      "name": "sauce soja salée bio"
     },
     {
       "qty": 30,
@@ -69,5 +69,7 @@
     "Une fois les nouilles de riz cuites, égouttez-les puis incorporez-les au wok de légumes. Servez le pad thaï bien chaud et parsemez-le de cacahuètes concassées. Bon appétit !"
   ],
   "tags": [],
+  "rating": null,
+  "comments": [],
   "addedAt": "2026-12-02T10:43:24Z"
 }

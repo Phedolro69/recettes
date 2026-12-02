@@ -12,8 +12,8 @@
   "ingredients": [
     {
       "qty": 4,
-      "unit": "",
-      "name": "pièces cuisse de poulet"
+      "unit": "pièce",
+      "name": "cuisse de poulet"
     },
     {
       "qty": 400,
@@ -42,8 +42,8 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "traits huile d'olive"
+      "unit": "trait",
+      "name": "huile d'olive"
     },
     {
       "qty": 2,
@@ -59,5 +59,7 @@
     "Si la sauce vous semble trop épaisse, ajoutez un peu d'eau à votre convenance. Goûtez et égouttez le riz puis servez-le avec le poulet à la crème moutardée ."
   ],
   "tags": [],
+  "rating": null,
+  "comments": [],
   "addedAt": "2026-12-02T10:43:36Z"
 }

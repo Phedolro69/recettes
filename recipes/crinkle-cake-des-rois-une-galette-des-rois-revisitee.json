@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 6,
   "image": "https://freethepickle.fr/wp-content/uploads/2025/01/Crinkle-galettes-des-rois-5-of-10.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 10,
@@ -81,5 +81,23 @@
     "Sortez le crinkle du four et versez le sirop uniformément par-dessus."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 117
+  },
+  "comments": [
+    {
+      "author": "Céline",
+      "text": "Merci beaucoup pour cette recette ! Plus qu'à attendre qu'il refroidisse un peu 😅!",
+      "rating": 5.0,
+      "date": "2025-03-30"
+    },
+    {
+      "author": "Hélène Francisci",
+      "text": "J'ai à nouveau une petite question...☺️ Ça y est mon Crinkle Cake des rois est prêt pour le goûter en famille tout à l'heure, est-il meilleur s'il est dégusté tiède ou froid selon vous? Merci infiniment d'avance pour votre réponse.",
+      "rating": 5.0,
+      "date": "2025-01-18"
+    }
+  ],
   "addedAt": "2026-12-02T15:58:23Z"
 }

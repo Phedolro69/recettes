@@ -114,5 +114,23 @@
     "Servez chaud."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 107
+  },
+  "comments": [
+    {
+      "author": "Delphine",
+      "text": "Bonsoir, n ayant pas trouvé de pleurotes, j ai remplacé par des champignons bruns, recette excellente, très réconfortante, on a adoré !",
+      "rating": 5.0,
+      "date": "2025-01-23"
+    },
+    {
+      "author": "Marion",
+      "text": "Comme toujours, un régal !! Merci pour cette super recette :)",
+      "rating": 5.0,
+      "date": "2025-01-13"
+    }
+  ],
   "addedAt": "2026-12-02T15:58:16Z"
 }

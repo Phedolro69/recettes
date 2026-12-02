@@ -1,6 +1,6 @@
 {
   "id": "pulled-pork-vegan-a-la-peau-de-banane-recette-zero-dechet",
-  "title": "Pulled Pork Vegan à la Peau de Banane (recette zéro déchet)",
+  "title": "Pulled Pork Vegan à la Peau de Banane",
   "url": "https://freethepickle.fr/2020/11/23/pulled-pork-vegan-a-la-peau-de-banane-recette-zero-dechet/",
   "source": "freethepickle.fr",
   "prepTime": 15,
@@ -82,5 +82,47 @@
     "Pour monter les burgers, mettez une couche de sauce BBQ, ⅓ du pulled pork, une c-à-s de coleslaw, quelques rondelles d’oignon rouge et quelques feuilles de coriandre, et voilà !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 138
+  },
+  "comments": [
+    {
+      "author": "Aurélie",
+      "text": "Merci pour cette fabuleuse recette que j'ai testé aujourd'hui. J'étais vraiment curieuse du résultat et c'est clairement bluffant ! Mon mari a hâte d'essayer. 👍",
+      "rating": 4.0,
+      "date": "2023-04-02"
+    },
+    {
+      "author": "Maxime",
+      "text": "rci beaucoup pour cette super recette ! Penses-tu que l'on peut congeler la peau de banane et l'utiliser plus tard ? Ma fille mange 1 banane par jour et j'aurais souhaité attendre d'en avoir plusieurs avant de faire la recette. Merci pour ton super site.",
+      "rating": 4.0,
+      "date": "2021-01-23"
+    },
+    {
+      "author": "Bozu",
+      "text": "J'avoue, j'ai beaucoup hésité, au moins 15jours !!! Et puis on m'a dit, y a longtemps que tu nous a fait des burgers, j'ai rien dit du tout ... Hi Hi Et c'est partie pour tes burgers ... Verdict : Fabuleux et Méga bon, tous le monde à aimer !!! Même moi Certain m’ont dit,, Chouette aux pleurotes ! et oui c'est souvent comme ça que je les fait ... Mon Chum m'a dit : tu as mis de la banane dans tes burgers ? Non ! Juste la peau ... Éclats de rire générales !!! Et bien tu as fait ton coup de cœur à la maison, Merci, On adore ta folie ...",
+      "rating": 5.0,
+      "date": "2021-01-12"
+    },
+    {
+      "author": "Maude Zurczak",
+      "text": "Recette totalement validée et par toute la famille !",
+      "rating": 5.0,
+      "date": "2020-11-28"
+    },
+    {
+      "author": "Stephanie",
+      "text": "In a million years I never expected to serve banana peel as a main course. This recipe really couldn't go wrong because the bun, the sauce and the coleslaw were all amazing on their own. The banana peel, actually tasted really great because of the choice of spices. The toasted bun offsets the softer texture of the banana. Impressive!! I was asked to prepare this again and try jack fruit?",
+      "rating": 5.0,
+      "date": "2020-11-28"
+    },
+    {
+      "author": "P'tit Cupcake",
+      "text": "Ça paraît intriguant mais quand on voit comment la peau de banane est préparée, on a envie de tester ! Merci pour ce partage !",
+      "rating": 5.0,
+      "date": "2020-11-24"
+    }
+  ],
   "addedAt": "2026-12-02T14:49:59Z"
 }

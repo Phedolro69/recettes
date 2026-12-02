@@ -114,5 +114,29 @@
     "Attention, si vous mixez le yaourt, il perdra tout son crémeux !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 106
+  },
+  "comments": [
+    {
+      "author": "Béatrice",
+      "text": "Essayée et adoptée. Cette recette est délicieuse. A faire et refaire. Et se congèle parfaitement.",
+      "rating": 5.0,
+      "date": "2026-07-15"
+    },
+    {
+      "author": "Luciani",
+      "text": "Merci pour la recette ! Peut on les congeler avant de les frire? Merci du retour",
+      "rating": 5.0,
+      "date": "2024-02-22"
+    },
+    {
+      "author": "Arnaud",
+      "text": "J’ai une passion pour les falafels et je ne pensais pas pouvoir en faire moi-même aussi facilement. Le goût est vraiment là et le croustillant est aussi au rendez-vous. Roulés dans un pain avec la sauce tahine, les pickles de navet (merci pour cette recette aussi!) et des brisures de salade et je me suis replongé au Moyen-Orient. Merci !",
+      "rating": 5.0,
+      "date": "2022-06-25"
+    }
+  ],
   "addedAt": "2026-12-02T15:37:49Z"
 }

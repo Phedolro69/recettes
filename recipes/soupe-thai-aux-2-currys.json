@@ -116,5 +116,29 @@
     "Vous pouvez assembler la soupe dans le faitout, ou pour un résultat plus esthétique, ajouter les nouilles et les herbes hachées directement dans les assiettes."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 71
+  },
+  "comments": [
+    {
+      "author": "Patricia",
+      "text": "J'adore ! Comme c'est dit c'est réconfortant, pleins de saveurs, un délice , j'y ai ajouté des aiguillettes de poulet , du nuoc mam, un petit piment ( pour ceux aiment encore plus relevé) , des carottes en rondelles avec le brocoli que j'ajoutent 10 mn avant les 30 mn de mijotage , je sers tout ça sur les nouilles de riz et la coriandre et tout le monde adore chez moi , ça fait trois fois que je fais la recette , merci pour les instructions 👍",
+      "rating": 5.0,
+      "date": "2025-01-08"
+    },
+    {
+      "author": "vezo",
+      "text": "Bonjour! Cette soupe a l'air délicieuse!! Pourrais-tu recommander une/des marques de pâte de curry? Je n'aime pas toujours ceux du commerce, et il n'y o pas vraiment d'épicerie exotique vers chez moi… :( merci beaucoup!",
+      "rating": 5.0,
+      "date": "2023-01-11"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Cette soupe thaï n'est pas pour me déplaire.",
+      "rating": 5.0,
+      "date": "2022-10-04"
+    }
+  ],
   "addedAt": "2026-12-02T15:50:30Z"
 }

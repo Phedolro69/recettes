@@ -86,5 +86,17 @@
     "accompagnements",
     "farce pour chapon"
   ],
+  "rating": {
+    "value": 4.9,
+    "count": 53
+  },
+  "comments": [
+    {
+      "author": "Baptiste K.",
+      "text": "Une bonne recette de farce que j'utilise aussi bien à Noël pour un chapon que pour un poulet rôti du dimanche. J'ajoute à cette recette de farce des petits morceaux de jambon blanc (idée reprise d'une autre recette de farce) que je fais cuir en même temps que la chair à saucisse. Un régal !",
+      "rating": 5.0,
+      "date": "2023-04-22"
+    }
+  ],
   "addedAt": "2026-12-02T14:54:50Z"
 }

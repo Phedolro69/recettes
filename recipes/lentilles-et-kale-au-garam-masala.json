@@ -94,5 +94,17 @@
     "Servez chaud, accompagné de riz, de pains plats type naan ou pita, de coriandre et éventuellement d’un chutney !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 82
+  },
+  "comments": [
+    {
+      "author": "Aude",
+      "text": "A défaut de Kale, je l'ai remplacé par des jeunes pousses d'épinards ; recette délicieuse et facile à réaliser. Parfait pour la saison, Merci !",
+      "rating": 5.0,
+      "date": "2026-01-11"
+    }
+  ],
   "addedAt": "2026-12-02T16:10:54Z"
 }

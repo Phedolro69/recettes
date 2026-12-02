@@ -52,5 +52,29 @@
     "Déguster à l’apéro ou avec des légumes rôtis."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 118
+  },
+  "comments": [
+    {
+      "author": "Béatrice Samson",
+      "text": "Je viens de tester cette recette, elle est délicieuse. A user et abuser !",
+      "rating": 5.0,
+      "date": "2025-12-06"
+    },
+    {
+      "author": "Régnier",
+      "text": "Bonjour à quoi servent les glaçons ?",
+      "rating": 4.0,
+      "date": "2025-06-16"
+    },
+    {
+      "author": "Anna",
+      "text": "J’aime vos recettes-elles sont originales—:belle présentation et très bonnes C’est sympa de nous les transmettre 🌷",
+      "rating": 5.0,
+      "date": "2023-08-14"
+    }
+  ],
   "addedAt": "2026-12-02T15:53:37Z"
 }

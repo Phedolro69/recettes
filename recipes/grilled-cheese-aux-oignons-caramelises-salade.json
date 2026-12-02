@@ -17,13 +17,13 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "pièces pains briochés"
+      "unit": "pièce",
+      "name": "pains briochés"
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "pièces sucrine"
+      "unit": "pièce",
+      "name": "sucrine"
     },
     {
       "qty": 8,
@@ -32,13 +32,13 @@
     },
     {
       "qty": 4,
-      "unit": "",
-      "name": "pièces oignon jaune"
+      "unit": "pièce",
+      "name": "oignon jaune"
     },
     {
       "qty": 30,
-      "unit": "",
-      "name": "pièces beurre demi-sel"
+      "unit": "pièce",
+      "name": "beurre demi-sel"
     },
     {
       "qty": 2,
@@ -64,5 +64,7 @@
     "Mélangez la mâche dans le saladier avec la vinaigrette. Servez la immédiatement avec les grilled cheese croustillants et chauds dans les assiettes."
   ],
   "tags": [],
+  "rating": null,
+  "comments": [],
   "addedAt": "2026-12-02T10:43:27Z"
 }

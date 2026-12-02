@@ -8,7 +8,7 @@
   "totalTime": 55,
   "servings": 4,
   "image": "https://static.750g.com/images/1200-675/ce8a8dd04e983ca462170b2420f5cbe5/confiture-de-tomates-vertes-r39607.png",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 1,
@@ -43,6 +43,30 @@
     "accompagnements",
     "petits déjeuners",
     "gouûers"
+  ],
+  "rating": {
+    "value": 4.2,
+    "count": 45
+  },
+  "comments": [
+    {
+      "author": "Obernai",
+      "text": "Attention, cette recette n'a probablement jamais été testée ! 1. La quantité de citron est excessive (divisez par 2, c'est plus digeste !)! 2. La durée de cuisson est insuffisante (30 à 40 mn ? Comptez minimum 90 à 120 mn de cuisson à feu moyen pour obtenir une confiture et pas des fruits au sirop !) 3. Ne vous saignez pas d'une gousse de vanille au prix exorbitant, elle n'apporte strictement rien au résultat final ! 4. Conclusion, après tout ça, investissez dans du sucre gélifiant ou de l'agar-agar si vous voulez un résultat satisfaisant et non une recette liquide et théorique sortie de la…",
+      "rating": 1.0,
+      "date": "2023-08-11"
+    },
+    {
+      "author": "France Ledant",
+      "text": "J'ai utilisé du sucre de canne et de la cannelle et du gingembre à la place de la vanille",
+      "rating": 5.0,
+      "date": "2024-09-20"
+    },
+    {
+      "author": "Virginie Lebas",
+      "text": "Excellente recette ! Cela permet de ne pas gaspiller les tomates qui n’ont pas mûri. Je recommande vivement !",
+      "rating": 5.0,
+      "date": "2020-09-28"
+    }
   ],
   "addedAt": "2026-12-02T14:54:42Z"
 }

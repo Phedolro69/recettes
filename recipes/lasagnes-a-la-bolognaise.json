@@ -99,5 +99,47 @@
     "tomates",
     "italie"
   ],
+  "rating": {
+    "value": 4.7,
+    "count": 739
+  },
+  "comments": [
+    {
+      "author": "webermonique067",
+      "text": "Très bonne…",
+      "rating": 4.0,
+      "date": "2024-11-17"
+    },
+    {
+      "author": "Zeïnab Baradji",
+      "text": "tellement bon",
+      "rating": 5.0,
+      "date": "2024-04-10"
+    },
+    {
+      "author": "Milie Binny",
+      "text": "Très bon. un vrai régal ! les enfants ont adorés !",
+      "rating": 5.0,
+      "date": "2023-11-13"
+    },
+    {
+      "author": "Jennifer Aubry",
+      "text": "Très bonne",
+      "rating": 5.0,
+      "date": "2023-07-21"
+    },
+    {
+      "author": "Sebastien Elagage",
+      "text": "très bon",
+      "rating": 4.0,
+      "date": "2023-07-18"
+    },
+    {
+      "author": "Nobody",
+      "text": "je débute et j'arrive à le faire....",
+      "rating": 5.0,
+      "date": "2023-07-09"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:13Z"
 }

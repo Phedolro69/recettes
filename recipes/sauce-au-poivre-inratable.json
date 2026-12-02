@@ -74,5 +74,35 @@
     "Et voilà !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 50
+  },
+  "comments": [
+    {
+      "author": "Olympe",
+      "text": "Délicat",
+      "rating": 5.0,
+      "date": "2026-01-05"
+    },
+    {
+      "author": "Olympe",
+      "text": "Elle est délicieuse trésor délicat",
+      "rating": 5.0,
+      "date": "2026-01-05"
+    },
+    {
+      "author": "ZANNI Christine",
+      "text": "Meilleure recette de sauce au poivre que j’ai faite ! Vraiment excellente! Je vous la recommande !",
+      "rating": 5.0,
+      "date": "2025-08-16"
+    },
+    {
+      "author": "Stève",
+      "text": "Magnifique recette pour un rendu excellent ! Fait avec un superbe poivre de la reunion ;",
+      "rating": 5.0,
+      "date": "2024-12-24"
+    }
+  ],
   "addedAt": "2026-12-02T15:56:45Z"
 }

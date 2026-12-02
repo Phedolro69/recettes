@@ -60,5 +60,23 @@
     "Les crêpes sont prêtes à être dégustées avec du miel, du sirop d’érable ou tout autre délice liquide ou tartinable qui se logera dans les mille trous de la crêpe. Pour encore plus de gourmandise, rouler la crêpe et laisser le contenu de chaque trou exploser en bouche !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 119
+  },
+  "comments": [
+    {
+      "author": "Lila",
+      "text": "Très bonne recette, merci beaucoup. Refroidir la poêle a vraiment tout changé.",
+      "rating": 5.0,
+      "date": "2024-06-03"
+    },
+    {
+      "author": "Morgane",
+      "text": "La recette est très tentante, juste une petite question : la semoule est-elle crue ou cuite ? Merci d'avance ! ☺️",
+      "rating": 5.0,
+      "date": "2022-01-30"
+    }
+  ],
   "addedAt": "2026-12-02T15:46:22Z"
 }

@@ -73,5 +73,35 @@
     "Comme cette sauce est vegan et ne contient pas d’oeuf cru, elle se conserve sans problème plusieurs jours au frais (dans un tupperware couvert)."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 113
+  },
+  "comments": [
+    {
+      "author": "Léa",
+      "text": "Super bon et simple à faire merci beaucoup ! Auriez vous une astuce pour qu'elle soit bien épaisse et onctueuse ?",
+      "rating": 4.0,
+      "date": "2023-01-22"
+    },
+    {
+      "author": "Cécile",
+      "text": "Recette testée et approuvée, merci beaucoup !!! A vrai dire pour faire plus simple je suis partie d'une mayonnaise du commerce (Lesieur en fait une vegan maintenant) et j'ai ajouté le reste des condiments, c'était top ! Pour le burger et les frites ^^",
+      "rating": 5.0,
+      "date": "2020-11-13"
+    },
+    {
+      "author": "Claudine",
+      "text": "La meilleure du monde, ça c’est bien vrai. A tel point qu’il m’en faut toujours dans mon frigo, du coup j’ai un problème : j’en ai marre de manger des pois chiches pour avoir mes 5 cas d’Aqua fana ! J’ai bien essayé de la fabriquer moi-même À partir d’une recette trouvée sur le web mais ça n’a pas marché. D’où ma question : par quoi remplacer ces 5 cas pour faire la sauce ? Merci à toutes les deux. La sauce barbecue aussi est une tuerie !",
+      "rating": 5.0,
+      "date": "2020-10-27"
+    },
+    {
+      "author": "Stephanie",
+      "text": "Delicious!! Just started cooking with capers thanks to you, love them here.",
+      "rating": 5.0,
+      "date": "2020-08-29"
+    }
+  ],
   "addedAt": "2026-12-02T15:37:45Z"
 }

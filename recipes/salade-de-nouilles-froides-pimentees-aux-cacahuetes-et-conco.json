@@ -88,5 +88,29 @@
     "Égouttez les nouilles, ajoutez-les dans le bol avec la sauce, puis incorporez le concombre, la cébette et les cacahuètes. Mélangez bien et servez bien frais."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 70
+  },
+  "comments": [
+    {
+      "author": "Lilou",
+      "text": "Parce qu’il existe du piment non végé?!😂😂 La recette est top! Mais ce commentaire est à inscrire dans les petles du Bac!😂😂😂",
+      "rating": 5.0,
+      "date": "2026-05-30"
+    },
+    {
+      "author": "Isabelle",
+      "text": "Cette sauce est une merveille. Merci beaucoup.",
+      "rating": 5.0,
+      "date": "2025-07-13"
+    },
+    {
+      "author": "Saveurs des iles",
+      "text": "J'ai ajouté du piment végé et c'était délicieux et frais ! Merci",
+      "rating": 5.0,
+      "date": "2025-06-12"
+    }
+  ],
   "addedAt": "2026-12-02T16:01:36Z"
 }

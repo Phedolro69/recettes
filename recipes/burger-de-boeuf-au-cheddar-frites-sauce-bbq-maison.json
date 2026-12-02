@@ -12,13 +12,13 @@
   "ingredients": [
     {
       "qty": 4,
-      "unit": "",
-      "name": "pièces bœuf haché bio"
+      "unit": "pièce",
+      "name": "bœuf haché bio"
     },
     {
       "qty": 4,
-      "unit": "",
-      "name": "pièces pain à burger"
+      "unit": "pièce",
+      "name": "pain à burger"
     },
     {
       "qty": 100,
@@ -37,8 +37,8 @@
     },
     {
       "qty": 0.5,
-      "unit": "",
-      "name": "pièce oignon rouge"
+      "unit": "pièce",
+      "name": "oignon rouge"
     },
     {
       "qty": 6,
@@ -47,8 +47,8 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "traits huile neutre"
+      "unit": "trait",
+      "name": "huile neutre"
     },
     {
       "qty": 2,
@@ -80,5 +80,7 @@
     "Vérifiez la cuisson des frites, elles doivent être bien fondantes et dorées. N'hésitez pas à mettre votre four en mode gril pour les faire croustiller.Étalez de la sauce BBQ sur chaque pain. Disposez le steak au cheddar dessus avec quelques rondelles d'oignon rouge !"
   ],
   "tags": [],
+  "rating": null,
+  "comments": [],
   "addedAt": "2026-12-02T10:43:38Z"
 }

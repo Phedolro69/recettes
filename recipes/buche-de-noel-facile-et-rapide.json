@@ -8,7 +8,7 @@
   "totalTime": 45,
   "servings": 4,
   "image": "https://static.750g.com/images/1200-675/01f5f06b3d1032275c4827503dc8cdd3/buche-de-noel-facile-et-rapide.jpeg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 6,
@@ -67,5 +67,10 @@
     "génoise",
     "crème au beurre"
   ],
+  "rating": {
+    "value": 4.7,
+    "count": 49
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:54:54Z"
 }

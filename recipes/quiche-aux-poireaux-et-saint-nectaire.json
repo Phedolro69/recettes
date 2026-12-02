@@ -100,5 +100,29 @@
     "Enfourner à mi-hauteur pour 40min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 61
+  },
+  "comments": [
+    {
+      "author": "Marco",
+      "text": "Très bonne recette merci.",
+      "rating": 4.0,
+      "date": "2026-08-21"
+    },
+    {
+      "author": "Marco",
+      "text": "Très bonne recette merci.",
+      "rating": 4.0,
+      "date": "2026-08-21"
+    },
+    {
+      "author": "KilianJ",
+      "text": "Très bonne recette merci. J’ai cuit la quiche dans un four à pizza vu ici : https://lapizzadigio.fr/fours/ Je recommande. KilianJ",
+      "rating": 5.0,
+      "date": "2022-04-19"
+    }
+  ],
   "addedAt": "2026-12-02T15:46:08Z"
 }

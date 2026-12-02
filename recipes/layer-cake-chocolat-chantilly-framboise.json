@@ -104,5 +104,23 @@
     "Tadam, c’est prêt ! Le gâteau se conserve au frais pendant 2-3 jours, d’ailleurs il est encore meilleur le lendemain !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 81
+  },
+  "comments": [
+    {
+      "author": "Lucie dit :",
+      "text": "Bonsoir, je crois qu’il manque l’étape du cacao… Chargement…",
+      "rating": null,
+      "date": "2022-03-11"
+    },
+    {
+      "author": "Daniela dit :",
+      "text": "Bonjour Lucie, vous avez raison, je l’avais oublié dans la liste des ingrédients secs à mélanger ! Merci beaucoup, l’article a été mis à jour. Bon dimanche ! Chargement…",
+      "rating": null,
+      "date": "2022-03-13"
+    }
+  ],
   "addedAt": "2026-12-02T15:40:28Z"
 }

@@ -1,6 +1,6 @@
 {
   "id": "soupe-a-l-oignon-la-meilleure-recette",
-  "title": "Soupe à l'oignon : la meilleure recette",
+  "title": "Soupe à l'oignon",
   "url": "https://www.marmiton.org/recettes/recette_soupe-a-l-oignon_10891.aspx",
   "source": "marmiton.org",
   "prepTime": 25,
@@ -79,5 +79,10 @@
     "huile",
     "farine"
   ],
+  "rating": {
+    "value": 4.5,
+    "count": 111
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:08Z"
 }

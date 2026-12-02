@@ -64,5 +64,17 @@
     "Assembler tous les ingrédients de la salade et servir en accompagnement ou pour un diner léger !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 112
+  },
+  "comments": [
+    {
+      "author": "Stephanie",
+      "text": "So refreshing and delicious!",
+      "rating": 5.0,
+      "date": "2022-05-29"
+    }
+  ],
   "addedAt": "2026-12-02T15:47:07Z"
 }

@@ -91,5 +91,17 @@
     "Servir avec un peu de persil haché, du riz ou des pommes de terre vapeur !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 93
+  },
+  "comments": [
+    {
+      "author": "epicurien",
+      "text": "très belle idée ce \"pot au feu\" avec du chou romanesco. J'adore le romanesco, aussi bon que beau. Pour remplacer la viande, j'essayerais bien du Manioc. J'avais également mangé un fruit / légume à Bali qui vient de l'arbre à pin... servi pas mur ca donne une impression de viande blanche",
+      "rating": 4.0,
+      "date": "2022-02-16"
+    }
+  ],
   "addedAt": "2026-12-02T15:46:40Z"
 }

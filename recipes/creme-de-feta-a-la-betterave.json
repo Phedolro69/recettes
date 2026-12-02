@@ -51,5 +51,17 @@
     "Servir à l’apéro avec un peu d’huile d’olive et de graines de sésame !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 56
+  },
+  "comments": [
+    {
+      "author": "Julien dit :",
+      "text": "L’introduction parle de yaourt grec, mais on n’en voit pas dans les ingrédients ? Chargement…",
+      "rating": null,
+      "date": "2023-06-02"
+    }
+  ],
   "addedAt": "2026-12-02T15:53:08Z"
 }

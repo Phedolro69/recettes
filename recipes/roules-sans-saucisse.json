@@ -95,5 +95,17 @@
     "Enfourner à mi-hauteur 20min"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.7,
+    "count": 95
+  },
+  "comments": [
+    {
+      "author": "Evelyne dit :",
+      "text": "Super bon! Preparation un peu longue mais ça vaut la peine. En faisant la farce à l’avance, on s’organise mieux. Chargement…",
+      "rating": null,
+      "date": "2022-12-25"
+    }
+  ],
   "addedAt": "2026-12-02T15:51:38Z"
 }

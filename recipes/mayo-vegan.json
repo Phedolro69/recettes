@@ -41,5 +41,35 @@
     "Comme elle ne contient pas d’oeuf cru, elle se conserve sans problème plusieurs jours au frais (dans un tupperware couvert)."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 107
+  },
+  "comments": [
+    {
+      "author": "Marie",
+      "text": "Merci, je l' ai salé avec du sel noir de l Himalaya c était tout simplement bluffant.",
+      "rating": 4.0,
+      "date": "2025-08-14"
+    },
+    {
+      "author": "Stéphanie",
+      "text": "Je ne mangeais plus de mayonnaise depuis longtemps car j'ai essayé des recettes qui ne me satisfaisaient pas, ni pour le goût, ni pour la texture. Voilà que je tombe sur cette recette. J'étais perplexe concernant l'aquafaba que je n'avais jamais utilisé. Je me suis dis que je n'avais rien à perdre. Qu'est-ce que j'ai bien fait ! C'est une tuerie ! Et facile à réaliser, même pour une piètre cuisinière comme moi. La consistance est parfaite. Je suis ravie de cette découverte et je remercie sincèrement la personne qui l'a partagée",
+      "rating": 5.0,
+      "date": "2025-04-09"
+    },
+    {
+      "author": "Arineange",
+      "text": "Quand j'ai besoin de mayonnaise, je fais cette recette presque à chaque fois ! Elle est super bonne et facile à faire. Merciiii !",
+      "rating": 5.0,
+      "date": "2023-01-05"
+    },
+    {
+      "author": "Popy",
+      "text": "Mais pourquoi continuerais je à acheter de la mayonnaise vegan industrielle?! Cette recette est si simple et si économique! Merci :) j'avoue que je n'ai jamais fait de mayo traditionnelle... mais celle ci je vais la refaire c'est sûr! Pour bluffer un peu plus mon monde j'ai mis une petite pointe de curcuma pour la couleur, et une pincée de sel kala namak qui sent l'oeuf... Et résultat parfait!!",
+      "rating": 5.0,
+      "date": "2021-02-12"
+    }
+  ],
   "addedAt": "2026-12-02T15:27:48Z"
 }

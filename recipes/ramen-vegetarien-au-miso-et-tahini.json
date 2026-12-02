@@ -116,5 +116,41 @@
     "A déguster chaud !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 79
+  },
+  "comments": [
+    {
+      "author": "Séverine T.",
+      "text": "Merci 🙏 Je ne pensais plus apprécier les ramens depuis que je suis devenue végétarienne, moi qui ne j’aurais que pour le bouillon de tonkotsu. Mais quel régal!! Pour la garniture je me suis fait plaisir: champignons shiitakes et enoris, carottes, courgettes, bok choy et un oeuf ajimata. Il n’y a rien à changer aux quantités c’est parfaitement dosé et cela c’est tellement appréciable.",
+      "rating": 5.0,
+      "date": "2025-10-18"
+    },
+    {
+      "author": "Séverine T.",
+      "text": "Merci 🙏 Je ne pensais plus apprécier les talents depuis que je suis devenue végétarienne, moi qui ne j'aurais que pour le bouillon de tonkotsu. Mais quel régal!! Pour la garniture je me suis fait plaisir: champignons shiitakes et enoris, carottes, courgettes, bok choy. Il n'y a rien à changer aux quantités c'est parfaitement dosé et cela c'est tellement appréciable.",
+      "rating": 5.0,
+      "date": "2025-10-18"
+    },
+    {
+      "author": "Pat",
+      "text": "Très bonne recette pour une première. Toute la famille a validé",
+      "rating": 5.0,
+      "date": "2022-11-12"
+    },
+    {
+      "author": "Christine Z?",
+      "text": "Essayé ce soir et approuvé ! Miam. Et en plus pas compliqué.",
+      "rating": 5.0,
+      "date": "2021-08-23"
+    },
+    {
+      "author": "Captain Cavern",
+      "text": "C'est génial de pouvoir choisir le nombre de personnes pour qui on fait la recette!",
+      "rating": 5.0,
+      "date": "2021-07-30"
+    }
+  ],
   "addedAt": "2026-12-02T15:42:50Z"
 }

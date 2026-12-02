@@ -102,5 +102,29 @@
     "Garnir avec un joli mendiant !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 80
+  },
+  "comments": [
+    {
+      "author": "Bri",
+      "text": "Fabulous !!!",
+      "rating": 5.0,
+      "date": "2024-09-08"
+    },
+    {
+      "author": "Maeva",
+      "text": "Bonjour, Je cherche à faire un glaçage vanille vegan. Puis-je utiliser votre recette de glaçage chocolat en retirant le chocolat de la recette ou la texture ne sera pas la même et mon glaçage de tiendra pas ? Avez-vous une recette de glaçage nature/vanille vegan s'il vous plait ? Merci, et merci pour toutes vos recettes, j'en teste beaucoup et on se régale toujours !",
+      "rating": 5.0,
+      "date": "2023-02-01"
+    },
+    {
+      "author": "Mélanie",
+      "text": "Je voulais juste vous dire que ces photos étaient magnifiques! Je les ai vues dans la tribe sur tailwind et je ne pouvais me contenter juste de l'enregistrer, il fallait que je vous le dise :)",
+      "rating": 5.0,
+      "date": "2020-12-15"
+    }
+  ],
   "addedAt": "2026-12-02T15:39:55Z"
 }

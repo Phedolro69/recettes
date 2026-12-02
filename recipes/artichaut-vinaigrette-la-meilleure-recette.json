@@ -1,6 +1,6 @@
 {
   "id": "artichaut-vinaigrette-la-meilleure-recette",
-  "title": "Artichaut vinaigrette : la meilleure recette",
+  "title": "Artichaut vinaigrette",
   "url": "https://www.marmiton.org/recettes/recette_artichaut-vinaigrette_392547.aspx",
   "source": "marmiton.org",
   "prepTime": 15,
@@ -78,5 +78,10 @@
     "gros sel",
     "moutarde"
   ],
+  "rating": {
+    "value": 4.6,
+    "count": 5
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:27Z"
 }

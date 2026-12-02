@@ -1,6 +1,6 @@
 {
   "id": "oeuf-poche-ultra-simple-la-meilleure-recette",
-  "title": "Oeuf poché ultra simple : la meilleure recette",
+  "title": "Oeuf poché ultra simple",
   "url": "https://www.marmiton.org/recettes/recette_oeuf-poche-plus-simple-pas-possible_174102.aspx",
   "source": "marmiton.org",
   "prepTime": null,
@@ -37,5 +37,10 @@
     "facile",
     "bon marché"
   ],
+  "rating": {
+    "value": 4.4,
+    "count": 26
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:09Z"
 }

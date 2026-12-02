@@ -62,5 +62,17 @@
     "Vous pouvez le déguster à l’apéro, en tartinade et même dans un sandwich."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 115
+  },
+  "comments": [
+    {
+      "author": "Delphine",
+      "text": "J’ai testé la recette, un vrai succès!!! Par contre je viens de me rendre compte que j’ai utilisé des fonds d’artichaut et non pas des cœurs d’artichaut. Sur les photos on dirait plutôt des fonds d’artichaut non?",
+      "rating": 5.0,
+      "date": "2022-05-29"
+    }
+  ],
   "addedAt": "2026-12-02T15:47:40Z"
 }

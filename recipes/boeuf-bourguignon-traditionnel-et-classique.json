@@ -94,5 +94,59 @@
     "traditionnelles",
     "videos"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 29
+  },
+  "comments": [
+    {
+      "author": "BROT FRANCOISE",
+      "text": "etant debutante en cuisine, j ai fais cette recette impeccable 3h de cuisson tres doux..... pour une petite touche de sucré car je n est pas mis d orange, ajouté a la fin 1 carré et demi de chocolat noir 70% pour adoucir.... merci",
+      "rating": 5.0,
+      "date": "2025-11-09"
+    },
+    {
+      "author": "BROT FRANCOISE",
+      "text": "pour debutante c est top",
+      "rating": 5.0,
+      "date": "2025-11-09"
+    },
+    {
+      "author": "anto",
+      "text": "Excellente recette !",
+      "rating": 5.0,
+      "date": "2025-11-07"
+    },
+    {
+      "author": "Tessie",
+      "text": "Une merveille ! Digne d'un grand restaurant ! Subtil avec le petit goût d'orange. Ne rien changer à la recette. J'ai juste rajouté un cube de bouillon de bœuf. A servir avec un gratin dauphinois ???",
+      "rating": 5.0,
+      "date": "2025-01-26"
+    },
+    {
+      "author": "lelettF",
+      "text": "Excellent",
+      "rating": 5.0,
+      "date": "2024-12-02"
+    },
+    {
+      "author": "lelettF",
+      "text": "Facile réconfortant très très bon",
+      "rating": 5.0,
+      "date": "2024-12-01"
+    },
+    {
+      "author": "Dilette",
+      "text": "Préparation claire et simple, facile à réaliser et très bon",
+      "rating": 5.0,
+      "date": "2024-01-01"
+    },
+    {
+      "author": "Amelie",
+      "text": "Très facile à faire et surtout très bon! Toute la famille s’est régalée!!",
+      "rating": 5.0,
+      "date": "2023-04-23"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:05Z"
 }

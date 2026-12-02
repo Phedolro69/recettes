@@ -56,5 +56,17 @@
     "Dégustez avec la sauce de votre choix. Une mayo fait parfaitement l’affaire !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 32
+  },
+  "comments": [
+    {
+      "author": "Aude",
+      "text": "C'est tellement facile à faire et si bon. Je rate assez régulièrement les galettes de légumes et cette fois-ci c'était parfait et très savoureux. Merci",
+      "rating": 5.0,
+      "date": "2025-04-17"
+    }
+  ],
   "addedAt": "2026-12-02T15:59:53Z"
 }

@@ -110,5 +110,23 @@
     "Réchauffer le reste du sirop et verser sur le dessus. Servir avec de la crème fraîche."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 86
+  },
+  "comments": [
+    {
+      "author": "Elisabeth",
+      "text": "Superbon - J'ai arrêté la cuisson des fruits après 1h, ça suffisait chez moi (du coup le gâteau est orange plutôt que rouge) et l'odeur de coings dans la cuisine pendant des heures est une merveille. Pour un jour d'automne où on a envie de cocooner et squatter la cuisine pendant des heures à faire ça et d'autres chipotages, c'est parfait. Le sirop peut être bu dilué après si il en reste (je n'ai pas tout versé sur le gâteau, ça faisait beaucoup) ^^",
+      "rating": 5.0,
+      "date": "2023-11-06"
+    },
+    {
+      "author": "Bertille",
+      "text": "Une tuerie! Ma mère m’a filé une tonne de coings, je savais pas quoi en faire, et cette recette est un véritable régal! Moi qui suis pourtant pas très sucre, j’ai pas arrêté de me servir. Et j’etais pas la seule ;) ;)",
+      "rating": 5.0,
+      "date": "2020-11-30"
+    }
+  ],
   "addedAt": "2026-12-02T15:33:18Z"
 }

@@ -74,5 +74,23 @@
     "Ajuster l'assaisonnement.Servir avec du riz ou tout seul."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 81
+  },
+  "comments": [
+    {
+      "author": "Sonia C. dit :",
+      "text": "Merci Natacha & Daniela. Recette testée et approuvée :)) J’ai ajouté 2 cc de curry et une courgette en dés. Chargement…",
+      "rating": null,
+      "date": "2020-07-23"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Yeah !!! On aime tellement quand vous approuvez :):):) Chargement…",
+      "rating": null,
+      "date": "2020-07-24"
+    }
+  ],
   "addedAt": "2026-12-02T15:30:31Z"
 }

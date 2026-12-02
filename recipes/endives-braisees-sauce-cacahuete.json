@@ -82,5 +82,23 @@
     "Servez les endives avec la sauce, les cacahuètes concassées et quelques feuilles de coriandre."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 62
+  },
+  "comments": [
+    {
+      "author": "Loula",
+      "text": "Vraiment vraiment délicieux Testé et adopté 🙂 Merci !!",
+      "rating": 5.0,
+      "date": "2024-03-03"
+    },
+    {
+      "author": "MB",
+      "text": "J'ai adoré cette recette très originale et je me suis régalé !",
+      "rating": 5.0,
+      "date": "2024-01-22"
+    }
+  ],
   "addedAt": "2026-12-02T15:54:44Z"
 }

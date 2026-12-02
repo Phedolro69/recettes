@@ -98,5 +98,23 @@
     "Bon appétit !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 91
+  },
+  "comments": [
+    {
+      "author": "Zoé",
+      "text": "Incroyablement délicieuse :)",
+      "rating": 5.0,
+      "date": "2026-11-23"
+    },
+    {
+      "author": "Léa",
+      "text": "Elle est délicieuse !!!",
+      "rating": 5.0,
+      "date": "2026-01-23"
+    }
+  ],
   "addedAt": "2026-12-02T15:58:51Z"
 }

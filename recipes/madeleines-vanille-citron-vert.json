@@ -8,7 +8,7 @@
   "totalTime": 25,
   "servings": 24,
   "image": "https://freethepickle.fr/wp-content/uploads/2018/09/Madeleines-3-of-5.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 135,
@@ -86,5 +86,10 @@
     "Démouler immédiatement sur une grille."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 85
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:27:58Z"
 }

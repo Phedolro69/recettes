@@ -87,5 +87,23 @@
     "Servez avec du riz et du tofu !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 122
+  },
+  "comments": [
+    {
+      "author": "Am",
+      "text": "Les odeurs d'épices dès le début de la cuisson m'ont mise en appétit ;) Un vrai délice !",
+      "rating": 5.0,
+      "date": "2026-05-04"
+    },
+    {
+      "author": "Sabrina",
+      "text": "Bonjour les filles Recette testée, avec des cubes de patate douce à la place du poivron : un succès, toute la famille a aimé 😊 Merci pour la recetr",
+      "rating": 5.0,
+      "date": "2025-10-11"
+    }
+  ],
   "addedAt": "2026-12-02T16:03:08Z"
 }

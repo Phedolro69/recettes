@@ -113,5 +113,17 @@
     "Enfournez 45 min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 57
+  },
+  "comments": [
+    {
+      "author": "Cécile",
+      "text": "Un régal ! Frais et gourmand à la fois.",
+      "rating": 5.0,
+      "date": "2026-01-25"
+    }
+  ],
   "addedAt": "2026-12-02T16:11:03Z"
 }

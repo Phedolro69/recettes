@@ -1,6 +1,6 @@
 {
   "id": "wrap-au-saumon-fume-la-meilleure-recette",
-  "title": "Wrap au saumon fumé : la meilleure recette",
+  "title": "Wrap au saumon fumé",
   "url": "https://www.marmiton.org/dossier-recettes-aperitif",
   "source": "marmiton.org",
   "prepTime": 10,
@@ -68,5 +68,10 @@
     "fromage frais",
     "salade"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 43
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:40Z"
 }

@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 50,
   "image": "https://freethepickle.fr/wp-content/uploads/2022/12/Sables-sucre-cannelle-1-of-4.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 180,
@@ -61,5 +61,10 @@
     "Déposer les sablés sur une plaque de four recouverte de papier sulfurisé. Enfourner et cuire pendant 10 min. A la sortie du four, les sablés sont fragiles, il faut attendre 15 min avant de les manipuler."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 126
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:51:35Z"
 }

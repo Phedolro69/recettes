@@ -64,5 +64,10 @@
     "C’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 50
+  },
+  "comments": [],
   "addedAt": "2026-12-02T16:10:22Z"
 }

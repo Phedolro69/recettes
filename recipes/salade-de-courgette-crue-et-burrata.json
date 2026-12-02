@@ -72,5 +72,17 @@
     "Servez immédiatement."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 57
+  },
+  "comments": [
+    {
+      "author": "Anne-Laure Brunet",
+      "text": "Je n'avais pas de roquette, malgré cela nous nous sommes régalés. L'association courgette, basilic et burrata, avec une vinaigrette au vinaigre balsamique est particulièrement réussie ! Merci pour toutes vos recettes, on y va les yeux fermés",
+      "rating": 5.0,
+      "date": "2026-05-25"
+    }
+  ],
   "addedAt": "2026-12-02T15:54:16Z"
 }

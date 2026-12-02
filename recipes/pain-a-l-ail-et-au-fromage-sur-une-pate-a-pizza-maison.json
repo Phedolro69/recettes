@@ -91,5 +91,35 @@
     "Coupez en lamelles et servez !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 46
+  },
+  "comments": [
+    {
+      "author": "Anne",
+      "text": "je le fais 1 fois par semaine depuis aue je l'ai découvert !!! :) Il est vraiment très bon, tout le monde se régale à chaque fois. Merciiiiiiiiiiii",
+      "rating": 5.0,
+      "date": "2021-11-07"
+    },
+    {
+      "author": "diana",
+      "text": "Meilleure pate a pizza que j'ai faite, on a même mangé la croûte alors que chez nous on la laisse toujours! j'ai fait une pizza avec crème de bleu et champignons de Paris et des pizza rolls avec pesto maison et mozza. Au top on s'est régalés! Je garde précieusement cette recette pour toutes mes futures soirées pizzas! Merci 🙏",
+      "rating": 5.0,
+      "date": "2021-10-08"
+    },
+    {
+      "author": "Thomas",
+      "text": "La meilleure pâte à pizza que j ai jamais faites ! Je suis complètement devenu accro à tes recettes! Merci pour le partage !",
+      "rating": 5.0,
+      "date": "2021-09-02"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "hummmmmmm... Mais quelle merveille ce pain pour l'apéro !!!!",
+      "rating": 5.0,
+      "date": "2021-06-22"
+    }
+  ],
   "addedAt": "2026-12-02T15:42:24Z"
 }

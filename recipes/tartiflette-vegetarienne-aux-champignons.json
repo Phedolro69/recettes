@@ -93,5 +93,53 @@
     "C’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 57
+  },
+  "comments": [
+    {
+      "author": "Céline",
+      "text": "Testée et grandement approuvée ! On s'est régalé.e.s !",
+      "rating": 5.0,
+      "date": "2025-10-05"
+    },
+    {
+      "author": "Mag",
+      "text": "J’adore vos recettes et celle-ci m’a vraiment bluffée! C’etait vraiment tres bon! Seul bémol: le reblochon n’est pas vegetarien car il contient de la présure animale…. Il en va de même pour toutes les recettes avec du comté, parmesan….",
+      "rating": 4.0,
+      "date": "2024-03-01"
+    },
+    {
+      "author": "Carole",
+      "text": "Recette testée et approuvée par toute la famille, vraiment excellent ! Merci pour ce partage 😊",
+      "rating": 5.0,
+      "date": "2023-03-21"
+    },
+    {
+      "author": "Diana",
+      "text": "Un délice! Toute la famille a adoré! J'ai juste doublé les champignons parce qu'on adore ça, d'ailleurs à quand la foosobsession champignons ?!",
+      "rating": 5.0,
+      "date": "2023-01-21"
+    },
+    {
+      "author": "Joel",
+      "text": "La recette a l'air très bonne, par contre, en mettant la croûte du fromage en bas, on a un bien meilleur résultat car en fondant, le fromage viendra recouvrir le tout, évitant à la croûte de désecher.",
+      "rating": 4.0,
+      "date": "2022-11-22"
+    },
+    {
+      "author": "Marine",
+      "text": "Piouuuu une tuerie! Les lardons ne manquent pas, loin de là (même pour des non végétariens)! Quelle onctuosité et quelle gourmandise... Je sens que la \"traditionnelle\" va être relayée au placard suite à cette jolie découverte... Merci!",
+      "rating": 5.0,
+      "date": "2022-02-12"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Pas mal du tout cette tartiflette !",
+      "rating": 5.0,
+      "date": "2021-09-29"
+    }
+  ],
   "addedAt": "2026-12-02T15:43:30Z"
 }

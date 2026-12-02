@@ -85,5 +85,29 @@
     "Laisser cuire encore 3min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 96
+  },
+  "comments": [
+    {
+      "author": "Aude",
+      "text": "Les crêpes ont été l'accompagnement du curry de légumes (comme conseillé :)). Elle sont très bonnes. En revanche, j'ai fait une sauce \"raïta\" pour donner un petit goût de frais.",
+      "rating": 5.0,
+      "date": "2025-06-03"
+    },
+    {
+      "author": "Régnier",
+      "text": "Bonjour j'ai respecté les doses et les ingrédients mais ça collait à la poêle, les retourner les fragilisait. Mais le goût y est malgré la présentation, peut-être je mettrai moins d'eau la prochaine fois.",
+      "rating": 5.0,
+      "date": "2023-02-20"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Ces sympathiques crêpes me plaisent bien...",
+      "rating": 5.0,
+      "date": "2023-02-01"
+    }
+  ],
   "addedAt": "2026-12-02T15:52:24Z"
 }

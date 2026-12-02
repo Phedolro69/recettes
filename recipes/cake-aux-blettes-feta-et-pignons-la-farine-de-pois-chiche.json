@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": null,
   "image": "https://freethepickle.fr/wp-content/uploads/2021/05/cake-blettes-2-of-2.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 40,
@@ -91,5 +91,35 @@
     "Laissez refroidir une dizaine de minutes avant de démouler."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 110
+  },
+  "comments": [
+    {
+      "author": "Olympe",
+      "text": "Toujours délicieux comme toutes les recettes testées , les pignons ont juste été remplacés par des graines de tournesol.Encore bravo",
+      "rating": 5.0,
+      "date": "2026-05-14"
+    },
+    {
+      "author": "Adèle",
+      "text": "C'étais vraiment méga bon alors que je déteste les blettes !",
+      "rating": 5.0,
+      "date": "2024-03-03"
+    },
+    {
+      "author": "Christine Z",
+      "text": "Recette testée et approuvée. Prochaine recette à tester : les samossas aux blettes. Merci. pour toutes ces bonnes idées !",
+      "rating": 5.0,
+      "date": "2021-05-04"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Ce cake n'est pas pour me déplaire",
+      "rating": 4.0,
+      "date": "2021-05-04"
+    }
+  ],
   "addedAt": "2026-12-02T15:41:25Z"
 }

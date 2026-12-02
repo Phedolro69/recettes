@@ -72,5 +72,17 @@
     "On peut adapter la quantité d’herbes au goût."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 33
+  },
+  "comments": [
+    {
+      "author": "latifa maya",
+      "text": "Bonjour, J'ai decouvert votre site il y a peu. recette testee pour un diner entre amies, nous avons toutes adore. Merci bcp.",
+      "rating": 5.0,
+      "date": "2022-02-07"
+    }
+  ],
   "addedAt": "2026-12-02T15:31:59Z"
 }

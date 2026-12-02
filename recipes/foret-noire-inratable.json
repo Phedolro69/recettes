@@ -92,5 +92,59 @@
     "cacao",
     "desserts"
   ],
+  "rating": {
+    "value": 4.4,
+    "count": 718
+  },
+  "comments": [
+    {
+      "author": "patricZtm",
+      "text": "très bonne recette et vraiment inratable je l'ai faite pour un pot de départ tout le monde m'a félicité même moi j'ai été étonnée.merci encore pour vos bonnes recettes à bientôt",
+      "rating": 5.0,
+      "date": "2016-01-27"
+    },
+    {
+      "author": "Ariane Pantanacce",
+      "text": "Très légère",
+      "rating": 5.0,
+      "date": "2026-10-20"
+    },
+    {
+      "author": "Antoine Bignou",
+      "text": "Je suis en train de faire la recette. Attention, la recette ne mentionne pas la levure ! J'ai mis un sachet de levure chimique et le résultat est à tomber par terre. Ma génoise vaut celle de ma mère. Ce qui n'est pas rien...",
+      "rating": 4.0,
+      "date": "2025-12-22"
+    },
+    {
+      "author": "Catherine Fuzzey",
+      "text": "J'ai réussi à la râter ! Mais ce n' est peut-être pas la faute de la recette mais plutôt la faute à ma balance électronique qui a beugué et j'ai mis trop de farine (ou de maïzena ou les deux !) et j'ai obtenu une grosse masse chocolatée ! j'ai dû tout jeter :(",
+      "rating": 3.0,
+      "date": "2025-11-14"
+    },
+    {
+      "author": "Sylvie Bonin",
+      "text": "Comme le nom le précise, cette recette est inratable. Je l'ai faite 2 fois, et bientôt 3 ( pour pâques ). Pour la chantilly, un conseil: prendre de la crème fleurette, celles ci doit être bien froide. Mettre les batteurs ainsi que le saladier 20 mns au congélateur. La réussite est assurée ! Quant à la génoise, la faire la veille afin qu'elle soit froide car sinon la chantilly risque de se liquéfié dessus.",
+      "rating": 5.0,
+      "date": "2025-04-15"
+    },
+    {
+      "author": "Manu",
+      "text": "Le biscuit s'est degonfle en sortant du four",
+      "rating": 2.0,
+      "date": "2024-12-12"
+    },
+    {
+      "author": "Laëtitia Eka",
+      "text": "Recette très facile, dommage que la quantité des cerises n'est pas indiqué ni pour faire des cerises au sirop, c'est la raison pour laquelle j'ai mis 3 étoiles. Mais sinon très bon.",
+      "rating": 3.0,
+      "date": "2024-07-25"
+    },
+    {
+      "author": "Malaurie G. L.",
+      "text": "J'ai doublé les quantités et un conseil, utiliser de la crème fleurette pour la chantilly, normalement impossible de la rater si tout est bien bien froid. J'ai rajouté de la vanille dans la chantilly et imbibé le gâteau avec une \"sauce de cerise eau et sucre. Un délice ! De + pour le tour du gâteau faire fait fondre du chocolat, mis sur du papier sulfurisé et entouré mon gâteau avec. Bien plus jolie et simple.",
+      "rating": 4.0,
+      "date": "2024-06-29"
+    }
+  ],
   "addedAt": "2026-12-02T14:54:43Z"
 }

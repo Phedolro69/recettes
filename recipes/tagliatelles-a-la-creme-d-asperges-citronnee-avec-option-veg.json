@@ -68,5 +68,35 @@
     "Versez-les dans la poêle avec la crème et les pointes, mélanger et servir chaud !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 103
+  },
+  "comments": [
+    {
+      "author": "Gabrielle",
+      "text": "Super recette ! Facile à réalisée, bien expliquée et surtout un délice ! Merci",
+      "rating": 5.0,
+      "date": "2025-03-31"
+    },
+    {
+      "author": "Paulette",
+      "text": "Testé et approuvé! Recette facile et rapide, avec des pâtes fraîches faites maison pour accompagner le tout. On s’est tous régalé! Je recommande ++",
+      "rating": 5.0,
+      "date": "2024-06-09"
+    },
+    {
+      "author": "Griet",
+      "text": "Super bon et simple. Un vrai délice qui met les asperges en valeur. Nous nous sommes régales. Merci beaucoup",
+      "rating": 5.0,
+      "date": "2024-03-20"
+    },
+    {
+      "author": "Stef",
+      "text": "Excellent, nous nous sommes régalés",
+      "rating": 5.0,
+      "date": "2023-05-03"
+    }
+  ],
   "addedAt": "2026-12-02T15:35:39Z"
 }

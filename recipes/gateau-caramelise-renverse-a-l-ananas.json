@@ -64,5 +64,47 @@
     "desserts",
     "desserts à l'ananas"
   ],
+  "rating": {
+    "value": 4.7,
+    "count": 142
+  },
+  "comments": [
+    {
+      "author": "nol",
+      "text": "depuis le temps que j'en fais pour fêtes ou accasion, rien a dire. tout le monde le trouve bon.",
+      "rating": 5.0,
+      "date": "2026-11-16"
+    },
+    {
+      "author": "Nadine Martini",
+      "text": "Très bon gâteau apprécié par tous. Merci",
+      "rating": 5.0,
+      "date": "2026-07-24"
+    },
+    {
+      "author": "Sarah .M",
+      "text": "Excellent gâteau mais la dose de sucre est beaucoup trop importante. J’aime le sucre mais là! Ça pique en bouche! Réduire le sucre à 80gr dans la pâte est largement suffisant.",
+      "rating": 4.0,
+      "date": "2026-04-02"
+    },
+    {
+      "author": "Maryse",
+      "text": "Super bon et facile à faire",
+      "rating": 2.0,
+      "date": "2026-03-27"
+    },
+    {
+      "author": "Jamal",
+      "text": "Merci",
+      "rating": 4.0,
+      "date": "2026-01-20"
+    },
+    {
+      "author": "CORBON joel",
+      "text": "Trop de pâte par rapport à la quantité d'ananas. Conseil : doubler la quantite d'ananas et prévoir un plat en conséquence pour que tous les ananas tiennent au fond du plat",
+      "rating": 4.0,
+      "date": "2026-01-01"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:08Z"
 }

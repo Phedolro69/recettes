@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 1,
   "image": "https://freethepickle.fr/wp-content/uploads/2025/12/Cake-potimarron-vegan-3-of-3.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 300,
@@ -73,5 +73,29 @@
     "Laissez complètement refroidir avant de le couper."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 125
+  },
+  "comments": [
+    {
+      "author": "Olympe",
+      "text": "Excellent ! J’ai juste diminué les quantités de sucre et de chocolat ( moitié moins) moelleux, goûteux, pleins de saveurs ! J’aime beaucoup free the pickle . Il me donne envie de tout tester ! Bravo",
+      "rating": 5.0,
+      "date": "2026-05-14"
+    },
+    {
+      "author": "Béatrice Samson",
+      "text": "J'ai fait ce cake deux fois, toujours avec le même succès. Il est délicieux et d'un moelleux irrésistible.",
+      "rating": 5.0,
+      "date": "2026-01-26"
+    },
+    {
+      "author": "Patricia",
+      "text": "Bonjour, J'ai testé vos 2 recettes de cake potimarron-chocolat, quelle belle surprise ! Moelleux, légèrement humides, belle couleur orangée, gouteux, faciles à faire, et très bonne conservation... ils ont tout pour plaire ! Je suis absolument fan de ces gateaux qui contiennent des légumes (carottes, courgettes...)",
+      "rating": 5.0,
+      "date": "2026-01-11"
+    }
+  ],
   "addedAt": "2026-12-02T16:10:46Z"
 }

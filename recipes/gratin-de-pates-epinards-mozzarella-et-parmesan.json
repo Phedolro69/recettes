@@ -60,5 +60,17 @@
     "Enfourner pour 25min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 74
+  },
+  "comments": [
+    {
+      "author": "Aude",
+      "text": "C'est un délice de douceur très réconfortant. On a adoré.",
+      "rating": 5.0,
+      "date": "2025-04-09"
+    }
+  ],
   "addedAt": "2026-12-02T15:59:27Z"
 }

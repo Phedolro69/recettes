@@ -89,5 +89,17 @@
     "Enfournez 45-50min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 46
+  },
+  "comments": [
+    {
+      "author": "Olympe",
+      "text": "TOP!!!! Un régal .",
+      "rating": 5.0,
+      "date": "2026-05-14"
+    }
+  ],
   "addedAt": "2026-12-02T16:03:57Z"
 }

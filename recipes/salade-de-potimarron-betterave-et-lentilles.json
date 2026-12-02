@@ -98,5 +98,23 @@
     "Dans un bol, mélangez tous les ingrédients de la vinaigrette. Versez sur la salade, mélangez délicatement et dégustez."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 108
+  },
+  "comments": [
+    {
+      "author": "TFS28",
+      "text": "Excellent ! Je constate les ravages de la malbouffe tous les jours dans le cadre de mon métier. Merci d'aussi bien promouvoir une alimentation saine . J'ai presque envie d'imprimer vos recettes et de les mettre en salle d'attente !",
+      "rating": 5.0,
+      "date": "2025-12-01"
+    },
+    {
+      "author": "Résé",
+      "text": "je ne savais pas que tu faisais des pdf pour les recettes ... , bravoo ♥♥",
+      "rating": 5.0,
+      "date": "2025-11-04"
+    }
+  ],
   "addedAt": "2026-12-02T16:03:47Z"
 }

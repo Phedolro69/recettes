@@ -1,6 +1,6 @@
 {
   "id": "cake-sale-au-jambon-et-aux-olives-la-meilleure-recette",
-  "title": "Cake salé au jambon et aux olives : la meilleure recette",
+  "title": "Cake salé au jambon et aux olives",
   "url": "https://www.marmiton.org/recettes/recette_cake-sale-au-jambon-et-aux-olives_18876.aspx",
   "source": "marmiton.org",
   "prepTime": 20,
@@ -68,5 +68,10 @@
     "gruyère râpé",
     "oeuf"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 996
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:07Z"
 }

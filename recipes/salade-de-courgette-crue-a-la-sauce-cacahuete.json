@@ -73,5 +73,23 @@
     "Assemblez tous les éléments, et c’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 72
+  },
+  "comments": [
+    {
+      "author": "Oceane",
+      "text": "Jusqu’ici j’avais toujours eu un peu peur de tester courgettes crues mais je me suis laissée tenter en faisant cette recette et c’est un régal, merci !",
+      "rating": 5.0,
+      "date": "2025-07-27"
+    },
+    {
+      "author": "Narurorel",
+      "text": "Pour le moment je n'ai testé que la sauce car ma salade(différente) était déjà prête, mais c'est un régal !!!!",
+      "rating": 5.0,
+      "date": "2022-04-15"
+    }
+  ],
   "addedAt": "2026-12-02T15:38:14Z"
 }

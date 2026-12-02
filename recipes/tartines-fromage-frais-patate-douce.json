@@ -66,5 +66,17 @@
     "Servir tiède !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 121
+  },
+  "comments": [
+    {
+      "author": "Stephanie Marien",
+      "text": "The perfect lunch!",
+      "rating": 5.0,
+      "date": "2020-08-23"
+    }
+  ],
   "addedAt": "2026-12-02T15:27:21Z"
 }

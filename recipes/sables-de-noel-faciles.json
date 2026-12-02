@@ -8,7 +8,7 @@
   "totalTime": 35,
   "servings": 6,
   "image": "https://static.750g.com/images/1200-675/d82d020f9c95de9807108d501cda04c3/recettes-sables-biscuits-faciles.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 200,
@@ -72,6 +72,48 @@
     "biscuits",
     "biscuits de noël",
     "noël"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 796
+  },
+  "comments": [
+    {
+      "author": "Calie Dors",
+      "text": "Trésor bon",
+      "rating": 4.0,
+      "date": "2024-12-15"
+    },
+    {
+      "author": "Calie Dors",
+      "text": "Trésor bon",
+      "rating": 4.0,
+      "date": "2024-12-15"
+    },
+    {
+      "author": "Poupard Corinne",
+      "text": "Excellent",
+      "rating": 5.0,
+      "date": "2023-12-17"
+    },
+    {
+      "author": "Chat Becasse",
+      "text": "les meilleurs sablés qu'on est jamais fait",
+      "rating": 5.0,
+      "date": "2023-12-13"
+    },
+    {
+      "author": "Mapa",
+      "text": "Trop bon même si on a mis que 80g de sucre",
+      "rating": 5.0,
+      "date": "2021-11-29"
+    },
+    {
+      "author": "melbdk",
+      "text": "j'ai ajouté 100g de sucre glace et surtout une cuillère à café de levure sinon ils sont plats et durs.On a ajouté un glaçage que nous avons coloré de couleurs différentes .",
+      "rating": 4.0,
+      "date": "2019-11-09"
+    }
   ],
   "addedAt": "2026-12-02T14:54:50Z"
 }

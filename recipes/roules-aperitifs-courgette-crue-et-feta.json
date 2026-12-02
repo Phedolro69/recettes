@@ -65,5 +65,10 @@
     "Versez un filet de miel par-dessus avant de servir."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 80
+  },
+  "comments": [],
   "addedAt": "2026-12-02T16:12:39Z"
 }

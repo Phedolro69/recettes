@@ -67,5 +67,17 @@
     "Laissez reposer un peu avant de servir."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 75
+  },
+  "comments": [
+    {
+      "author": "Fanny G",
+      "text": "Encore une fois merci pour cette découverte ! Le zhoug après la picada je merveille à chaque fois devant tes articles 🤩",
+      "rating": 5.0,
+      "date": "2026-03-31"
+    }
+  ],
   "addedAt": "2026-12-02T16:11:59Z"
 }

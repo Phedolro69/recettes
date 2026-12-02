@@ -8,7 +8,7 @@
   "totalTime": 23,
   "servings": 24,
   "image": "https://static.750g.com/images/1200-675/b13e812d0b6391d674dca5aab0a25fab/photo-horizontale-madeleine.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 225,
@@ -65,6 +65,54 @@
     "gourmandises",
     "petits gâteaux",
     "desserts"
+  ],
+  "rating": {
+    "value": 4.4,
+    "count": 4141
+  },
+  "comments": [
+    {
+      "author": "Louis Bvs",
+      "text": "Excellente recette super simple pour un rendu visuellement et gustatif sublime malgré mon peu d’expérience ce goûter a fais l’unanimité",
+      "rating": 5.0,
+      "date": "2025-09-19"
+    },
+    {
+      "author": "Marie",
+      "text": "Très bonne recette",
+      "rating": 4.0,
+      "date": "2025-04-30"
+    },
+    {
+      "author": "Dolo2B",
+      "text": "superbe",
+      "rating": 5.0,
+      "date": "2025-02-06"
+    },
+    {
+      "author": "Titi Truck",
+      "text": "Mes enfants adorent les madeleines et nous aussi ?",
+      "rating": 5.0,
+      "date": "2024-12-28"
+    },
+    {
+      "author": "Bérénice.B",
+      "text": "Parfaites!!",
+      "rating": 5.0,
+      "date": "2024-03-19"
+    },
+    {
+      "author": "Alexandre BERNARD",
+      "text": "J’ai pour une fois réussi à formé les bosses!! Elles étaient bien tendre!",
+      "rating": 4.0,
+      "date": "2023-07-07"
+    },
+    {
+      "author": "Farah Nicolas",
+      "text": "Très bonne Bravoooo",
+      "rating": 5.0,
+      "date": "2022-10-15"
+    }
   ],
   "addedAt": "2026-12-02T14:54:58Z"
 }

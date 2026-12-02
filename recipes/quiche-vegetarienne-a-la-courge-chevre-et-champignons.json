@@ -81,5 +81,41 @@
     "Disposez la fin des champignons au-dessus et servez !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 91
+  },
+  "comments": [
+    {
+      "author": "Christina",
+      "text": "Très bonne recette, Les champignons ont apporté beaucoup de gout et de la variété au niveau des textures. Cette tarte sera rajouté dans la rotation hivernale.",
+      "rating": 5.0,
+      "date": "2024-10-28"
+    },
+    {
+      "author": "muse_88_",
+      "text": "Bonjour, c'est une bonne recette. J'ai juste trouvé que la purée manquait un peu de consistance, des œufs en plus aurait été un plus. Bonne continuation à vous",
+      "rating": 4.0,
+      "date": "2024-10-23"
+    },
+    {
+      "author": "Remus",
+      "text": "Faite ce soir. La douceur du potiron se marie à merveille avec les champignons et le chèvre. Vraiment délicieux. Un grand merci pour cette recette.",
+      "rating": 5.0,
+      "date": "2020-12-04"
+    },
+    {
+      "author": "Laura",
+      "text": "Magnifique idée ! Par contre bien penser à rajouter sel poivre et autres épices un peu partout ;)",
+      "rating": 5.0,
+      "date": "2020-11-23"
+    },
+    {
+      "author": "Pauline",
+      "text": "Testée ce soir et approuvée 😍 c'était vraiment une tuerie ! Merci beaucoup pour cette délicieuse recette !",
+      "rating": 5.0,
+      "date": "2020-11-16"
+    }
+  ],
   "addedAt": "2026-12-02T15:39:09Z"
 }

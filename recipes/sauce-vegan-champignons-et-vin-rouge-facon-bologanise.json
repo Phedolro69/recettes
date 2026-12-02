@@ -79,5 +79,35 @@
     "Faites cuire vos pâtes selon les instructions du paquet. Vous pouvez ajouter une louche ou deux de l’eau de cuisson des pâtes pour diluer un peu la sauce si elle est trop épaisse. Verser les pâtes dans la sauce ! Enjoy !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 97
+  },
+  "comments": [
+    {
+      "author": "Pauline",
+      "text": "J'ai fait cette recette il y a quelques semaines pour mes colocataires qui ne sont pas veganes et ils ont adorés, je la refais aujourd'hui du coup ! En plus c'est assez facile à faire :)",
+      "rating": 5.0,
+      "date": "2022-09-07"
+    },
+    {
+      "author": "Laura",
+      "text": "Recette testée , approuvée et déjà refaite une dizaine de fois !!! C'est vraiment une très très bonne sauce bolognaise que je sers même aux non-végétariens. En plus, elle se congèle super bien. Merci beaucoup pour cette recette :)",
+      "rating": 5.0,
+      "date": "2021-09-08"
+    },
+    {
+      "author": "Benjamin",
+      "text": "Recette essayée pour la première fois hier et approuvée !! On a enfin trouvé notre alternative à la bolognaise. C'était très bon, merci !",
+      "rating": 5.0,
+      "date": "2021-03-17"
+    },
+    {
+      "author": "Pipistrelle",
+      "text": "Sauce essayée et approuvée ! Je l'ai réalisée pour des lasagnes, avec une petite béchamel maison. C'était excellent ! Le goût et la texture sont aussi riches qu'il pourraient l'être avec une version carnée. En plus, visuellement on pourrait s'y laisser prendre (cela pourrait être utile pour convertir quelques carnistes réfractaires, ha ha). Sans blague, c'était vraiment très bon.",
+      "rating": 5.0,
+      "date": "2021-01-27"
+    }
+  ],
   "addedAt": "2026-12-02T15:30:19Z"
 }

@@ -89,5 +89,17 @@
     "Servez chaud avec un filet d’huile d’olive, une généreuse cuillère de yaourt grec ou de crème fraîche sur le dessus."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 50
+  },
+  "comments": [
+    {
+      "author": "régnier",
+      "text": "Au bout de 30 mn les betteraves ne sont pas cuites, en temps normal c'est 45 mn à la cocotte minute...",
+      "rating": 3.0,
+      "date": "2025-02-19"
+    }
+  ],
   "addedAt": "2026-12-02T15:59:15Z"
 }

@@ -47,5 +47,23 @@
     "Une fois que les churros sont bien dorés, les sortir du four. Saupoudrer de sucre et servir sans attendre !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 134
+  },
+  "comments": [
+    {
+      "author": "Aurore",
+      "text": "Bon goût mais cuisson à 200degres trop fort! Beaucoup trop cuit et donc trop dur. Machine a churros fait facilement, revoir juste ma cuisson en mettant à 180.",
+      "rating": 4.0,
+      "date": "2023-08-16"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Super gourmands ces churros !",
+      "rating": 5.0,
+      "date": "2021-02-16"
+    }
+  ],
   "addedAt": "2026-12-02T15:40:38Z"
 }

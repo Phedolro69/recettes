@@ -87,5 +87,17 @@
     "Servir avec du guacamole, des tranches d’avocats, un peu d’oignon rouge ou de crème fraîche !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 116
+  },
+  "comments": [
+    {
+      "author": "Seb",
+      "text": "Merci on s'est régalé ! Même sans toutes les épices que je n'avais malheureusement pas",
+      "rating": 4.0,
+      "date": "2022-01-27"
+    }
+  ],
   "addedAt": "2026-12-02T15:30:55Z"
 }

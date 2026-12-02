@@ -103,5 +103,23 @@
     "La salade se déguste tiède ou froide à votre convenance !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.7,
+    "count": 63
+  },
+  "comments": [
+    {
+      "author": "aurore",
+      "text": "Grâce à cette recette, vous m avez réconcilié avec le panais .J'espère en voir d'autres dans le futur =)",
+      "rating": 5.0,
+      "date": "2021-11-08"
+    },
+    {
+      "author": "RAPHAELLE",
+      "text": "Trois mois après la bataille, j'ai testé, c'est une tuerie!!!!",
+      "rating": 5.0,
+      "date": "2021-01-31"
+    }
+  ],
   "addedAt": "2026-12-02T15:28:43Z"
 }

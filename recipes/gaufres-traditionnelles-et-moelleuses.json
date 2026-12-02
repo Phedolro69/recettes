@@ -72,5 +72,47 @@
     "gouters",
     "mardi gras"
   ],
+  "rating": {
+    "value": 4.7,
+    "count": 461
+  },
+  "comments": [
+    {
+      "author": "Chris Oger",
+      "text": "Facile, et ça, j'aime ?",
+      "rating": 5.0,
+      "date": "2025-03-16"
+    },
+    {
+      "author": "hjvbr2r7m7",
+      "text": "Manque de consistance",
+      "rating": 3.0,
+      "date": "2025-02-17"
+    },
+    {
+      "author": "Tilif",
+      "text": "Les gaufres sont bonnes mais attention aux proportions ! J’ai voulu faire des gaufres pour 6 personnes et nous avons eu seulement de quoi se faire à peine plus d’ 1 gaufre par personne ! Juste de quoi y goûter avec qu’un seul toping ?",
+      "rating": 3.0,
+      "date": "2024-01-21"
+    },
+    {
+      "author": "Anne-Gaëlle 74",
+      "text": "Excellentes ! j'ai essayé de nombreuses recettes et c'est vraiment la meilleure, validée par mes enfants (de sévères critiques",
+      "rating": 5.0,
+      "date": "2023-04-20"
+    },
+    {
+      "author": "sandrine dadi",
+      "text": "très bonne tout le mondes à vraiment aimé",
+      "rating": 5.0,
+      "date": "2023-01-17"
+    },
+    {
+      "author": "julienWsa",
+      "text": "Super recette, le fait de monter les blancs en neige donne une légèreté à la pâte.",
+      "rating": 4.0,
+      "date": "2018-07-27"
+    }
+  ],
   "addedAt": "2026-12-02T14:54:57Z"
 }

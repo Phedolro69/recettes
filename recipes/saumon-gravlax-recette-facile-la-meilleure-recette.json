@@ -1,6 +1,6 @@
 {
   "id": "saumon-gravlax-recette-facile-la-meilleure-recette",
-  "title": "Saumon Gravlax : recette facile : la meilleure recette",
+  "title": "Saumon Gravlax",
   "url": "https://www.marmiton.org/recettes/recette_saumon-gravelax_24589.aspx",
   "source": "marmiton.org",
   "prepTime": 15,
@@ -61,5 +61,10 @@
     "aneth",
     "poivre"
   ],
+  "rating": {
+    "value": 4.7,
+    "count": 30
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:37Z"
 }

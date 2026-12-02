@@ -17,8 +17,8 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "pièces pak choï"
+      "unit": "pièce",
+      "name": "pak choï"
     },
     {
       "qty": 300,
@@ -37,13 +37,13 @@
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce bouillon de bœuf"
+      "unit": "pièce",
+      "name": "bouillon de bœuf"
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "pièces oignon jaune"
+      "unit": "pièce",
+      "name": "oignon jaune"
     },
     {
       "qty": 6,
@@ -57,8 +57,8 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "traits huile d'olive"
+      "unit": "trait",
+      "name": "huile d'olive"
     },
     {
       "qty": 2,
@@ -75,5 +75,7 @@
     "Goûtez puis égouttez le riz.Servez-le avec le sauté de porc et parsemez de graines de sésame"
   ],
   "tags": [],
+  "rating": null,
+  "comments": [],
   "addedAt": "2026-12-02T10:43:37Z"
 }

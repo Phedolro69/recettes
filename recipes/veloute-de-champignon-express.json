@@ -63,5 +63,23 @@
     "Mixez la soupe. Ajoutez la crème. Enjoy !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 77
+  },
+  "comments": [
+    {
+      "author": "Nato dit :",
+      "text": "Oups y’a pas les champignons ! Chargement…",
+      "rating": null,
+      "date": "2024-09-25"
+    },
+    {
+      "author": "Natacha dit :",
+      "text": "Comment ça ? Chargement…",
+      "rating": null,
+      "date": "2024-09-25"
+    }
+  ],
   "addedAt": "2026-12-02T15:57:13Z"
 }

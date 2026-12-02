@@ -56,5 +56,35 @@
     "C’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 130
+  },
+  "comments": [
+    {
+      "author": "Clémence",
+      "text": "Excellente recette ! C’est très bon avec une salade ou un peu de riz. Merci pour ces recettes toujours originales et savoureuses.",
+      "rating": 5.0,
+      "date": "2022-10-30"
+    },
+    {
+      "author": "Mariloé",
+      "text": "Très bon, en faisant bien griller les tomates :)",
+      "rating": 5.0,
+      "date": "2021-08-29"
+    },
+    {
+      "author": "Bibi",
+      "text": "Trop bonne ! Buenísima ! Il ne faut pas hésiter à mettre plein d'oignons, des tomates et des olives. C'est un régal pour les papilles 😋 et en toute simplicité.",
+      "rating": 5.0,
+      "date": "2021-07-06"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Une chouette idée cette feta grillée.",
+      "rating": 4.0,
+      "date": "2021-06-28"
+    }
+  ],
   "addedAt": "2026-12-02T15:42:30Z"
 }

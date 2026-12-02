@@ -69,5 +69,17 @@
     "Si vous n’êtes pas pressés, laissez reposer la salade 15-30min avant de servir, elle sera encore meilleure !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 108
+  },
+  "comments": [
+    {
+      "author": "Chalier",
+      "text": "Je n'aime pas le céleri dans toutes ces formes normalement et là surprise , c'est très bon",
+      "rating": 5.0,
+      "date": "2025-04-02"
+    }
+  ],
   "addedAt": "2026-12-02T14:51:08Z"
 }

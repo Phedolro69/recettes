@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 1,
   "image": "https://freethepickle.fr/wp-content/uploads/2023/08/Cake-courgette-feta-2-of-2.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 1,
@@ -71,5 +71,29 @@
     "Enfourner pour 50min à 1h."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 70
+  },
+  "comments": [
+    {
+      "author": "Tobias",
+      "text": "Toute la famille à adoré. Un vrai délice !!!!",
+      "rating": 5.0,
+      "date": "2026-03-22"
+    },
+    {
+      "author": "Bosha",
+      "text": "Il est au four !!! Il gonfle parfaitement, cela va être un bon cake ... J'ai hâte de le goûter … J’ai tout fait selon tes instructions, la seule chose que j’ai changé, ce sont les olives, il n’y a que des noires ici, j’espère que cela ira avec ce cake plutôt vert !!! En tout cas, cela sent divinement bon, hum, Miam...",
+      "rating": 5.0,
+      "date": "2025-06-10"
+    },
+    {
+      "author": "Rehoboth",
+      "text": "Nice post",
+      "rating": 5.0,
+      "date": "2023-08-15"
+    }
+  ],
   "addedAt": "2026-12-02T15:53:41Z"
 }

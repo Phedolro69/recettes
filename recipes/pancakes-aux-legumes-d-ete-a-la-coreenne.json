@@ -100,5 +100,17 @@
     "Servez les pancakes, accompagnés de la sauce."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 49
+  },
+  "comments": [
+    {
+      "author": "Morgane Ferrari",
+      "text": "Super recette, facile à suivre et hyper bonne :)",
+      "rating": 5.0,
+      "date": "2026-06-13"
+    }
+  ],
   "addedAt": "2026-12-02T16:02:22Z"
 }

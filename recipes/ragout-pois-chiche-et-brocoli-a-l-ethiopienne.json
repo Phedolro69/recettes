@@ -97,5 +97,10 @@
     "Servez avec des tortillas de lentilles, du riz ou des pitas."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 93
+  },
+  "comments": [],
   "addedAt": "2026-12-02T16:00:02Z"
 }

@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": null,
   "image": "https://freethepickle.fr/wp-content/uploads/2022/05/Tatin-tomate-balsamique-casa-rinaldi-4-5-2-of-4.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 200,
@@ -98,5 +98,41 @@
     "Servir tiède ou froid."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 55
+  },
+  "comments": [
+    {
+      "author": "Michèle Adam",
+      "text": "Facile et delicieuse",
+      "rating": 5.0,
+      "date": "2024-09-14"
+    },
+    {
+      "author": "Stef",
+      "text": "Mon dieu que c'est bon!!! Merci pour cette recette",
+      "rating": 5.0,
+      "date": "2023-09-08"
+    },
+    {
+      "author": "Ysa",
+      "text": "Super recette mais combien de temps la cuisson du caramel,?",
+      "rating": 5.0,
+      "date": "2023-06-02"
+    },
+    {
+      "author": "Stéphanie",
+      "text": "Très bon et très beau !! Simple à réaliser et délicieuse. Parfaite.",
+      "rating": 5.0,
+      "date": "2022-08-21"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Très belle cette tatin de tomate.",
+      "rating": 5.0,
+      "date": "2022-06-03"
+    }
+  ],
   "addedAt": "2026-12-02T15:48:11Z"
 }

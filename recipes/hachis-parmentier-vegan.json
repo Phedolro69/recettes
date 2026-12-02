@@ -119,5 +119,23 @@
     "Enfourner 35 min à 200 degrés, puis passer en mode grill pour 10 min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 139
+  },
+  "comments": [
+    {
+      "author": "Emilie",
+      "text": "J'ai tenté cette recette prodigieuse tout à l'heure, et nous avons adoré ! Quelle gourmandise! Merci :)",
+      "rating": 5.0,
+      "date": "2021-05-03"
+    },
+    {
+      "author": "Mélissa",
+      "text": "Testé : trop bon ! En tant que flexi, il est tentant de rajouter du fromage à gratiner sur le dessus...",
+      "rating": 4.0,
+      "date": "2020-12-01"
+    }
+  ],
   "addedAt": "2026-12-02T15:29:45Z"
 }

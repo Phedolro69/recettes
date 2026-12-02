@@ -105,5 +105,23 @@
     "Hachez l’oignon et la menthe. Pressez l’ail et le citron. Mélangez tous les ingrédients et servez avec les croquettes."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 81
+  },
+  "comments": [
+    {
+      "author": "Estelle",
+      "text": "Recette testée hier : c'est très bon, en particulier la sauce est très goûteuse, et ça reste bon le lendemain ! Merci !",
+      "rating": 5.0,
+      "date": "2026-11-12"
+    },
+    {
+      "author": "FRANCOIS christelle",
+      "text": "Croquettes moelleuses et goûteuses, parfaites pour un dîner avec salade. La sauce yaourt qui accompagne est parfaitement relevée. Très belle découverte",
+      "rating": 5.0,
+      "date": "2025-07-14"
+    }
+  ],
   "addedAt": "2026-12-02T16:01:58Z"
 }

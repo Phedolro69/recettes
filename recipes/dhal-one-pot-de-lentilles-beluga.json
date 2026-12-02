@@ -63,5 +63,47 @@
     "Idéal à manger avec du riz, ou des galettes de pomme de terre au curry !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 100
+  },
+  "comments": [
+    {
+      "author": "Tricia dit :",
+      "text": "Délicieusement parfumé même si je n avais pas de cumin… Chargement…",
+      "rating": null,
+      "date": "2020-04-06"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Merci ☺️ les épices peuvent être adaptées sans problème ! En fonction des goûts ou de ce qu’on a dans le placard 😉 Chargement…",
+      "rating": null,
+      "date": "2020-04-07"
+    },
+    {
+      "author": "Nancy dit :",
+      "text": "Il5me reste beaucoup d’eau après la cuisson… Chargement…",
+      "rating": null,
+      "date": "2020-09-06"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Ah mince 🙁 Vous pouvez faire cuire à feu moyen fort sans couvercle quelques minutes pour tenter d’évaporer l’eau. Le dalle doit tout de même avoir une consistance « de soupe épaisse ». Chargement…",
+      "rating": null,
+      "date": "2020-09-08"
+    },
+    {
+      "author": "Nath dit :",
+      "text": "Bonjour, Il y a beaucoup trop d’eau chez moi aussi. On mixera en soupe ce soir 🙂 Chargement…",
+      "rating": null,
+      "date": "2020-12-02"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Ah mince alors ! J’espère que c’était bon qd mm ! Chargement…",
+      "rating": null,
+      "date": "2020-12-03"
+    }
+  ],
   "addedAt": "2026-12-02T15:33:38Z"
 }

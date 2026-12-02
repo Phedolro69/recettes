@@ -8,7 +8,7 @@
   "totalTime": 70,
   "servings": 6,
   "image": "https://static.750g.com/images/1200-675/97a1b88a295545d93666841ed592dc21/carrot-cake-comme-chez-starbucks.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 250,
@@ -111,6 +111,60 @@
     "gâteau aux légumes",
     "carottes",
     "recettes pas à pas"
+  ],
+  "rating": {
+    "value": 4.4,
+    "count": 93
+  },
+  "comments": [
+    {
+      "author": "Cynthia Pelletier",
+      "text": "J'ai dû rajouté beaucoup de sucre à glacer, sirop d'érable et vanille au glaçage, puisque ça goutait juste le beurre. Le gâteau prend plus de temps à cuire qu'indiquer.",
+      "rating": 3.0,
+      "date": "2025-11-15"
+    },
+    {
+      "author": "Claramel",
+      "text": "Purement délicieux !",
+      "rating": 5.0,
+      "date": "2025-11-13"
+    },
+    {
+      "author": "Han Slolo",
+      "text": "J'ai testé. J'ai adapté les quantités à mes besoins (en respectant les proportions), mais, le cake ne se tient pas, il s'effrite. Je ne comprends pas où est l'erreur.",
+      "rating": 3.0,
+      "date": "2025-10-22"
+    },
+    {
+      "author": "Laurence Languin",
+      "text": "Tout le monde a adoré (j’ai juste mis un mélange de graines concassées au lieu des noisettes +raisins secs) ! Top top top",
+      "rating": 5.0,
+      "date": "2025-04-04"
+    },
+    {
+      "author": "cook",
+      "text": "la cuisson est à retouché... sinon parfait, mais ATTENTION j'ai fait la moitié du glaçage, et il y en avait largement assez. De chef en chef !",
+      "rating": 4.0,
+      "date": "2025-03-31"
+    },
+    {
+      "author": "chris272",
+      "text": "très bonne recette, un régal.",
+      "rating": 5.0,
+      "date": "2025-02-22"
+    },
+    {
+      "author": "cook",
+      "text": "Très facile et délicieux, si vous cherchez a réduire le gras, ce gâteau n'est pas pour vous. idéale pour les fêtes. Faites attention j'ai pu faire 14 pars avec un gâteau dit \"8 personnes\".",
+      "rating": 4.0,
+      "date": "2024-12-08"
+    },
+    {
+      "author": "Kameliia Bt",
+      "text": "Super bonne recette tester et approuvé !!",
+      "rating": 5.0,
+      "date": "2024-11-20"
+    }
   ],
   "addedAt": "2026-12-02T14:54:45Z"
 }

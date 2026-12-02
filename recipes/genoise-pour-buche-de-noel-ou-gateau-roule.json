@@ -66,5 +66,29 @@
     "pâte à génoise",
     "desserts"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 86
+  },
+  "comments": [
+    {
+      "author": "Michel Verdeil",
+      "text": "Je fais souvent cette recette vraiment top",
+      "rating": 5.0,
+      "date": "2026-04-29"
+    },
+    {
+      "author": "Amandine Lequeux",
+      "text": "Très bonne et pas sèche pour la génoise",
+      "rating": 5.0,
+      "date": "2026-01-02"
+    },
+    {
+      "author": "Karin",
+      "text": "Cela fait 3 fois que je fais la recette et elle est réussie à tout les coups. Genoise très légère. Excellent",
+      "rating": 5.0,
+      "date": "2024-11-30"
+    }
+  ],
   "addedAt": "2026-12-02T14:54:48Z"
 }

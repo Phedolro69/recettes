@@ -1,6 +1,6 @@
 {
   "id": "roules-feuilletes-a-la-saucisse-la-meilleure-recette",
-  "title": "Roulés feuilletés à la saucisse : la meilleure recette",
+  "title": "Roulés feuilletés à la saucisse",
   "url": "https://www.marmiton.org/recettes/recette_roules-feuilletes-a-la-saucisse_26507.aspx",
   "source": "marmiton.org",
   "prepTime": 10,
@@ -62,5 +62,10 @@
     "lait",
     "moutarde"
   ],
+  "rating": {
+    "value": 4.2,
+    "count": 37
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:31Z"
 }

@@ -59,5 +59,17 @@
     "Servez avec un généreux filet d’huile d’olive, des câpres et de l’oignon rouge finement émincé."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 106
+  },
+  "comments": [
+    {
+      "author": "Griet",
+      "text": "Très bon. Dans la famille tous n aiment pas le houmous...le fava de lentilles corail était un succès, ils ont adoré!!",
+      "rating": 5.0,
+      "date": "2025-07-26"
+    }
+  ],
   "addedAt": "2026-12-02T16:01:48Z"
 }

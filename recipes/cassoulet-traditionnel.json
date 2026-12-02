@@ -83,5 +83,53 @@
     "chef damien",
     "videos"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 26
+  },
+  "comments": [
+    {
+      "author": "VINTRAS",
+      "text": "Recette parfaite, pour la cuisson il est préférable de le faire cuire à température plus basse 110 degrés pendant 5 à 6h et le résultat est super, felicitations de mes invités qui se sont regales",
+      "rating": 5.0,
+      "date": "2023-11-13"
+    },
+    {
+      "author": "Bénichou Pierre",
+      "text": "Excellent ! Rien à ajouter ou retrancher",
+      "rating": 5.0,
+      "date": "2026-11-13"
+    },
+    {
+      "author": "Papa cuisine",
+      "text": "Assez simple à réaliser et ça a régalé Toute la famille, top !",
+      "rating": 4.0,
+      "date": "2026-05-01"
+    },
+    {
+      "author": "Matthias Donnini",
+      "text": "miam c'est à l'air super",
+      "rating": 5.0,
+      "date": "2026-03-31"
+    },
+    {
+      "author": "VERO",
+      "text": "Je vais la tester",
+      "rating": 4.0,
+      "date": "2025-11-21"
+    },
+    {
+      "author": "lamadre",
+      "text": "le top ! merci pour ce partage",
+      "rating": 5.0,
+      "date": "2024-11-10"
+    },
+    {
+      "author": "nana",
+      "text": "excellente recette, succès auprès de toute la famille",
+      "rating": 5.0,
+      "date": "2024-02-10"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:04Z"
 }

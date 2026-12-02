@@ -59,5 +59,35 @@
     "Servez avec un peu de parmesan (option végétale ici) ou simplement avec un peu de levure de bière !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 124
+  },
+  "comments": [
+    {
+      "author": "Arineange",
+      "text": "Encore une recette qui a tenu sa promesse de nous régaler ! Facile à réaliser, et bien nourrissante. On avait plus de crème de soja alors on a mis 3 càs de yaourt de soja pour 250 gr de butternut, c'était très onctueux et légèrement sucré. Mon chéri et moi on adore, merci !!! A refaire ! :)",
+      "rating": 5.0,
+      "date": "2020-11-28"
+    },
+    {
+      "author": "Maëva Coston",
+      "text": "Cette recette à l'air tellement savoureuse, je sais ce que je vais pouvoir cuisiner ce soir ! Merci pour cette recette ! :)",
+      "rating": 5.0,
+      "date": "2020-11-24"
+    },
+    {
+      "author": "Chloé Delhom",
+      "text": "Excellente recette. Faite en deux-deux le midi ! J'adore votre blog. J'y fais souvent le plein d'inspiration pour des recettes originales, simples ou plus élaborées avec des produits de saison. Vos photos sont magnifiques et reflètent à merveille le goût de vos recettes, bravo !",
+      "rating": 5.0,
+      "date": "2020-11-18"
+    },
+    {
+      "author": "Anne",
+      "text": "Absolutly fabulous, absolutly fan! Les recettes de ce site sont simples, faciles à réaliser et originales! Notamment la sauce barbecue et la sauce butternut! Sans oublier la ration d’échalotes. Un myst à suivre absolument!",
+      "rating": 5.0,
+      "date": "2020-11-14"
+    }
+  ],
   "addedAt": "2026-12-02T15:39:22Z"
 }

@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 8,
   "image": "https://freethepickle.fr/wp-content/uploads/2019/07/Moelleux-abricots-1-of-8-scaled.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 100,
@@ -65,5 +65,29 @@
     "Sortir du four et laisser refroidir. Saupoudrer de sucre glace avant de servir !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 87
+  },
+  "comments": [
+    {
+      "author": "Judith",
+      "text": "Après les 30 mn, c'était encore pas très cuit dessus. J'ai éteins le four continuant la cuisson. Cela avait un aspect de clafoutis. J'ai rajouté 25 mn (le four n'était pas préchauffé à 180°, puis à 200 ° 15 mn Là c'était impec'. Ca allait, on s'est régalé. Je pense qu'il devrait y avoir davantage de précision. Par exemple il y a une différence entre four électrique et à gaz. La taille des moules . Bon sang que c'est bon. La prochaine fois je ferai en deux temps, je verrai ce que ça donne.",
+      "rating": 4.0,
+      "date": "2025-08-02"
+    },
+    {
+      "author": "kate",
+      "text": "il me manquait la taille du moule pour la recette pour 8 personnes, je pense qu'il était trop petit donc gâteau trop épais et un peu mou malgré 50 mn de cuisson (j'ai un four à gaz, c'est toujours plus long)...il n'a pas croûté sur les bords ni en dessous.. j'ai attendu qu'il refroidisse et je l'ai mis au frigo pour qu'il durcisse un peu. Pas encore goûté mais je pense qu'il est bon mais j'attends de voir la consistance une fois coupé;-)",
+      "rating": 3.0,
+      "date": "2024-06-27"
+    },
+    {
+      "author": "Louise",
+      "text": "Encore une super recette ! Merci les filles ! Juste une question : où vont les amandes effilées du coup ? Merci !",
+      "rating": 4.0,
+      "date": "2022-08-21"
+    }
+  ],
   "addedAt": "2026-12-02T15:32:18Z"
 }

@@ -55,5 +55,23 @@
     "Enfourner à mi-hauteur pour 45min. Remuer à mi-cuisson."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 120
+  },
+  "comments": [
+    {
+      "author": "MOHAZE",
+      "text": "Cool",
+      "rating": 5.0,
+      "date": "2025-08-24"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Mais quelle belle idée ces poires au four !",
+      "rating": 5.0,
+      "date": "2021-10-16"
+    }
+  ],
   "addedAt": "2026-12-02T15:43:40Z"
 }

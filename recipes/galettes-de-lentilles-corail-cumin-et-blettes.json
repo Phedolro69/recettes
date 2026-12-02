@@ -97,5 +97,35 @@
     "Servez avec la sauce et une salade verte."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 98
+  },
+  "comments": [
+    {
+      "author": "Patricia",
+      "text": "Bonjour, Pas très fan de blettes, j'ai pourtant été conquise par cette recette ! La sauce au yaourt en accompagnement est un plus ! A faire et à refaire ! Merci pour toutes ces bonnes recettes ainsi que vos photos bien alléchantes !",
+      "rating": 5.0,
+      "date": "2025-08-08"
+    },
+    {
+      "author": "Sabine",
+      "text": "Recette réalisée ce soir, c était délicieux!",
+      "rating": 5.0,
+      "date": "2024-07-09"
+    },
+    {
+      "author": "Françoise",
+      "text": "Bonjour , réalisé pour le déjeuner aujourd’hui , délicieux. Merci",
+      "rating": 5.0,
+      "date": "2024-04-08"
+    },
+    {
+      "author": "Léa",
+      "text": "Testé et approuvé ! Je suis très fan c'était super bon!!",
+      "rating": 5.0,
+      "date": "2024-04-07"
+    }
+  ],
   "addedAt": "2026-12-02T15:55:39Z"
 }

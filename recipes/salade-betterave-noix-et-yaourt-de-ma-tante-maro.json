@@ -61,5 +61,17 @@
     "Versez sur les betteraves coupées en petits dés et mélangez. C’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 39
+  },
+  "comments": [
+    {
+      "author": "Muriel",
+      "text": "Salade faite à midi, super bonne, j'avais tout ce qu'il fallait, des betteraves je me demandais ce que j'allais faire avec, et cette recette est arrivée pile. J'ai beaucoup aimé le goût, le yaourt apporte une note veloutée, j'ai rajouté de l'aneth, qui trainait, et la menthe. Toutes les saveurs se mélangent, comme j'en ait fait un bon saladier, il m'en reste, je vais pouvoir encore me régaler. Merci pour ces bonnes recettes.",
+      "rating": 5.0,
+      "date": "2026-04-23"
+    }
+  ],
   "addedAt": "2026-12-02T16:12:35Z"
 }

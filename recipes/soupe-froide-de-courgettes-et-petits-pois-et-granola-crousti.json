@@ -98,5 +98,17 @@
     "Servez la soupe bien froide avec le granola et quelques feuilles de menthe fraîche !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 100
+  },
+  "comments": [
+    {
+      "author": "Anne",
+      "text": "Hmmm tellement bon ce granola de pain, ça va super bien avec cette soupe froide et ça ramène un p'tit côté gourmand et consistant!!! Recette déjà faite 4 fois en 15 jours :-)",
+      "rating": 5.0,
+      "date": "2021-06-29"
+    }
+  ],
   "addedAt": "2026-12-02T15:42:07Z"
 }

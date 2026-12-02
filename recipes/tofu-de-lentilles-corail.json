@@ -43,5 +43,53 @@
     "Vous obtiendrez un bloc de tofu que vous pourrez ensuite découper et cuisiner à votre guise !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 123
+  },
+  "comments": [
+    {
+      "author": "Fabien Coulon",
+      "text": "trop d'eau (700ml pour 200g) et gelatination précoce à cause du trempage dans l'eau bouillante : Resultat ça fait de la bouillie, pas du tofu. Réduire l'eau totale a 400 ou 500ml et passez le trempage à l'eau bouillante.",
+      "rating": 2.0,
+      "date": "2026-08-09"
+    },
+    {
+      "author": "Aurel'",
+      "text": "Super recette, merci pour le partage! Le mien est sorti moins compacte que prévu mais je testerai avec mois d'eau la prochaine fois :)",
+      "rating": 4.0,
+      "date": "2025-03-04"
+    },
+    {
+      "author": "Jennifer",
+      "text": "J’avais vu également les vidéos sur les réseaux et j’ai voulu tester. On a fait revenir les cubes dans une poêle avec un peu d’huile et du curry. Le résultat est plutôt pas mal et toute la famille a apprécié (même la petite dernière de 3 ans plutôt difficile d’ordinaire). La prochaine fois, on les fera peut-être un peu plus griller. On les a accompagnés d’une salade verte, parfait pour un repas équilibré !",
+      "rating": 5.0,
+      "date": "2023-10-15"
+    },
+    {
+      "author": "Alexia",
+      "text": "Je rajoute un sel aux epices que je prépare moi-même (sel non raffiné, paprika, graine de sesame, ail en poudre, le tout bien mixé) je les assaisonne avec cette préparation avant de la passer au four avec un peu d'huile d'olive. Merveilleux !",
+      "rating": 5.0,
+      "date": "2023-05-22"
+    },
+    {
+      "author": "Laura",
+      "text": "cela a l'air génial, bonne idée, merci ! seule petite remarque : ne mettez pas d'aliments chauds dans du plastique !",
+      "rating": 4.0,
+      "date": "2023-04-02"
+    },
+    {
+      "author": "Bosha",
+      "text": "J'adore !!! C'est vraiment une excellente idée !!! Je vais vite le tester, j'imagine qu'on peut le faire avec différentes légumineuses, c'est TOP Grâce à cette recette, je voie le champs des possibles s'ouvrir énormément ! Mille mercis pour cette recette et Félicitations",
+      "rating": 5.0,
+      "date": "2022-11-15"
+    },
+    {
+      "author": "thenaisy",
+      "text": "impressionnant et top pour remplacer le tofu de soja ! belle journée Véronique",
+      "rating": 5.0,
+      "date": "2022-11-15"
+    }
+  ],
   "addedAt": "2026-12-02T15:51:06Z"
 }

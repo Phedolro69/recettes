@@ -115,5 +115,17 @@
     "Servir accompagnée d’une boule de glace à la vanille ou de crème fraîche épaisse."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 105
+  },
+  "comments": [
+    {
+      "author": "Pauline",
+      "text": "Recette réalisée ce week-end et c’était un véritable délice !! Incroyable ! Merci pour cette belle découverte !",
+      "rating": 5.0,
+      "date": "2021-03-11"
+    }
+  ],
   "addedAt": "2026-12-02T15:29:04Z"
 }

@@ -1,6 +1,6 @@
 {
   "id": "pate-a-crepes-la-meilleure-recette-facile-et-rapide",
-  "title": "Pâte à crêpes : la meilleure recette facile et rapide",
+  "title": "Pâte à crêpes",
   "url": "https://www.750g.com/pate-a-crepes-r1370.htm",
   "source": "750g.com",
   "prepTime": 10,
@@ -54,6 +54,60 @@
     "chandeleur",
     "mardi gras",
     "enfants"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 1313
+  },
+  "comments": [
+    {
+      "author": "Hassiba Nadji",
+      "text": "Excellente recette",
+      "rating": 5.0,
+      "date": "2026-10-22"
+    },
+    {
+      "author": "Sofie Robert",
+      "text": "Cool",
+      "rating": 5.0,
+      "date": "2026-03-12"
+    },
+    {
+      "author": "SALTY",
+      "text": "Les crêpes se cassent quand on veut les retourner ( oui elle sont biens cuites face poêle)",
+      "rating": 2.0,
+      "date": "2026-02-21"
+    },
+    {
+      "author": "Valérie Ducrot",
+      "text": "Recette hyper facile et onctueuse, un régal",
+      "rating": 5.0,
+      "date": "2026-02-03"
+    },
+    {
+      "author": "gagateau",
+      "text": "très facile et bonne !",
+      "rating": 5.0,
+      "date": "2026-01-26"
+    },
+    {
+      "author": "Fred",
+      "text": "J&h . O",
+      "rating": 3.0,
+      "date": "2025-05-03"
+    },
+    {
+      "author": "Philou66",
+      "text": "Très bonne crêpes",
+      "rating": 5.0,
+      "date": "2025-03-11"
+    },
+    {
+      "author": "Gisèle Simonin",
+      "text": "Très bonne recette Merci",
+      "rating": 5.0,
+      "date": "2025-02-27"
+    }
   ],
   "addedAt": "2026-12-02T14:54:56Z"
 }

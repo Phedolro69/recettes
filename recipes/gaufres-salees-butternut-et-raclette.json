@@ -70,5 +70,29 @@
     "Servir avec une salade !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 45
+  },
+  "comments": [
+    {
+      "author": "Caroline",
+      "text": "Les gaufres sont bonnes et bien moelleuses, mais le fromage s'enfuit et coule à l'extérieur du gaufrier ! La prochaine fois je le mettrai après cuisson et je passerai rapidement au four pour qu'il fonde au dessus.",
+      "rating": 4.0,
+      "date": "2022-12-06"
+    },
+    {
+      "author": "Neva",
+      "text": "Excellente idée ! Mon fils a adoré !",
+      "rating": 5.0,
+      "date": "2022-01-17"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Ces gaufres sont bien tentantes.",
+      "rating": 5.0,
+      "date": "2021-10-26"
+    }
+  ],
   "addedAt": "2026-12-02T15:43:56Z"
 }

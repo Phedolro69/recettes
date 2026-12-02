@@ -74,5 +74,29 @@
     "Placer le moule sur une grille de refroidissement et laissez refroidir complètement avant de le découper."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 131
+  },
+  "comments": [
+    {
+      "author": "Louise",
+      "text": "J’avais des doutes sur l’utilisation du cacao en poudre mais c’est une véritable tuerie ! J’ai encore fait un malheureux ! Merci pour toutes vos super recette 🥰",
+      "rating": 5.0,
+      "date": "2022-05-18"
+    },
+    {
+      "author": "Daniel",
+      "text": "Juste la recette que je cherchais avec la poudre de cacao. Top. Je m'abonne",
+      "rating": 5.0,
+      "date": "2021-01-11"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Tu as du faire des heureux avec ce brownie !",
+      "rating": 5.0,
+      "date": "2020-11-10"
+    }
+  ],
   "addedAt": "2026-12-02T15:39:19Z"
 }

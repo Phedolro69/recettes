@@ -72,5 +72,23 @@
     "Enfourner à 200 degrés et laisser cuire entre 23 et 25 min (vérifier avec un cure dent que la pâte est bien cuite)."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 110
+  },
+  "comments": [
+    {
+      "author": "Nelly",
+      "text": "Excellent ! Tout simplement ! Ils ont fait l’unanimité familiale …phénomène rarissime !",
+      "rating": 5.0,
+      "date": "2022-02-28"
+    },
+    {
+      "author": "Alexandre",
+      "text": "Excellente recette ! Question, pour une version gluten free, que proposes-tu comme changement niveau farine ? J'ai peur des dosages sur de la farine gluten free donc les conseils d'une pro sont les bienvenus ; milles merci !",
+      "rating": 5.0,
+      "date": "2020-11-24"
+    }
+  ],
   "addedAt": "2026-12-02T15:28:17Z"
 }

@@ -48,5 +48,17 @@
     "Ajouter un filet de miel sur les feuilletés avant de servir."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 98
+  },
+  "comments": [
+    {
+      "author": "ALCAIDE",
+      "text": "Super recette, très simple, excellente avec une petite salade au vinaigre balsamique",
+      "rating": 5.0,
+      "date": "2023-07-11"
+    }
+  ],
   "addedAt": "2026-12-02T15:50:14Z"
 }

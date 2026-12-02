@@ -73,5 +73,10 @@
     "Serve & enjoy!"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 113
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:59:06Z"
 }

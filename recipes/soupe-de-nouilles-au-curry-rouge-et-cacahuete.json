@@ -119,5 +119,17 @@
     "Servez immédiatement et dégustez !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 64
+  },
+  "comments": [
+    {
+      "author": "Léa Da Lage",
+      "text": "Mais... quelle soupe incroyable ! Essayée fin août et je l'ai déjà refaite 2 fois depuis donc une pour des amies. C'est si bon ! Merci pour cette belle découverte",
+      "rating": 5.0,
+      "date": "2026-09-20"
+    }
+  ],
   "addedAt": "2026-12-02T15:59:04Z"
 }

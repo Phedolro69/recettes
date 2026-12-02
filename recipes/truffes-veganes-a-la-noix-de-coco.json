@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 12,
   "image": "https://freethepickle.fr/wp-content/uploads/2019/12/Truffes-coco-4-of-6-scaled.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 400,
@@ -51,5 +51,10 @@
     "Rouler les truffes dans la noix de coco râpées et voilà le tour est joué ! Vous pouvez les mettre au frais en attendant de les déguster."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 42
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:34:13Z"
 }

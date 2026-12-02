@@ -172,5 +172,35 @@
     "Vous pouvez la déguster froide ou la faire réchauffer au four."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 88
+  },
+  "comments": [
+    {
+      "author": "Sylt",
+      "text": "Délicieux ! Merci pour vos recettes",
+      "rating": 5.0,
+      "date": "2026-09-14"
+    },
+    {
+      "author": "MERIT",
+      "text": "Recette délicieuse qui a des saveurs surprenantes en cette saison où on cuisine beaucoup de ratatouille et autres tomates farcies. Merci pour cette recette.",
+      "rating": 5.0,
+      "date": "2025-09-04"
+    },
+    {
+      "author": "Isa",
+      "text": "Merci Natacha pour ces recettes J’ai vos deux livres et je les adore , ce soir je tente les oignons farcis . Le plus compliqué pour moi c’est l’assemblage mais je manque d’entraînement La moussaka est une tuerie , je l’ai déjà fait deux fois Isabelle",
+      "rating": 5.0,
+      "date": "2025-06-07"
+    },
+    {
+      "author": "La Couturière",
+      "text": "Une merveille !",
+      "rating": 5.0,
+      "date": "2025-01-05"
+    }
+  ],
   "addedAt": "2026-12-02T15:54:19Z"
 }

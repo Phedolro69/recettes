@@ -84,5 +84,17 @@
     "Régalez-vous !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 115
+  },
+  "comments": [
+    {
+      "author": "Stéphane",
+      "text": "Excellent !!",
+      "rating": 5.0,
+      "date": "2022-03-24"
+    }
+  ],
   "addedAt": "2026-12-02T15:46:57Z"
 }

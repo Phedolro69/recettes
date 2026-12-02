@@ -63,5 +63,35 @@
     "Versez la préparation sur votre pâte à tarte et enfournez 45-50min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 125
+  },
+  "comments": [
+    {
+      "author": "Olympe",
+      "text": "Excellente recette un peu revisitèe. Des verts de blettes ont remplacé les épinards et des graines de sesame les graines de lin. C’est toujours un plaisir de tester ces recettes toujours délicieuses. 🙏 Je referai cette quiche à n’en pas douter !",
+      "rating": 5.0,
+      "date": "2026-10-29"
+    },
+    {
+      "author": "Béa4985",
+      "text": "Délicieuse recette, préparée avec la pâte brisée à la farine de sarrasin. Merci pour ce partage et pour votre site. Recettes surprenantes, simples, rapides et peu onéreuses, elles permettent de découvrir ou redécouvrir des légumes de saison autrement. Un grand MERCI",
+      "rating": 5.0,
+      "date": "2025-11-30"
+    },
+    {
+      "author": "Monique",
+      "text": "Cette tarte a eu un franc succès auprès des copines!!! Facile à faire , j'ai cuit les des de potiron avec les épinards la veille pour plus de facilité. Merci pour vos recettes",
+      "rating": 5.0,
+      "date": "2025-11-18"
+    },
+    {
+      "author": "Mathias",
+      "text": "Excellent.",
+      "rating": 5.0,
+      "date": "2025-11-13"
+    }
+  ],
   "addedAt": "2026-12-02T16:03:38Z"
 }

@@ -111,5 +111,59 @@
     "Laisser tiédir avant de servir."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 66
+  },
+  "comments": [
+    {
+      "author": "Aurélie",
+      "text": "Recette toute douce pour l'automne et vraiment réconfortante. Pour la purée j'ai échangé le lait par de la creme de soja et un peu de beurre. Et j'ai laissé la peau du potimarron qui se mixe tres bien une fois cuite (potimarron du jardin). Merci beaucoup pour cette recette originale!!!",
+      "rating": 5.0,
+      "date": "2025-10-21"
+    },
+    {
+      "author": "Akira 28",
+      "text": "Recette facile qui donne un plat super bon !",
+      "rating": 5.0,
+      "date": "2024-10-26"
+    },
+    {
+      "author": "KMI",
+      "text": "Je l'ai fait pour les fêtes de noël, tout le monde a adoré ! Excellent",
+      "rating": 5.0,
+      "date": "2024-01-15"
+    },
+    {
+      "author": "Lucie",
+      "text": "Facile et extra !",
+      "rating": 5.0,
+      "date": "2022-11-23"
+    },
+    {
+      "author": "Kris",
+      "text": "Un régal! J’ai eu la bonne idée de prévoir de la compagnie en cuisine pour bavarder pendant la préparation :)",
+      "rating": 4.0,
+      "date": "2022-11-13"
+    },
+    {
+      "author": "thenaisy",
+      "text": "merci beaucoup pour cette recette , que je vais tester rapidement !!!",
+      "rating": 5.0,
+      "date": "2022-11-12"
+    },
+    {
+      "author": "Julie",
+      "text": "Ce parmentier a l'air délicieux et beaucoup plus léger que sa version traditionnelle !",
+      "rating": 5.0,
+      "date": "2022-11-11"
+    },
+    {
+      "author": "Bosha",
+      "text": "Fabuleuse recette, totalement en pleine saison !!! Nous sommes nombreux ce soir, ce plat sera idéal pour notre tablé, Merci pour ce parmentier, on va se régaler !!! J'aime tes recettes de Parmentier, toujours un grand succès Merci pour VOTRE ebook sur le chou-fleur, j'ADORE",
+      "rating": 5.0,
+      "date": "2022-11-11"
+    }
+  ],
   "addedAt": "2026-12-02T15:51:03Z"
 }

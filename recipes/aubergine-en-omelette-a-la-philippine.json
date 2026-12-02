@@ -48,5 +48,23 @@
     "Servir avec du riz, du ketchup et/ou de la pâte de piment."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 70
+  },
+  "comments": [
+    {
+      "author": "Rehoboth",
+      "text": "Nice recipe",
+      "rating": 5.0,
+      "date": "2023-08-06"
+    },
+    {
+      "author": "Licoeurne",
+      "text": "Quelle belle découverte! Une recette délicieuse alors que je ne suis pas fan des aubergines ( c'est pourquoi je cherche toujours de nouvelles façons de les consommer). Je referrai cette recette, c'est certain. Merci!",
+      "rating": 5.0,
+      "date": "2023-08-01"
+    }
+  ],
   "addedAt": "2026-12-02T15:53:18Z"
 }

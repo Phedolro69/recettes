@@ -90,5 +90,17 @@
     "Laissez tiédir avant de servir ! C’est très bon froid aussi !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 103
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera",
+      "text": "Sympa ces roulés de courgette...",
+      "rating": 5.0,
+      "date": "2021-06-20"
+    }
+  ],
   "addedAt": "2026-12-02T15:42:21Z"
 }

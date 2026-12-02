@@ -78,5 +78,23 @@
     "Enjoy !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 43
+  },
+  "comments": [
+    {
+      "author": "Aurore",
+      "text": "Sans doute moins aromatique qu’un bouillon qui a bien mijoté mais délicieux pour une version express ! Merci pour cette recette !",
+      "rating": 5.0,
+      "date": "2025-03-21"
+    },
+    {
+      "author": "Ana",
+      "text": "Je mange ça depuis 3 soirs d’affilé…. Est-il nécessaire d’en dire plus? Merci de nous régaler les filles!",
+      "rating": 5.0,
+      "date": "2023-04-18"
+    }
+  ],
   "addedAt": "2026-12-02T15:52:47Z"
 }

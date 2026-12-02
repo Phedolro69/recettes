@@ -85,5 +85,29 @@
     "Se conserve au frigo, jusqu’à une semaine (voire plus) sans aucun problème."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 69
+  },
+  "comments": [
+    {
+      "author": "LACOUR dit :",
+      "text": "Vous pensez que le fait de mettre des radis dans du vinaigre peut les décolorer ? mais c’est pas possible….. vous êtes vous renseignée ? A vous lire, Merci Chargement…",
+      "rating": null,
+      "date": "2023-03-17"
+    },
+    {
+      "author": "Natacha dit :",
+      "text": "Bonjour, pas sûre de comprendre le sens de votre commentaire … Chargement…",
+      "rating": null,
+      "date": "2023-04-03"
+    },
+    {
+      "author": "יונה dit :",
+      "text": "Comme faisait ma chère mère, on peut ajouter des tranches de betterave crue pour ajouter une jolie couleur rouge claire aux légumes. Chargement…",
+      "rating": null,
+      "date": "2024-11-10"
+    }
+  ],
   "addedAt": "2026-12-02T15:31:13Z"
 }

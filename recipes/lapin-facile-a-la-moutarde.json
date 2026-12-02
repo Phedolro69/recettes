@@ -93,5 +93,59 @@
     "vidéo",
     "chef damien"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 217
+  },
+  "comments": [
+    {
+      "author": "guytou",
+      "text": "Un délice et je préfère cette recette à celles ou l'on doit badigeonner le lapin de moutarde",
+      "rating": 5.0,
+      "date": "2024-03-02"
+    },
+    {
+      "author": "Mireille Basseler",
+      "text": "J'ai bien respecté c'était parfait",
+      "rating": 5.0,
+      "date": "2026-10-18"
+    },
+    {
+      "author": "Igoine",
+      "text": "Je vais la faire Dimanche",
+      "rating": 5.0,
+      "date": "2025-03-13"
+    },
+    {
+      "author": "Audrey Guiraud",
+      "text": "Viande cuite à cœur et une sauce pleine de goût. J'ai rajouté une cuillère à café de moutarde à l'ancienne pour le visuel. Un vrai délice !",
+      "rating": 5.0,
+      "date": "2024-11-06"
+    },
+    {
+      "author": "Pascal Crublé",
+      "text": "Facile et bon",
+      "rating": 4.0,
+      "date": "2024-10-29"
+    },
+    {
+      "author": "Christine Jérome",
+      "text": "un régal !",
+      "rating": 5.0,
+      "date": "2024-10-20"
+    },
+    {
+      "author": "FabriceCuisine",
+      "text": "Excellent plat et facile à réaliser, simlement je n'ai mis que deux gousses d'ail et je n'utilise pas d'huile d'olive, je trouve que c'est incompatible avec la moutarde.",
+      "rating": 5.0,
+      "date": "2024-10-16"
+    },
+    {
+      "author": "Sylvana Prever Loiri",
+      "text": "C est une recette facile et très très bonne accompagné d une purée maison super plat",
+      "rating": 5.0,
+      "date": "2024-09-29"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:06Z"
 }

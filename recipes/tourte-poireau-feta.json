@@ -109,5 +109,17 @@
     "Vous pouvez la déguster tiède ou froide."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 91
+  },
+  "comments": [
+    {
+      "author": "Kaecilia",
+      "text": "Miam ! J'ai mis en favori !!",
+      "rating": 5.0,
+      "date": "2025-03-25"
+    }
+  ],
   "addedAt": "2026-12-02T15:59:49Z"
 }

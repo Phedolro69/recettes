@@ -1,6 +1,6 @@
 {
   "id": "beignets-aux-oignons-et-aux-carottes-a-l-indienne-recette-ve",
-  "title": "Beignets aux Oignons et aux Carottes à l’Indienne (recette vegan et sans gluten)",
+  "title": "Beignets aux Oignons et aux Carottes à l’Indienne",
   "url": "https://freethepickle.fr/2021/02/22/beignets-aux-oignons-et-aux-carottes-a-lindienne-recette-vegan-et-sans-gluten/",
   "source": "freethepickle.fr",
   "prepTime": 10,
@@ -118,5 +118,41 @@
     "Une fois cuits, mettez le sur du papier absorbant. Servez rapidement avec la sauce au yaourt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 52
+  },
+  "comments": [
+    {
+      "author": "Ben",
+      "text": "Super recette ! Testée la semaine dernière, tout le monde a aimé !",
+      "rating": 5.0,
+      "date": "2021-08-31"
+    },
+    {
+      "author": "Joe",
+      "text": "Un grand succés autours de la table hier. Dé-li-cieux!",
+      "rating": 5.0,
+      "date": "2021-03-08"
+    },
+    {
+      "author": "Jessica",
+      "text": "Un vrai délice cette recette, simple et efficace . Et même mes filles qui comme la plupart des enfants ne raffolent pas des légumes ont adoré on a dû se battre pour le dernier 😅. Et la sauce ! Pareil délicieuse d'ailleurs elle a fini avec le feuilleté épinard aussi. Bravo les filles vos recettes reste toujours un vrai délice",
+      "rating": 5.0,
+      "date": "2021-03-08"
+    },
+    {
+      "author": "Arielle",
+      "text": "Complètement raté, à mon avis il manque des œufs à la recette. Les beignets se délitaient dans la wok. La prochaine fois, je les ferai à ma façon.",
+      "rating": 1.0,
+      "date": "2021-03-06"
+    },
+    {
+      "author": "Arineange",
+      "text": "Cette recette est vraiment extra, déjà parce qu'elle est facile et rapide à faire, mais en plus parce que c'est super bon ! Moi et mon chéri on se régale, merci ! :D",
+      "rating": 5.0,
+      "date": "2021-03-04"
+    }
+  ],
   "addedAt": "2026-12-02T14:50:18Z"
 }

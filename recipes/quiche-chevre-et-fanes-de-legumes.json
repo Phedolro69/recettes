@@ -55,5 +55,17 @@
     "Enfourner 50min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 69
+  },
+  "comments": [
+    {
+      "author": "Julie",
+      "text": "Super, cette quiche ! Je cherchais justement une recette anti-gaspi pour ne pas jeter mes fanes de radis. Merci pour l'astuce !",
+      "rating": 5.0,
+      "date": "2022-07-26"
+    }
+  ],
   "addedAt": "2026-12-02T15:49:26Z"
 }

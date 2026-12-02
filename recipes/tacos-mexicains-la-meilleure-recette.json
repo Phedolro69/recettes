@@ -1,6 +1,6 @@
 {
   "id": "tacos-mexicains-la-meilleure-recette",
-  "title": "Tacos mexicains : la meilleure recette",
+  "title": "Tacos mexicains",
   "url": "https://www.marmiton.org/recettes/recette_tacos-mexicains_34389.aspx",
   "source": "marmiton.org",
   "prepTime": 30,
@@ -89,5 +89,10 @@
     "tomate",
     "coulis de tomate"
   ],
+  "rating": {
+    "value": 4.6,
+    "count": 38
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:25Z"
 }

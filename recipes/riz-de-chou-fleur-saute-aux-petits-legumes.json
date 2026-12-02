@@ -91,5 +91,59 @@
     "Servir chaud !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 102
+  },
+  "comments": [
+    {
+      "author": "Coralie",
+      "text": "J'ai adoré les gaufres, je tente le riz ce midi mais aucun doutes !",
+      "rating": 5.0,
+      "date": "2024-03-02"
+    },
+    {
+      "author": "Laurence",
+      "text": "Un pur délice! Parfumé et léger! Une première pour moi sur votre site je suis enthousiasmée car c'est délicieux...nouveau...et facile ( ou très bien expliqué ) pleins d'autres recettes alléchantes a tester...",
+      "rating": 5.0,
+      "date": "2023-02-28"
+    },
+    {
+      "author": "Justine",
+      "text": "C'est super bon et ça change du traditionnel pâtes riz patates... C'est génial ! Merci !",
+      "rating": 5.0,
+      "date": "2023-01-27"
+    },
+    {
+      "author": "Stéphanie",
+      "text": "Recette originale et pleine de saveurs, au top. Cuisiner végétarien est meilleur et plus simple grâce à vos recettes géniales 🤩. Merci !!",
+      "rating": 5.0,
+      "date": "2022-09-26"
+    },
+    {
+      "author": "Sylvie Dion",
+      "text": "Vraiment vraiment bon! J’ai juste diminué l’huile de sésame de moitié! Je vais refaire surtout avec un repas aiatique! Riz chou fleur congelé biologique de Costco! Merci pour votre recette!",
+      "rating": 5.0,
+      "date": "2022-02-10"
+    },
+    {
+      "author": "Monica",
+      "text": "Recette faite déjà 2 fois et très appréciée. J'aime bien le chou fleur mais cette recette est parfaite car elle nous permet de le marier à des saveurs asiatiques et c'est original. Merci pour votre partage.",
+      "rating": 5.0,
+      "date": "2021-11-27"
+    },
+    {
+      "author": "Céline",
+      "text": "Excellentissime! J'étais un peu septique mais c'est méga bon. On dirait presque du riz et pas du chou fleur ! Bravo à vous et continuez de nous régalez avec vos super recettes 😍",
+      "rating": 5.0,
+      "date": "2021-02-19"
+    },
+    {
+      "author": "Maud",
+      "text": "Miam, aussi coloré que bon :)",
+      "rating": 5.0,
+      "date": "2021-02-11"
+    }
+  ],
   "addedAt": "2026-12-02T15:30:49Z"
 }

@@ -64,5 +64,17 @@
     "classiques",
     "entrées chaudes"
   ],
+  "rating": {
+    "value": 3.9,
+    "count": 277
+  },
+  "comments": [
+    {
+      "author": "Kodzo Pometowo",
+      "text": "750g est un grand professeur .",
+      "rating": 5.0,
+      "date": "2022-04-19"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:01Z"
 }

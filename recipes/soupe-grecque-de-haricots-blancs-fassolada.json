@@ -68,5 +68,41 @@
     "Se déguste avec un filet d’huile d’olive frais et de la fêta !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 43
+  },
+  "comments": [
+    {
+      "author": "Guillaume",
+      "text": "Simple, nourrissant et délicieux",
+      "rating": 5.0,
+      "date": "2024-06-11"
+    },
+    {
+      "author": "Louise",
+      "text": "Très santé…cependant, on ne parle pas d’assaisonnements…Quelle épice ajouteriez-vous pour plus de goût?",
+      "rating": 5.0,
+      "date": "2023-12-14"
+    },
+    {
+      "author": "Carole",
+      "text": "Cet plat est excellent, simple,sain et très bon depuis je la fait régulièrement. Merci de l'avoir partager 😊",
+      "rating": 5.0,
+      "date": "2023-11-24"
+    },
+    {
+      "author": "Gwendoline",
+      "text": "Bonjour, je suis en train de faire la recette mais je trouve que ça ne ressemble pas à la photo 🤭 qu'est ce qui est noir chez vous s'il vous plaît ? Il n'y a aucune herbe ou épices ?",
+      "rating": 5.0,
+      "date": "2023-03-19"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Cette soupe n'est pas pour me déplaire.",
+      "rating": 4.0,
+      "date": "2022-01-27"
+    }
+  ],
   "addedAt": "2026-12-02T15:46:15Z"
 }

@@ -8,7 +8,7 @@
   "totalTime": 25,
   "servings": 30,
   "image": "https://freethepickle.fr/wp-content/uploads/2018/12/Biscuits-vegan-noel-3-of-5.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 220,
@@ -80,5 +80,10 @@
     "Les biscuits se conservent plusieurs jours dans une boîte hermétique."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 160
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:29:33Z"
 }

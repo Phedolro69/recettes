@@ -60,5 +60,35 @@
     "Servir bien frais !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 190
+  },
+  "comments": [
+    {
+      "author": "Schuurbiers Anne-Marie",
+      "text": "Facile à préparer excellent et très frais, une façon différente de consommer les courgettes du jardin !!!",
+      "rating": 5.0,
+      "date": "2025-07-13"
+    },
+    {
+      "author": "AUDEOUD",
+      "text": "Excellente salade: fraicheur, et assaisonnement original",
+      "rating": 5.0,
+      "date": "2025-06-28"
+    },
+    {
+      "author": "Louisette",
+      "text": "très facile à réaliser, délicieuse et rafraîchissante, parfait en plein été Merci pour cette recette",
+      "rating": 5.0,
+      "date": "2024-08-01"
+    },
+    {
+      "author": "Miia",
+      "text": "C'est délicieux ! Et tellement simple !",
+      "rating": 5.0,
+      "date": "2021-08-02"
+    }
+  ],
   "addedAt": "2026-12-02T15:31:40Z"
 }

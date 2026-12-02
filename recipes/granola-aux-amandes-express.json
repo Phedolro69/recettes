@@ -58,5 +58,17 @@
     "Vous pouvez conserver le granola plusieurs semaines dans un bocal fermé."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 62
+  },
+  "comments": [
+    {
+      "author": "Mathilde",
+      "text": "Une recette au top ! Facile à faire et rapide, ça fait déjà plusieurs fois que je la fais et c’est toujours un plaisir le matin de prendre ce granola au petit déjeuner !",
+      "rating": 5.0,
+      "date": "2023-06-05"
+    }
+  ],
   "addedAt": "2026-12-02T15:49:03Z"
 }

@@ -22,8 +22,8 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "pièces poireaux"
+      "unit": "pièce",
+      "name": "poireaux"
     },
     {
       "qty": 500,
@@ -32,8 +32,8 @@
     },
     {
       "qty": 8,
-      "unit": "",
-      "name": "pièces œuf"
+      "unit": "pièce",
+      "name": "œuf"
     },
     {
       "qty": 2,
@@ -43,5 +43,7 @@
   ],
   "steps": [],
   "tags": [],
+  "rating": null,
+  "comments": [],
   "addedAt": "2026-12-02T10:43:42Z"
 }

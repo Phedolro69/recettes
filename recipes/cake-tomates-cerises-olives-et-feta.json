@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 1,
   "image": "https://freethepickle.fr/wp-content/uploads/2022/08/Cake-tomates-cerises-feta-olive-2-of-2.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 200,
@@ -73,5 +73,17 @@
     "Laisser refroidir avant de couper."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 120
+  },
+  "comments": [
+    {
+      "author": "Julie, des Petits Plats Faciles",
+      "text": "Fan de cake salé... présente 👋 La recette a l'air tellement simple et délicieuse... Le parfum dans la cuisine doit être dingue aussi 😍 Merci pour cette recette !",
+      "rating": 5.0,
+      "date": "2022-08-04"
+    }
+  ],
   "addedAt": "2026-12-02T15:49:33Z"
 }

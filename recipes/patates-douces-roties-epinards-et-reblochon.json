@@ -66,5 +66,17 @@
     "Déguster chaud !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 126
+  },
+  "comments": [
+    {
+      "author": "carole dit :",
+      "text": "je vais tester demain, quel poids pour 2 patates douces? Chargement…",
+      "rating": null,
+      "date": "2025-11-03"
+    }
+  ],
   "addedAt": "2026-12-02T15:52:33Z"
 }

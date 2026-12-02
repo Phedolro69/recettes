@@ -68,5 +68,17 @@
     "Ajoutez le vert des cébettes. Servez immédiatement !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 97
+  },
+  "comments": [
+    {
+      "author": "Elodie F",
+      "text": "Merci pour cette recette. Simple, rapide, efficace. Nous nous sommes régalés !!",
+      "rating": 5.0,
+      "date": "2023-09-27"
+    }
+  ],
   "addedAt": "2026-12-02T15:54:32Z"
 }

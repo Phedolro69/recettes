@@ -113,5 +113,17 @@
     "Mettez les faux gras à figer au frais. Laissez les figer toute une nuit !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 136
+  },
+  "comments": [
+    {
+      "author": "Sarah",
+      "text": "Bonjour, Merci pour cette recette, je pense la tester ce Noël!! Peut on remplacer le miso blanc par du brun? Merci et joyeuses fêtes!",
+      "rating": 5.0,
+      "date": "2023-12-22"
+    }
+  ],
   "addedAt": "2026-12-02T15:44:42Z"
 }

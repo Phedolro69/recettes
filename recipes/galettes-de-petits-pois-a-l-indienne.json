@@ -80,5 +80,23 @@
     "Hachez finement la coriandre (feuilles et tiges). Mélangez tous les ingrédients. La sauce sera meilleure si vous la préparez un peu en avance."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 78
+  },
+  "comments": [
+    {
+      "author": "Lucie",
+      "text": "J'ai du rater un truc parce que mon mélange n'a jamais formé de galettes cohésives... Le goût est bon mais je me suis retrouvée avec de la charpie.",
+      "rating": 3.0,
+      "date": "2026-05-18"
+    },
+    {
+      "author": "helene",
+      "text": "Excellente recette! J'ai voulu faire une seule grande galette pour toute la famille, mal m'en a pris, mais en petites parts, c'est parfait.",
+      "rating": 5.0,
+      "date": "2024-07-08"
+    }
+  ],
   "addedAt": "2026-12-02T15:56:19Z"
 }

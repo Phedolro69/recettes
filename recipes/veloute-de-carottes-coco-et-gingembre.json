@@ -71,5 +71,10 @@
     "Bon app !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 86
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:59:24Z"
 }

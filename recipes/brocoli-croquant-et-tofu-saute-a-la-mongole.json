@@ -105,5 +105,23 @@
     "Servez avec du riz et un peu de sésame."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 49
+  },
+  "comments": [
+    {
+      "author": "Elise",
+      "text": "La recette qui m'a fait aimer le tofu, merci !",
+      "rating": 5.0,
+      "date": "2024-11-14"
+    },
+    {
+      "author": "Odrade",
+      "text": "Merci ! Ca a l'air super-bon, je vais essayer (même si mon mari fuit à l'évocation du tofu...).",
+      "rating": 3.0,
+      "date": "2024-03-14"
+    }
+  ],
   "addedAt": "2026-12-02T15:55:23Z"
 }

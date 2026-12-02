@@ -67,5 +67,17 @@
     "Et voilà!"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 65
+  },
+  "comments": [
+    {
+      "author": "Arineange",
+      "text": "Pas compliqué à faire, et tellement satisfaisant pour les papilles ! J'ai craqué pour le goût des champignons caramélisés. Pour les fanes, j'ai testé avec des fanes de carottes, de radis et de navets. Encore une recette qui nous a régalés, merci !",
+      "rating": 5.0,
+      "date": "2020-11-18"
+    }
+  ],
   "addedAt": "2026-12-02T15:36:08Z"
 }

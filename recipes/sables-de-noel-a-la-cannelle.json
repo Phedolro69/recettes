@@ -8,7 +8,7 @@
   "totalTime": 25,
   "servings": 8,
   "image": "https://static.750g.com/images/1200-675/105625afa4f9da985f22abcb29551447/sables-de-noel-a-la-cannelle-r45509.png",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 250,
@@ -70,6 +70,60 @@
     "gâteaux",
     "desserts",
     "gourmandises"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 198
+  },
+  "comments": [
+    {
+      "author": "Martin Brunle",
+      "text": "J’ai créé un compte juste pour mettre ce commentaire. Biscuits fades aucune saveur à la cannelle et absolument pas sucrés. On a l’impression de manger des biscuits saveur…. farine…",
+      "rating": 1.0,
+      "date": "2024-12-26"
+    },
+    {
+      "author": "Annie-Claude Leriche",
+      "text": "Excellent",
+      "rating": 5.0,
+      "date": "2024-12-14"
+    },
+    {
+      "author": "Namlouu",
+      "text": "J'adore ! J'en fais des heureux ! Merci beaucoup !",
+      "rating": 5.0,
+      "date": "2024-01-18"
+    },
+    {
+      "author": "Namlouu",
+      "text": "J'adore ! J'en fais des heureux ! Merci beaucoup !",
+      "rating": 5.0,
+      "date": "2024-01-18"
+    },
+    {
+      "author": "Roxane PARENT",
+      "text": "Manque de sucre et de cannelle. je les trouve fade",
+      "rating": 2.0,
+      "date": "2023-12-10"
+    },
+    {
+      "author": "stacy",
+      "text": "Très bon !",
+      "rating": 5.0,
+      "date": "2023-05-25"
+    },
+    {
+      "author": "Christelle Dos Santos",
+      "text": "recette très sympa, néanmoins je rajoute 1 cc d'épices de Noël en plus de la cannelle. la recette telle qu'elle me donne 22 sablés. ils sont bons , je rajoute un glaçage dessus et tout le monde est tjr ravi",
+      "rating": 5.0,
+      "date": "2022-12-20"
+    },
+    {
+      "author": "Chantal",
+      "text": "super",
+      "rating": 5.0,
+      "date": "2022-12-05"
+    }
   ],
   "addedAt": "2026-12-02T14:54:49Z"
 }

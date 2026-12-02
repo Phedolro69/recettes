@@ -82,5 +82,23 @@
     "Le petit plus : faites une huile au basilic ! Un petit filet de cette huile infusée apportera une touche originale et parfumée à ce risotto."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 124
+  },
+  "comments": [
+    {
+      "author": "Nathalie",
+      "text": "C'est super bon 😋 merci pour la recette 😊 j'ai remplacé la ricotta par du yogourt au soja. Je cherche à remplacer le parmesan par une alternative vegan, tu aurais une idée par quoi remplacer le parmesan pour en faire un risotto vegan ?",
+      "rating": 5.0,
+      "date": "2025-04-14"
+    },
+    {
+      "author": "Maud",
+      "text": "Délicieux !",
+      "rating": 5.0,
+      "date": "2020-07-05"
+    }
+  ],
   "addedAt": "2026-12-02T15:24:58Z"
 }

@@ -78,5 +78,17 @@
   ],
   "steps": [],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 120
+  },
+  "comments": [
+    {
+      "author": "Jessica",
+      "text": "Délicieux 😍 j'ai suivi la recette du guacamole tout aussi délicieux 🤞🏼 merci",
+      "rating": 5.0,
+      "date": "2020-08-03"
+    }
+  ],
   "addedAt": "2026-12-02T15:27:11Z"
 }

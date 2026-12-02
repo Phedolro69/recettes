@@ -8,7 +8,7 @@
   "totalTime": 5,
   "servings": 6,
   "image": "https://static.750g.com/images/1200-675/9be534f160fa17b8b5db9ffb441cf769/adobestock-310061466.jpeg",
-  "category": "soupe",
+  "category": "boisson",
   "ingredients": [
     {
       "qty": 1,
@@ -43,5 +43,10 @@
     "prosecco",
     "boissons apéritives"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 19
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:55:14Z"
 }

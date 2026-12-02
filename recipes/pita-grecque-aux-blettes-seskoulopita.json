@@ -75,5 +75,23 @@
     "Laissez tiédir avant de servir."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 52
+  },
+  "comments": [
+    {
+      "author": "marie",
+      "text": "Délicieux !! j'ai fait cette recette hier soir, en mode désespérée pour utiliser la botte de blettes reçue à l'AMAP (on aime pas trop ça à la maison).... On a adoré ! Merci pour cette excellente recette :)",
+      "rating": 5.0,
+      "date": "2026-02-17"
+    },
+    {
+      "author": "Anik",
+      "text": "Avec les blettes de l'Amap et plein de bonnes herbes (j'ai ajouté du basilic) c'est carrément excellent !!!",
+      "rating": 5.0,
+      "date": "2025-05-26"
+    }
+  ],
   "addedAt": "2026-12-02T16:01:14Z"
 }

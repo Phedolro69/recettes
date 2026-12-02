@@ -71,5 +71,23 @@
     "Servez vos linguines à la crème de brocolis en les saupoudrant de noix concassées."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 92
+  },
+  "comments": [
+    {
+      "author": "Cecile",
+      "text": "Super bon! Bonne recette pour faire manger des légumes aux enfants 😁",
+      "rating": 5.0,
+      "date": "2023-12-10"
+    },
+    {
+      "author": "Aurore",
+      "text": "Cette recette est délicieuse, merci !!",
+      "rating": 5.0,
+      "date": "2023-11-19"
+    }
+  ],
   "addedAt": "2026-12-02T15:43:18Z"
 }

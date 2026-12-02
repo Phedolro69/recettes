@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 12,
   "image": "https://freethepickle.fr/wp-content/uploads/2025/05/Financiers-fruits-rouges-6-of-6.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 50,
@@ -63,5 +63,10 @@
     "Sortir du four et laisser refroidir pendant 30 min, puis démouler délicatement et déposer sur une grille de refroidissement."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 117
+  },
+  "comments": [],
   "addedAt": "2026-12-02T16:01:29Z"
 }

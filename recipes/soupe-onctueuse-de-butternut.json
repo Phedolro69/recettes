@@ -64,5 +64,23 @@
     "750green",
     "soupe au potiron"
   ],
+  "rating": {
+    "value": 4.5,
+    "count": 203
+  },
+  "comments": [
+    {
+      "author": "Enzo Liliana-Rose",
+      "text": "très facile à réaliser et vraiment très bonne on a adoré cette soupe j'en referai avec plaisir.",
+      "rating": 5.0,
+      "date": "2025-01-25"
+    },
+    {
+      "author": "Florence Albrecht",
+      "text": "Excellente !",
+      "rating": 5.0,
+      "date": "2022-10-07"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:02Z"
 }

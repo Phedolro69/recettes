@@ -136,5 +136,29 @@
     "Servez avec des spaghettis ou l’accompagnement de votre choix !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.7,
+    "count": 63
+  },
+  "comments": [
+    {
+      "author": "Sophie",
+      "text": "J'ai testé cette recette de boulettes (je n'ai pas fait cette recette de sauce tomate) hier, et c'était tout simplement délicieux! Mes invités (non-végétariens) se sont tous régalés. Je recommande vivement. Merci pour ces belles idées!",
+      "rating": 5.0,
+      "date": "2021-01-15"
+    },
+    {
+      "author": "Cécile Herramhof",
+      "text": "Merci, c'est une belle recette, les boulettes : un incontournable ! Je cuisine toujours au pif niveau quantité et du coup il est rare d'obtenir la texture idéale... Bon je vais peut-être enfin suivre une recette (la tienne !) et m'en faire un basic. J'adore les champignons et les lentilles corail, et puis les boulettes semblent avoir une très bonne tenue. Le secret d'une bonne sauce tomate est de la laisser mijoter et réduire longtemps... Alors oui ça prend du temps mais c'est tellement meilleur ! Hâte de voir tes astuces dans un article dédié ;)",
+      "rating": 4.0,
+      "date": "2020-12-30"
+    },
+    {
+      "author": "Bozu",
+      "text": "It's amazing, I also made dumplings on Christmas Day. It was delicious ... Who doesn't like dumplings? I will test them which are very appetizing! But I couldn't make them in tomato sauce, because we're not fans, other than fresh tomatoes. Of course, this is not the season ... Do you have an idea to replace this beautiful tomato sauce? Thank you for this recipe, and I wish you a Happy New Year",
+      "rating": 5.0,
+      "date": "2020-12-28"
+    }
+  ],
   "addedAt": "2026-12-02T15:40:01Z"
 }

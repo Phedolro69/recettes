@@ -118,5 +118,17 @@
     "Vous pouvez servir les rôtis avec l’accompagnement de votre choix !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 60
+  },
+  "comments": [
+    {
+      "author": "laura",
+      "text": "C'est une idée merveilleuse ! C'est un trompe l'œil magnifique pour les fêtes de fin d'année quand on est végétarien. Personnellement, je dois éviter le gluten. Je me demandais si les flocons d'avoine pouvaient être remplacés par des flocons de riz ? Votre recette a été un tel coup de cœur que j'ai décidé d'en parler sur un de mes articles pour préparer un repas de fête de Noël végétarien. Merci pour ce beau travail !",
+      "rating": 5.0,
+      "date": "2023-12-13"
+    }
+  ],
   "addedAt": "2026-12-02T15:45:01Z"
 }

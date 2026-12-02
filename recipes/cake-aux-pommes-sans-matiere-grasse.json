@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": null,
   "image": "https://freethepickle.fr/wp-content/uploads/2022/10/Cake-pomme-amande-sans-MG-3-of-6.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 140,
@@ -74,5 +74,17 @@
     "Laisser refroidir avant de couper."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 41
+  },
+  "comments": [
+    {
+      "author": "Anock",
+      "text": "Oui je viens de la réaliser, j'ai juste remplacé les pommes par des poires et ajouter 1 oeuf de plus. Cette recette est excellente !",
+      "rating": 5.0,
+      "date": "2025-08-25"
+    }
+  ],
   "addedAt": "2026-12-02T15:50:40Z"
 }

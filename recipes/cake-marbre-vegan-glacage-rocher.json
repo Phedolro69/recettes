@@ -126,5 +126,35 @@
     "Placer le cake au réfrigérateur pour solidifier le glaçage. Vous obtiendrez un glaçage bien croquant ! Enfin, découper, admirer et dévorer !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 89
+  },
+  "comments": [
+    {
+      "author": "Goerig michele dit :",
+      "text": "Bonsoir, Pourriez cous me dire si je peux remplacer le yogourt brasse a la noix de coco par un yogourt nature. Merci pour votre réponse Bonne soiree M.goerig Chargement…",
+      "rating": null,
+      "date": "2021-02-28"
+    },
+    {
+      "author": "Daniela dit :",
+      "text": "Oui bien sûr vous pouvez remplacer le yaourt au lait de coco par un autre produit laitier végétal (si vous souhaitez que la recette reste végane). En soit le yaourt n’est pas à la noix de coco mais au lait de coco… mon wording n’est peut être pas bon sur l’article… je vais modifier ça ! Merci 😉 Chargement…",
+      "rating": null,
+      "date": "2021-03-04"
+    },
+    {
+      "author": "Sophie HC dit :",
+      "text": "Il vaut mieux éviter l’utilisation de sacs poubelle pour les contacts alimentaires car la plupart sont traités avec des insecticides… Cette recette a l’air super, je vais l’essayer, merci ! Chargement…",
+      "rating": null,
+      "date": "2021-03-16"
+    },
+    {
+      "author": "Daniela dit :",
+      "text": "Oh bah merci, c’est bon à savoir, je vais corriger ça dans mon article ! Chargement…",
+      "rating": null,
+      "date": "2021-03-19"
+    }
+  ],
   "addedAt": "2026-12-02T15:40:40Z"
 }

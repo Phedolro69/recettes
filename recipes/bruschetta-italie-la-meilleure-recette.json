@@ -1,6 +1,6 @@
 {
   "id": "bruschetta-italie-la-meilleure-recette",
-  "title": "Bruschetta (Italie) : la meilleure recette",
+  "title": "Bruschetta (Italie)",
   "url": "https://www.marmiton.org/recettes/recette_bruschetta-italie_11272.aspx",
   "source": "marmiton.org",
   "prepTime": 15,
@@ -49,5 +49,10 @@
     "huile d'olive",
     "sel"
   ],
+  "rating": {
+    "value": 4.3,
+    "count": 53
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:24Z"
 }

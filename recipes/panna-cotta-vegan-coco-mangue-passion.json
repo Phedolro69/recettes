@@ -62,5 +62,17 @@
     "Verser la compotée de fruits sur les panna cotta, laisser reposer au frais jusqu’au moment de servir."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 92
+  },
+  "comments": [
+    {
+      "author": "Béatrice Samson",
+      "text": "Cette recette est délicieuse et très légère. J'adore la panacotta et cette version légère et parfumée est parfaite",
+      "rating": 5.0,
+      "date": "2026-01-27"
+    }
+  ],
   "addedAt": "2026-12-02T15:30:10Z"
 }

@@ -70,5 +70,29 @@
     "Optionnel : badigeonner le cake de miel pour lui donner un aspect brillant."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 75
+  },
+  "comments": [
+    {
+      "author": "Céline",
+      "text": "Bonjour, J'ai fais pour la 1ere fois la semaine dernière, une vrai TUERIE ! Plus on attend pour le manger, meilleur il est ! Je l'ai refait aujourd'hui pour le jour de l'an ... et là catastrophe... j'ai mis compote de pomme poire au lieu de pomme ! Est ce un souci ou pas ?",
+      "rating": 5.0,
+      "date": "2024-12-25"
+    },
+    {
+      "author": "LEA",
+      "text": "Bonjour j'ai testé cette recette hier et c'etait juste EXELLENT merci beaucoup ! un vrai délice ! j'ai en revanche une petite question : pouvons nous remplacer le sucre de palmier par du sucre de coco ? Bonne journée",
+      "rating": 5.0,
+      "date": "2023-01-09"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Superbe ton pain d'épices !",
+      "rating": 5.0,
+      "date": "2021-12-15"
+    }
+  ],
   "addedAt": "2026-12-02T15:45:27Z"
 }

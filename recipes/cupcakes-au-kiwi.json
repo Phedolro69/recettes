@@ -8,7 +8,7 @@
   "totalTime": 45,
   "servings": 12,
   "image": "https://freethepickle.fr/wp-content/uploads/2019/01/Cupcakes-kiwi-6-of-6-scaled.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 180,
@@ -91,5 +91,10 @@
     "Garnir le glaçage d’une petite tranche de kiwi bien frais !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 121
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:29:54Z"
 }

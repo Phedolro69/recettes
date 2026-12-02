@@ -64,5 +64,29 @@
     "Sortir du four et laisser refroidir 20 min puis démouler délicatement la brioche et la déposer sur une grille jusqu’à refroidissement complet."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 58
+  },
+  "comments": [
+    {
+      "author": "MJ",
+      "text": "Voilà, recette testée et approuvée, elle est parfaite !",
+      "rating": 5.0,
+      "date": "2020-10-11"
+    },
+    {
+      "author": "Christelle",
+      "text": "Bravo pour cette brioche 4 couleurs, elle est superbe !! Et terriblement tentante !!",
+      "rating": 5.0,
+      "date": "2020-09-24"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Magnifique ta brioche !",
+      "rating": 5.0,
+      "date": "2020-09-11"
+    }
+  ],
   "addedAt": "2026-12-02T15:38:23Z"
 }

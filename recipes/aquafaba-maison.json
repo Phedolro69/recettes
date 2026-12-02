@@ -31,5 +31,17 @@
     "L'aquafaba est prête à l’emploi ou peut se conserver au frais 1 semaine ou jusqu’à 2 mois au congélateur."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 106
+  },
+  "comments": [
+    {
+      "author": "Sabrina",
+      "text": "Bonjour ! Merci pour cette super recette toute simple grâce à laquelle je vais pouvoir faire des mousses au chocolat ! Petite question : je n’ai pas de cocotte minute… combien de temps approx dois je faire cuire les pois chiches ? Merci d’avance !",
+      "rating": 5.0,
+      "date": "2023-03-15"
+    }
+  ],
   "addedAt": "2026-12-02T15:46:26Z"
 }

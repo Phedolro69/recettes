@@ -81,5 +81,17 @@
     "Sortir du four et laisser refroidir (ou au moins tiédir) avant de déguster."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 34
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera",
+      "text": "Sympa ce crumble...",
+      "rating": 4.0,
+      "date": "2022-06-12"
+    }
+  ],
   "addedAt": "2026-12-02T15:48:24Z"
 }

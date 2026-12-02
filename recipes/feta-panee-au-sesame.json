@@ -50,5 +50,17 @@
     "Servir avec un filet de miel."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 33
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera",
+      "text": "Terriblement sympathique cette feta panée.",
+      "rating": 5.0,
+      "date": "2022-09-04"
+    }
+  ],
   "addedAt": "2026-12-02T15:50:01Z"
 }

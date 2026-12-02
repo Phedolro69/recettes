@@ -53,5 +53,29 @@
     "Enfourner 15-18 min. A déguster à la sortie du four (enfin 5 à 10 min après, sinon on risque de se brûler) !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 71
+  },
+  "comments": [
+    {
+      "author": "France",
+      "text": "Très facile à faire et surtout très bon .",
+      "rating": 5.0,
+      "date": "2021-12-17"
+    },
+    {
+      "author": "Laurence",
+      "text": "J'ai testé cette recette aujourd'hui et vraiment c'est délicieux ! j'en referai régulièrement pour les apéros merci :)",
+      "rating": 5.0,
+      "date": "2021-11-11"
+    },
+    {
+      "author": "Isabelle",
+      "text": "Merci pour cette recette, nous nous sommes régalés ! Très facile et très goûteuse ! Un régal",
+      "rating": 5.0,
+      "date": "2020-12-11"
+    }
+  ],
   "addedAt": "2026-12-02T15:29:24Z"
 }

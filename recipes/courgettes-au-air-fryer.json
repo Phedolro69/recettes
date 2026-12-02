@@ -58,5 +58,47 @@
     "légumes grillés",
     "air fryer"
   ],
+  "rating": {
+    "value": 4.6,
+    "count": 24
+  },
+  "comments": [
+    {
+      "author": "Aléane STEVENS",
+      "text": "Dommage que les ingrédients ne soient pas les mêmes que dans la recette ça n'aide pas trop au suivi",
+      "rating": 3.0,
+      "date": "2025-09-16"
+    },
+    {
+      "author": "Frederic Payraudeau",
+      "text": "Tempd de cuisson complètement fantaisiste, ça marche peut-être avec des cubes de courgettes de 5 mm de côté, mais avec des rondelles fines il faut au moins 20 mn, pas 10.",
+      "rating": 1.0,
+      "date": "2026-05-04"
+    },
+    {
+      "author": "Claude Veziau",
+      "text": "Les courgettes ont gardez leur craquant et leur goût",
+      "rating": 5.0,
+      "date": "2025-08-05"
+    },
+    {
+      "author": "Petra Pennont",
+      "text": "Facile rapide et encore croquant",
+      "rating": 5.0,
+      "date": "2025-01-17"
+    },
+    {
+      "author": "Aline FENOUL",
+      "text": "facile rapide et bien bon",
+      "rating": 5.0,
+      "date": "2024-09-08"
+    },
+    {
+      "author": "Nathalie Rafaitin",
+      "text": "J’accompagne avec du riz blanc",
+      "rating": 5.0,
+      "date": "2024-07-30"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:13Z"
 }

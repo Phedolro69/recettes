@@ -56,5 +56,17 @@
     "Mélangez tous les ingrédients de la vinaigrette et ajoutez la au saladier juste avant de servir !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 51
+  },
+  "comments": [
+    {
+      "author": "Elisabeth",
+      "text": "On adore! Une vraie révélation pour nous,",
+      "rating": 5.0,
+      "date": "2023-09-10"
+    }
+  ],
   "addedAt": "2026-12-02T15:42:43Z"
 }

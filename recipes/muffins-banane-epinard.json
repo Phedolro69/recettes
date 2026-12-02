@@ -71,5 +71,41 @@
     "Les muffins se conservent dans un récipient hermétique au réfrigérateur pendant 3 à 5 jours. Vous pouvez les consommer froids ou légèrement réchauffés."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 84
+  },
+  "comments": [
+    {
+      "author": "Meunier",
+      "text": "Très bon mais pareil ça ressemble à des petits flans. Il doit manquer la levure à la liste des ingrédients.",
+      "rating": 3.0,
+      "date": "2024-04-09"
+    },
+    {
+      "author": "Floriane",
+      "text": "Le goût était bon (bien qu'un peu trop sucré, je pense qu'on pourrait mettre moitié moins de sirop d'érable) mais la consistence n'allait pas du tout :( Ils n'ont pas du tout levé et ressemblaient à des mini flans, malgré avoir suivi la recette à la lettre...",
+      "rating": 3.0,
+      "date": "2024-03-07"
+    },
+    {
+      "author": "Christelle",
+      "text": "La couleur, les ingrédients et la texture de ces muffins m'ont donné envie de les tester !! Ils sont très bons...mon homme et moi aimons beaucoup ! Et pour les personnes qui seraient sceptiques, on ne sent pas du tout le goût des épinards ! Le fait de prendre des épinards surgelés en branches n'a, je pense, pas changé le goût de ces muffins. J'ai voulu utiliser de la farine semi-complète (T110), ça a rendu la texture un peu plus compacte. Je réessaierai avec de la T45 ou 55. Merci pour cette recette originale !",
+      "rating": 5.0,
+      "date": "2020-09-24"
+    },
+    {
+      "author": "thenaisy",
+      "text": "coucou top comme recette pour un brunch, on mange des fruits et des légumes verts en même temps, j'adore, je vais tester ! bisous les filles",
+      "rating": 5.0,
+      "date": "2020-09-23"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Ces muffins ne sont pas pour me déplaire...",
+      "rating": 5.0,
+      "date": "2020-09-22"
+    }
+  ],
   "addedAt": "2026-12-02T15:38:29Z"
 }

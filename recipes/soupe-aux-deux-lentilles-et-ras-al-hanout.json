@@ -115,5 +115,17 @@
     "Avant de servir, salez et ajoutez la coriandre et le persil haché."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 89
+  },
+  "comments": [
+    {
+      "author": "Nato",
+      "text": "Délicieuse !",
+      "rating": 5.0,
+      "date": "2025-10-25"
+    }
+  ],
   "addedAt": "2026-12-02T15:55:19Z"
 }

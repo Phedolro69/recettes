@@ -50,5 +50,35 @@
     "Finalement, pour les faire cuire, faites bouillir un grand volume d’eau avec un peu de sel et mettez-y les tagliatelles. La cuisson est rapide. Une fois que les tagliatelles remontent à la surface, sortez en une pour tester la cuisson. Quand vous êtes satisfaits, égouttez les ! Et voilà !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 86
+  },
+  "comments": [
+    {
+      "author": "Delicious cuisine",
+      "text": "super bon et super cool merci de partager avec nous cette recette",
+      "rating": 4.0,
+      "date": "2026-06-03"
+    },
+    {
+      "author": "Leonie",
+      "text": "Bonjour, j'ai laissé sécher mes pâtes pendant la nuit en nid pour pouvoir les conserver et ce matin elles étaient dur, donc impossible de les démêler ou autre. Si je les mets dans l'eau en forme de nid et dures, cela cuira ou se cassera ?",
+      "rating": 4.0,
+      "date": "2022-05-22"
+    },
+    {
+      "author": "sohava jocy",
+      "text": "super",
+      "rating": 5.0,
+      "date": "2021-06-22"
+    },
+    {
+      "author": "Greg",
+      "text": "Bonjour, Pour conserver vos pâtes fraiches, laissez les sécher pendant 24h avant de les mettre dans un récipient hermétique. Pour ma part, j'accélère le processus en les séchant 2h a l'air libre et 2h dans un four à 60° avec la porte légèrement ouverte. Bon app... :-)",
+      "rating": 4.0,
+      "date": "2021-05-09"
+    }
+  ],
   "addedAt": "2026-12-02T15:35:33Z"
 }

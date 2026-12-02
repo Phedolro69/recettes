@@ -81,5 +81,59 @@
     "Servez avec du pain !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 116
+  },
+  "comments": [
+    {
+      "author": "Lola",
+      "text": "un regal merci!",
+      "rating": 5.0,
+      "date": "2026-11-03"
+    },
+    {
+      "author": "Oui",
+      "text": "Excellent! Merci pour cette délicieuse recette 😋",
+      "rating": 5.0,
+      "date": "2026-02-12"
+    },
+    {
+      "author": "Griet",
+      "text": "Super bon. Une super recette pour faire manger des blettes (et les haricots !!!) à toute la famille. Une de mes recettes de blettes préfère !",
+      "rating": 5.0,
+      "date": "2025-12-02"
+    },
+    {
+      "author": "Mandarine",
+      "text": "C'est très bon, mais les quantités sont un peu justes pour 4, et comme les blettes réduisent beaucoup on peut en mettre deux fois plus en proportion sans problème.",
+      "rating": 5.0,
+      "date": "2025-10-19"
+    },
+    {
+      "author": "Alex",
+      "text": "Excellente recette comme toujours !",
+      "rating": 5.0,
+      "date": "2025-03-28"
+    },
+    {
+      "author": "Nina",
+      "text": "C'était si bon ! Merci pour la recette, je ne savais pas trop quoi faire avec les blettes que j'ai reçu à l'AMAP, je ne regrette pas d'avoir essayé ! J'ai hâte d'en avoir à nouveau pour essayer les autres recettes qui ont l'air super aussi.",
+      "rating": 5.0,
+      "date": "2025-01-25"
+    },
+    {
+      "author": "Chloé",
+      "text": "Recette réalisée ce soir car je cherchais une alternative à la délicieuse omelette aux blettes. Quel déliiiiiiice miam miam.",
+      "rating": 5.0,
+      "date": "2024-05-03"
+    },
+    {
+      "author": "Louis",
+      "text": "Super recette qui m'a fait découvrir les blettes. Nous l'avons fait avec de la semoule c'était top !",
+      "rating": 5.0,
+      "date": "2024-04-08"
+    }
+  ],
   "addedAt": "2026-12-02T15:55:29Z"
 }

@@ -17,8 +17,8 @@
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce salade"
+      "unit": "pièce",
+      "name": "salade"
     },
     {
       "qty": 1600,
@@ -32,8 +32,8 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "pièces ail"
+      "unit": "pièce",
+      "name": "ail"
     },
     {
       "qty": 2,
@@ -60,5 +60,7 @@
     "N'attendez pas une seconde de plus, servez la truffade bien chaude et dégustez aussitôt ! Accompagnez de la salade assaisonnée d'huile d'olive et du vinaigre de votre choix (cf. quantités)."
   ],
   "tags": [],
+  "rating": null,
+  "comments": [],
   "addedAt": "2026-12-02T10:43:31Z"
 }

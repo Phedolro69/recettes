@@ -83,5 +83,47 @@
     "Servez avec un filet de jus de citron et un filet d’huile d’olive."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 42
+  },
+  "comments": [
+    {
+      "author": "Griet",
+      "text": "Super bon. Un chou qui fait des muracles...tout le monde a adoré!!!",
+      "rating": 5.0,
+      "date": "2026-02-06"
+    },
+    {
+      "author": "sizka",
+      "text": "Super cette recette. Merci. très simple et rapide à faire avec des légumes de saison. Une recette à petit budget et délicieuse.",
+      "rating": 5.0,
+      "date": "2025-01-29"
+    },
+    {
+      "author": "sizka",
+      "text": "Un délice cette soupe et ultra simple à faire . En terme de budget: plus que raisonnable et avec des légumes de saison. Merci",
+      "rating": 5.0,
+      "date": "2025-01-29"
+    },
+    {
+      "author": "Lucie",
+      "text": "Top ! un peu trop de chou (1/2 d un gros ou d’un petit 🤓) ou bien pas assez d eau ont donné une potée copieuse certes mais qui a eu du succès !",
+      "rating": 4.0,
+      "date": "2022-01-13"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Cette chouette soupe me plait bien...",
+      "rating": 5.0,
+      "date": "2021-12-26"
+    },
+    {
+      "author": "Bosha",
+      "text": "J'adore ces soupes qui ne sont pas moulinées, ce sont mes préférées ... Celle-ci va être mon coup de cœur pour ce soir, j'ai tout ce qu'il faut pour la réaliser !!! Je ferais celle aux lentilles pour le 31 à minuit, c'est très demandé ... J'aime tes soupes, elles sont toujours très gouteuses et originales, elles sont adoptées à la maison, et par tout le monde *** Mille Mercis et Bonne Fête de Fin d'Année",
+      "rating": 5.0,
+      "date": "2021-12-26"
+    }
+  ],
   "addedAt": "2026-12-02T15:45:37Z"
 }

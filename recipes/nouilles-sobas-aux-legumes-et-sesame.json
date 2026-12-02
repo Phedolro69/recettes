@@ -107,5 +107,17 @@
     "Assemblez la salade dans de grands bols, et voilà !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 120
+  },
+  "comments": [
+    {
+      "author": "Anne dit :",
+      "text": "Incroyable cette recette ! Je l’ai deja faite deux fois en 15 jours et on va la refaire la semaine prochaine ! Merci !!! Chargement…",
+      "rating": null,
+      "date": "2026-08-30"
+    }
+  ],
   "addedAt": "2026-12-02T15:35:53Z"
 }

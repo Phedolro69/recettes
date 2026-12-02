@@ -115,5 +115,29 @@
     "Servir avec de la coriandre fraîche grossièrement hachée. Vous pouvez aussi l’accompagner de riz si vous le désirez !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 37
+  },
+  "comments": [
+    {
+      "author": "Griet",
+      "text": "Très bon!! J'ai ajouté le jus d un 1/2 citron et 45gr de noix de coco séché râpé. J'ai augmenté le temps de cuisson de 10min. Une très bonne recette pour les aubergines qui sort des classiques. Merci",
+      "rating": 4.0,
+      "date": "2025-07-17"
+    },
+    {
+      "author": "Diana",
+      "text": "Un bon petit goût d'Inde, toute la famille à adoré, je referai ! J'ai cuit 15 minutes de plus à découvert pour épaissir la sauce qui était trop liquide.",
+      "rating": 5.0,
+      "date": "2022-10-24"
+    },
+    {
+      "author": "Iza",
+      "text": "Mes PDT n.ont pas cuites, ai laisser plus d.une heure mijoter, il aurait fallu les pré cuire ou les mettre bien avant les aubergines",
+      "rating": 2.0,
+      "date": "2020-11-23"
+    }
+  ],
   "addedAt": "2026-12-02T15:31:27Z"
 }

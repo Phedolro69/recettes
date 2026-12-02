@@ -1,6 +1,6 @@
 {
   "id": "tarte-aux-poireaux-et-aux-lardons-la-meilleure-recette",
-  "title": "Tarte aux poireaux et aux lardons : la meilleure recette",
+  "title": "Tarte aux poireaux et aux lardons",
   "url": "https://www.marmiton.org/recettes/recette_tarte-aux-poireaux-et-aux-lardons_12850.aspx",
   "source": "marmiton.org",
   "prepTime": 25,
@@ -80,5 +80,10 @@
     "poireau",
     "lardons"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 507
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:03Z"
 }

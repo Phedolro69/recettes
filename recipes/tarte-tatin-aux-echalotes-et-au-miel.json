@@ -8,7 +8,7 @@
   "totalTime": 50,
   "servings": 1,
   "image": "https://freethepickle.fr/wp-content/uploads/2020/11/Tatin-Miel-Echalote-4.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 200,
@@ -76,5 +76,17 @@
     "Attendez quelques minutes puis démoulez assez rapidement pour éviter que le caramel ne fige, sinon ça risque d’être compliqué de la démouler en un seul morceau !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 89
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera",
+      "text": "Mais quelle belle idée cette tatin...",
+      "rating": 5.0,
+      "date": "2020-11-09"
+    }
+  ],
   "addedAt": "2026-12-02T15:39:16Z"
 }

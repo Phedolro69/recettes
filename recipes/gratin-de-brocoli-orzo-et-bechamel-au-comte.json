@@ -61,5 +61,23 @@
     "Versez le brocoli, l’orzo et la béchamel dans un grand plat et mélangez. Saupoudrez la fin du comté par-dessus et enfournez 30min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 36
+  },
+  "comments": [
+    {
+      "author": "Séverine",
+      "text": "Chaque fois que je teste une de vos recettes, c'est une réussite ! Celle-ci ne fait pas défaut. C'etait délicieux. Vous êtes ma bible des recettes végétariennes et vegan, merci !",
+      "rating": 5.0,
+      "date": "2026-03-11"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Comme il me plait ce gratin !",
+      "rating": 5.0,
+      "date": "2024-10-29"
+    }
+  ],
   "addedAt": "2026-12-02T15:57:49Z"
 }

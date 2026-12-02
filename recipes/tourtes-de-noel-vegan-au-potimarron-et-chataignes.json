@@ -100,5 +100,23 @@
     "Enfourner pour 20min"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 128
+  },
+  "comments": [
+    {
+      "author": "Salantha",
+      "text": "Bonsoir, peut-on remplacer les champignons par un autre légume? Merci☺️",
+      "rating": 5.0,
+      "date": "2023-12-22"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Cette jolie tourte n'est pas pour me déplaire.",
+      "rating": 5.0,
+      "date": "2021-12-08"
+    }
+  ],
   "addedAt": "2026-12-02T15:45:10Z"
 }

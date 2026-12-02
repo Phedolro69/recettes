@@ -83,5 +83,10 @@
     "Dégustez avec du riz, du petit épeautre ou des pitas."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 107
+  },
+  "comments": [],
   "addedAt": "2026-12-02T16:01:32Z"
 }

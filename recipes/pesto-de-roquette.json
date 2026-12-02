@@ -46,5 +46,17 @@
     "C’est prêt ! Reserver au frais. Vous pouvez conserver le pesto quelques jours au frais."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 80
+  },
+  "comments": [
+    {
+      "author": "Evelyne",
+      "text": "merci pour votre recette ! Je ne savais que faire avec la roquette te qui attendait au frigo. Je n’aurais pas cru que le pesto réalisé serait aussi délicieux ! Pour info : j’ai utilisé des noix de cajou nature et la sauce est délicieuse et crémeuse comme souhaité.",
+      "rating": 5.0,
+      "date": "2026-02-15"
+    }
+  ],
   "addedAt": "2026-12-02T15:28:13Z"
 }

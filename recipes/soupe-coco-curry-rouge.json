@@ -91,5 +91,23 @@
     "Le tofu soyeux peut-être coupé au dernier moment et ajouté directement dans le bol au moment du service."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 90
+  },
+  "comments": [
+    {
+      "author": "Béatrice Samson",
+      "text": "Recette testée avec des amis, nous avons adoré ! A faire sans hésitation et à refaire !",
+      "rating": 5.0,
+      "date": "2026-11-14"
+    },
+    {
+      "author": "spiritnet",
+      "text": "Un délice !",
+      "rating": 5.0,
+      "date": "2026-10-05"
+    }
+  ],
   "addedAt": "2026-12-02T16:12:08Z"
 }

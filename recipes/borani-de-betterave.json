@@ -64,5 +64,10 @@
     "Je vous conseille de le déguster avec du pain plat ou des pitas grillées !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 63
+  },
+  "comments": [],
   "addedAt": "2026-12-02T16:03:11Z"
 }

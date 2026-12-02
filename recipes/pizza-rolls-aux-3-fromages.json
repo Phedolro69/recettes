@@ -79,5 +79,17 @@
     "Enfourner à mi-hauteur pour 25 à 30min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 110
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera",
+      "text": "Plutôt sympathiques ces pizza rolls !",
+      "rating": 4.0,
+      "date": "2022-03-17"
+    }
+  ],
   "addedAt": "2026-12-02T15:47:03Z"
 }

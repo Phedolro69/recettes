@@ -1,6 +1,6 @@
 {
   "id": "tarte-thon-tomate-et-moutarde-la-meilleure-recette",
-  "title": "Tarte thon, tomate et moutarde : la meilleure recette",
+  "title": "Tarte thon, tomate et moutarde",
   "url": "https://www.marmiton.org/recettes/recette_tarte-thon-tomate-et-moutarde_17226.aspx",
   "source": "marmiton.org",
   "prepTime": 15,
@@ -73,5 +73,10 @@
     "thon",
     "tomate"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 624
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:04Z"
 }

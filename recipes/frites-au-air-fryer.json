@@ -47,5 +47,17 @@
     "pommes de terre",
     "air fryer"
   ],
+  "rating": {
+    "value": 4.3,
+    "count": 11
+  },
+  "comments": [
+    {
+      "author": "Patrick Leroy",
+      "text": "C’est pas génial, ce n’est tellement mieux avec des frites surgelées là c’est parfait",
+      "rating": 1.0,
+      "date": "2024-12-16"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:11Z"
 }

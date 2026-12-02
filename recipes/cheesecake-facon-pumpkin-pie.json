@@ -8,7 +8,7 @@
   "totalTime": 300,
   "servings": 8,
   "image": "https://freethepickle.fr/wp-content/uploads/2020/10/Cheesecake-poti-4-of-11.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 125,
@@ -91,5 +91,23 @@
     "Démouler le cheesecake et servir avec un peu de crème fouettée pour encore plus de gourmandise."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 63
+  },
+  "comments": [
+    {
+      "author": "Benoit",
+      "text": "Hello, carrément délicieux et hyper bien épicé, on s'est régalé : merci !",
+      "rating": 5.0,
+      "date": "2020-12-12"
+    },
+    {
+      "author": "Martine Van Praet",
+      "text": "bonjour les pickles. Je suis une vraie fan de votre site. Je suis cuisinière dans un resto à Bruxelles et je m'inspire très régulièrement de vos recettes végétariennes et vegannes pour les proposer aux clients. J'ai réalisé ce pumpkin cheesecake qui cartonne auprès de la clientèle. Merci pour toutes vos recettes originales et de saison.",
+      "rating": 5.0,
+      "date": "2020-10-20"
+    }
+  ],
   "addedAt": "2026-12-02T15:38:45Z"
 }

@@ -61,5 +61,17 @@
     "Servez avec des pâtes (chaudes ou froides), gardez un peu d’eau de cuisson pour apporter plus de crémeux."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 124
+  },
+  "comments": [
+    {
+      "author": "Diedhiou",
+      "text": "Simple et très bon!!",
+      "rating": 5.0,
+      "date": "2021-07-17"
+    }
+  ],
   "addedAt": "2026-12-02T15:41:37Z"
 }

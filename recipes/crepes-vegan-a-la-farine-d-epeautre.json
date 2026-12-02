@@ -71,5 +71,23 @@
     "Servir chaudes avec du chocolat vegan, des fruits frais, de la confiture ou avec du sucre et du citron (c’est comme ça que nous les préférons chez Free the Pickle)."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 37
+  },
+  "comments": [
+    {
+      "author": "Sophie",
+      "text": "Merci pour cette recette. J'ai mangée des crêpes tout le week-end et elles étaient délicieuses. J'en profite pour vous féliciter pour votre site, je viens souvent faire un tour quand j'ai besoin d'inspiration et j'y trouve toujours mon bonheur !",
+      "rating": 5.0,
+      "date": "2022-02-14"
+    },
+    {
+      "author": "clara Malenfant",
+      "text": "Super recette, vegan et meilleur que la recette \"classique\" de crêpes, merci !!",
+      "rating": 5.0,
+      "date": "2021-08-21"
+    }
+  ],
   "addedAt": "2026-12-02T15:30:16Z"
 }

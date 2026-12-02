@@ -70,5 +70,59 @@
     "rôti de porc",
     "air fryer"
   ],
+  "rating": {
+    "value": 4.9,
+    "count": 20
+  },
+  "comments": [
+    {
+      "author": "FABRICE GUILLON",
+      "text": "Super facile. Très bonne recette. Viande cuite à point. Merci",
+      "rating": 5.0,
+      "date": "2026-07-14"
+    },
+    {
+      "author": "Coco C",
+      "text": "c'était parfait et la viande était juste comme il fallait, merci !!!!",
+      "rating": 5.0,
+      "date": "2026-04-25"
+    },
+    {
+      "author": "Corrine Ferrari",
+      "text": "Super recette",
+      "rating": 5.0,
+      "date": "2026-04-04"
+    },
+    {
+      "author": "Kafe",
+      "text": "Facile et rapide à faire, le filet reste moelleux.",
+      "rating": 4.0,
+      "date": "2026-02-01"
+    },
+    {
+      "author": "Aline FENOUL",
+      "text": "savoureux très bien",
+      "rating": 5.0,
+      "date": "2025-10-12"
+    },
+    {
+      "author": "Nat",
+      "text": "Très bon , il faut adapter le temps de cuisson",
+      "rating": 4.0,
+      "date": "2025-08-09"
+    },
+    {
+      "author": "Anne So",
+      "text": "Délicieux",
+      "rating": 5.0,
+      "date": "2025-02-02"
+    },
+    {
+      "author": "Barbier",
+      "text": "La recette à l'air délicieuse je vais la faire ce midi, avec une petite sauce . Cème de coco soja et miel .",
+      "rating": 5.0,
+      "date": "2025-02-02"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:12Z"
 }

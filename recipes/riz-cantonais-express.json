@@ -7,7 +7,7 @@
   "cookTime": null,
   "totalTime": 20,
   "servings": 4,
-  "image": "https://media.lescommis.com/9778_Riz_cantonais_express_r_bo_fa0de41736.jpg",
+  "image": "https://media.lescommis.com/9778_Riz_cantonais_express_r_bo_5b64602346.jpg",
   "category": "plat",
   "ingredients": [
     {
@@ -32,8 +32,8 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "pièces échalote"
+      "unit": "pièce",
+      "name": "échalote"
     },
     {
       "qty": 20,
@@ -47,8 +47,8 @@
     },
     {
       "qty": 3,
-      "unit": "",
-      "name": "pièces œuf"
+      "unit": "pièce",
+      "name": "œuf"
     },
     {
       "qty": 2,
@@ -64,5 +64,7 @@
     "Répartissez le riz cantonais dans des assiettes creuses. Parsemez du vert de l'oignon cébette ciselé* pour apporter de la fraîcheur. Servez aussitôt bien chaud."
   ],
   "tags": [],
+  "rating": null,
+  "comments": [],
   "addedAt": "2026-12-02T10:43:29Z"
 }

@@ -66,5 +66,10 @@
     "Déguster avec du yaourt ou du skyr et plein de fruits frais !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 75
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:43:12Z"
 }

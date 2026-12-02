@@ -63,5 +63,59 @@
     "goûter facile",
     "goûter"
   ],
+  "rating": {
+    "value": 4.2,
+    "count": 55
+  },
+  "comments": [
+    {
+      "author": "Enchantress Mermaid",
+      "text": "Vraiment comme ceux de la Mi-Câline. Vous pouvez mettre moins de sucre ceci dit, parce-que ça sera bien sucré en suivant exactement la recette. C'est bien sûr bon mais ça pourrait être trop pour certaines personnes. Un succès, les collègues ont aussi adoré ?",
+      "rating": 5.0,
+      "date": "2023-11-25"
+    },
+    {
+      "author": "Valentine",
+      "text": "Top",
+      "rating": 5.0,
+      "date": "2026-10-28"
+    },
+    {
+      "author": "Amélie 18290",
+      "text": "J’ai tout fait comme indiqué et les cookies ne sont juste pas cuits et mauvais.",
+      "rating": 1.0,
+      "date": "2025-12-05"
+    },
+    {
+      "author": "Salma",
+      "text": "La pâte est vraiment délicieuse à la fois croustillante sur les bords et fondante au centre ! Par contre je trouve qu'avec la chocolat ça fait trop sucré, donc sûrement enlever 20 à 30 g de sucre... J'ai également essayé une partie de ma pâte avec des fruits sec un vrai délice !!",
+      "rating": 4.0,
+      "date": "2025-10-01"
+    },
+    {
+      "author": "Justine",
+      "text": "Parfait, j'ai remplacé le sucre roux par de la vergeoise, après cuisson et refroidissement les cookies étaient moelleux et excellent, même le lendemain ! Une recette à suivre les yeux fermés",
+      "rating": 5.0,
+      "date": "2025-05-18"
+    },
+    {
+      "author": "Justine",
+      "text": "Excellent, merci beaucoup ils sont parfaits",
+      "rating": 5.0,
+      "date": "2025-05-18"
+    },
+    {
+      "author": "Coco",
+      "text": "Bonjour, J’ai trouvé la pâte trop sableuse, ce qui a rendu difficile la formation des cookies. En suivant la recette pour 10 personnes, j’ai finalement obtenu 13 cookies, ce qui n’était pas très précis. Ils étaient bons à la sortie du four, mais une fois refroidis, ils sont devenus trop durs. Je ne recommande pas cette recette.",
+      "rating": 2.0,
+      "date": "2025-03-01"
+    },
+    {
+      "author": "Camille D",
+      "text": "Un délice !! C'est la recette à suivre pour réaliser des cookies parfaits.",
+      "rating": 5.0,
+      "date": "2024-12-21"
+    }
+  ],
   "addedAt": "2026-12-02T14:54:59Z"
 }

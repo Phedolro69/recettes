@@ -52,5 +52,23 @@
     "A déguster avec un peu d’huile d’olive et des pistaches concassées, à l’apéro ou avec des légumes grillés par-dessus !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 90
+  },
+  "comments": [
+    {
+      "author": "Syl",
+      "text": "Fan de tes recettes et de tes livres ! Je commente sur celle ci car elle fait l'unanimité à chaque apéro et qu'on me demande la recette 9 fois sur 10! Bravo et merci !",
+      "rating": 5.0,
+      "date": "2026-09-08"
+    },
+    {
+      "author": "Idées Repas",
+      "text": "Superbe cette recette. Bravo!",
+      "rating": 5.0,
+      "date": "2024-03-09"
+    }
+  ],
   "addedAt": "2026-12-02T15:55:09Z"
 }

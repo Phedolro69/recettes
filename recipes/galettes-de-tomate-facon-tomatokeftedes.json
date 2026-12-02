@@ -84,5 +84,17 @@
     "Servez immédiatement avec la sauce."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 88
+  },
+  "comments": [
+    {
+      "author": "helene",
+      "text": "ça m'a l'air délicieux. A votre avis, peut-on réaliser cette recette avec des tomates en boite ?",
+      "rating": 5.0,
+      "date": "2024-07-08"
+    }
+  ],
   "addedAt": "2026-12-02T15:56:28Z"
 }

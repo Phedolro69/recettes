@@ -1,6 +1,6 @@
 {
   "id": "quiche-au-poireau-et-saumon-fume-la-meilleure-recette",
-  "title": "Quiche au poireau et saumon fumé : la meilleure recette",
+  "title": "Quiche au poireau et saumon fumé",
   "url": "https://www.marmiton.org/recettes/recette_quiche-au-poireau-et-saumon-fume_16938.aspx",
   "source": "marmiton.org",
   "prepTime": 15,
@@ -74,5 +74,10 @@
     "oeuf",
     "gruyère râpé"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 313
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:10Z"
 }

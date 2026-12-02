@@ -43,5 +43,29 @@
     "Laisser refroidir, et servir tiède, avec ou sans fêta :)"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 89
+  },
+  "comments": [
+    {
+      "author": "Diana",
+      "text": "Super bonnes ! J'ai émietté un peu de feta dessus avant de servir. J'ai servi en accompagnement de courgettes grillées sauce yaourt tahini.",
+      "rating": 5.0,
+      "date": "2022-07-10"
+    },
+    {
+      "author": "Stéphane",
+      "text": "Trop bon merci !!",
+      "rating": 5.0,
+      "date": "2022-03-24"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Sympa ces patates au four.",
+      "rating": 5.0,
+      "date": "2022-02-28"
+    }
+  ],
   "addedAt": "2026-12-02T15:46:50Z"
 }

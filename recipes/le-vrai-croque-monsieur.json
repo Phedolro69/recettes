@@ -70,5 +70,47 @@
     "plats",
     "sandwich chaud"
   ],
+  "rating": {
+    "value": 4.5,
+    "count": 340
+  },
+  "comments": [
+    {
+      "author": "Patrice Mat",
+      "text": "je test....je viens juste de mettre au four....je sais déja que je vais me régaler.....;)",
+      "rating": 4.0,
+      "date": "2026-05-14"
+    },
+    {
+      "author": "Vivie",
+      "text": "merci,recette très bien expliquée,bien détaillée,photos dans le bin ordres. il manquait juste la température ,j ai donc mis à 180/190 et c était très bon. merci encore pour ce croque monsieur",
+      "rating": 5.0,
+      "date": "2025-12-10"
+    },
+    {
+      "author": "Vivie",
+      "text": "super bon MERCIIIII",
+      "rating": 5.0,
+      "date": "2025-12-10"
+    },
+    {
+      "author": "Anna",
+      "text": "Recette qui plait à toute la famille.",
+      "rating": 5.0,
+      "date": "2025-09-22"
+    },
+    {
+      "author": "Nirina Solofo",
+      "text": "Ce bien",
+      "rating": 5.0,
+      "date": "2025-07-23"
+    },
+    {
+      "author": "alsacien75",
+      "text": "alors Pascale Weeks on ne relit pas sa recette ( photos à la mauvaise place , température du four ,,, ) pourtant pour recette aussi simple il n’y à personne pour la relire avant sa publication …",
+      "rating": 1.0,
+      "date": "2025-07-14"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:10Z"
 }

@@ -84,5 +84,23 @@
     "Servir la salade avec quelques tranches de halloumi encore chaudes. Saupoudrez de graines et versez la vinaigrette ! Dégustez !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 126
+  },
+  "comments": [
+    {
+      "author": "Sev dit :",
+      "text": "Je suis ravie de découvrir votre blog car je suis attirée par la cuisine grecque et je suis végétarienne. J’adore le halloumi mais la question est d’en trouver… le seul endroit où j’en ai vu ces deux dernières années c’est carrefour mais helas ce matin rien du tout ! Et comme ce fut une epreuve (itinéraire à rallonge pour rentrer, queue à la caisse), je ne pense pas y retourner de sitôt… Chargement…",
+      "rating": null,
+      "date": "2020-05-22"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Merci pour votre commentaire 🙂 C’est vrai que ce n’est pas toujours évident de trouver du halloumi … Pourtant quel régal ! On en trouve souvent chez Grand Frais si vous en avez un dans le coin. Sinon, pour les parisiens, mavromattis fait le meilleur halloumi qu’on puisse trouver en France (pour moi), outre son magasin dans Paris, on trouve ses produits chez pas mal de Franprix … L’avantage, c’est que le halloumi se conserve habituellement plusieurs mois, donc si vous en trouvez, faites une reserve 😉 Chargement…",
+      "rating": null,
+      "date": "2020-05-24"
+    }
+  ],
   "addedAt": "2026-12-02T15:25:33Z"
 }

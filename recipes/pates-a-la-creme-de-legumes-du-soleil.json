@@ -72,5 +72,17 @@
     "Vous pouvez congeler cette sauce dans des bocaux et les ressortir à votre convenance."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 115
+  },
+  "comments": [
+    {
+      "author": "Nathalie dit :",
+      "text": "sublime recette ! merci beaucoup pour nous partager vos belles recettes, c’est un régal ! Chargement…",
+      "rating": null,
+      "date": "2022-10-06"
+    }
+  ],
   "addedAt": "2026-12-02T15:49:29Z"
 }

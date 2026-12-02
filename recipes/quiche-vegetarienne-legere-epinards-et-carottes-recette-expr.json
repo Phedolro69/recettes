@@ -1,6 +1,6 @@
 {
   "id": "quiche-vegetarienne-legere-epinards-et-carottes-recette-expr",
-  "title": "Quiche végétarienne légère Epinards et Carottes (recette express)",
+  "title": "Quiche végétarienne légère Epinards et Carottes",
   "url": "https://freethepickle.fr/2021/01/12/quiche-legere-epinards-et-carottes-recette-vegetarienne-express/",
   "source": "freethepickle.fr",
   "prepTime": 20,
@@ -63,5 +63,29 @@
     "La quiche se conserve au frigo 3 jours sans problème."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 120
+  },
+  "comments": [
+    {
+      "author": "Jerome",
+      "text": "C'est au four j'ai réaliser avec des épinard frais ça sens divinement bon",
+      "rating": 5.0,
+      "date": "2023-03-27"
+    },
+    {
+      "author": "veronique",
+      "text": "trop bien cette petite recette, et comme toi toujours des épinards surgelés et des carottes chez moi ! belle journée Véronique",
+      "rating": 5.0,
+      "date": "2021-01-13"
+    },
+    {
+      "author": "Bozu",
+      "text": "Belle surprise que cette quiche sans pâte ... Elle es parfaite pour la végé que je suis, car il me reste quelques légumes du marché de samedi et j'y suis retournée ce matin ! Ce soir, je vais donc m'occuper de mon un vide-frigo, j'ai rangé mes beaux légumes Bio tous frais. Je vais remplacer les œufs frais, par des œufs végétals aux graines de lin moulues, et pareil pour le parmesan !!! Rien que tes photos me donnent faim, c'est au four, cela diablement bon, Merci",
+      "rating": 5.0,
+      "date": "2021-01-12"
+    }
+  ],
   "addedAt": "2026-12-02T14:50:12Z"
 }

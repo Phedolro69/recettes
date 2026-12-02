@@ -67,8 +67,8 @@
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "trait de cognac ou liqueur d’agrumes"
+      "unit": "trait",
+      "name": "cognac ou liqueur d’agrumes"
     },
     {
       "qty": null,
@@ -100,5 +100,7 @@
     "Faites-les cuire 1 minute par face et réservez."
   ],
   "tags": [],
+  "comments": [],
+  "rating": null,
   "addedAt": "2026-12-02T10:43:00Z"
 }

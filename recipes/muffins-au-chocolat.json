@@ -59,5 +59,59 @@
     "gouters",
     "desserts"
   ],
+  "rating": {
+    "value": 4.4,
+    "count": 889
+  },
+  "comments": [
+    {
+      "author": "Elynacuisine",
+      "text": "J'adore cette recette, très bonne . Je recommande.",
+      "rating": 5.0,
+      "date": "2026-03-29"
+    },
+    {
+      "author": "logiszer",
+      "text": "nice",
+      "rating": 5.0,
+      "date": "2026-02-14"
+    },
+    {
+      "author": "Pierre Delessard",
+      "text": "Très mauvaise recette, le temps de cuisson est absolument insuffisant, l'appareil est bien trop sucré et gras, et les gâteaux lèvent très peu avant de retomber absolument à plat. Même avec un bon quart d'heure de cuisson en plus, j'obtiens quelque chose de pas cuit du tout sous la surface. Recette à éviter",
+      "rating": 1.0,
+      "date": "2026-01-30"
+    },
+    {
+      "author": "Evelyne Comte",
+      "text": "Diminuer le temps au micro-ondes, il faut juste ramollir le chocolat que l'on mélange ensuite au beurre fonfu avec le fouet.et diminuer le temps de cuisson au four pour des muffins plus moelleux.",
+      "rating": 5.0,
+      "date": "2025-11-12"
+    },
+    {
+      "author": "hypathie13",
+      "text": "Très bon. j'ai doublé les doses sauf le sucre (130g) pour un moule à manqué.",
+      "rating": 5.0,
+      "date": "2025-11-06"
+    },
+    {
+      "author": "Sylvie H",
+      "text": "très bon mais c'est vrai que ça gonfle bien au début de la cuisson et après ça redescend dans le moule - dommage !",
+      "rating": 3.0,
+      "date": "2025-08-05"
+    },
+    {
+      "author": "Patrick Ch",
+      "text": "Avec 1/4 de sucre en moins et du chocolat spéculoos pour moi, un vrai régal !",
+      "rating": 5.0,
+      "date": "2025-07-28"
+    },
+    {
+      "author": "Christine Herrmann",
+      "text": "Bien",
+      "rating": 5.0,
+      "date": "2025-07-24"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:00Z"
 }

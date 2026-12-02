@@ -55,5 +55,23 @@
     "Enfournez 40min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 109
+  },
+  "comments": [
+    {
+      "author": "Michèle",
+      "text": "Gratin original et savoureux. qui remplace facilement une viande ou un poisson. J'ai quelque peu modifier en coupant le potimarron et les pommes de terre en gros dés . j'ai fait précuire les dés de potimarron dans le varoma de mon Thermomix. Ils étaient adoucis, la prochaine fois je le ferai également avec les dés de pommes de terre. J'ai mis le tout dans un plat en posant des touches de la crème aromatisée à l'ail puis j'ai dispersé les brins de ciboulette et recouvert des lamelles de fromage. Merci pour cette bonne recette",
+      "rating": 5.0,
+      "date": "2025-03-05"
+    },
+    {
+      "author": "Cristina",
+      "text": "C est vraiment délicieux ! Un peu long l épluchage du potimarron, mais ça vaut vraiment l effort !",
+      "rating": 5.0,
+      "date": "2025-02-26"
+    }
+  ],
   "addedAt": "2026-12-02T15:59:18Z"
 }

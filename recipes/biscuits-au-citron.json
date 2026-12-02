@@ -8,7 +8,7 @@
   "totalTime": 30,
   "servings": null,
   "image": "https://freethepickle.fr/wp-content/uploads/2019/02/Biscuits-coeur-4-of-5.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 3,
@@ -67,5 +67,10 @@
     "Laisser sécher à l’air libre plusieurs heures avant de les mettre dans une boîte hermétique ou des petits sachets."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 83
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:30:28Z"
 }

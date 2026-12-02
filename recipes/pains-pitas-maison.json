@@ -75,5 +75,29 @@
     "Elles se conservent 1 journée dans un linge propre. Vous pouvez les congeler après les avoir passé au four, et terminer la cuisson à la poêle après décongélation."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 56
+  },
+  "comments": [
+    {
+      "author": "Adeline",
+      "text": "Délicieux",
+      "rating": 5.0,
+      "date": "2026-08-27"
+    },
+    {
+      "author": "Healthy Lunch",
+      "text": "Délicieuse recette de pains pitas que nous avons testé hier. Merci pour le partage ! :)",
+      "rating": 5.0,
+      "date": "2022-03-31"
+    },
+    {
+      "author": "stéphanie",
+      "text": "Délicieux encore chauds et très bons aussi le lendemain. A refaire !!",
+      "rating": 5.0,
+      "date": "2020-08-20"
+    }
+  ],
   "addedAt": "2026-12-02T15:36:02Z"
 }

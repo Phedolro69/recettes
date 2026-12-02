@@ -55,5 +55,17 @@
     "Déguster immédiatement avec la sauce de votre choix !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 60
+  },
+  "comments": [
+    {
+      "author": "Creme-fraiche",
+      "text": "J'avais la même recette avec de la patate douce. Mais je vais essayer avec la carotte pour cet été !",
+      "rating": 5.0,
+      "date": "2025-05-13"
+    }
+  ],
   "addedAt": "2026-12-02T16:00:55Z"
 }

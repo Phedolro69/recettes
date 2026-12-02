@@ -74,5 +74,23 @@
     "Servir avec de la coriandre fraîche hachée et des graines de sésame."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 92
+  },
+  "comments": [
+    {
+      "author": "Amandinepicpic",
+      "text": "Coucou, J’ai testé avec légumes du jardin ! C’était délicieux et inédit comme association et texture! Les haricots vertes étaient encore croquants ! Je note précieusement la recette! Merci !",
+      "rating": 5.0,
+      "date": "2023-08-23"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Comme il est sympathique ce wok !",
+      "rating": 5.0,
+      "date": "2022-09-12"
+    }
+  ],
   "addedAt": "2026-12-02T15:50:04Z"
 }

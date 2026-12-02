@@ -65,5 +65,17 @@
     "Assembler tous les ingrédients et déguster immédiatement !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 32
+  },
+  "comments": [
+    {
+      "author": "Gabriel",
+      "text": "Très très bon ! J'ai fait torréfier les graines de tournesol pour encore plus de gourmandises.",
+      "rating": 5.0,
+      "date": "2023-09-07"
+    }
+  ],
   "addedAt": "2026-12-02T15:54:04Z"
 }

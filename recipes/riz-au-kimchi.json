@@ -70,5 +70,17 @@
     "Pour ceux qui mangent des oeufs, le plat se marie très bien avec un oeuf au plat par dessus."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 118
+  },
+  "comments": [
+    {
+      "author": "Magathe",
+      "text": "La recette à l'air délicieuse ! Attention cependant, sauf mention contraire le Kimchi n'est pas vegan :( Dans la fabrication on utilise de la sauce Nuoc-mâm.",
+      "rating": 5.0,
+      "date": "2023-07-30"
+    }
+  ],
   "addedAt": "2026-12-02T15:34:48Z"
 }

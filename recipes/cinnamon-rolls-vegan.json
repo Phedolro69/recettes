@@ -94,5 +94,23 @@
     "A déguster le jour même, mais au cas où les roulés se conservent 2 jours à température ambiante recouverts d’un torchon."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 107
+  },
+  "comments": [
+    {
+      "author": "Rehoboth",
+      "text": "Nice post",
+      "rating": 5.0,
+      "date": "2023-08-06"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Hummmmmm... Comme tu me tentes !!!",
+      "rating": 5.0,
+      "date": "2021-01-19"
+    }
+  ],
   "addedAt": "2026-12-02T15:40:04Z"
 }

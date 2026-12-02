@@ -69,5 +69,10 @@
     "Servez avec la sauce de votre choix ! Je conseille ma recette de sauce tomate fétiche !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 106
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:55:45Z"
 }

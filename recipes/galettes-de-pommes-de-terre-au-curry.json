@@ -56,5 +56,29 @@
     "Servir avec un dhal ou un curry !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 93
+  },
+  "comments": [
+    {
+      "author": "Judith",
+      "text": "Bonsoir, je suis d'accord avec Valentin. Moi je n'ai pas ce problème. Mais il y a tant de variété de pomme de terre que c'est difficile de s'y retrouver lorsque l'on ne connait pas très bien. Il faut aller chez le primeur, en plus c'est agréable de voir les étalages de produits frais et poser des questions. J'ai pris de l'Amandine pour ma part.. La première fois : problème de cuisson. Maintenant ça roule. Mon fils qui fait un régime de prise de poids pour la musculation a adoré. 2 oeufs au plat à côté, ça rentrait dans ses portions. Le plat est moins triste.",
+      "rating": 5.0,
+      "date": "2025-07-30"
+    },
+    {
+      "author": "Valentin Prioux",
+      "text": "Ça ne tiens pas ça ce brise dès que je retourne...",
+      "rating": 1.0,
+      "date": "2020-08-27"
+    },
+    {
+      "author": "Sonia C.",
+      "text": "Merci Natacha & Daniela. Délicieux !!! J'ai mis la coriandre ciselée dans la purée.",
+      "rating": 5.0,
+      "date": "2020-07-23"
+    }
+  ],
   "addedAt": "2026-12-02T15:33:35Z"
 }

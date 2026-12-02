@@ -88,5 +88,17 @@
     "Servez sur les nouilles de votre choix."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 62
+  },
+  "comments": [
+    {
+      "author": "Marine",
+      "text": "Fait hier soir! Délicieux. Nous avons mangé ce qui restait avec du riz aujourd'hui et c'était tout aussi bon niveau accord. Je retiens cette recette 😊",
+      "rating": 5.0,
+      "date": "2025-08-06"
+    }
+  ],
   "addedAt": "2026-12-02T16:02:07Z"
 }

@@ -8,7 +8,7 @@
   "totalTime": 80,
   "servings": 10,
   "image": "https://freethepickle.fr/wp-content/uploads/2019/06/Cake-matcha-framboise-4-of-5-scaled.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 250,
@@ -74,5 +74,17 @@
     "Bonne dégustation !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 106
+  },
+  "comments": [
+    {
+      "author": "Lautrelouise",
+      "text": "Super recette qui donne un résultat génial ! 🤩",
+      "rating": 5.0,
+      "date": "2021-04-29"
+    }
+  ],
   "addedAt": "2026-12-02T15:31:49Z"
 }

@@ -102,5 +102,41 @@
     "Une fois le clafoucake refroidi, verser et étaler le glaçage sur toute la surface."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 52
+  },
+  "comments": [
+    {
+      "author": "Louise",
+      "text": "Très bonne recette mais c’est déjà mon deuxième essai et je n’arrive définitivement pas à faire un glaçage qui ne soit pas très liquidé je suis pourtant la recette à la lettre et je me retrouve à chaque fois avec un rendu très sirupeux. Auriez-vous un conseil s’il vous plaît ?",
+      "rating": 4.0,
+      "date": "2023-03-04"
+    },
+    {
+      "author": "Alexia",
+      "text": "Il a l'air incroyable ce clafoucake, malheureusement je n'ai pas eu le même résultat :( plutôt un cake classique avec manque de cuisson haha. Par contre j'avais doublé le poids des myrtilles, peut être en est ce la raison... Je réessayerai !",
+      "rating": 5.0,
+      "date": "2022-08-10"
+    },
+    {
+      "author": "MarieLou",
+      "text": "Plutôt un flan pour moi mais je pense que cela vient de mon moule à cake plus large que le votre … (d’ailleurs, pourriez vous me donner les dimensions du moule utilisé ?) en tout cas le gâteau était quand même délicieux ! Merci pour cette recette !",
+      "rating": 4.0,
+      "date": "2021-07-12"
+    },
+    {
+      "author": "Cécile Plot",
+      "text": "Très bonne recette ! Idéale pour le printemps ou l'été, car c''est un gâteau léger.",
+      "rating": 4.0,
+      "date": "2021-06-25"
+    },
+    {
+      "author": "Aurore",
+      "text": "Bonjour, J'ai réalisé la recette, suivi à la lettre mais il n'y a pas du tout l'aspect clafoutis, ça donne plutôt un cake. Le gout reste néanmoins bien. Merci pour la recette.",
+      "rating": 3.0,
+      "date": "2020-10-15"
+    }
+  ],
   "addedAt": "2026-12-02T15:37:23Z"
 }

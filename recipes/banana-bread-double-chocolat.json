@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 8,
   "image": "https://freethepickle.fr/wp-content/uploads/2020/07/Banana-Bread-SG-3-of-5-scaled.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 4,
@@ -71,5 +71,35 @@
     "Laisser refroidir pendant au moins 30 minutes avant de démouler. Passer un couteau sur le pourtour du moule, retourner le moulet et transférer le banana bread sur une grille de refroidissement. Attendre que le banana refroidisse complètement avant de le déguster (si vous y arrivez)."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 104
+  },
+  "comments": [
+    {
+      "author": "Fleur",
+      "text": "Hello j'ai tenté la recette, oui bon bien longtemps après puisqu'on est en 2025 mais banana bread double chocolat moi ça me parle, chuis trop sentimentale hihihi, demain rdv avec ma siamoise d'amie je vais l'éblouir, ça va être décadence totale et ça tombe bien puisque nous fêtons nos anniv ensemble, j'ai juste mis 20 gr en plus de pépites et utilisé farine de blé, il est trop beau en plus, très graphique, bref ça va être l'hécatombe de la gourmandise hahaha",
+      "rating": 5.0,
+      "date": "2025-06-11"
+    },
+    {
+      "author": "Laurie",
+      "text": "Je l'ai fait avec de la farine normale. C'est le meilleur Banana bread que j'ai mangé, une tuerie, la pâte est parfaite !",
+      "rating": 5.0,
+      "date": "2022-01-30"
+    },
+    {
+      "author": "Chantal",
+      "text": "Une tuerie!!! Fait 2 fois",
+      "rating": 5.0,
+      "date": "2020-11-09"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Sympa ce banana bread !",
+      "rating": 5.0,
+      "date": "2020-07-06"
+    }
+  ],
   "addedAt": "2026-12-02T15:37:14Z"
 }

@@ -92,5 +92,17 @@
     "Au moment de servir, ajoutez les herbes fraîches."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 83
+  },
+  "comments": [
+    {
+      "author": "Karine",
+      "text": "Merci pour cette succulente recette de soupe aux pois chiches ! J'ai rajouté 2 gousses d'ail haché fin, et 1 CS de gros sel.",
+      "rating": 4.0,
+      "date": "2026-01-31"
+    }
+  ],
   "addedAt": "2026-12-02T15:40:17Z"
 }

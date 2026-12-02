@@ -131,5 +131,23 @@
     "Déguster immédiatement avec la sauce !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 112
+  },
+  "comments": [
+    {
+      "author": "marie-anne",
+      "text": "Recette testée hier et grandement approuvée par mon conjoint. Les beignets sont délicieux , à refaire sans hésitation.",
+      "rating": 5.0,
+      "date": "2026-03-17"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Ces beignets asiatiques me plaisent bien...",
+      "rating": 5.0,
+      "date": "2022-06-10"
+    }
+  ],
   "addedAt": "2026-12-02T15:48:21Z"
 }

@@ -38,5 +38,23 @@
     "Cette tartinade est parfaite avec des crudités, des gressins ou des petites tartines !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 54
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera",
+      "text": "Quelle chouette idée cette tartinade !",
+      "rating": 4.0,
+      "date": "2020-08-21"
+    },
+    {
+      "author": "Didi la praloche",
+      "text": "Sacrée recette. Parfait pour un apéro original.",
+      "rating": 5.0,
+      "date": "2020-08-21"
+    }
+  ],
   "addedAt": "2026-12-02T15:37:55Z"
 }

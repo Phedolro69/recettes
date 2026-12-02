@@ -58,5 +58,10 @@
     "Servir chaud."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 127
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:43:00Z"
 }

@@ -108,5 +108,23 @@
     "Servir avec du riz et saupoudrer de noix de cajou concassée."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 76
+  },
+  "comments": [
+    {
+      "author": "Ninon",
+      "text": "Trop bonne idée de passer les courges au four avant. J'ai fait potimarron et butternut, alors ça relevait leur goût un peu sucré. Délicieux. J'adore votre site ! C'est ma référence depuis plusieurs années !",
+      "rating": 5.0,
+      "date": "2023-09-11"
+    },
+    {
+      "author": "Sylvie M.",
+      "text": "Recette testée à midi : cela sent bon et c'est excellent. A faire et refaire. Merci beaucoup :)",
+      "rating": 5.0,
+      "date": "2022-03-06"
+    }
+  ],
   "addedAt": "2026-12-02T15:28:55Z"
 }

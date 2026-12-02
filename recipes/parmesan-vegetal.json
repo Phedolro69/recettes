@@ -36,5 +36,17 @@
     "Déguster sur des pâtes ou sur une salade !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 67
+  },
+  "comments": [
+    {
+      "author": "Viry",
+      "text": "Bonjour. Je viens de réaliser la recette et goûter. C'est vraiment excellent.",
+      "rating": 5.0,
+      "date": "2020-10-03"
+    }
+  ],
   "addedAt": "2026-12-02T15:35:36Z"
 }

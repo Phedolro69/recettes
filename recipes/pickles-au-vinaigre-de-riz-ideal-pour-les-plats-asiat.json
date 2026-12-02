@@ -53,5 +53,23 @@
     "Réserver au frais 2h minimum avant de les déguster, et une dizaine de jours maximum !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 49
+  },
+  "comments": [
+    {
+      "author": "Eva dit :",
+      "text": "Super recette que je vais m’empresser d’essayer. Est-ce que ca peut le faire avec des navets au lieu des radis ? Chargement…",
+      "rating": null,
+      "date": "2023-01-08"
+    },
+    {
+      "author": "Natacha dit :",
+      "text": "Hi Eva ! Oui bien sûr 🙂 Chargement…",
+      "rating": null,
+      "date": "2023-01-08"
+    }
+  ],
   "addedAt": "2026-12-02T15:37:05Z"
 }

@@ -126,5 +126,35 @@
     "Vous pouvez les accompagner des condiments traditionnels ou autre : chutney de mangue, confit d’ail, purée de piment etc..."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 115
+  },
+  "comments": [
+    {
+      "author": "Catherine",
+      "text": "délicieux beignets! je n'avais plus de farine de pois chiche , j'ai fait un \"mix\" farine de lentilles vertes et farine de riz!",
+      "rating": 5.0,
+      "date": "2022-03-12"
+    },
+    {
+      "author": "carole",
+      "text": "super recette, rapide et facile à faire, nous avons adoré ! merci pour tes vos belles recttes",
+      "rating": 5.0,
+      "date": "2021-11-27"
+    },
+    {
+      "author": "Patricia C",
+      "text": "Merci beaucoup pour cette délicieuse recette avec des beignets à la farine sans gluten et une sauce sans lait de vache Facile à réaliser et à cuire.",
+      "rating": 5.0,
+      "date": "2021-10-15"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Mais quelle chouette idée ces beignets...",
+      "rating": 5.0,
+      "date": "2021-10-14"
+    }
+  ],
   "addedAt": "2026-12-02T15:43:50Z"
 }

@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 6,
   "image": "https://freethepickle.fr/wp-content/uploads/2024/07/Crinkle-cake-pistache-fraise-7-of-8.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 10,
@@ -93,5 +93,23 @@
     "When the crinkle has cooled, sprinkle over the pistachios."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 30
+  },
+  "comments": [
+    {
+      "author": "Annie Fernandez says:",
+      "text": "Hello, I’d like to read this recipe in french, please. Loading...",
+      "rating": null,
+      "date": "2024-07-04"
+    },
+    {
+      "author": "Natacha says:",
+      "text": "Coucou, la recette est en français sur freethepickle.fr. Désolée, mon système envoie des mails auto, je suis en train de faire le nécessaire pour que ça s’arrête ! Loading...",
+      "rating": null,
+      "date": "2024-07-08"
+    }
+  ],
   "addedAt": "2026-12-02T15:56:36Z"
 }

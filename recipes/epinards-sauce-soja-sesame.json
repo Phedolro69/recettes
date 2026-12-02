@@ -50,5 +50,17 @@
     "Servez avec du riz et, si vous le souhaitez, un œuf au plat par personne."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 37
+  },
+  "comments": [
+    {
+      "author": "Victoire",
+      "text": "Délicieux ! Ca marche aussi avec les fanes de radis juste blanchies pour une version anti-gaspi !",
+      "rating": 5.0,
+      "date": "2025-05-21"
+    }
+  ],
   "addedAt": "2026-12-02T16:01:06Z"
 }

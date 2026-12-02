@@ -79,5 +79,17 @@
     "Déguster sucré ou salé !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 51
+  },
+  "comments": [
+    {
+      "author": "Griet",
+      "text": "Une super idée et vraiment très bon.",
+      "rating": 5.0,
+      "date": "2025-11-06"
+    }
+  ],
   "addedAt": "2026-12-02T15:50:23Z"
 }

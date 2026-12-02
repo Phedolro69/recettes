@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": null,
   "image": "https://freethepickle.fr/wp-content/uploads/2022/09/Cake-marbre-Matcha-SMG-IGB-3-of-4.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 70,
@@ -83,5 +83,23 @@
     "Vous pouvez le couper en tranches et le congeler pour le ressortir en fonction de vos envies."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 39
+  },
+  "comments": [
+    {
+      "author": "Léa",
+      "text": "J'adore votre recette comme tout votre site !!! Auriez-vous un conseil pour la variante \"hiver\" : pour remplacer la courgette par autre chose ? Merci :)",
+      "rating": 5.0,
+      "date": "2025-02-15"
+    },
+    {
+      "author": "Lea",
+      "text": "En tant qu'accro au matcha, j'étais obligée d'essayer. Je ne regrette pas! J'ai adoré la texture et le gout; j'aurais dû en faire 2... ;-)",
+      "rating": 5.0,
+      "date": "2022-09-27"
+    }
+  ],
   "addedAt": "2026-12-02T15:50:07Z"
 }

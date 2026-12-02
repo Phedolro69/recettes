@@ -101,5 +101,29 @@
     "Servez avec du riz et de la coriandre fraîche."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 64
+  },
+  "comments": [
+    {
+      "author": "Eclats2rires",
+      "text": "Je l’ai découverte avec un de vos post sur insta et c’est devenu un grand classique à la maison ! Simplicime et savoureuse c’est le combo qu'on adore. Quelques variantes avec du potimarron c’est excellent aussi, parfois je rajoute quelques morceaux de patate douce. Servi avec du riz comme dans la recette (c’est très bon avec du quinoa également ou de la semoule)",
+      "rating": 5.0,
+      "date": "2026-01-28"
+    },
+    {
+      "author": "Patricia",
+      "text": "Merci pour cette recette testée et validée cette semaine, nous nous sommes régalés ! Encore meilleure réchauffée !!",
+      "rating": 5.0,
+      "date": "2024-12-10"
+    },
+    {
+      "author": "Monia",
+      "text": "Succulent !! Je n'avais pas de butternut, j'ai remplacé par du potimarron et de la patate douce.",
+      "rating": 5.0,
+      "date": "2024-12-04"
+    }
+  ],
   "addedAt": "2026-12-02T15:57:58Z"
 }

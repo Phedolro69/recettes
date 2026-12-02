@@ -1,6 +1,6 @@
 {
   "id": "oeufs-brouilles-nature-la-meilleure-recette",
-  "title": "Oeufs brouillés nature : la meilleure recette",
+  "title": "Oeufs brouillés nature",
   "url": "https://www.marmiton.org/recettes/recette_oeufs-brouilles-nature_30569.aspx",
   "source": "marmiton.org",
   "prepTime": 5,
@@ -50,5 +50,10 @@
     "beurre",
     "poivre"
   ],
+  "rating": {
+    "value": 4.7,
+    "count": 96
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:18Z"
 }

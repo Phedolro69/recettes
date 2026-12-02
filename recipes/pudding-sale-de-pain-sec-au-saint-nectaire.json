@@ -8,7 +8,7 @@
   "totalTime": 60,
   "servings": null,
   "image": "https://freethepickle.fr/wp-content/uploads/2019/12/Strata-pudding-pain-saint-nectaire-10-of-11-scaled.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 1,
@@ -72,5 +72,23 @@
     "Déguster !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 107
+  },
+  "comments": [
+    {
+      "author": "Stephanie",
+      "text": "We love bread pudding sweet, now we love it savoury as well. YUM!",
+      "rating": 5.0,
+      "date": "2021-02-17"
+    },
+    {
+      "author": "Clemence",
+      "text": "Délicieuse recette, j'ai mis du potimarron rôti à la place du céleri et du fromage à tartiflette ! Un délice avec une salade. Super recette.",
+      "rating": 5.0,
+      "date": "2021-01-20"
+    }
+  ],
   "addedAt": "2026-12-02T15:34:10Z"
 }

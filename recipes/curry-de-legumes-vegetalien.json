@@ -128,5 +128,41 @@
     "Servir avec du riz et de la coriandre fraîche. Vous pouvez conserver le curry quelques jours au frigo sans problème !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 96
+  },
+  "comments": [
+    {
+      "author": "Aude",
+      "text": "J'aime beaucoup ce curry, avec les tomates, ça change du \"traditionnel\". Il me rappelle celui du restaurant \"le Cambodge\" à Paris. Délicieux !",
+      "rating": 5.0,
+      "date": "2025-06-03"
+    },
+    {
+      "author": "Caroline",
+      "text": "Bonjour, J'ai découvert votre site il y a peu (grâce un insta) et après avoir testé plusieurs de vos recettes je veux vous dire bravo et merci ! Hier soir j'ai réalisé ce curry et c'est vraiment excellent ! Et quelle fierté de faire un curry \"seule\" sans préparation industrielle ! Merci et longue vie à votre site !",
+      "rating": 5.0,
+      "date": "2024-10-12"
+    },
+    {
+      "author": "Marine R.",
+      "text": "Fait hier soir. Testé ce midi. C'est un délice ! Merci encore pour vos superbes recettes :⁠-⁠)",
+      "rating": 5.0,
+      "date": "2024-09-19"
+    },
+    {
+      "author": "Saab",
+      "text": "Excellent !",
+      "rating": 5.0,
+      "date": "2023-01-16"
+    },
+    {
+      "author": "Zombidle",
+      "text": "Quelle belle recette pleine de couleurs !",
+      "rating": 5.0,
+      "date": "2020-07-28"
+    }
+  ],
   "addedAt": "2026-12-02T15:25:42Z"
 }

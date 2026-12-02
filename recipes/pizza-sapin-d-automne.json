@@ -64,5 +64,17 @@
     "Servez le sapin encore chaud pour un Saint-Nectaire fondant !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 114
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera",
+      "text": "Comme elle est sympathique cette pizza !",
+      "rating": 5.0,
+      "date": "2021-10-28"
+    }
+  ],
   "addedAt": "2026-12-02T15:43:59Z"
 }

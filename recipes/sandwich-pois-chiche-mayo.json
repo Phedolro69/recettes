@@ -96,5 +96,10 @@
     "Refermez et dégustez !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 40
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:47:23Z"
 }

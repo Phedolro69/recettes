@@ -84,5 +84,23 @@
     "Serve immediately with the sauce."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 105
+  },
+  "comments": [
+    {
+      "author": "Sabine says:",
+      "text": "Bonjour, toujours de très bonne recette , toujours en français sauf celle-ci ! C’est normal ? Au plaisir de vous lire Loading...",
+      "rating": null,
+      "date": "2024-07-01"
+    },
+    {
+      "author": "Natacha says:",
+      "text": "Coucou les recettes sont toujours en français sur la version française du site ! Cette recette est là : https://freethepickle.fr/2024/06/25/galettes-de-tomate-facon-tomatokeftedes/ Loading...",
+      "rating": null,
+      "date": "2024-07-01"
+    }
+  ],
   "addedAt": "2026-12-02T15:56:30Z"
 }

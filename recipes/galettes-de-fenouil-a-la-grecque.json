@@ -69,5 +69,17 @@
     "Servir avec un trait de citron, de la fleur de sel et du tzatziki !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 43
+  },
+  "comments": [
+    {
+      "author": "Caroline",
+      "text": "Délicieux !",
+      "rating": 5.0,
+      "date": "2024-04-04"
+    }
+  ],
   "addedAt": "2026-12-02T15:53:54Z"
 }

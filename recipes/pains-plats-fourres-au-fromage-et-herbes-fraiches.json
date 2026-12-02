@@ -106,5 +106,23 @@
     "Une fois que les pains sont cuits, enduisez les de la préparation au beurre et à l'ail pour ajouter une touche de gourmand !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 52
+  },
+  "comments": [
+    {
+      "author": "thenaisy",
+      "text": "coucou super cette recette j'imagine bien cette recette avec le persil du jardin de mon papa mais j'ai un souci pas de fromage ! 1ere question puis-je mettre un yaourt de soja pour les petits pains ? et pour la garniture par quoi je pourrais remplacer ? merci bisous",
+      "rating": 5.0,
+      "date": "2021-09-22"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Quelle chouette idée ces pains fourrés !",
+      "rating": 4.0,
+      "date": "2021-09-22"
+    }
+  ],
   "addedAt": "2026-12-02T15:43:24Z"
 }

@@ -57,5 +57,17 @@
     "Stocker au frigo 1 mois maximum."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 60
+  },
+  "comments": [
+    {
+      "author": "Sébastien",
+      "text": "Bonjour et merci pour cette recette. Vous ne parlez pas de l'ail mentionné dans les ingrédients lors de la recette. A quel moment l'intègre t on dans la recette? Merci",
+      "rating": 4.0,
+      "date": "2023-02-16"
+    }
+  ],
   "addedAt": "2026-12-02T15:46:05Z"
 }

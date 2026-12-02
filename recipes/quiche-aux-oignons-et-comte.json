@@ -101,5 +101,17 @@
     "Enfournez 50 à 55min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 103
+  },
+  "comments": [
+    {
+      "author": "Floriane",
+      "text": "J'ai suivi la recette à la lettre (enfin, j'ai remplacé le comté par du cheddar vieilli, qui est plus abordable au Canada) et c'était un délice !",
+      "rating": 5.0,
+      "date": "2024-10-18"
+    }
+  ],
   "addedAt": "2026-12-02T15:57:17Z"
 }

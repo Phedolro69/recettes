@@ -94,5 +94,29 @@
     "Ajoutez les amandes et la coriandre au riz. C’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 126
+  },
+  "comments": [
+    {
+      "author": "nadège",
+      "text": "Je viens de tester ce plat et franchement, un délice . le riz était cuit en 30minutes et je n'ai pas eu à rajouter d'eau .Merci pour vos recettes vous me sauvez la vie !",
+      "rating": 5.0,
+      "date": "2021-11-01"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Mais quelle chouette idée ce riz coco !",
+      "rating": 5.0,
+      "date": "2021-10-13"
+    },
+    {
+      "author": "Charlyne",
+      "text": "Hello Natacha, Merci pour cette nouvelle recette, que j'ai testé ce midi (oui j'ai été rapide, elle donnait très envie) et voici mon retour : Excellent d'un point de vue gustatif et visuel. Le dosage des épices est top, et c'est rare (je force sur les quantités dans pas mal de recettes lorsqu'elles sont à mon goût sous-dosées). En revanche, sur le déroulement de la recette voici les différences et difficultés que j'ai eues : - j'ai du mettre 3 fois plus d'huile pour ne pas que ça accroche même à feu moyen (faitout en inox pourtant). Les épices se sont quand même collées au fond de la…",
+      "rating": 4.0,
+      "date": "2021-10-12"
+    }
+  ],
   "addedAt": "2026-12-02T15:43:47Z"
 }

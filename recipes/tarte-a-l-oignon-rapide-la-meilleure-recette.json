@@ -1,6 +1,6 @@
 {
   "id": "tarte-a-l-oignon-rapide-la-meilleure-recette",
-  "title": "Tarte à l'oignon rapide : la meilleure recette",
+  "title": "Tarte à l'oignon rapide",
   "url": "https://www.marmiton.org/recettes/recette_tarte-a-l-oignon-rapide_26201.aspx",
   "source": "marmiton.org",
   "prepTime": 15,
@@ -55,5 +55,10 @@
     "poivre",
     "sel"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 158
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:28Z"
 }

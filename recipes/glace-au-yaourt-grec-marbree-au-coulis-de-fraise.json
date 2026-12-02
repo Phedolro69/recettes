@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 6,
   "image": "https://freethepickle.fr/wp-content/uploads/2022/06/Glace-yaourt-fraise-8-of-8.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 150,
@@ -57,5 +57,23 @@
     "A l’aide d’une cuillère à glace, former des boules, les placer dans une coupe. Saupoudrer de granola croustillant et verser un peu de coulis de fraise ! Bonne dégustation !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 110
+  },
+  "comments": [
+    {
+      "author": "Mountsleep",
+      "text": "Best texture ever ! J'ai la sorbetière Kitchenaid mais je dois rater quelque chose, à chaque fois ma glace est cristallisée... Mais avec ta recette, c'est parfait, je vais la réutiliser comme base ! Merci beaucoup :)",
+      "rating": 5.0,
+      "date": "2023-05-14"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Voilà qui a du faire des heureux !",
+      "rating": 5.0,
+      "date": "2022-06-16"
+    }
+  ],
   "addedAt": "2026-12-02T15:48:37Z"
 }

@@ -69,5 +69,35 @@
     "boeuf rosé",
     "buffet de viande"
   ],
+  "rating": {
+    "value": 4.4,
+    "count": 738
+  },
+  "comments": [
+    {
+      "author": "Colibri Petit",
+      "text": "la recette de mon enfance toujours aussi bon",
+      "rating": 5.0,
+      "date": "2024-08-07"
+    },
+    {
+      "author": "Lapetite Mimi",
+      "text": "trop cuit ,on mais pas d'oignon dans un rôti beauf que de l'aile du beurre, enfin de cuisson rajouter un demi-verre d'eau juste pour déglacer la sauce.... MLF.",
+      "rating": 1.0,
+      "date": "2024-07-08"
+    },
+    {
+      "author": "Sylvie Todesco",
+      "text": "Excellente recette",
+      "rating": 5.0,
+      "date": "2023-01-30"
+    },
+    {
+      "author": "extermann",
+      "text": "Délicieux. Tendre et cuit juste comme il faut.",
+      "rating": 5.0,
+      "date": "2021-08-17"
+    }
+  ],
   "addedAt": "2026-12-02T14:54:42Z"
 }

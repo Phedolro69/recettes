@@ -47,8 +47,8 @@
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce ail"
+      "unit": "pièce",
+      "name": "ail"
     },
     {
       "qty": 10,
@@ -82,5 +82,7 @@
     "Faire bouillir une casserole d'eau salée pour cuire les nouilles de riz. Verser les nouilles dans l'eau bouillante pour 3 à 4 min. Goûter puis égoutter les nouilles et les servir avec le sauté de légumes. Rallonger la sauce avec de l'eau de cuisson si besoin. Servir aussitôt."
   ],
   "tags": [],
+  "rating": null,
+  "comments": [],
   "addedAt": "2026-12-02T10:43:34Z"
 }

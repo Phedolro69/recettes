@@ -66,5 +66,29 @@
     "Servir immédiatement."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 88
+  },
+  "comments": [
+    {
+      "author": "Amelie",
+      "text": "Bonne recette, tout le monde à aimé à la maison merci! J’ai trouvé une pâte filo de très bonne qualité chez www.mayrig.com. On y trouve aussi la fêta. J’ai rajouté des graines de sésame et de nigelle.",
+      "rating": 4.0,
+      "date": "2024-11-29"
+    },
+    {
+      "author": "Marie",
+      "text": "Très bonne recette, même si je n'ai pas mis de menthe (goût personnel)... par contre j'ai mis 2 courgettes et ce n'était pas de trop... merci ! J'ajoute que je suis rarement déçue de vos recettes 😊",
+      "rating": 4.0,
+      "date": "2024-06-02"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Quelle chouette idée ce crinkle !",
+      "rating": 5.0,
+      "date": "2023-08-29"
+    }
+  ],
   "addedAt": "2026-12-02T15:54:07Z"
 }

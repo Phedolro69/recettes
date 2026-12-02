@@ -108,5 +108,41 @@
     "Garnissez de coriandre fraîche et d’huile pimentée."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 70
+  },
+  "comments": [
+    {
+      "author": "Odrade dit :",
+      "text": "Euhhh tout est bon (gingembre frais, je le fais pousser, donc on peut pas plus frais ;o), mais miso j’ai pas. On peut remplacer ? Merci encore pour vos bonnes recettes ! O. Chargement…",
+      "rating": null,
+      "date": "2024-02-09"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Coucou ! Si tu n’as pas de miso, tu peux juste le supprimer ou le remplacer par de la purée d’oléagineux ! Chargement…",
+      "rating": null,
+      "date": "2024-02-10"
+    },
+    {
+      "author": "Odrade dit :",
+      "text": "Merci ! Chargement…",
+      "rating": null,
+      "date": "2024-02-10"
+    },
+    {
+      "author": "Odrade dit :",
+      "text": "Merci pour votre réponse. J’ai trouvé un reste de miso dans mon frigo, mais il est brun, pas blanc. Je peux l’utiliser ? Bonne continuation ! O. Chargement…",
+      "rating": null,
+      "date": "2024-11-14"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Hello ! Le miso apporte de la profondeur au bouillon. Tu peux le supprimer si tu n’en as pas où le remplacer pour de la sauce huître ou poisson si ce sont des choses que tu manges Chargement…",
+      "rating": null,
+      "date": "2024-11-14"
+    }
+  ],
   "addedAt": "2026-12-02T15:54:57Z"
 }

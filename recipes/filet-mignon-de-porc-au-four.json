@@ -70,5 +70,53 @@
     "viande",
     "recettes pas à pas"
   ],
+  "rating": {
+    "value": 4.7,
+    "count": 266
+  },
+  "comments": [
+    {
+      "author": "maurice garnier",
+      "text": "Très bonne recette cuisson parfaite, si le filet est beau un pour quatre suffit. Je l'ai servi avec des frites et une sauce poivre.",
+      "rating": 5.0,
+      "date": "2025-02-23"
+    },
+    {
+      "author": "Gilscuisine",
+      "text": "Recette appliquée quasiment à la lettre , j'ai remplacé les herbes aromatiques que je n'avais pas par, au choix, une sauce au poivre et tout simplement de la moutarde pour les amateurs. J'ai mis 5 mn de plus pour la cuisson au four, le filet en est ressorti avec une tendreté que tous mes invités ont apprécié. Je garde précieusement cette recette simple mais efficace !",
+      "rating": 5.0,
+      "date": "2026-05-21"
+    },
+    {
+      "author": "dimax",
+      "text": "J’ai fait plusieurs fois cette recette, la viande très tendre. On adore. Merci",
+      "rating": 5.0,
+      "date": "2026-01-20"
+    },
+    {
+      "author": "Laura Lumpicka",
+      "text": "excellent !",
+      "rating": 5.0,
+      "date": "2026-01-02"
+    },
+    {
+      "author": "Valmad17",
+      "text": "Avec de la moutarde ça aurait été meilleur",
+      "rating": 3.0,
+      "date": "2025-09-27"
+    },
+    {
+      "author": "martialet",
+      "text": "La viande reste tendre et savoureuse. Un peu de moutarde à l'ancienne au fond du plat, et c'est parfait. PS: pour celles et ceux qui ont des soucis à boucler leur fin de mois, voici un site qui nous paie 25€ à 50€ de l'heure en faisant de simples copier/coller ! Voici le lien : https://urlz.fr/tAFt",
+      "rating": 5.0,
+      "date": "2024-12-31"
+    },
+    {
+      "author": "martialet",
+      "text": "La viande reste tendre et savoureuse. Un peu de moutarde à l'ancienne au fond du plat, et c'est parfait. PS: pour celles et ceux qui ont des soucis à boucler leur fin de mois, voici un site qui nous paie 25€ à 50€ de l'heure pour effectuer des taches en ligne : https://urlz.fr/ty9i",
+      "rating": 5.0,
+      "date": "2024-12-29"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:08Z"
 }

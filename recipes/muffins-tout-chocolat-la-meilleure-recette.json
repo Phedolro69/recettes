@@ -1,6 +1,6 @@
 {
   "id": "muffins-tout-chocolat-la-meilleure-recette",
-  "title": "Muffins tout chocolat : la meilleure recette",
+  "title": "Muffins tout chocolat",
   "url": "https://www.marmiton.org/recettes/recette_muffins-tout-chocolat_56020.aspx",
   "source": "marmiton.org",
   "prepTime": 25,
@@ -66,5 +66,10 @@
     "lait écrémé",
     "oeuf"
   ],
+  "rating": {
+    "value": 4.4,
+    "count": 132
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:38Z"
 }

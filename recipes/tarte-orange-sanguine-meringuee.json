@@ -126,5 +126,10 @@
     "Tadaaa ! La tarte est prête à être dégustée, elle se conserve 24 heures au réfrigérateur."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 101
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:30:52Z"
 }

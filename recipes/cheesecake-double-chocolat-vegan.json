@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 16,
   "image": "https://freethepickle.fr/wp-content/uploads/2018/10/Cheesecake-halloween-5-of-6.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 10,
@@ -147,5 +147,10 @@
     "Sortir du congélateur et laisser décongeler pendant 30 minutes avant de servir.. À conserver au congélateur jusqu'à 8 semaines, mais peut aussi être conservé au réfrigérateur jusqu'à 3 jours."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 110
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:28:37Z"
 }

@@ -61,5 +61,35 @@
     "Servir avec des chips “tortillas” ou tout ce qui vous plaira !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 123
+  },
+  "comments": [
+    {
+      "author": "Animal Sensible dit :",
+      "text": "Miam ! Rapide et facile pour manger les dernières tomates de la saison. Je découvre votre blog et j’adore son titre ! Chargement…",
+      "rating": null,
+      "date": "2018-08-31"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Merci ❤️ oui, c’est délicieux et sain 😉 et vive le cornichon ! Chargement…",
+      "rating": null,
+      "date": "2018-08-31"
+    },
+    {
+      "author": "Bellah dit :",
+      "text": "superbe recette tu es fabuleuse merci beaucoup Chargement…",
+      "rating": null,
+      "date": "2019-08-27"
+    },
+    {
+      "author": "Natacha dit :",
+      "text": "Merci Bellah 🙂 Chargement…",
+      "rating": null,
+      "date": "2019-09-02"
+    }
+  ],
   "addedAt": "2026-12-02T15:27:02Z"
 }

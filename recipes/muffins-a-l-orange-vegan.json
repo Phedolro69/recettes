@@ -75,5 +75,35 @@
     "Vous pouvez déguster vos muffins natures ou avec un glaçage rapide (sucre glace avec un peu de jus d’orange). Sans glaçage, ils se conservent 3 jours dans un récipient hermétique à température ambiante."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 78
+  },
+  "comments": [
+    {
+      "author": "Katia",
+      "text": "Bonjour, alors les muffins sont sympas mais la prochaine fois je mettrai un peu moins de Poudre d’amande je pense!",
+      "rating": 4.0,
+      "date": "2021-05-12"
+    },
+    {
+      "author": "Chloé Delhom",
+      "text": "Trop bons !! Ces muffins sont hyper moelleux et savoureux. J'ai adoré (et je ne suis pas la seule ;-)",
+      "rating": 5.0,
+      "date": "2021-05-05"
+    },
+    {
+      "author": "thenaisy",
+      "text": "coucou hâte de découvrir cette belle recette ! belle semaine Véro",
+      "rating": 5.0,
+      "date": "2021-04-13"
+    },
+    {
+      "author": "thenaisy",
+      "text": "merci pour cette recette, elle tombe à pic car j'ai plein d'oranges dans mon frigo et hier justement que vais faire avec, j'ai fait hier une compote rhubarbe pomme poire orange et juste un sachet de sucre vanillé une perfection cette petite compote qui change des traditionnels mélanges ! une pure création d'un dimanche très très pluvieux !!!!!! belle semaine bisous",
+      "rating": 5.0,
+      "date": "2021-04-12"
+    }
+  ],
   "addedAt": "2026-12-02T15:41:03Z"
 }

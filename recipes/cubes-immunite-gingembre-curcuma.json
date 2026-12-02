@@ -48,5 +48,17 @@
     "Option 2 : Versez la préparation dans un bac à glaçons, congelez et utilisez au besoin. Placez 1, 2 ou 3 glaçons dans un mug d’eau chaude selon leurs tailles et vos goûts."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 75
+  },
+  "comments": [
+    {
+      "author": "Ysa",
+      "text": "Merci pour cette recette Je ne comprends pas pourquoi il faut ajouter des glaçons lorsque l'on décongèle le cube avec l'eau chaude.?",
+      "rating": 5.0,
+      "date": "2025-02-19"
+    }
+  ],
   "addedAt": "2026-12-02T15:58:46Z"
 }

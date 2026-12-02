@@ -149,5 +149,17 @@
     "Servir les pains plats avec la sauce au yaourt."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 48
+  },
+  "comments": [
+    {
+      "author": "Bosha",
+      "text": "J'ai une passion pour ces pains plats et fourrés c'est +++ J'ai été longtemps absente, me voilà de retour pour apprécier votre Grand talent P.S : Vos ebook sont additifs, un grand Merci pour votre travail, A quand le prochain ???",
+      "rating": 5.0,
+      "date": "2022-05-10"
+    }
+  ],
   "addedAt": "2026-12-02T15:47:50Z"
 }

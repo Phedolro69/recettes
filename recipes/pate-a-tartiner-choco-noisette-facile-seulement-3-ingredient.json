@@ -37,5 +37,53 @@
     "Et voilà ! Il ne vous reste plus qu’à verser la pâte à tartiner dans un pot avec couvercle et le tour est joué. Elle se conserve très bien à température ambiante pendant 2 à 3 semaines."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 114
+  },
+  "comments": [
+    {
+      "author": "Patou",
+      "text": "1er essai réussi. Très bon et facile. Plus qu'à faire des crêpes. Merci beaucoup pour cette recette.",
+      "rating": 5.0,
+      "date": "2025-02-23"
+    },
+    {
+      "author": "Léa",
+      "text": "Recette suivie au pied de la lettre (avec moitié moins d'ingrédients parce que pas assez de noisettes pour faire la recette en entier), et c'est réussi, et un délice ! Les fines brisures de noisettes caramélisées dedans sont un régal ! (J'ai rajouté une pointe d'huile de tournesol pour aider mon robot à amener le praliné à la consistance voulue)",
+      "rating": 5.0,
+      "date": "2024-04-21"
+    },
+    {
+      "author": "Jennifer",
+      "text": "Cette pâte n'a pas vraiment le gout de chocolat, mais plutôt d'un praliné qui prend le dessus. Néanmoins elle est délicieuse. Par contre, malgré avoir mixé très longtemps les noisettes qui à bien donné une pâte bien fluide, et utilisé un chocolat pâtissier. J'ai obtenu une pâte assez dur, pourtant je l'ai laissé à température ambiante. A quoi est ce du?",
+      "rating": 3.0,
+      "date": "2024-03-08"
+    },
+    {
+      "author": "Andréa",
+      "text": "Bonjour, Malgré un praliné qui était liquide, ma pâte a tartiner est granuleuse, on sent le caramel sous la dent c'est assez désagréable et le caramel prend le dessus sur le chocolat... Savez vous ce qu'il s'est passé et si c'est rattrapable ? Merci",
+      "rating": 4.0,
+      "date": "2024-02-10"
+    },
+    {
+      "author": "CLÉO",
+      "text": "Bonjour, Recette super intéressante. Jaimerai en faire pour Noël en my prenant en avance mais combien de temps peut t'on conserver cette recette ? Si c'est au frigo par exemple... Merci bonne soirée !",
+      "rating": 5.0,
+      "date": "2023-10-22"
+    },
+    {
+      "author": "Kathleen",
+      "text": "Une bonne recette mais malgré avoir mixé assez longtemps je n ai pas obtenu une pate lisse, j ai du rajouter un peu de lait et un tout petit peu d huile pour avoir une pâte à tartiner sinon ça aurait été impossible de tartiner le résultat",
+      "rating": 4.0,
+      "date": "2023-09-24"
+    },
+    {
+      "author": "roger",
+      "text": "il faut selon les noissette utilisee ajouter un filet d'huile car cette recette fonctionne que si les noisette on un bon taux d'huile ) confer la recette du choco teo et bia qui utilise les plus grosse des noisette du piémont ) voila en esperant vous aider )",
+      "rating": 5.0,
+      "date": "2023-03-21"
+    }
+  ],
   "addedAt": "2026-12-02T15:40:34Z"
 }

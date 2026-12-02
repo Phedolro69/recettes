@@ -80,5 +80,23 @@
     "Retirer les muffins du four. Laisser refroidir les muffins de 5 à 10 minutes avant de les déguster !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 98
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera dit :",
+      "text": "Aussi jolis que gourmands ces petits muffins !!! Chargement…",
+      "rating": null,
+      "date": "2019-10-06"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "On espère que tu aimeras autant que nous !! Chargement…",
+      "rating": null,
+      "date": "2019-10-09"
+    }
+  ],
   "addedAt": "2026-12-02T15:33:09Z"
 }

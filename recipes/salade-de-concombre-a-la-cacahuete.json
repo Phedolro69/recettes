@@ -65,5 +65,10 @@
     "Servez bien frais."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 115
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:56:13Z"
 }

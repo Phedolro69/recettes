@@ -59,5 +59,17 @@
     "Si possible, laissez reposer au frais 30min avant de déguster."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 123
+  },
+  "comments": [
+    {
+      "author": "Marine",
+      "text": "Mangé ce midi au pic Nique. A fait l'unanimité ! A la place des flocons de piment j'ai mis un peu de gochujang utilisé deja la veille dans la recette de haricots vert tofu épicé. C'était parfait D'ailleurs c'est sur ce site que j'ai découvert cette pâte épicée coréenne, je pense en mettre partout désormais 😆",
+      "rating": 5.0,
+      "date": "2025-08-06"
+    }
+  ],
   "addedAt": "2026-12-02T16:01:55Z"
 }

@@ -90,5 +90,17 @@
     "Conservez la sauce dans un petit bocal à part et versez la dans la salade au dernier moment !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 113
+  },
+  "comments": [
+    {
+      "author": "Miia",
+      "text": "Trop délicieuse surtout. Mes filles ont adoré !",
+      "rating": 5.0,
+      "date": "2021-08-02"
+    }
+  ],
   "addedAt": "2026-12-02T15:40:47Z"
 }

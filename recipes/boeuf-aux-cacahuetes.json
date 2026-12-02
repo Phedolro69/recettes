@@ -52,8 +52,8 @@
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce échalote"
+      "unit": "pièce",
+      "name": "échalote"
     },
     {
       "qty": 20,
@@ -71,5 +71,7 @@
     "Mettre l'oignon, l'échalote et l'huile dans le bol. Faire rissoler 6 min/120°C/vitesse 1, sans le gobelet doseur.Lancer la cuisson du riz le temps indiqué sur le paquet. Mixer 8 sec/vitesse 5.Ajouter la viande, assaisonner et cuire 7 min/120°C/vitesse 1, sans le gobelet doseur.Incorporer le beurre de cacahuètes, la sauce soja et le lait de coco, puis faire cuire 5 min/100°C/sens inverse/vitesse 1, sans le gobelet doseur.Assaisonner et servir parsemé de cacahuètes et de ciboulette, accompagné du riz."
   ],
   "tags": [],
+  "rating": null,
+  "comments": [],
   "addedAt": "2026-12-02T10:43:25Z"
 }

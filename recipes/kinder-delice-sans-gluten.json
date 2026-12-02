@@ -103,5 +103,35 @@
     "Placer le cake au réfrigérateur pour solidifier le glaçage environ 20 min. Et voilà, vous obtenez un délicieux gâteau avec une pointe de douceur à l’intérieur… Le gâteau se conserve au réfrigérateur et se consomme le jour même ou le lendemain, le gâteau a tendance à s’assécher assez rapidement."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 74
+  },
+  "comments": [
+    {
+      "author": "Ombeline dit :",
+      "text": "Bonjour Daniela, Peut-on congeler ce gâteau ? Merci beaucoup Chargement…",
+      "rating": null,
+      "date": "2021-05-27"
+    },
+    {
+      "author": "Daniela dit :",
+      "text": "Bonjour Ombeline, le gâteau a tendance vite s’assécher, je doute qu’il supporte bien la congélation. A tester mais sans la chantilly je pense… Désolée Chargement…",
+      "rating": null,
+      "date": "2021-05-27"
+    },
+    {
+      "author": "Zora dit :",
+      "text": "Le sucre glace contient du gluten Chargement…",
+      "rating": null,
+      "date": "2023-11-01"
+    },
+    {
+      "author": "Daniela dit :",
+      "text": "Pas tous les sucres glaces, il faut en choisir un amylacé (c’est à dire un sucre glace pur additionné d’amidon de pomme de terre ou de maïs). Chargement…",
+      "rating": null,
+      "date": "2023-11-02"
+    }
+  ],
   "addedAt": "2026-12-02T15:41:55Z"
 }

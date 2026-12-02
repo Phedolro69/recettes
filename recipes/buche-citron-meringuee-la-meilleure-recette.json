@@ -1,6 +1,6 @@
 {
   "id": "buche-citron-meringuee-la-meilleure-recette",
-  "title": "Bûche citron meringuée : la meilleure recette",
+  "title": "Bûche citron meringuée",
   "url": "https://www.marmiton.org/recettes/recette_buche-citron-meringuee_68090.aspx",
   "source": "marmiton.org",
   "prepTime": 60,
@@ -89,5 +89,10 @@
     "gélatine",
     "sucre en poudre"
   ],
+  "rating": {
+    "value": 4.3,
+    "count": 4
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:34Z"
 }

@@ -47,5 +47,17 @@
     "C’est déjà prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 73
+  },
+  "comments": [
+    {
+      "author": "Deleener",
+      "text": "Super simple et super bon!!",
+      "rating": 4.0,
+      "date": "2023-05-15"
+    }
+  ],
   "addedAt": "2026-12-02T15:28:20Z"
 }

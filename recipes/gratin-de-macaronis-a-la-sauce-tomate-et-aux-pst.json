@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 6,
   "image": "https://freethepickle.fr/wp-content/uploads/2020/12/Markal-Gratin-Macaroni-3.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 80,
@@ -107,5 +107,47 @@
     "Et voilà !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 107
+  },
+  "comments": [
+    {
+      "author": "epicurie dit :",
+      "text": "Très belle recette 😉 un super bon gratin de macaronis . J’aime utiliser des rigatonis qui donnent un croustillant très intéressant une fois passé sous le grill. J’utilise souvent du miso rouge dans la sauce pour saler et donner un coup de peps aux saveurs. Je conseille également des câpres et un peu de piment d’espelette ou plus fort pour ceux qui aiment. Le piment végétarien antillais est canon pour parfumer. Je me demandais pourquoi vous ajoutez des PST? c’est pour l’apport de protéines? Chargement…",
+      "rating": null,
+      "date": "2020-12-12"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Ooh merci pour toutes ces belles idées 😁 en plus on adore les câpres ! Pour les PST, on en utilise assez rarement mais j’aime bien en mettre de temps en temps pour rappeler le côté bolo et pour un apport en protéines effectivement ! Chargement…",
+      "rating": null,
+      "date": "2020-12-17"
+    },
+    {
+      "author": "Laurent dit :",
+      "text": "Merci pour cette top recette. Je voulais vous demander à quoi ca sert les PST dans cette recette? Chargement…",
+      "rating": null,
+      "date": "2020-12-15"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Hello ! Juste parce que c’est bon de temps en temps et ça apporte une consistance sympa ! Chargement…",
+      "rating": null,
+      "date": "2020-12-17"
+    },
+    {
+      "author": "Floriane dit :",
+      "text": "Je l’ai fait hier soir et c’était super bon ! Par contre j’ai du doubler la quantité d’eau (et de sauce soja du coup). 200 ml n’était vraiment pas assez et j’ai eu l’impression que beaucoup de PST n’étaient même pas hydratées. Mis à part ce petit problème de quantité, c’était un vrai délice ! Cette recette entre dans mon carnets pour les menus de la semaine, Merci ! Chargement…",
+      "rating": null,
+      "date": "2020-12-18"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Bonjour Floriane ! Merci ❤️❤️ ca me fait trop plaisir ! Alors pour les PST, je dois avouer que je prends toujours les mêmes et maintenant je me demande si la quantité d’eau nécessaire à la réhydratation pourrait varier d’une marque/type de PST à une autre. Je vais étudier la question. Merci pour vos retours ! Très bonnes fêtes ! N. Chargement…",
+      "rating": null,
+      "date": "2020-12-23"
+    }
+  ],
   "addedAt": "2026-12-02T15:39:58Z"
 }

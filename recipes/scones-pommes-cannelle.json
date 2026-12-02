@@ -87,5 +87,17 @@
     "A la sortie du four, laisser les scones refroidir 5 à 10 minutes puis les déguster encore chauds. Une fois refroidis complètement, vous pouvez les conserver dans une boîte hermétique pendant 2 à 3 jours."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 44
+  },
+  "comments": [
+    {
+      "author": "Alex",
+      "text": "Bonjour. Super bonne recette mais des que je mets mes pommes et ré mélange un peu la pâte devient trop liquide pour être formée ensuite en cercle. Avez vous une technique ?",
+      "rating": 4.0,
+      "date": "2025-02-21"
+    }
+  ],
   "addedAt": "2026-12-02T15:28:52Z"
 }

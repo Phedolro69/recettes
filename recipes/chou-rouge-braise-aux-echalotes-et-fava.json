@@ -92,5 +92,23 @@
     "Remettez les quartiers de chou dans la casserole. Aspergez-les de sauce, couvrez et enfournez pour 45 min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 108
+  },
+  "comments": [
+    {
+      "author": "Anne-Laure Brunet",
+      "text": "Merci pour vos recettes originales et délicieuses, celle ci en particulier. J'ai terminé la cuisson à découvert pour sécher un peu le chou, toute la famille s'est régalée. Je suppose quand même que le cognac apporte beaucoup, par l'arôme et une petite touche sucrée. Encore merci !",
+      "rating": 5.0,
+      "date": "2025-11-29"
+    },
+    {
+      "author": "delgery",
+      "text": "Bonjour, Que peut on mettre pour remplacer le cognac? Merci pour toutes vos bonnes recettes!",
+      "rating": 5.0,
+      "date": "2025-03-12"
+    }
+  ],
   "addedAt": "2026-12-02T15:59:40Z"
 }

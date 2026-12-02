@@ -81,5 +81,23 @@
     "Badigeonner d’œuf battu et enfourner. Cuire environ 45min, tester la cuisson à partir de 40min et ne pas hésiter à couvrir avec du papier cuisson si la brioche est un peu trop colorée sur la fin de la cuisson."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 48
+  },
+  "comments": [
+    {
+      "author": "Rehoboth",
+      "text": "Nice post",
+      "rating": 5.0,
+      "date": "2023-07-20"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Super belle ta babka !",
+      "rating": 5.0,
+      "date": "2022-04-13"
+    }
+  ],
   "addedAt": "2026-12-02T15:47:30Z"
 }

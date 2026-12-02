@@ -67,5 +67,17 @@
     "Déguster tiède ou froid."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 58
+  },
+  "comments": [
+    {
+      "author": "Armie",
+      "text": "Une recette super rapide et facile, avec la mandoline c'est très efficace., Rien à cuisiner et pourtant tout le monde est impressionné, car la tarte est très jolie et on a l'impression que c'est compliqué ! je rajoute de l'huile de truffe pour le petit truc en plus. Je la fais à chaque fois que j'ai des invités en été et c'est toujours apprécié.",
+      "rating": 5.0,
+      "date": "2025-11-20"
+    }
+  ],
   "addedAt": "2026-12-02T15:52:59Z"
 }

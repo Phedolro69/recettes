@@ -57,5 +57,29 @@
     "Et voilà !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 69
+  },
+  "comments": [
+    {
+      "author": "Émilie",
+      "text": "Hâte de tester. En tout cas merci pour l'explication de la recette très bien énoncé. Je reviendrai quand j'aurai goûté",
+      "rating": 5.0,
+      "date": "2022-04-27"
+    },
+    {
+      "author": "Eugénie",
+      "text": "Ta recette est géniale , j’ai eu de très beau pain bien moelleux , par contre je ressent une légère amertume je ne sais pas si ça vient de la farine ou de la levure ? J’essaierais avec de la farine type 45 ou 55",
+      "rating": 4.0,
+      "date": "2022-02-26"
+    },
+    {
+      "author": "Joe",
+      "text": "Légers et très \"baons\"",
+      "rating": 5.0,
+      "date": "2020-07-09"
+    }
+  ],
   "addedAt": "2026-12-02T15:37:10Z"
 }

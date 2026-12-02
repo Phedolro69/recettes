@@ -88,5 +88,17 @@
     "Mélangez et c’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 116
+  },
+  "comments": [
+    {
+      "author": "Idées Repas",
+      "text": "Hummm j’adore cette recette Bonne journée bisous",
+      "rating": 5.0,
+      "date": "2024-04-26"
+    }
+  ],
   "addedAt": "2026-12-02T15:55:48Z"
 }

@@ -113,5 +113,23 @@
     "Une fois le cake refroidi, recouvrir de glaçage et saupoudrer de croustillant amande. Le cake à la poire se conserve 3 jours au réfrigérateur."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 89
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera",
+      "text": "Ton cake est vraiment magnifique !",
+      "rating": 5.0,
+      "date": "2021-10-24"
+    },
+    {
+      "author": "Elodie",
+      "text": "Combien de farine ? Ça m'a l'air délicieux..... Miam. À essayer dès que j'aurais ma reponse😜",
+      "rating": 5.0,
+      "date": "2021-10-24"
+    }
+  ],
   "addedAt": "2026-12-02T15:43:43Z"
 }

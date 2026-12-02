@@ -133,5 +133,29 @@
     "Et dégustez !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 110
+  },
+  "comments": [
+    {
+      "author": "Sanita",
+      "text": "Bonjour, merci pour la réponse. Finalement j’ai testé avec des champignons séchés asiatique que j’ai réhydrater et cuisiner exactement comme les pleurotes. Résultat un délice j’ai mis trois bâton de citronnelle au lieu des cinq recommandées mais c’était vraiment délicieux. Merci pour ces recettes. Et merci pour ce blog, j’ai déjà testé cette Mais parfois le logiciel avec elle fait des siennes et me décourage de poster des commentaires",
+      "rating": 5.0,
+      "date": "2024-05-27"
+    },
+    {
+      "author": "Jeanne G",
+      "text": "Un vrai Régal ! Une recette pleine de saveurs. Merci beaucoup",
+      "rating": 5.0,
+      "date": "2021-09-21"
+    },
+    {
+      "author": "Stephanie Marien",
+      "text": "I even dazzled a few steam bun aficionados with this recipe. I had never had them before, but this recipe and pictures made it so easy!",
+      "rating": 5.0,
+      "date": "2020-07-18"
+    }
+  ],
   "addedAt": "2026-12-02T15:37:07Z"
 }

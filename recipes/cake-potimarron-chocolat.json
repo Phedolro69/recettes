@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 1,
   "image": "https://freethepickle.fr/wp-content/uploads/2025/11/cake-potimarron-chocolat-free-the-pickleCake-potimarron-chocolat-4-of-9.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 250,
@@ -85,5 +85,17 @@
     "Laissez le cake refroidir complètement avant de le découper."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 111
+  },
+  "comments": [
+    {
+      "author": "Viviane / Quoi Qu'on Mange ?",
+      "text": "Moelleux sûrement délicieux sans aucun doute, il parait bien gourmand avec ce joli jeu de couleurs. En tout cas il fait envie c'est certain ! Bonne journée !!",
+      "rating": 5.0,
+      "date": "2025-11-22"
+    }
+  ],
   "addedAt": "2026-12-02T16:04:00Z"
 }

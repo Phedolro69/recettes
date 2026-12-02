@@ -8,7 +8,7 @@
   "totalTime": 65,
   "servings": 8,
   "image": "https://static.750g.com/images/1200-675/3c0f800057f5e10ccd33bd9515f607ed/cake-moelleux-aux-pommes-fondantes-de-ma-gm-ok.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 2,
@@ -68,6 +68,48 @@
     "cake",
     "fruits",
     "pommes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 81
+  },
+  "comments": [
+    {
+      "author": "Philippe Bonnigal",
+      "text": "Excellent !",
+      "rating": 5.0,
+      "date": "2026-11-28"
+    },
+    {
+      "author": "Hélène Gibot",
+      "text": "Je recommande cette recette hyper facile et résultat excellent à savourer en famille.",
+      "rating": 5.0,
+      "date": "2026-08-25"
+    },
+    {
+      "author": "Rémy",
+      "text": "Trop de sucre. avec 3 fois moins de sucre, c'est déjà sucré sans aller dans l'excès. Personnellement, je réduirais le beurre mais ça c'est au gout de chacun",
+      "rating": 2.0,
+      "date": "2026-01-17"
+    },
+    {
+      "author": "Brigitte",
+      "text": "Ai respecté la recette, très bon !",
+      "rating": 5.0,
+      "date": "2025-11-30"
+    },
+    {
+      "author": "muriel62",
+      "text": "Excellent Léger moelleux et facile",
+      "rating": 5.0,
+      "date": "2025-11-25"
+    },
+    {
+      "author": "Carol FOLLET",
+      "text": "J'ai mis du sucre de canne à la place du sucre blanc c'est excellent",
+      "rating": 5.0,
+      "date": "2025-11-07"
+    }
   ],
   "addedAt": "2026-12-02T14:55:09Z"
 }

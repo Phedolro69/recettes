@@ -81,5 +81,47 @@
     "plats mijotés",
     "choux"
   ],
+  "rating": {
+    "value": 5.0,
+    "count": 22
+  },
+  "comments": [
+    {
+      "author": "Yannick DE GAULLE",
+      "text": "Je l’ai faite pour un dîner à quatre , elle est excellente. Je transfert cette recette et la referai avec plaisir",
+      "rating": 5.0,
+      "date": "2024-11-27"
+    },
+    {
+      "author": "chris272",
+      "text": "Très facile à réaliser et un vrai délice. j'ai rajouté un navet mais ce n'est pas nécessaire. Toute la famille s'est régalée.",
+      "rating": 5.0,
+      "date": "2024-01-20"
+    },
+    {
+      "author": "Lula Lumpika",
+      "text": "Super !! vraiment très très bonne. J'ai rajouté un verre de Riesling en même temps que les légumes et une branche de céleri. Un délice à refaire !! Que ce soit choux blanc ou vert. Moi j'ai mis moitié moitié.",
+      "rating": 5.0,
+      "date": "2023-10-03"
+    },
+    {
+      "author": "jaja",
+      "text": "très bonne recette à suivre sans rien modifier. un vrai régal pour les papilles",
+      "rating": 5.0,
+      "date": "2023-01-14"
+    },
+    {
+      "author": "Matuix",
+      "text": "ma petite famille c'est régalé ! j'ai mis des carottes violette et rajouté des blancs de poireaux. un vrai délice",
+      "rating": 5.0,
+      "date": "2021-11-11"
+    },
+    {
+      "author": "Matuix",
+      "text": "ma petite famille c'est régalé ! j'ai mis des carottes violette et rajouté des blancs de poireaux. un vrai délice",
+      "rating": 5.0,
+      "date": "2021-11-11"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:07Z"
 }

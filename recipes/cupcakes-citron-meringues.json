@@ -88,5 +88,23 @@
     "Pour caraméliser la meringue, passer rapidement un chalumeau sur la meringue. Vous pouvez aussi cuire rapidement les cupcakes sous le grill du four à 200°C (mais gardez les yeux dessus, ça prend 1 ou 2 min!)."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 78
+  },
+  "comments": [
+    {
+      "author": "SYLVIE kpi",
+      "text": "Bonjour et merci cette recette m'inspire un petit déjeuner au avec mes collègues. Puis-je les préparer la veille ou dois-je attendre le lendemain pour la meringue. Merci",
+      "rating": 5.0,
+      "date": "2022-10-03"
+    },
+    {
+      "author": "Émilie",
+      "text": "Bonjour, la liste des ingrédients du cup cake n’a pas d’œuf, par contre dans les institutions on doit ajouter des œufs. Donc je me demande combien d’œufs faut il merci",
+      "rating": 4.0,
+      "date": "2022-04-01"
+    }
+  ],
   "addedAt": "2026-12-02T15:42:11Z"
 }

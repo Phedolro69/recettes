@@ -65,5 +65,23 @@
     "Servez les pêches accompagnées de la crème fouettée et recouverte de sirop !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 102
+  },
+  "comments": [
+    {
+      "author": "Flodela rochelle",
+      "text": "Je fais presque la même recette avec des abricots. J'ajoute une noisette de beurre ou un filet d'huile d'olive avant de déposer quelques épines de romarin dans le creux de mon abricot. Le \"gras\" permet d'amplifier la saveur du romarin et de diffuser son parfum. Pas de sucre pour moi, quand les abricots sont bien mûrs c'est inutile (mais bon, je n'aime pas trop le sucre :-) ) Par contre, mon topping super star est très apprécié : poëler à sec des amandes effilées et saupoudrer de sucre dès qu'elles dorent. Le sucre se change instantannément en caramel. Transvaser tout de suite dans une…",
+      "rating": 4.0,
+      "date": "2023-04-16"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Belle idée ces pêches rôties !",
+      "rating": 5.0,
+      "date": "2020-08-04"
+    }
+  ],
   "addedAt": "2026-12-02T15:37:36Z"
 }

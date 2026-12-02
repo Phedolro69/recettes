@@ -66,5 +66,29 @@
     "J’aime la garnir (ici avec quelques feuilles de salade, de la feta et du chou rouge) et la manger comme une sorte de tacos."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 118
+  },
+  "comments": [
+    {
+      "author": "Eli",
+      "text": "Comme toutes les recettes de Free Thè Pickle que j'ai testé, c'est une réussite. Je l'ai un peu trop étalé, mais c'était délicieux et ça se tenait bien. On l'a mangé accompagné de tofu au citron au four, feta et chou rouge.",
+      "rating": 5.0,
+      "date": "2026-10-25"
+    },
+    {
+      "author": "MARINE",
+      "text": "C'était vraiment très bon !! La mienne ne ressemblait pas exactement à la photo, elle était un peu plus fine mais elle avait beaucoup de goût. Très bonne recette, comme toutes celles que j'ai testé ici ! Encore merci.",
+      "rating": 5.0,
+      "date": "2026-04-21"
+    },
+    {
+      "author": "Alice",
+      "text": "Je l'ai faite pour un repas entre collègues. Elle s'est faite décimée. Très très bonne avec feta et salade et un petit vinaigre balsamique. Je vais en refaire avant la fin des butternuts c'est sur !",
+      "rating": 5.0,
+      "date": "2026-02-21"
+    }
+  ],
   "addedAt": "2026-12-02T16:10:19Z"
 }

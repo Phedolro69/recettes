@@ -1,6 +1,6 @@
 {
   "id": "pesto-aux-fanes-de-radis-recette-zero-dechet-version-vegane",
-  "title": "Pesto aux Fanes de Radis (recette zéro déchet, version vegane)",
+  "title": "Pesto aux Fanes de Radis",
   "url": "https://freethepickle.fr/2020/07/01/pesto-aux-fanes-de-radis-recette-zero-dechet-version-vegane/",
   "source": "freethepickle.fr",
   "prepTime": 5,
@@ -49,5 +49,41 @@
     "Goûtez et ajustez l'assaisonnement."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 110
+  },
+  "comments": [
+    {
+      "author": "Mascha dit :",
+      "text": "Je cherchais justement quoi faire avec mes fanes de radis! Merci de l’idée. 😉 Chargement…",
+      "rating": null,
+      "date": "2020-07-17"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Tout le plaisir est pour nous ! Cette recette est vraiment parfaite pour les fanes de radis ! Chargement…",
+      "rating": null,
+      "date": "2020-07-18"
+    },
+    {
+      "author": "Rebecca dit :",
+      "text": "Combien de temps peut on conserver le pesto ? 🙂 Chargement…",
+      "rating": null,
+      "date": "2020-09-20"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Bonjour Rebecca 🙂 Si vous le conservez dans un pot fermé et avec une couche d’huile au-dessus, vous devriez pouvoir le garder 3-4 semaines au frigo ! Chargement…",
+      "rating": null,
+      "date": "2020-09-22"
+    },
+    {
+      "author": "jalwa game login dit :",
+      "text": "J’adore cette idée de recette zéro déchet ! C’est parfait pour utiliser les fanes de radis que l’on jette souvent. Je suis impatiente d’essayer ce pesto vegan, ça a l’air délicieux et tellement simple à faire. Merci pour cette belle inspiration ! Chargement…",
+      "rating": null,
+      "date": "2026-12-01"
+    }
+  ],
   "addedAt": "2026-12-02T14:49:52Z"
 }

@@ -54,5 +54,10 @@
     "Les gaufres sont à dévorer chaudes recouvertes de sucre glace, de sirop d'érable, de chocolat ou encore de fruits frais... N'attendez pas trop, elles ont tendances à ramollir en refroidissant !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 31
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:26:02Z"
 }

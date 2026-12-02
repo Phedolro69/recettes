@@ -54,5 +54,17 @@
     "Vous pouvez déguster la fava avec un peu d’huile d’olive, d’oignon rouge et de câpres."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 97
+  },
+  "comments": [
+    {
+      "author": "Léa dit :",
+      "text": "Bonjour 🙂 On aimerait faire cette recette pour accompagner du poulpe, comme plat principal. Quelle quantité de pois cassés nous recommandez-vous pour 4 personnes? Merci pour vos super recettes! Chargement…",
+      "rating": null,
+      "date": "2023-10-20"
+    }
+  ],
   "addedAt": "2026-12-02T15:49:20Z"
 }

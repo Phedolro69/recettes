@@ -107,5 +107,23 @@
     "Tadam, c’est prêt ! Le gâteau se conserve au frais pendant 2-3 jours !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 64
+  },
+  "comments": [
+    {
+      "author": "Virginia",
+      "text": "Bonjour, votre recette a l’aire excellente ! Je prévois de la faire en pièce montée pour le baptême de mon fils. Vous n’avez pas de retour sur le montage en pièce montée ? Pour les bandes de cuissons je peut utiliser un torchon de cuisine en coton ou je dois prendre un tissus éponge ?",
+      "rating": 5.0,
+      "date": "2026-06-15"
+    },
+    {
+      "author": "stephanie",
+      "text": "Bonjour, j'aimerai faire votre recette pour l'anniversaire de ma fille. j'aimerai savoir si le gâteau peux être fait la veille? Par exemple le biscuite le vendredi soir et la chantilly le samedi pour être déguster le dimanche midi? Merci de votre retour",
+      "rating": 5.0,
+      "date": "2023-09-26"
+    }
+  ],
   "addedAt": "2026-12-02T15:42:14Z"
 }

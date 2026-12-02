@@ -73,5 +73,53 @@
     "Vous pouvez aussi le déguster dans un sandwich."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 109
+  },
+  "comments": [
+    {
+      "author": "Tom",
+      "text": "Juste parfait autant la recette que le résultat. Sublime et simple Merci",
+      "rating": 5.0,
+      "date": "2026-07-27"
+    },
+    {
+      "author": "Tom",
+      "text": "Juste parfait autant la recette que le résultat. Sublime et simple Merci",
+      "rating": 5.0,
+      "date": "2026-07-27"
+    },
+    {
+      "author": "Victor LEHMAN",
+      "text": "Très bon. Plus de l’ail et du piment.",
+      "rating": 5.0,
+      "date": "2026-06-07"
+    },
+    {
+      "author": "Raphael",
+      "text": "Je pense que j'ai dû mal comprendre quelque chose, car la recette a quasiment uniquement le goût de persil. J'ai mis une botte de persil plat que j'ai haché au couteau avant de la mettre au mixeur. Est ce que j'ai mal compris le dosage ? Ça avait l'air top jusque là, mais cet ingrédient, chez moi, à complètement déséquilibré la recette.",
+      "rating": 3.0,
+      "date": "2025-08-31"
+    },
+    {
+      "author": "Catherine",
+      "text": "Recette délicieuse ! J'ai utilisé du citron vert parce que je n'avais pas de citron jaune. Et de la coriandre à la place du persil. Ca fonctionne à merveille.",
+      "rating": 5.0,
+      "date": "2025-07-14"
+    },
+    {
+      "author": "Véronique",
+      "text": "J'adore cette recette! Je trouve la recette traditionnelle un peu fade à mon goût, mais par contre celle-ci est très goûteuse (il faut dire que j'aime beaucoup le cumin aussi)",
+      "rating": 5.0,
+      "date": "2025-04-26"
+    },
+    {
+      "author": "Maud",
+      "text": "Une recette que je refais régulièrement et je me régale à chaque fois! Merci",
+      "rating": 5.0,
+      "date": "2024-05-16"
+    }
+  ],
   "addedAt": "2026-12-02T15:53:51Z"
 }

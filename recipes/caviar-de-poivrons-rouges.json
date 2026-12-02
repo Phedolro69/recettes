@@ -55,5 +55,10 @@
     "Réserver au frais 2 ou 3h avant de servir sur des toasts ou dans une salade !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 120
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:33:22Z"
 }

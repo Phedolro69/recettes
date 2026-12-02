@@ -62,5 +62,17 @@
     "Bake for 25min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 66
+  },
+  "comments": [
+    {
+      "author": "Anne LEGRAND says:",
+      "text": "Merci de m’envoyer votre newsletter en français 🇨🇵 Loading...",
+      "rating": null,
+      "date": "2024-07-02"
+    }
+  ],
   "addedAt": "2026-12-02T15:56:33Z"
 }

@@ -1,6 +1,6 @@
 {
   "id": "poireaux-a-la-vinaigrette-la-meilleure-recette",
-  "title": "Poireaux à la vinaigrette : la meilleure recette",
+  "title": "Poireaux à la vinaigrette",
   "url": "https://www.marmiton.org/recettes/recette_poireaux-a-la-vinaigrette_35177.aspx",
   "source": "marmiton.org",
   "prepTime": 10,
@@ -52,5 +52,10 @@
     "vinaigre",
     "très facile"
   ],
+  "rating": {
+    "value": 4.5,
+    "count": 59
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:09Z"
 }

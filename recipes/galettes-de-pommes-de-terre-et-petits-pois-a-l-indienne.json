@@ -100,5 +100,29 @@
     "Servez les tièdes avec la sauce !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 124
+  },
+  "comments": [
+    {
+      "author": "Mickaella Martegoute",
+      "text": "Bonjour cette recette me fait vraiment envie.... Possible d'utiliser de la farine de blé au lieu de la farine de pois chiches ou chapelure ? En vous remerciant.",
+      "rating": 5.0,
+      "date": "2026-01-06"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Sympa ces galettes...",
+      "rating": 5.0,
+      "date": "2021-05-09"
+    },
+    {
+      "author": "Cécile",
+      "text": "Bonjour j'aime bcp l'idée . Est-il possible de les cuires au four pour éviter autant de matière grasse?",
+      "rating": 5.0,
+      "date": "2021-05-09"
+    }
+  ],
   "addedAt": "2026-12-02T15:41:31Z"
 }

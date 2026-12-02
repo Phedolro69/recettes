@@ -1,6 +1,6 @@
 {
   "id": "oeufs-mollets-de-ma-grand-mere-la-meilleure-recette",
-  "title": "Oeufs mollets de ma grand-mère : la meilleure recette",
+  "title": "Oeufs mollets de ma grand-mère",
   "url": "https://www.marmiton.org/recettes/recette_oeufs-mollet-de-ma-grand-mere-facile_197487.aspx",
   "source": "marmiton.org",
   "prepTime": 2,
@@ -53,5 +53,10 @@
     "beurre demi-sel",
     "facile"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 6
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:02Z"
 }

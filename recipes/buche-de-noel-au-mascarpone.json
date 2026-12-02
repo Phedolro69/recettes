@@ -8,7 +8,7 @@
   "totalTime": 70,
   "servings": 6,
   "image": "https://static.750g.com/images/1200-675/d0023596e5281e7acade1d3ba7ebc52e/buche-de-noel-au-mascarpone-r33635.png",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 3,
@@ -87,5 +87,10 @@
     "desserts de fête",
     "noël"
   ],
+  "rating": {
+    "value": 4.3,
+    "count": 33
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:54:55Z"
 }

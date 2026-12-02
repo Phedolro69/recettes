@@ -8,7 +8,7 @@
   "totalTime": 30,
   "servings": 24,
   "image": "https://static.750g.com/images/1200-675/1510306f7e73846c2de772d8e1a770e6/petits-sables.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 250,
@@ -56,6 +56,54 @@
     "enfants",
     "classiques",
     "cuisine facile"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 861
+  },
+  "comments": [
+    {
+      "author": "Martine Savona",
+      "text": "Effectivement très facile à faire j'ai ajouté un peu de cannelle pour parfumer c'est délicieux",
+      "rating": 5.0,
+      "date": "2026-10-17"
+    },
+    {
+      "author": "Sol",
+      "text": "Incroyable, facile, fait toujours plaisir",
+      "rating": 5.0,
+      "date": "2026-06-07"
+    },
+    {
+      "author": "Florence Tanquerel",
+      "text": "j’adore les sablés, la recette est facile à faire.",
+      "rating": 5.0,
+      "date": "2026-05-08"
+    },
+    {
+      "author": "EE MP",
+      "text": "très bonne recette, je recommande vivement !!",
+      "rating": 5.0,
+      "date": "2026-03-29"
+    },
+    {
+      "author": "anne-laure Bouton",
+      "text": "Très bons! J'ai juste diminuer la quantité de sucre de 25%. Résultat des biscuits légèrement sucrés donc moins de remords à les tartiner ou les manger nature.",
+      "rating": 5.0,
+      "date": "2025-12-26"
+    },
+    {
+      "author": "sebastien",
+      "text": "Très bon et très facile à faire",
+      "rating": 5.0,
+      "date": "2025-12-20"
+    },
+    {
+      "author": "Delphine Mauclair",
+      "text": "Miam je garde cette recette ! Merci",
+      "rating": 5.0,
+      "date": "2025-12-07"
+    }
   ],
   "addedAt": "2026-12-02T14:54:59Z"
 }

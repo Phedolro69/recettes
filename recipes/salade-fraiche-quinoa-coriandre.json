@@ -75,5 +75,10 @@
     "C’est prêt ! Aussi simple que fraîche !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 115
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:26:27Z"
 }

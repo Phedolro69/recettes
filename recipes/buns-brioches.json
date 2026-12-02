@@ -69,5 +69,29 @@
     "Vous pouvez les déguster le jour même ou les congeler dans un sac de congélation (jusqu’à 3 mois)."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 85
+  },
+  "comments": [
+    {
+      "author": "Shaden",
+      "text": "Tres bonne !",
+      "rating": 4.0,
+      "date": "2025-05-10"
+    },
+    {
+      "author": "Celine",
+      "text": "Merci pour cette recette ! C'était la première fois que je réussissais des buns burger et c'est devenu ma recette de référence, je suis accro ! Tellement simples à réaliser et délicieux, je mange ces buns en burgers, mais aussi avec des préparations sucrées comme la confiture ou la pâte à tartiner.",
+      "rating": 5.0,
+      "date": "2022-01-04"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Tes buns sont bien beaux !",
+      "rating": 5.0,
+      "date": "2021-09-20"
+    }
+  ],
   "addedAt": "2026-12-02T15:43:22Z"
 }

@@ -82,5 +82,10 @@
     "Il ne vous reste plus qu’à assembler votre salade !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 90
+  },
+  "comments": [],
   "addedAt": "2026-12-02T16:00:08Z"
 }

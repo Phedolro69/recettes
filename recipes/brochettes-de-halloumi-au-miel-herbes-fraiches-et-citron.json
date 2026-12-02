@@ -84,5 +84,35 @@
     "Servez immédiatement !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 109
+  },
+  "comments": [
+    {
+      "author": "Léa dit :",
+      "text": "J’ai beaucoup de mal à enfoncer les pics à brochette dans le fromage habituellement, il se casse. Une astuce ? Chargement…",
+      "rating": null,
+      "date": "2022-05-05"
+    },
+    {
+      "author": "Natacha dit :",
+      "text": "Ah mince ! Pas vraiment, mes pics tenaient le coup plutôt bien. Si tu as des pics en métal ? Sinon, peut-être que si tu sors ton fromage du frigo qq heures avant, il sera un peu moins dur ? Chargement…",
+      "rating": null,
+      "date": "2022-05-05"
+    },
+    {
+      "author": "Marie dit :",
+      "text": "Je crois que c’est plutôt le halloumi qui se casse ^^’ en tout cas c’était mon cas la dernière fois que j’ai fait ce genre de brochette, impossible de garder le halloumi sur les pics car il cassait systématiquement :/ donc si vous avez une astuce… Chargement…",
+      "rating": null,
+      "date": "2022-08-04"
+    },
+    {
+      "author": "Natacha dit :",
+      "text": "Hello ! Je pense que si tu sors le halloumi du frigo une petite heure avant ça peut aider, en le rendant un peu plus élastique ! Chargement…",
+      "rating": null,
+      "date": "2022-08-08"
+    }
+  ],
   "addedAt": "2026-12-02T15:41:09Z"
 }

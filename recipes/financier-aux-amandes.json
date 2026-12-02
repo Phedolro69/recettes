@@ -8,7 +8,7 @@
   "totalTime": 32,
   "servings": 20,
   "image": "https://static.750g.com/images/1200-675/7b7076a1cd5ef0e0ee3cc20f3a01a3a4/photocuisine-60577921-1-2-.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 150,
@@ -61,6 +61,60 @@
     "amandes",
     "moelleux aux amandes",
     "financiers aux amandes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 1009
+  },
+  "comments": [
+    {
+      "author": "renaudpT",
+      "text": "bonne recette mais j'ai trouvé les financiers un peu fermes, élastiques....",
+      "rating": 4.0,
+      "date": "2026-09-10"
+    },
+    {
+      "author": "éric Deparis",
+      "text": "Excellent financier personnellement je préfère baisser la quantité de sucre",
+      "rating": 5.0,
+      "date": "2026-05-31"
+    },
+    {
+      "author": "éric Deparis",
+      "text": "Excellent financier. Personnellement je préfère baisser un peu la quantité de sucre.",
+      "rating": 5.0,
+      "date": "2026-05-31"
+    },
+    {
+      "author": "vivianxR",
+      "text": "Ce n’est pas la première fois que j’en fais et toujours aussi bon. Très très bonne recette.",
+      "rating": 5.0,
+      "date": "2024-10-16"
+    },
+    {
+      "author": "gey",
+      "text": "Un vrai délice. Je vais les refaire. Ils sont délicieux . Merci pour cette découverte ?",
+      "rating": 5.0,
+      "date": "2023-11-27"
+    },
+    {
+      "author": "vivianxR",
+      "text": "Recette excellente je ne m’en lasse pas",
+      "rating": 5.0,
+      "date": "2023-07-18"
+    },
+    {
+      "author": "Launay",
+      "text": "excellent facile à faire",
+      "rating": 5.0,
+      "date": "2023-04-23"
+    },
+    {
+      "author": "remydeJ",
+      "text": "excellente recette, très rapide à faire",
+      "rating": 5.0,
+      "date": "2023-03-04"
+    }
   ],
   "addedAt": "2026-12-02T14:55:00Z"
 }

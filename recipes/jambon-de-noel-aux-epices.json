@@ -91,5 +91,23 @@
     "noël",
     "plats de noël"
   ],
+  "rating": {
+    "value": 4.1,
+    "count": 36
+  },
+  "comments": [
+    {
+      "author": "Nat Aubert",
+      "text": "Excellent mes invités ont tous adorés, je referai cette recette",
+      "rating": 5.0,
+      "date": "2024-12-29"
+    },
+    {
+      "author": "BernarkcC",
+      "text": "nous sommes 12 pour noel il faut un jambaon de combien de kl et je supose dessossé",
+      "rating": 5.0,
+      "date": "2018-10-28"
+    }
+  ],
   "addedAt": "2026-12-02T14:54:52Z"
 }

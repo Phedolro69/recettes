@@ -74,5 +74,23 @@
     "Faire chauffer une poêle avec un généreux fond d’huile et y faire cuire les galettes 5min de chaque côté."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 122
+  },
+  "comments": [
+    {
+      "author": "thenaisy",
+      "text": "merci pour la réponse, je ferai cela maintenant belle journée",
+      "rating": 5.0,
+      "date": "2023-09-29"
+    },
+    {
+      "author": "thenaisy",
+      "text": "Coucou super recette, mais je n'aime le goût de l'oeuf dans les galettes, par quoi je peux remplacer ? merci Véronique",
+      "rating": 5.0,
+      "date": "2023-09-23"
+    }
+  ],
   "addedAt": "2026-12-02T15:54:25Z"
 }

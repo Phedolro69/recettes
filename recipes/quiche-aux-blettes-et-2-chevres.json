@@ -93,5 +93,35 @@
     "Enfournez 55min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 36
+  },
+  "comments": [
+    {
+      "author": "Marité",
+      "text": "Première fois que je préparais une pâte car je les achète au supermarché d'habitude, mais on n'en vend pas en Angleterre... Un délice ! On a accompagné la quiche d'une petite salade vinaigrée, et c'était parfait. Je me réjouis d'en refaire une cette semaine ! Merci !",
+      "rating": 5.0,
+      "date": "2025-06-10"
+    },
+    {
+      "author": "Muriel",
+      "text": "J'avais des blettes et n'avais pas trop d'idée, cette quiche est excellente, la pâte très rapide et super bonne. Je referai sans hésitation.",
+      "rating": 5.0,
+      "date": "2025-01-24"
+    },
+    {
+      "author": "ju_bilez",
+      "text": "Un régal ! Beaucoup plus savoureuse avec le fromage de chèvre frais dans l'appareil à tarte 😋",
+      "rating": 5.0,
+      "date": "2024-09-04"
+    },
+    {
+      "author": "Anne LEGRAND",
+      "text": "Délicieuse façon de cuisiner les blettes, un vrai régal 😋",
+      "rating": 5.0,
+      "date": "2024-04-03"
+    }
+  ],
   "addedAt": "2026-12-02T15:55:32Z"
 }

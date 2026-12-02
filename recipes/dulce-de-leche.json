@@ -24,5 +24,23 @@
     "Une fois refroidies, les conserves peuvent être rangées telles quelles (sans les ouvrir) pour les consommer plus tard, ou vous pouvez ouvrir la conserve et transvaser dans un pot avec couvercle pour le consommer au quotidien !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 80
+  },
+  "comments": [
+    {
+      "author": "Sarah",
+      "text": "Merci ! La recette est nickel !",
+      "rating": 5.0,
+      "date": "2025-12-23"
+    },
+    {
+      "author": "Kenza",
+      "text": "Merci ! J’ai suivi la recette et c’est top 👌🏽",
+      "rating": 5.0,
+      "date": "2021-01-24"
+    }
+  ],
   "addedAt": "2026-12-02T15:35:56Z"
 }

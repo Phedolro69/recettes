@@ -96,5 +96,10 @@
     "Servez la soupe bien chaude, avec un filet d’huile d’olive et une bonne dose de parmesan râpé."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 69
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:59:01Z"
 }

@@ -8,7 +8,7 @@
   "totalTime": 80,
   "servings": 8,
   "image": "https://freethepickle.fr/wp-content/uploads/2019/02/Marbré-4-of-7.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 4,
@@ -76,5 +76,17 @@
     "A déguster au goûter accompagné d’un bon thé ou d’un café, et pourquoi pas au petit déjeuner pour les plus gourmands d’entre vous."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 46
+  },
+  "comments": [
+    {
+      "author": "Nathalie",
+      "text": "Très bon gâteau! J'ai divisé les quantités par 2 car je suis seule à le manger! Il est délicieux! Merci pour cette recette!",
+      "rating": 5.0,
+      "date": "2021-04-17"
+    }
+  ],
   "addedAt": "2026-12-02T15:30:34Z"
 }

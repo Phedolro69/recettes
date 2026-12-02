@@ -89,5 +89,23 @@
     "Enfourner pour 35 à 40min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 95
+  },
+  "comments": [
+    {
+      "author": "Diagnofit dit :",
+      "text": "Un grand classic ! Moi j’aime bien la faire avec des poireaux aussi ! Chargement…",
+      "rating": null,
+      "date": "2023-02-09"
+    },
+    {
+      "author": "Laure dit :",
+      "text": "La recette a l’air super simple et délicieuse. Peut-on la faire avec des épinards frais? Chargement…",
+      "rating": null,
+      "date": "2024-10-17"
+    }
+  ],
   "addedAt": "2026-12-02T15:52:30Z"
 }

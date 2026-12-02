@@ -70,5 +70,23 @@
     "A manger chaudes ou froides avec une petite salade. Miam miam !Vous pouvez les conserver 1-2 jours au frigo dans un tupperware fermé."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 97
+  },
+  "comments": [
+    {
+      "author": "SYLVIE",
+      "text": "Recette simple et idéale pour sortir mon gaufrier de son placard Merci !",
+      "rating": 5.0,
+      "date": "2026-04-29"
+    },
+    {
+      "author": "Stephanie Lavaud",
+      "text": "Excellentes gaufres…. J’avais du chou-fleur et brocoli à la vapeur bien trop cuit. Et hop, j’ai juste remplacé le chou-fleur râpé par ma bouillie de chou ! J’ai suivi le reste de la recette à la lettre. Merci",
+      "rating": 5.0,
+      "date": "2026-02-01"
+    }
+  ],
   "addedAt": "2026-12-02T15:30:25Z"
 }

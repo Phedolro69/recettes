@@ -69,5 +69,29 @@
     "chef damien",
     "750green"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 19
+  },
+  "comments": [
+    {
+      "author": "Vaugoude Candy",
+      "text": "Super j’en referais merci",
+      "rating": 5.0,
+      "date": "2023-11-05"
+    },
+    {
+      "author": "cece08",
+      "text": "très bonne soupe, toute la famille a aimé ! je la referai certainement.",
+      "rating": 5.0,
+      "date": "2023-01-12"
+    },
+    {
+      "author": "auraca",
+      "text": "on a adoré cette recette, bravo! Je viens de la refaire cette fois ci avec des épinards car on avait pas du céleri. Le couleur est moins joli mais elle super bonne aussi.",
+      "rating": 5.0,
+      "date": "2017-11-26"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:01Z"
 }

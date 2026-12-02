@@ -101,5 +101,41 @@
     "Enlever l’emporte pièce. Ajouter la tuile de parmesan au dessus, et une morille entière ! Bon appétit !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 104
+  },
+  "comments": [
+    {
+      "author": "Celcie",
+      "text": "Recette testée et approuvée ce weekend. Néanmoins je déconseille le montage à l'assiette à la dernière minute, nous étions 9 et les purées ont largement refroidi le temps d'arriver au montage de la dernière assiette. J'avais un cercle de 9 cm et pas 8. Du coup au niveau des quantités, c'était un peu juste, j'ai fait très attention dès la première assiette mais la dernière a un peu manqué de purée. Quand on prépare et envoie assiette par assiette ça ne pardonne pas...J'avais préparé pour 10 personnes. Nous étions 9 dont deux végé qui ont eu une extra part de champignons. Donc pour assurer ses…",
+      "rating": 5.0,
+      "date": "2025-12-22"
+    },
+    {
+      "author": "Celine",
+      "text": "Bonjour, Peut-on réchauffer cette recette au four dans les cercles en métal à votre avis ? Au moment du repas de Noël, on préfère avoir tout préparé à l'avance...Merci pour cette jolie recette en tous cas",
+      "rating": 5.0,
+      "date": "2024-12-01"
+    },
+    {
+      "author": "Chantal",
+      "text": "Merci pour votre recette, un plaisir des yeux d'abord puis des papilles, nous nous sommes régalés, plat très raffiné, parfait pour un repas de fêtes. Pour les végétariens mais pas que !",
+      "rating": 5.0,
+      "date": "2022-12-28"
+    },
+    {
+      "author": "Pascaloo",
+      "text": "Bonjour Isabelle ; mon message arrive un peu tard, mais il pourra être utile pour d'autres ! Aucun problème pour réchauffer ce délicieux plat. Je l'ai préparé chez moi pour ma fille (j'ai utilisé un plat en verre transparent ; c'était moins joli qu'avec un emporte-pièce mais c'était pas mal quand-même !) et nous l'avons réchauffé chez ses grands-parents. Elle s'est régalée. Elle est végétarienne tendance vegan, cuisine beaucoup, et ne me loupe pas. Je peux donc la croire quand elle me dit que c'était un délice ! Merci Natacha, vous m'avez sauvée !! Pascale Merci",
+      "rating": 5.0,
+      "date": "2022-12-26"
+    },
+    {
+      "author": "Maud",
+      "text": "Original et sophistiqué ! parfait pour les fêtes",
+      "rating": 5.0,
+      "date": "2020-07-05"
+    }
+  ],
   "addedAt": "2026-12-02T15:29:21Z"
 }

@@ -179,5 +179,10 @@
     "Et voilà ! C’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 129
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:38:07Z"
 }

@@ -85,5 +85,23 @@
     "Servez les lentilles sur la sauce yaourt."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 120
+  },
+  "comments": [
+    {
+      "author": "ee dd",
+      "text": "Très simple et très bon avec le jeu de textures et de goûts!",
+      "rating": 5.0,
+      "date": "2026-05-06"
+    },
+    {
+      "author": "TFS28",
+      "text": "Super bon !",
+      "rating": 5.0,
+      "date": "2026-04-14"
+    }
+  ],
   "addedAt": "2026-12-02T16:11:09Z"
 }

@@ -78,5 +78,17 @@
     "Une fois cuits, les sortir et les laisser refroidir sur une grille."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 105
+  },
+  "comments": [
+    {
+      "author": "MJ",
+      "text": "Parfait !!!",
+      "rating": 5.0,
+      "date": "2020-09-25"
+    }
+  ],
   "addedAt": "2026-12-02T15:27:45Z"
 }

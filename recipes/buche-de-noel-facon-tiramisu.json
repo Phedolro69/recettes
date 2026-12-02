@@ -83,5 +83,10 @@
     "mascarpone",
     "cacao"
   ],
+  "rating": {
+    "value": 4.7,
+    "count": 251
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:54:51Z"
 }

@@ -27,8 +27,8 @@
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce citron vert"
+      "unit": "pièce",
+      "name": "citron vert"
     },
     {
       "qty": 200,
@@ -47,13 +47,13 @@
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce ail"
+      "unit": "pièce",
+      "name": "ail"
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "traits huile d'olive"
+      "unit": "trait",
+      "name": "huile d'olive"
     },
     {
       "qty": 100,
@@ -62,13 +62,13 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "pièces œuf"
+      "unit": "pièce",
+      "name": "œuf"
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "traits huile neutre"
+      "unit": "trait",
+      "name": "huile neutre"
     },
     {
       "qty": 2,
@@ -89,5 +89,7 @@
     "Servez bien chaud, parsemé de cacahuètes concassées, de coriandre, de carottes et d’un quart de citron à presser par-dessus."
   ],
   "tags": [],
+  "rating": null,
+  "comments": [],
   "addedAt": "2026-12-02T10:43:35Z"
 }

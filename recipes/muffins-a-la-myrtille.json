@@ -74,5 +74,10 @@
     "Et si vous avez aimé ces muffins, vous aimerez aussi certainement ce gâteau à la framboise et à la ricotta !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 109
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:25:51Z"
 }

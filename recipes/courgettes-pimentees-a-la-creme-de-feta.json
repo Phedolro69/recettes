@@ -83,5 +83,17 @@
     "Déguster !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 105
+  },
+  "comments": [
+    {
+      "author": "Amandinepicpic",
+      "text": "Coucou, Nous avons cuisiné et adoré cette recette! Je l’avais accompagné de petits pains plats cuits à la poêle (recette express de Jamie Oliver)! La présentation (j’ai reproduit la même que toi) en fait un plat aussi bon que bon!! Merci pour la recette!",
+      "rating": 5.0,
+      "date": "2023-08-23"
+    }
+  ],
   "addedAt": "2026-12-02T15:53:34Z"
 }

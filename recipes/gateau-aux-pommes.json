@@ -80,5 +80,35 @@
     "Le gâteau se conserve à température ambiante sous cloche. Il est génial le premier jour mais encore plus parfait les jours suivants."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 83
+  },
+  "comments": [
+    {
+      "author": "Véronique",
+      "text": "Fondant et gourmand ! Un gâteau aux pommes classique comme je les aime😋 La recette est exacte : quantité des ingrédients, le procédé et la température/le temps de cuisson. Merci.",
+      "rating": 5.0,
+      "date": "2025-11-09"
+    },
+    {
+      "author": "Raphaëlle Riché",
+      "text": "Délicieuse recette ! J'adore d'olive dans ce gateau, elle apporte vraiment une saveur sympa :D J'ai un peu réduit les quantités de sucres d'un tier et c'était tout aussi bon, la prochaine fois j'essaierai avec moitié moins de sucre pour tester ;)",
+      "rating": 5.0,
+      "date": "2021-11-09"
+    },
+    {
+      "author": "Stephanie",
+      "text": "This cake is delicious and versatile. It makes a perfect coffee cake, I added a little cream and it became a decadent dessert!",
+      "rating": 5.0,
+      "date": "2020-11-02"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Il est bien beau ton gâteau !",
+      "rating": 5.0,
+      "date": "2020-10-11"
+    }
+  ],
   "addedAt": "2026-12-02T15:38:51Z"
 }

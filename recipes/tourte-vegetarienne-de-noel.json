@@ -110,5 +110,53 @@
     "Sortir du four et laisser refroidir complètement pour une belle tenue à la découpe !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 115
+  },
+  "comments": [
+    {
+      "author": "Aurélie",
+      "text": "Bonjour, peut on faire la pate avec de la margarine vegan à la place du beurre ?",
+      "rating": 5.0,
+      "date": "2023-12-05"
+    },
+    {
+      "author": "Marloune",
+      "text": "Réalisée pour Noël avec des champignons de paris, chanterelles et pieds de moutons frais. J'ai préparé la pâte la veille et la tourte le jour J par manque de temps.. et c'est dommage car elle était vraiment meilleur le lendemain après avoir réchauffé les restes ! Je referai en m'organisant mieux la prochaine fois car la recette est extra, merci !",
+      "rating": 5.0,
+      "date": "2022-12-26"
+    },
+    {
+      "author": "Alexandra",
+      "text": "J’ai testé cette recette pour ce Noël, et c’était vraiment très sympa et apprécié. C’est un repas suffisamment complet et délicat. Je l’ai servie peu de temps après la sortie du four et elle se tenait suffisamment. En revanche, galère totale avec la pâte, qui malgré 24h au réfrigérateur, était impossible à étaler telle quelle. Cela collait bcp trop. J’ai rajouté de la farine pour m’en sortir. J’avais pourtant suivi les instructions mais la proportion d’eau était trop grande pour mon cas. Mis à part ça merci pour cette recette car pas facile de trouver des recettes de Noël en végétarien :)",
+      "rating": 4.0,
+      "date": "2022-12-24"
+    },
+    {
+      "author": "christelle",
+      "text": "merci pour votre recette, on l'a fait pour noël ça était un succès!",
+      "rating": 5.0,
+      "date": "2021-12-31"
+    },
+    {
+      "author": "sabrina",
+      "text": "juste pour info les marrons comestibles sont des châtaignes, on utilise les 2 termes pour désignés la même chose, les véritables marrons n'étant en réalité pas comestibles...",
+      "rating": 5.0,
+      "date": "2021-12-20"
+    },
+    {
+      "author": "Carole",
+      "text": "Bonjour, Votre recette a l'air délicieuse ! Je vais tester ça pour le réveillon de Noël. Petite question, peut on remplacer les châtaignes par des marrons ? Merci",
+      "rating": 5.0,
+      "date": "2021-11-28"
+    },
+    {
+      "author": "Maud",
+      "text": "Gros succes ! délicieurx !",
+      "rating": 5.0,
+      "date": "2020-07-05"
+    }
+  ],
   "addedAt": "2026-12-02T15:29:07Z"
 }

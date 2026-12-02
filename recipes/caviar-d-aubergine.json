@@ -53,5 +53,17 @@
     "Servir frais avec des gressins, du pain pita ou des petites tartines grillées !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 88
+  },
+  "comments": [
+    {
+      "author": "Marie Ellen Hanriat",
+      "text": "Super sympa ce plat. L’anette ajoute un goût léger et différent que j’apprécie vraiment. Merci beaucoup. Je reviendrai .",
+      "rating": 5.0,
+      "date": "2026-06-27"
+    }
+  ],
   "addedAt": "2026-12-02T15:25:08Z"
 }

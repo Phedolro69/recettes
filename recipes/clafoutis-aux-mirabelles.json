@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": null,
   "image": "https://freethepickle.fr/wp-content/uploads/2025/08/Clafoutis-mirabelles-7-of-8.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 500,
@@ -58,5 +58,10 @@
     "Laissez refroidir avant de déguster."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 78
+  },
+  "comments": [],
   "addedAt": "2026-12-02T16:02:34Z"
 }

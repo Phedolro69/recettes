@@ -126,5 +126,23 @@
     "Mélangez tous les ingrédients, goûtez et ajustez l'assaisonnement !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 100
+  },
+  "comments": [
+    {
+      "author": "Ambre dit :",
+      "text": "Bonjour quelle sauce avez vous utilisé pour accompagner les samoussas ? Merci d’avance et bravo pour toutes vos recettes ! Chargement…",
+      "rating": null,
+      "date": "2021-07-19"
+    },
+    {
+      "author": "Natacha dit :",
+      "text": "Hello, j’avais oublié de mettre la recette de la sauce !!! Je viens de l’ajouter ! Chargement…",
+      "rating": null,
+      "date": "2021-07-29"
+    }
+  ],
   "addedAt": "2026-12-02T15:42:33Z"
 }

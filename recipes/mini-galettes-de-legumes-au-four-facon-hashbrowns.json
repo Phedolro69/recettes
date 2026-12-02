@@ -62,5 +62,23 @@
     "Enfournez à mi-hauteur pour 25 à 30min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 66
+  },
+  "comments": [
+    {
+      "author": "Anne Chamayou",
+      "text": "Très facile à faire, rapide, sain et on s'est régalé ! Merci pour cette recette !",
+      "rating": 5.0,
+      "date": "2021-02-16"
+    },
+    {
+      "author": "thenaisy",
+      "text": "coucou j'adore l'idée ! par contre étant intolérante au lactose le fromage pas possible, puis-je les faire sans ? cela ne va pas modifier la texture et la tenue de la galette ? merci Véronique",
+      "rating": 5.0,
+      "date": "2021-02-16"
+    }
+  ],
   "addedAt": "2026-12-02T15:40:31Z"
 }

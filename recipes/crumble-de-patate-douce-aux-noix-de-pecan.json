@@ -92,5 +92,29 @@
     "Servir tiède."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 40
+  },
+  "comments": [
+    {
+      "author": "Emilie",
+      "text": "Délicieux",
+      "rating": 5.0,
+      "date": "2024-12-22"
+    },
+    {
+      "author": "Christine Z",
+      "text": "Merci pour cette recette. Un grand succès !",
+      "rating": 5.0,
+      "date": "2023-04-01"
+    },
+    {
+      "author": "Léa",
+      "text": "Petite question est ce que cela se congèle ? Merci encore pour ces super recette votre travail est dongue !!",
+      "rating": 5.0,
+      "date": "2023-03-28"
+    }
+  ],
   "addedAt": "2026-12-02T15:52:40Z"
 }

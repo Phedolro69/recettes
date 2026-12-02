@@ -55,5 +55,17 @@
     "Les crêpes se dégustent encore tièdes ou froides, natures ou garnies avec tout ce qui vous fera plaisir!"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 104
+  },
+  "comments": [
+    {
+      "author": "Sammy Georges-BOUDY",
+      "text": "J’attends ma poele en inoxx",
+      "rating": 5.0,
+      "date": "2025-12-02"
+    }
+  ],
   "addedAt": "2026-12-02T15:46:19Z"
 }

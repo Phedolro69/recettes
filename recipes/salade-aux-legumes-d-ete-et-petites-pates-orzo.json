@@ -83,5 +83,29 @@
     "Laissez refroidir et servez tiède ou froid !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 83
+  },
+  "comments": [
+    {
+      "author": "Stephanie Marien",
+      "text": "This poor salad never even got a chance to cool off, we ate it right away, yum!!",
+      "rating": 5.0,
+      "date": "2020-08-03"
+    },
+    {
+      "author": "thenaisy",
+      "text": "merci pour cette belle idée hier j'ai fait du blé et j'ai des légumes guillés alors pour ce midi se sera salade avec huile d'olive au basilic d'olivier & co très bonne aussi belle journéee",
+      "rating": 5.0,
+      "date": "2020-07-28"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Quelle belle salade estivale !",
+      "rating": 5.0,
+      "date": "2020-07-27"
+    }
+  ],
   "addedAt": "2026-12-02T15:37:33Z"
 }

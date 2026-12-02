@@ -66,5 +66,53 @@
     "Servir avec du riz et de la feta."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 79
+  },
+  "comments": [
+    {
+      "author": "diane",
+      "text": "J'ai testé cette recette ce week-end et effectivement elle va devenir un must do it ! Simple, efficace et tellement délicieuse, j'ai racheté des aubergines pour la refaire dans la semaine ! Merci beaucoup pour cette découverte pleine de saveurs !",
+      "rating": 5.0,
+      "date": "2025-08-05"
+    },
+    {
+      "author": "Maud",
+      "text": "Mangé en guise de salade froide c'était super bon! Reste plus qu'à le tester comme indiqué avec du riz et de la feta mais je sais d'avance que ça sera excellent",
+      "rating": 5.0,
+      "date": "2024-06-12"
+    },
+    {
+      "author": "Séverine",
+      "text": "Très belle découverte qui me rappelle la crête... Juste rajouté de la viande hachée ( oui nous ne sommes pas végé ) la recette est top",
+      "rating": 5.0,
+      "date": "2024-06-02"
+    },
+    {
+      "author": "Viviane",
+      "text": "Absolument excellent. Je n'ai pas mis toute l'eau, cela me semblait trop, et moitié d'huile (18 CS c'est énorme !) et j'ai laissé cuire 15 minutes de plus pour des aubergines bien moelleuses. C'était parfait et le goût vraiment agréable.",
+      "rating": 5.0,
+      "date": "2024-03-24"
+    },
+    {
+      "author": "Julie",
+      "text": "Un délice...fondant, plein de saveurs malgré finalement le peu d'ingrédients et d'aromates. Rien à rajouter à la recette!",
+      "rating": 5.0,
+      "date": "2024-01-18"
+    },
+    {
+      "author": "Jean Pierre Kalinovski",
+      "text": "Je veux pas passer pour l'éternel positif mais c'est vraiment ultra bon ce truc.",
+      "rating": 5.0,
+      "date": "2023-07-04"
+    },
+    {
+      "author": "Kalinov Dumitru",
+      "text": "moi j'la goûté ! C'est rudemint bon. L'es drôlement fortiche la natachouille.",
+      "rating": 5.0,
+      "date": "2023-07-04"
+    }
+  ],
   "addedAt": "2026-12-02T15:53:11Z"
 }

@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 4,
   "image": "https://freethepickle.fr/wp-content/uploads/2018/10/Chia-pudding-3-of-4.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 100,
@@ -42,5 +42,10 @@
     "Servir dans une verrine ou un verre (en fonction de la quantité voulue). Saupoudrer d’amandes concassées (j’ai oublié cette étape avant de prendre les photos…) et déposer quelques mûres par dessus. Voilà !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 111
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:28:10Z"
 }

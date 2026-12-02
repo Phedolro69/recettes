@@ -59,5 +59,17 @@
     "Enfournez 25min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 91
+  },
+  "comments": [
+    {
+      "author": "Sandra",
+      "text": "Aussi bonne que belle et rapide à préparer, j'adore cette recette !",
+      "rating": 5.0,
+      "date": "2026-02-16"
+    }
+  ],
   "addedAt": "2026-12-02T15:56:25Z"
 }

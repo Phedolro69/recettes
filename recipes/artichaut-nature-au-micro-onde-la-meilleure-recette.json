@@ -1,6 +1,6 @@
 {
   "id": "artichaut-nature-au-micro-onde-la-meilleure-recette",
-  "title": "Artichaut nature (au micro-onde) : la meilleure recette",
+  "title": "Artichaut nature (au micro-onde)",
   "url": "https://www.marmiton.org/recettes/recette_artichaut-nature-au-micro-onde_47402.aspx",
   "source": "marmiton.org",
   "prepTime": 5,
@@ -35,5 +35,10 @@
     "bon marché",
     "rapide"
   ],
+  "rating": {
+    "value": 4.5,
+    "count": 54
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:30Z"
 }

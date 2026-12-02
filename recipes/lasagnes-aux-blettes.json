@@ -126,5 +126,47 @@
     "Pour une tenue idéale, il est préférable de laisser les lasagnes refroidir complètement puis de les réchauffer avant de déguster !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 60
+  },
+  "comments": [
+    {
+      "author": "Lenore",
+      "text": "J'adore les blettes et là, je me suis vraiment régalée. Merci",
+      "rating": 5.0,
+      "date": "2024-05-09"
+    },
+    {
+      "author": "Marie",
+      "text": "Bonjour, je viens de réaliser cette recette avec une botte de blettes arc en ciel achetées hier au marché. C’était la première fois que j’en cuisinais. J’ai trouvé votre recette vraiment excellente!",
+      "rating": 5.0,
+      "date": "2023-04-24"
+    },
+    {
+      "author": "simon",
+      "text": "C'est en train de cuire...et ça sent super bon! Je vois que vous recommandez de laisser refroidir et de réchauffer avant de les manger. C'est vrai que c'est souvent meilleur le lendemain! quelle recommandation faites vous pour réchauffer?",
+      "rating": 5.0,
+      "date": "2023-01-30"
+    },
+    {
+      "author": "Mélanie",
+      "text": "Mon conjoint m'a dit après la première bouchée : \" Je crois que c'est une des meilleures choses que j'aie mangé de toute ma vie\". Et c'est vrai que c'était excellent. Merci pour ces recettes",
+      "rating": 5.0,
+      "date": "2023-01-24"
+    },
+    {
+      "author": "Coralie",
+      "text": "Bonjour, j'avoue ne pas souvent laisser de message mais là je dois dire que j'étais obligée de commenter cette recette : tellement bonne !!! Ca fait partie des plats que j'ai envie de faire au moins 1 fois par mois parce que je sais que je vais me régaler ! Entre la tomate et la béchamel, le côté rassasiant des lasagnes et le vert qu'apportent les blettes font que cette recette est juste incroyable.",
+      "rating": 5.0,
+      "date": "2022-05-25"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Ces lasagnes sont bien alléchantes.",
+      "rating": 5.0,
+      "date": "2022-03-28"
+    }
+  ],
   "addedAt": "2026-12-02T15:47:13Z"
 }

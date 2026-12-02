@@ -83,5 +83,17 @@
     "Servez chaud, avec un tzatziki ou une sauce à la feta."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 65
+  },
+  "comments": [
+    {
+      "author": "odile cazenave",
+      "text": "Une authentique tuerie ! Frais avec la menthe, gourmand avec les œufs, croustillant à souhait... vraiment excellent !!!!!",
+      "rating": 5.0,
+      "date": "2026-07-19"
+    }
+  ],
   "addedAt": "2026-12-02T16:02:51Z"
 }

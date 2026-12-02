@@ -69,5 +69,41 @@
     "desserts",
     "gourmandises"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 472
+  },
+  "comments": [
+    {
+      "author": "sheina",
+      "text": "Super",
+      "rating": 5.0,
+      "date": "2026-03-09"
+    },
+    {
+      "author": "catherine TORRELL",
+      "text": "5 étoiles donc !!",
+      "rating": 5.0,
+      "date": "2026-01-23"
+    },
+    {
+      "author": "catherine TORRELL",
+      "text": "Excellente recette, délicieuse aussi avec un seul pot de sucre au lieu de deux et parfumée avec un zest de citron à la place du sucre vanillé (que je n'avais pas lorsque je l'ai confectionnée !) Un grand Merci !!",
+      "rating": 5.0,
+      "date": "2026-01-23"
+    },
+    {
+      "author": "Mely Melo",
+      "text": "excellent merci pour la recette",
+      "rating": 5.0,
+      "date": "2025-11-30"
+    },
+    {
+      "author": "Amandine Cat",
+      "text": "Gâteau trop sec et trop sucré !! Un pot de sucre suffit largement et au moins 3/4 d'un pot d'huile",
+      "rating": 1.0,
+      "date": "2025-11-24"
+    }
+  ],
   "addedAt": "2026-12-02T14:54:45Z"
 }

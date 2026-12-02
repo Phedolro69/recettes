@@ -122,5 +122,10 @@
     "Et pour le dessert, on vous propose ce gâteau de semoule au sirop de pamplemousse... un vrai délice !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 41
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:25:11Z"
 }

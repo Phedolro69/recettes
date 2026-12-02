@@ -1,6 +1,6 @@
 {
   "id": "oeufs-cocottes-la-meilleure-recette",
-  "title": "Oeufs cocottes : la meilleure recette",
+  "title": "Oeufs cocottes",
   "url": "https://www.marmiton.org/recettes/recette_oeufs-cocottes_66170.aspx",
   "source": "marmiton.org",
   "prepTime": 5,
@@ -57,5 +57,10 @@
     "crème fraîche",
     "poivre"
   ],
+  "rating": {
+    "value": 4.7,
+    "count": 62
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:23Z"
 }

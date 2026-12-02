@@ -12,8 +12,8 @@
   "ingredients": [
     {
       "qty": 4,
-      "unit": "",
-      "name": "pièces escalope de poulet"
+      "unit": "pièce",
+      "name": "escalope de poulet"
     },
     {
       "qty": 2,
@@ -32,8 +32,8 @@
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce potimarron"
+      "unit": "pièce",
+      "name": "potimarron"
     },
     {
       "qty": 280,
@@ -47,8 +47,8 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "traits huile d'olive"
+      "unit": "trait",
+      "name": "huile d'olive"
     },
     {
       "qty": 2,
@@ -57,8 +57,8 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "pièces œuf"
+      "unit": "pièce",
+      "name": "œuf"
     },
     {
       "qty": 50,
@@ -85,5 +85,7 @@
     "Servez le cordon bleu avec les Fusilli aux potimarrons, parsemez de la chapelure panko qu'il vous reste et régalez-vous !Et, attention aux cure-dents !"
   ],
   "tags": [],
+  "rating": null,
+  "comments": [],
   "addedAt": "2026-12-02T10:43:43Z"
 }

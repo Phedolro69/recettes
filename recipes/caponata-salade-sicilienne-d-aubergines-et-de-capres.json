@@ -89,5 +89,10 @@
     "Le plat se conserve plusieurs jours au frigo sans aucun problème."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 76
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:32:44Z"
 }

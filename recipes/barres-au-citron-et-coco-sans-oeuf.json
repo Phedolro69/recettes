@@ -83,5 +83,23 @@
     "Sortez le plat du four et laissez le refroidir complètement avant de démouler. Idéalement, laissez le reposer 3-4h au frais (ou toute la nuit) avant de déguster !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 131
+  },
+  "comments": [
+    {
+      "author": "Mascha dit :",
+      "text": "Oh! Je retiens l’idée! Merci. 🙂 Chargement…",
+      "rating": null,
+      "date": "2020-08-03"
+    },
+    {
+      "author": "Cartier Laura dit :",
+      "text": "Je pense que je ne suis pas douée, mais mes gâteaux ne ressemblaient pas à grand chose. La pâte à tarte était détrempée en sortant du four, la cata… J’ai du rater quelque chose. En tout cas l’association coco citron est top Chargement…",
+      "rating": null,
+      "date": "2021-10-11"
+    }
+  ],
   "addedAt": "2026-12-02T15:37:26Z"
 }

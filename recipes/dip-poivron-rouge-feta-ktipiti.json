@@ -46,5 +46,29 @@
     "A déguster sur du pain pita grillé, avec des gressins, des légumes frais croquants... Dans le même esprit, retrouvez nos autres tartinades comme le dip petits pois menthe ou le caviar d'aubergine !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 119
+  },
+  "comments": [
+    {
+      "author": "Camille",
+      "text": "Juste parfaite, un de mes dips préférés. Merci !",
+      "rating": 5.0,
+      "date": "2026-07-30"
+    },
+    {
+      "author": "Anne",
+      "text": "Parfaite merci !",
+      "rating": 5.0,
+      "date": "2026-02-27"
+    },
+    {
+      "author": "Camille",
+      "text": "Un seul mot : excellent Rien à modifier à cette recette, merci !",
+      "rating": 5.0,
+      "date": "2023-11-01"
+    }
+  ],
   "addedAt": "2026-12-02T15:26:33Z"
 }

@@ -62,5 +62,29 @@
     "Sortir du four et laisser refroidir dans le moule pendant 10 minutes avant de démouler. C’est prêt ! La babka se consomme de préférence fraîche, sinon vous pouvez la conserver au réfrigérateur pendant 3 jours et la réchauffer au four ou au grille pain."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 125
+  },
+  "comments": [
+    {
+      "author": "Camille",
+      "text": "J’ai remplacé la framboise par de la Chokolinette (pâte à tartiner au chocolat et à la noisette vegan), c’est super bon ! Je crois que c’est la recette de brioche végétale la meilleure que j’ai mangé jusqu’à présent. Je précise que j’ai réduit la quantité de levure sèche car 1 paquet de 9g faisait beaucoup : ils indiquent que c’est pour 500g de farine dessus. J’ai mis en gros la moitié, ça a mis plus de temps à monter mais pas de goût de levure dans la brioche :)",
+      "rating": 5.0,
+      "date": "2023-04-24"
+    },
+    {
+      "author": "Marion",
+      "text": "C'est pour moi la meilleure recette vegan sucrée que j'ai fais. Et tout le monde est d'accord avec moi dans ma famille. Merci pour cette recette !!",
+      "rating": 5.0,
+      "date": "2022-09-28"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Cette babka m'a l'air d'une vraie merveille...",
+      "rating": 5.0,
+      "date": "2020-10-21"
+    }
+  ],
   "addedAt": "2026-12-02T15:38:54Z"
 }

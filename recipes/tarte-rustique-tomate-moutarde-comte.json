@@ -82,5 +82,17 @@
     "A déguster tiède !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 108
+  },
+  "comments": [
+    {
+      "author": "Gracianne",
+      "text": "J adore absolument cette recette, facile à faire, délicieuse et très gourmande!! Merci !",
+      "rating": 5.0,
+      "date": "2023-07-16"
+    }
+  ],
   "addedAt": "2026-12-02T15:53:25Z"
 }

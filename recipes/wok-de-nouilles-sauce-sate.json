@@ -95,5 +95,29 @@
     "S’il vous reste de la sauce en plus, vous pouvez la conserver au frigo quelques jours."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 136
+  },
+  "comments": [
+    {
+      "author": "Marie ange",
+      "text": "Bonjour, je suis fan de cette recette et souhaiterais la faire... pour cela faut-il de la sauce soja sucrée ou bien salée ??? Merci de votre réponse.",
+      "rating": 5.0,
+      "date": "2023-08-03"
+    },
+    {
+      "author": "Leonie Josephe",
+      "text": "Bonnes recettes et facile à réaliser.",
+      "rating": 5.0,
+      "date": "2022-01-13"
+    },
+    {
+      "author": "nadege",
+      "text": "la sauce saté est une tuerie , c'est un de mes plats préféré et il tiens bien au corps je trouve .",
+      "rating": 5.0,
+      "date": "2021-11-01"
+    }
+  ],
   "addedAt": "2026-12-02T15:28:40Z"
 }

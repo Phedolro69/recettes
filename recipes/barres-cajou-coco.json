@@ -68,5 +68,23 @@
     "Conserver les barres à température ambiante pendant une semaine ou au réfrigérateur pendant deux semaines au maximum. Je trouve qu'elles deviennent un peu collantes à température ambiante au bout de quelques jours, je conseille donc le réfrigérateur !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 86
+  },
+  "comments": [
+    {
+      "author": "Pascal-Eric",
+      "text": "Excellente recette. Elle va faire partie de mon répertoire de recettes préférées. 😀",
+      "rating": 5.0,
+      "date": "2023-07-23"
+    },
+    {
+      "author": "Corinne Deguitre-Broto",
+      "text": "Une petite tuerie cette recette !!! Merci, j'adore ! Je viens de tester en changeant quelques petites choses pour que ce soit un peu moins sucré (cranberries à la place des dattes par exemple...), verdict quand ce sera froid... 😉",
+      "rating": 5.0,
+      "date": "2020-10-18"
+    }
+  ],
   "addedAt": "2026-12-02T15:35:11Z"
 }

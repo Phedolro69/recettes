@@ -1,6 +1,6 @@
 {
   "id": "veloute-de-butternut-a-la-cannelle-la-meilleure-recette",
-  "title": "Velouté de butternut à la cannelle : la meilleure recette",
+  "title": "Velouté de butternut à la cannelle",
   "url": "https://www.marmiton.org/recettes/recette_veloute-de-butternut-a-la-canelle_220583.aspx",
   "source": "marmiton.org",
   "prepTime": 20,
@@ -53,5 +53,10 @@
     "crème fraîche",
     "cannelle"
   ],
+  "rating": {
+    "value": 4.9,
+    "count": 250
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:26Z"
 }

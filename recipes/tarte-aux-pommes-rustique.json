@@ -92,5 +92,29 @@
     "A l’aide d’un pinceau, enduire la tarte de sirop et voilà c’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 60
+  },
+  "comments": [
+    {
+      "author": "Rousseau",
+      "text": "Faite et refaite et rerefaite On adore J ai juste diminué la quantité de sucre pour le sirop",
+      "rating": 5.0,
+      "date": "2025-11-25"
+    },
+    {
+      "author": "Caroline",
+      "text": "Recette très sympa et simple à faire. Très bonne également. Petit bémol, c'est qu'il y a une partie de la recette qui n'est pas indiqué et qui est : éplucher les pommes et les couper en tranches ou en morceaux. Cela semble certes logique mais important dans une recette surtout pour des novices.",
+      "rating": 4.0,
+      "date": "2025-10-04"
+    },
+    {
+      "author": "Cripet'",
+      "text": "Bonjour, cette tarte était très bonne.. je vous la recommande.",
+      "rating": 5.0,
+      "date": "2025-01-23"
+    }
+  ],
   "addedAt": "2026-12-02T15:35:42Z"
 }

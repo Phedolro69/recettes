@@ -78,5 +78,17 @@
     "Servir avec l’accompagnement et la sauce de votre choix !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 41
+  },
+  "comments": [
+    {
+      "author": "Clem",
+      "text": "J'avais adoré cette recette, et je viens de tester seulement la pâte et la panure avec un reste de seitan, ça fait des nuggets incroyables !",
+      "rating": 5.0,
+      "date": "2026-10-20"
+    }
+  ],
   "addedAt": "2026-12-02T15:51:00Z"
 }

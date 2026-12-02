@@ -1,6 +1,6 @@
 {
   "id": "veritables-raviolis-japonais-de-a-a-z-gyoza-la-meilleure-rec",
-  "title": "Véritables raviolis japonais de A à Z (Gyoza) : la meilleure recette",
+  "title": "Véritables raviolis japonais de A à Z (Gyoza)",
   "url": "https://www.marmiton.org/recettes/recette_veritables-raviolis-japonais-de-a-a-z-gyoza_166959.aspx",
   "source": "marmiton.org",
   "prepTime": 60,
@@ -100,5 +100,10 @@
     "crevettes",
     "ciboule"
   ],
+  "rating": {
+    "value": 4.7,
+    "count": 44
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:29Z"
 }

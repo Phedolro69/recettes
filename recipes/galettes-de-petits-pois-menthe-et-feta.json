@@ -86,5 +86,23 @@
     "Servez les galettes avec la sauce au yaourt et une salade."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 49
+  },
+  "comments": [
+    {
+      "author": "lou",
+      "text": "Je l'ai faite une fois et c'était un régal ! Merci pour toutes vos recettes appétissantes ! Petite question : j'aimerais en préparer d'avance sans pour autant les congeler, comment les réchauffer dans ce cas-là ? Par un passage au four également ?",
+      "rating": 5.0,
+      "date": "2026-05-30"
+    },
+    {
+      "author": "Marie",
+      "text": "Je l'ai faite pendants les dernières vacances de Paques, c'était si bon",
+      "rating": 5.0,
+      "date": "2025-05-22"
+    }
+  ],
   "addedAt": "2026-12-02T16:00:34Z"
 }

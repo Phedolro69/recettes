@@ -114,5 +114,29 @@
     "Le gâteau se conserve 3 jours au réfrigérateur."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 130
+  },
+  "comments": [
+    {
+      "author": "Laure",
+      "text": "Voilà 2 ans que j'ai découvert Free the Pickle et que j'ai converti ma famille aux légumes grâce à vous 😇 habituellement je ne suis pas très fan du sucré mais à l'occasion de l'anniversaire de ma fille j'ai eu envie d'un gâteau de fête et quel succès! Crème au beurre de cacahouète beaucoup plus facile à faire que ce que je pensais, gâteau au chocolat léger et aérien , sucré mais pas trop! Bref, merci pour cette super recette adoptée par toute la famille",
+      "rating": 5.0,
+      "date": "2026-03-20"
+    },
+    {
+      "author": "Tasnime",
+      "text": "J'ai adoré cette recette, et elle m'a littéralement sauvé la vie pour l'anniversaire de mon fils, succès de la ganache, je n'ai pas mis de café, ni de cacao simplement en rajoutant plus de chocolat! Délicieux",
+      "rating": 5.0,
+      "date": "2025-06-20"
+    },
+    {
+      "author": "Max",
+      "text": "Bonjour, Idem pour ma part, le gâteau est très fin pourtant j'ai utilisé les moules à la dimension préconisés. Dommage car il manque cruellement de volume !",
+      "rating": 3.0,
+      "date": "2024-09-14"
+    }
+  ],
   "addedAt": "2026-12-02T15:47:10Z"
 }

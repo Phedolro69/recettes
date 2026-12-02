@@ -48,5 +48,17 @@
     "Conserver au frais !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 38
+  },
+  "comments": [
+    {
+      "author": "Sarasta",
+      "text": "Simples et rapides, très bonnes, veganes. Que dire de plus ?",
+      "rating": 5.0,
+      "date": "2026-01-03"
+    }
+  ],
   "addedAt": "2026-12-02T15:51:29Z"
 }

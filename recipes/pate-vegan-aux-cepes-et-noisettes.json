@@ -79,5 +79,29 @@
     "Servir sur des toasts avec ou sans cornichons !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.7,
+    "count": 101
+  },
+  "comments": [
+    {
+      "author": "Sylvie M.",
+      "text": "Un grand classique chez nous depuis plusieurs années. L'un de mes neveux était persuadé qu'il y avait de la viande et ne voulait pas gouter. Après, je ne pouvais plus l'arrêter. Merci pour cette excellente recette.",
+      "rating": 5.0,
+      "date": "2023-12-21"
+    },
+    {
+      "author": "Sylvie",
+      "text": "Bonjour. Je viens de découvrir votre site et j'en ai l'eau à la bouche. Je vais m'y mettre le plus rapidement possible et goûter à toutes ces délicieuses recettes. De plus, j'aime bien votre façon de présenter les recettes. Enfin que du positif.",
+      "rating": 4.0,
+      "date": "2023-01-24"
+    },
+    {
+      "author": "Iris",
+      "text": "Bonjour Je viens de terminer le pâté et le goût est juste waouw Je me demandais si je pouvais le stériliser dans des pots weck pour pouvoir le garder un peu plus longtemps Merci pour votre réponse",
+      "rating": 3.0,
+      "date": "2021-11-30"
+    }
+  ],
   "addedAt": "2026-12-02T15:33:50Z"
 }

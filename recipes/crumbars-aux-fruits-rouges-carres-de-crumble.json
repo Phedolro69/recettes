@@ -92,5 +92,23 @@
     "Sortir le crumble du four et le laisser refroidir quelques heures. Il doit avoir complètement refroidi avant de couper les carrés. Une fois, sous forme de carrés ultra gourmand, vous pouvez les conserver à température ambiante le premier ou au frais s’il en reste encore…"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 115
+  },
+  "comments": [
+    {
+      "author": "Angeliqud",
+      "text": "Magnifique recette !!",
+      "rating": 5.0,
+      "date": "2023-08-12"
+    },
+    {
+      "author": "Angeliqud",
+      "text": "Magnifique recette",
+      "rating": 5.0,
+      "date": "2023-08-12"
+    }
+  ],
   "addedAt": "2026-12-02T15:32:09Z"
 }

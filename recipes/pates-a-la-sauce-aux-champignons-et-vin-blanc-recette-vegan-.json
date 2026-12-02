@@ -1,6 +1,6 @@
 {
   "id": "pates-a-la-sauce-aux-champignons-et-vin-blanc-recette-vegan-",
-  "title": "Pâtes à la Sauce aux Champignons et Vin Blanc (recette vegan, façon Stroganoff)",
+  "title": "Pâtes à la Sauce aux Champignons et Vin Blanc",
   "url": "https://freethepickle.fr/2021/01/14/pates-a-la-sauce-aux-champignons-et-vin-blanc-recette-vegan-facon-stroganoff/",
   "source": "freethepickle.fr",
   "prepTime": 20,
@@ -91,5 +91,59 @@
     "Servez la sauce avec les pâtes de votre choix !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 70
+  },
+  "comments": [
+    {
+      "author": "Elisabeth",
+      "text": "Merci pour cette recette, je ne suis pas une très bonne cuisinière et les sauces champignons que j'avais déjà tentées en free style n'étaient pas top, là c'est excellent !",
+      "rating": 5.0,
+      "date": "2026-01-24"
+    },
+    {
+      "author": "Frédérique",
+      "text": "Délicieux ! Sauce servie avec riz basmati complet et patate douce rôtie aux herbes.",
+      "rating": 5.0,
+      "date": "2021-11-01"
+    },
+    {
+      "author": "rachel FRIIO",
+      "text": "Délicieuse!",
+      "rating": 5.0,
+      "date": "2021-08-08"
+    },
+    {
+      "author": "Anne",
+      "text": "Simple, rapide, efficace et très bon! On a fait cette sauce pour accompagner des gnocchis, c’était parfait! :-)",
+      "rating": 5.0,
+      "date": "2021-03-07"
+    },
+    {
+      "author": "AME",
+      "text": "Super recette ! Etant moi aussi une grande fan de pâtes, je cherche toujours de nouveaux accompagnements et celui-ci m'a convaincue, avec un petit côté recette de grand-mère très sympa",
+      "rating": 5.0,
+      "date": "2021-02-07"
+    },
+    {
+      "author": "Cécile Herramhof",
+      "text": "Les pâtes, on ne s'en lasse pas ! Merci pour cette recette.... Ce sont tous ces petits détails qui font la différence !",
+      "rating": 5.0,
+      "date": "2021-01-14"
+    },
+    {
+      "author": "Bozu",
+      "text": "J'aime aussi beaucoup les champignons, ils sont si facile à transformer en un plat somptueux, comme tes pâtes qui sont copieuses et certainement succulentes. Ayant acheter des champignons mardi, il m'en reste suffisamment pour réaliser cette belle assiette de pâtes au champignons ... J'apprécie l'idée du vin blanc, qui parfume la sauce, ainsi que les autres ingrédients de cette sauce? Merci, verdict ce soir ...",
+      "rating": 5.0,
+      "date": "2021-01-14"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Ces assiettes de pâtes me donnent faim !",
+      "rating": 5.0,
+      "date": "2021-01-14"
+    }
+  ],
   "addedAt": "2026-12-02T14:50:15Z"
 }

@@ -49,5 +49,53 @@
     "Empiler les pancakes, arrosez de sirop d’érable et de quelques pommes cuisinées… Miam !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.7,
+    "count": 77
+  },
+  "comments": [
+    {
+      "author": "PAULINE",
+      "text": "C'était délicieux ! J'avais congelé 2 bananes en rondelles, que j'ai mises à décongeler.. j'ai rajouté tous les ingrédients, en tenant compte de l'eau rendue par les bananes. J'ai préparé la pâte la veille et ai tout cuit le lendemain matin, super!! On s'est régalé avec 12 pancakes (pas très réguliers). Merci!",
+      "rating": 5.0,
+      "date": "2025-08-29"
+    },
+    {
+      "author": "vezo",
+      "text": "Faciles et délicieux! mais encore plus délicieux avec des pépites de chocolat dans la pâte… :P",
+      "rating": 5.0,
+      "date": "2025-01-19"
+    },
+    {
+      "author": "Sylvie",
+      "text": "Ma recette de pancakes préférée! J’en fait très régulièrement au petit déjeuner ou au goûter et tout le monde les adore!",
+      "rating": 5.0,
+      "date": "2024-10-19"
+    },
+    {
+      "author": "Laura",
+      "text": "Merci beaucoup pour cette recette, je les fais quasiment tous les dimanches matins. Personne ne s'en lasse ils disparaissent toujours aussi vite! Mon fils de 4 ans m'en demande même pour le goûter parfois , il les adore :)",
+      "rating": 5.0,
+      "date": "2023-01-15"
+    },
+    {
+      "author": "Julie Strouwen",
+      "text": "Je note pour avoir un petit conseil, peut on les congeler? Merci pour cette recette ❤️",
+      "rating": 5.0,
+      "date": "2022-10-21"
+    },
+    {
+      "author": "Laurie",
+      "text": "Délicieux!!! J’ai mélangé de la farine tout usage et de blé intégrale. Un succès!",
+      "rating": 5.0,
+      "date": "2021-02-02"
+    },
+    {
+      "author": "Ben",
+      "text": "Pancakes DÉLICIEUX, recette très facile qui marche très bien avec de la farine de riz. Mon nouveau best-of du petit dej.",
+      "rating": 5.0,
+      "date": "2020-11-11"
+    }
+  ],
   "addedAt": "2026-12-02T15:30:46Z"
 }

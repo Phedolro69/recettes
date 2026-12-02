@@ -61,5 +61,23 @@
     "Vous pouvez refaire cette recette avec n’importe quel légume : poivrons, courgettes, fanes de carottes, épinards etc..."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 54
+  },
+  "comments": [
+    {
+      "author": "laplaze dit :",
+      "text": "Bonjour J’ai des fanes de navet et de carotte a passer , lesquelles pensez vous le plus adaptés pour cette recette ? ( Je début avec les fanes et a part en pesto je n’en ai jamais consommé ni préparé et j’en ai pas mal sur les bras :s Merci par avance ! Chargement…",
+      "rating": null,
+      "date": "2021-06-03"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Bonjour Aurore, les 2 fonctionnent je pense. Il me semble que les fanes de navet sont un peu plus amères, donc à voir en fonction de vos goûts ! Chargement…",
+      "rating": null,
+      "date": "2021-06-06"
+    }
+  ],
   "addedAt": "2026-12-02T15:41:34Z"
 }

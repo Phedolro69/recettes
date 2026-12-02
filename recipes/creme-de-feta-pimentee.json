@@ -56,5 +56,23 @@
     "Servez en dip à l'apéro ou en tartinade !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 95
+  },
+  "comments": [
+    {
+      "author": "Flodelarochelle",
+      "text": "Coucou, vous demandez quelle recette ferait plaisir à vos lecteurs ? Un crumble de légumes !!!!!! J'en ai mangé un fabuleux au resto, des petits légumes cuisines aux épices à la juste cuisson, cuits à part à l'etuvé vraisemblablement, puis un topping croustillant et à mon avis vegan. Fabuleux !!!! Je découvre votre site génialissime !!!! Merci",
+      "rating": 5.0,
+      "date": "2023-01-25"
+    },
+    {
+      "author": "Bosha",
+      "text": "Incroyablement crémeux et si savoureux !!! Félicitations",
+      "rating": 5.0,
+      "date": "2022-08-23"
+    }
+  ],
   "addedAt": "2026-12-02T15:49:45Z"
 }

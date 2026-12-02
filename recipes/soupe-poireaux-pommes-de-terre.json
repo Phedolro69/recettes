@@ -79,5 +79,10 @@
     "classiques",
     "entrées"
   ],
+  "rating": {
+    "value": 4.3,
+    "count": 240
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:55:02Z"
 }

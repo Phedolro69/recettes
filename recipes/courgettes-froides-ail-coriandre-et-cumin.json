@@ -73,5 +73,29 @@
     "Déguster froid."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 109
+  },
+  "comments": [
+    {
+      "author": "MYBOU",
+      "text": "Recette simple et délicieuse Je vais la faire demain pour un buffet d'été en famille Merci à vous",
+      "rating": 5.0,
+      "date": "2025-07-05"
+    },
+    {
+      "author": "Amandinepicpic",
+      "text": "Coucou, délicieux et simple pour un bon plat de courgettes ! Chez nous, on l’a mangé avec du riz aux oignons et aux épices + une omelette nature! Merci pour la recette !",
+      "rating": 4.0,
+      "date": "2023-08-25"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Une belle manière d'accommoder les courgettes !",
+      "rating": 5.0,
+      "date": "2023-08-21"
+    }
+  ],
   "addedAt": "2026-12-02T15:53:57Z"
 }

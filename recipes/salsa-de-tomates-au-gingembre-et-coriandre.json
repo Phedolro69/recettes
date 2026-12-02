@@ -59,5 +59,35 @@
     "Laisser reposer une trentaine de minutes (ou plus) avant de déguster avec des tortillas, des chips ou du riz !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 67
+  },
+  "comments": [
+    {
+      "author": "DEMONCHEAUX",
+      "text": "J’ai découvert cette recette par hasard Je l’ai testé et j’ai beaucoup apprécié mes amis également. Une autre façon de manger de la tomate en cette période estivale. Agréable en bouche par l’originalité et la fraîcheur que l’on apprécie immédiatement. Je la mets dans mon cahier de recettes",
+      "rating": 5.0,
+      "date": "2025-09-08"
+    },
+    {
+      "author": "karen",
+      "text": "Jai ajouté une piment rouge., et un peu de concombre. Délicieusement pinquante sans être trop.",
+      "rating": 4.0,
+      "date": "2025-05-31"
+    },
+    {
+      "author": "Léa",
+      "text": "J'adore !! C'est devenu une de mes incontournables de l'été !!",
+      "rating": 5.0,
+      "date": "2024-07-31"
+    },
+    {
+      "author": "Bosha",
+      "text": "J'ai noté vite fait les ingrédients et la recette, pour la réaliser de suite. Verdict : Fabuleux, j'avoue être étonnée par le résultat, car je n'ai jamais eu l'idée d'associé le gingembre et la tomate !!! Et pourtant, je consomme énormément de gingembre : boisson froide et chaude, repas indien, j'ai même inventé une tartinade de gingembre, et j'en fais poussé dans mon jardin ! Et ta Salsa, va maintenant faire partie de mes addicts au gingembre Mille mercis, c'est de la Bombe !!!",
+      "rating": 5.0,
+      "date": "2022-08-10"
+    }
+  ],
   "addedAt": "2026-12-02T15:49:36Z"
 }

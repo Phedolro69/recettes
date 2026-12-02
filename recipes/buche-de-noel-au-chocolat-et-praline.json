@@ -8,7 +8,7 @@
   "totalTime": 100,
   "servings": 8,
   "image": "https://static.750g.com/images/1200-675/a62ea0cfb72e78da918f5c1ed24b226b/buche-au-chocolat.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 2,
@@ -157,6 +157,54 @@
   ],
   "tags": [
     "bûche de noël"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 96
+  },
+  "comments": [
+    {
+      "author": "tys91",
+      "text": "Très appréciée par tous mes convives",
+      "rating": 5.0,
+      "date": "2023-01-07"
+    },
+    {
+      "author": "Sylvie Dagorn",
+      "text": "excellent et facile à faire",
+      "rating": 5.0,
+      "date": "2023-01-02"
+    },
+    {
+      "author": "Emma Jacquier",
+      "text": "Très bonne recette, dommage que la mousse ne tienne pas un peu plus.",
+      "rating": 4.0,
+      "date": "2022-12-29"
+    },
+    {
+      "author": "Mimiebea",
+      "text": "ça l air d délicieux",
+      "rating": 5.0,
+      "date": "2022-12-26"
+    },
+    {
+      "author": "Edwige Gillardin",
+      "text": "je pense épater mes convives demain. Super recette. Merci et joyeux Noël",
+      "rating": 5.0,
+      "date": "2022-12-24"
+    },
+    {
+      "author": "Mathilde Sueur",
+      "text": "Sublime !",
+      "rating": 5.0,
+      "date": "2022-12-23"
+    },
+    {
+      "author": "FelironKitchen",
+      "text": "J'adore ! Je compte en préparer ce soir.",
+      "rating": 4.0,
+      "date": "2021-12-10"
+    }
   ],
   "addedAt": "2026-12-02T14:54:53Z"
 }

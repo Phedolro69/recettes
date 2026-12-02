@@ -72,5 +72,35 @@
     "Déposer délicatement la brioche sur une grille afin qu’elle refroidisse."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 150
+  },
+  "comments": [
+    {
+      "author": "Béatrice",
+      "text": "Recette absolument incroyable. Testée d'abord pour une amie vegan, je l'ai tout de suite adopté 🤗",
+      "rating": 5.0,
+      "date": "2024-04-27"
+    },
+    {
+      "author": "Blanchard sylvie",
+      "text": "Bonjour Monsieur et Madame, je viens de regarder votre vidéo est je suis très contente de savoir qu'il y a beaucoup de personnes qui aime faire de bon petits plats végétariens j'espère que vous aussi vous êtes très bien entrain de vous faire plaisir, je vous souhaite une très bonne journée et un très bon week-end je vous souhaite un très bon week-end",
+      "rating": 5.0,
+      "date": "2024-04-25"
+    },
+    {
+      "author": "Maryline",
+      "text": "Peut on utiliser du lait de coco ?",
+      "rating": 5.0,
+      "date": "2024-04-22"
+    },
+    {
+      "author": "Jocelyne",
+      "text": "super recette, ,j'aimerai savoir quel moule prendre ,les dimensions du moule? svp merci",
+      "rating": 5.0,
+      "date": "2021-05-06"
+    }
+  ],
   "addedAt": "2026-12-02T15:31:43Z"
 }

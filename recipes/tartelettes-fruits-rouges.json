@@ -73,5 +73,23 @@
     "Lorsque la pâte est bien dorée, sortir du four. A déguster tiède avec une boule de glace ou un peu de crème fouettée !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 116
+  },
+  "comments": [
+    {
+      "author": "Wips",
+      "text": "Jolies tartelettes !! On pourrait aussi les faire avec des chutes de pâte feuilletée : il faut simplement superposer les chutes à plat pour conserver le feuilletage avant de redonner un coup de rouleau. Sinon quand je fais une pâte feuilletée maison pas question d'en jeter un bout, mais pour aller au plus simple j'en fait juste des torsades salées ou des sortes de gressins , aromatisés avec ce que j'ai sous la main : pavot ou sesame, paprika fumé ou piment, parmesan... voire simplement natures !",
+      "rating": 5.0,
+      "date": "2020-08-04"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Sympa ces tartelettes !",
+      "rating": 5.0,
+      "date": "2020-08-04"
+    }
+  ],
   "addedAt": "2026-12-02T15:37:39Z"
 }

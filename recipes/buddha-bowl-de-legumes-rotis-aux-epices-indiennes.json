@@ -78,5 +78,23 @@
     "Une fois que le petit épeautre et les légumes sont cuits, assembler votre salade et verser une généreuse dose de chutney par-dessus !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 38
+  },
+  "comments": [
+    {
+      "author": "Stephanie",
+      "text": "I actually love this, it's a must try!!!",
+      "rating": 5.0,
+      "date": "2022-01-11"
+    },
+    {
+      "author": "Stephanie",
+      "text": "So nice to have another comforting warm fall recipe to use with all the squash I have. I thought capers were my new fav thing, but mint might not be just for Mojitos, lol. Love the fresh taste compliment to the earthy flavours. Yum. More experimenting with mint to come. Really like this!",
+      "rating": 5.0,
+      "date": "2021-10-27"
+    }
+  ],
   "addedAt": "2026-12-02T15:43:37Z"
 }

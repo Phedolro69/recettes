@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": null,
   "image": "https://freethepickle.fr/wp-content/uploads/2021/09/Cake-poivrons-olive-feta-1-of-4-scaled.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 1,
@@ -87,5 +87,17 @@
     "Enfournez à mi-hauteur pour 50min. Vérifiez la cuisson en enfonçant un couteau dans le cake. S’il ressort “sec”, le cake est cuit !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.7,
+    "count": 65
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera",
+      "text": "Ce cake est parfaitement à mon goût.",
+      "rating": 5.0,
+      "date": "2021-09-07"
+    }
+  ],
   "addedAt": "2026-12-02T15:43:15Z"
 }

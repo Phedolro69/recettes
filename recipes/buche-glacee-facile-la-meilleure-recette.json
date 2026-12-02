@@ -1,6 +1,6 @@
 {
   "id": "buche-glacee-facile-la-meilleure-recette",
-  "title": "Buche glacée facile : la meilleure recette",
+  "title": "Buche glacée facile",
   "url": "https://www.marmiton.org/recettes/recette_buche-glacee-facile_54521.aspx",
   "source": "marmiton.org",
   "prepTime": 10,
@@ -52,5 +52,10 @@
     "café",
     "chocolat"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 16
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:32Z"
 }

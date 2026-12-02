@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 4,
   "image": "https://freethepickle.fr/wp-content/uploads/2022/11/Tatin-poireau-chevre-4-of-4.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 200,
@@ -93,5 +93,23 @@
     "Servir tiède."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 114
+  },
+  "comments": [
+    {
+      "author": "Marine",
+      "text": "Vraiment très bonne et très facile à réaliser ! On s'est régalés avec mon chéri !",
+      "rating": 5.0,
+      "date": "2026-04-21"
+    },
+    {
+      "author": "Ludivine",
+      "text": "Bonjour, merci beaucoup pour cette recette que j’ai faite ce soir, en utilisant du sirop d’érable au lieu du miel et c’est délicieux! Je sens que ça va devenir une tarte que je fais régulièrement ☺️",
+      "rating": 5.0,
+      "date": "2026-01-27"
+    }
+  ],
   "addedAt": "2026-12-02T15:50:56Z"
 }

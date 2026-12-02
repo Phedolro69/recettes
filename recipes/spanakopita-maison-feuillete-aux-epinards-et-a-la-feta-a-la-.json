@@ -93,5 +93,59 @@
     "Laissez refroidir (ou au moins tiédir) avant de servir."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 62
+  },
+  "comments": [
+    {
+      "author": "Fanny G.",
+      "text": "Je me dois de mettre un commentaire sur cette recette. Tes recettes n'ont plus à me convaincre que ce soit ici, sur Instagram ou dans tes livres. Je fais confiance à peu de créateurs mais avec toi je sais que je peux y aller les yeux fermés. Bref, j'ai fais cette recette hier pour un apero dînatoire et vraiment je recommande. Bon en vrai j'ai fais celle de ton livre obsessions vegetales mais elles se ressemblent. Ah et aussi j'avoue avoir fait une entorse, je n'ai pas trouvé de pâte film, du coup j'ai utilisé des feuilles de brick. Cela me donne une excuse pour la refaire. Et aussi je n'avais…",
+      "rating": 5.0,
+      "date": "2026-03-08"
+    },
+    {
+      "author": "Nathalie",
+      "text": "Super facile 👍 merci pour la recette ,",
+      "rating": 5.0,
+      "date": "2025-08-19"
+    },
+    {
+      "author": "Sarah",
+      "text": "Un grand merci d’avoir proposé et expliqué cette recette. Je l’ai faite ce soir et nous nous sommes absolument régalés. 🙂",
+      "rating": 5.0,
+      "date": "2025-08-07"
+    },
+    {
+      "author": "Lucie",
+      "text": "Tellement bon. C'est devenu un classique chez nous. Avec des épinards frais quand c'est la saison, sinon avez des épinards surgelés. C'est simple, je l'ai fait tellement de fois que j'arrive même à me souvenir du nom grec de ce plat!",
+      "rating": 5.0,
+      "date": "2025-04-28"
+    },
+    {
+      "author": "NATWEST",
+      "text": "Meilleure recette ever… Je retrouve la saveur de la spanakopita connue lors de mes 3 années passées en Grèce en tant qu’étudiante il y a bien longtemps… Merci !",
+      "rating": 5.0,
+      "date": "2024-12-14"
+    },
+    {
+      "author": "carole",
+      "text": "délicieux, fait hier avec des feuille de bricks et des blettes au lieu des épinards. J'ai ajouté plus de féta. Un très bon repas du soir et facile à faire! merci beaucoup",
+      "rating": 5.0,
+      "date": "2024-05-12"
+    },
+    {
+      "author": "Fauchery",
+      "text": "Nous avons beaucoup aimé cette recette ce soir, même mes ados!!! Ça faisait un moment que je l'avais repérée.Je la referai avec grand plaisir. De plus, elle est nourrissante sans être bourrative, un plus, car souvent mes tartes ne suffisent pas à rassasier la tablée.",
+      "rating": 5.0,
+      "date": "2024-01-11"
+    },
+    {
+      "author": "Diana",
+      "text": "Trop trop bon! J'avais un peu peur que ça rende de l'eau mais pas du tout, avec les œufs ça se tenait bien. Je referai c'était bon et léger",
+      "rating": 5.0,
+      "date": "2022-09-18"
+    }
+  ],
   "addedAt": "2026-12-02T15:40:25Z"
 }

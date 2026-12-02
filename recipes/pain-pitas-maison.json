@@ -51,5 +51,17 @@
     "Et voilà, vous avez fait vos propres pitas ! Facile, non ?"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 125
+  },
+  "comments": [
+    {
+      "author": "HENRI",
+      "text": "Merci mille fois, et surtout BRAVI pour la clarté , la simplicité et la praticité du site. J'ai pu en un \"tourne-clic\", accéder à l'ensemble de vos \"recettes complémentaires\", du Tatziki au smoothie, en passant par les gyros lpuis les pitas .... Super! +++ à vous lire, ma piperade au couscous doit être prête !. ... à table!.",
+      "rating": 5.0,
+      "date": "2020-08-31"
+    }
+  ],
   "addedAt": "2026-12-02T15:31:52Z"
 }

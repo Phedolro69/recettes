@@ -122,5 +122,29 @@
     "Les samoussas sont cuits quand ils prennent une belle couleur brune (env 6-7min)."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 54
+  },
+  "comments": [
+    {
+      "author": "Girault-Daussan Josette dit :",
+      "text": "Bonjour, mais c est quoi les PST ? Je suis là seule ignorante ? Merci ! Chargement…",
+      "rating": null,
+      "date": "2022-12-01"
+    },
+    {
+      "author": "Caroline dit :",
+      "text": "Ce sont des Protéines de Soja Texturées. On en trouve facilement dans les magasins bios. Chargement…",
+      "rating": null,
+      "date": "2022-12-03"
+    },
+    {
+      "author": "flo dit :",
+      "text": "ce sont des Protéines de Soja Texturées 🙂 Chargement…",
+      "rating": null,
+      "date": "2022-12-04"
+    }
+  ],
   "addedAt": "2026-12-02T15:51:19Z"
 }

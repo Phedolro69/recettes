@@ -73,5 +73,35 @@
     "Au moment de servir, saupoudrer de chocolat noir râpé !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 66
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera dit :",
+      "text": "Il est beau comme tout dis donc, et il me fait terriblement envie !!! Chargement…",
+      "rating": null,
+      "date": "2020-04-26"
+    },
+    {
+      "author": "Daniela dit :",
+      "text": "Merciii ☺️ C’est vrai qu’il fait envie 😜 Chargement…",
+      "rating": null,
+      "date": "2020-04-26"
+    },
+    {
+      "author": "Lespepitesdophelie dit :",
+      "text": "Il a l’air délicieux, faut trop que je teste ! 😋 Merci pour la recette ! 😀👍 Chargement…",
+      "rating": null,
+      "date": "2020-05-27"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Bonjour ! Vous pouvez utiliser du lait de vache sans problème si vous en consommez ! Chargement…",
+      "rating": null,
+      "date": "2020-05-28"
+    }
+  ],
   "addedAt": "2026-12-02T15:35:50Z"
 }

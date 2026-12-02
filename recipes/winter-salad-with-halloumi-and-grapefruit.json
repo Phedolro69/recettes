@@ -92,5 +92,10 @@
     "This salad is sure to impress with its balance of flavors and vibrant presentation!"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 82
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:58:13Z"
 }

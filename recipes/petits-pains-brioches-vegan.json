@@ -75,5 +75,23 @@
     "Je vous conseille de les conserver couverts d’un torchon, et de les consommer dans la journée. Vous pouvez aussi les congeler !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 129
+  },
+  "comments": [
+    {
+      "author": "Zoltan",
+      "text": "Super recette ! J'ai juste remplacer l'huile par de la margarine pour donner un côté plus beurré .",
+      "rating": 5.0,
+      "date": "2023-12-14"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Sympa ces petits pains briochés !",
+      "rating": 5.0,
+      "date": "2020-11-22"
+    }
+  ],
   "addedAt": "2026-12-02T15:39:31Z"
 }

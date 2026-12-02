@@ -45,5 +45,17 @@
     "Placez tous les ingrédients dans un petit mixeur et mixez jusqu’à obtenir une consistance proche d’un pesto."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 57
+  },
+  "comments": [
+    {
+      "author": "Bosha",
+      "text": "Samedi au marché Bio, je vais acheté du kale pour faire cette soupe, elle va être Extra, tout ce que j'aime !!! Et cette Picada, doit l'enjoliver avec goûts !!! Mille Mercis et Belle journée !!! Bosha",
+      "rating": 5.0,
+      "date": "2026-04-08"
+    }
+  ],
   "addedAt": "2026-12-02T16:11:23Z"
 }

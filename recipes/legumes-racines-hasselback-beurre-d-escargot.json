@@ -68,5 +68,17 @@
     "Servir tiède avec le beurre."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 117
+  },
+  "comments": [
+    {
+      "author": "Lurette",
+      "text": "Excellent ! Je me suis léchée les doigts et les babines ! J'ai fait cette recette mais avec la sauce à la féta des patates douces hasselback. Je referais la sauce (et goûterais celle ci-dessus), mais malgré le délice, pas sûr pour les légumes hasselback au four : ça m'a pris un temps considérable pour les préparer, bien plus que 20mn ! Je ne sais pas comment vous avez pu faire si vite...",
+      "rating": 5.0,
+      "date": "2023-01-26"
+    }
+  ],
   "addedAt": "2026-12-02T15:52:11Z"
 }

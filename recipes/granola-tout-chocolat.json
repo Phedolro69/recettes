@@ -61,5 +61,23 @@
     "Ajouter les morceaux de chocolat et mélanger. Voilà, votre granola maison est prêt. Il se conserve pendant plusieurs jours dans un récipient bien hermétique (je pense qu’il se conserve bien plus longtemps mais je n’ai jamais le temps de le conserver plus de quelques jours tellement c’est bon)."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 67
+  },
+  "comments": [
+    {
+      "author": "Arize",
+      "text": "Après avoir essayé plusieurs recettes, c'est la recette préférée que nous avons pu réaliser avec mon compagnon. Merci !",
+      "rating": 5.0,
+      "date": "2025-06-21"
+    },
+    {
+      "author": "Stephanie Marien",
+      "text": "The smell will get everyone out of bed!",
+      "rating": 5.0,
+      "date": "2020-07-16"
+    }
+  ],
   "addedAt": "2026-12-02T15:34:31Z"
 }

@@ -64,5 +64,29 @@
     "Servir immédiatement avec du sel aux herbes et une mayo vegan !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 60
+  },
+  "comments": [
+    {
+      "author": "Moi",
+      "text": "Fausse recette ! C'est Ni fait ni a faire ! Il ne faut pas retirer l'amidon ! 3pommes de terre gâchés!!!",
+      "rating": 1.0,
+      "date": "2026-03-24"
+    },
+    {
+      "author": "Stephanie",
+      "text": "Spice blend was perfect, yum!",
+      "rating": 5.0,
+      "date": "2022-05-29"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Très appétissantes ces frites !",
+      "rating": 5.0,
+      "date": "2022-05-09"
+    }
+  ],
   "addedAt": "2026-12-02T15:47:47Z"
 }

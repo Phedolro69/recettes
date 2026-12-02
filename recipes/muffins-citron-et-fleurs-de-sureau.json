@@ -99,5 +99,17 @@
     "C’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 111
+  },
+  "comments": [
+    {
+      "author": "Cynthia",
+      "text": "Bonjour, merci pour cette recette! Je l'ai refait déjà 3 fois depuis que je l'ai découverte (avec quelques adaptations), l'alliance du citron et du sureau est parfaite!",
+      "rating": 5.0,
+      "date": "2022-06-09"
+    }
+  ],
   "addedAt": "2026-12-02T15:36:21Z"
 }

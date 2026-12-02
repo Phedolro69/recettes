@@ -82,5 +82,29 @@
     "Sortir du four et laisser refroidir les cookies sur la plaque de cuisson. Les cookies se conservent plusieurs jours dans un récipient hermétique."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 79
+  },
+  "comments": [
+    {
+      "author": "Sandra",
+      "text": "Je viens de tester la recette, ils sont incroyables ! Je referais sans hésiter, et c'est parfait parce que je cherchais justement comment utiliser le tahin que j'avais en stock.",
+      "rating": 5.0,
+      "date": "2025-01-31"
+    },
+    {
+      "author": "Marine",
+      "text": "Après tant de tentatives ratées de cookies vegan, sans gluten, j'ai finalement trouvé LA recette parfaite! Ces cookies sont moelleux et excellents",
+      "rating": 5.0,
+      "date": "2020-09-23"
+    },
+    {
+      "author": "Stephanie",
+      "text": "I’m sure glad I only made twelve because we ate them all. Amazing taste and texture!!",
+      "rating": 5.0,
+      "date": "2020-08-19"
+    }
+  ],
   "addedAt": "2026-12-02T15:37:52Z"
 }

@@ -49,5 +49,17 @@
     "Laisser refroidir un petit peu (sinon c’est trop chaud) et déguster ! C’est meilleur quand ça sort du four."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 50
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera",
+      "text": "Irrésistibles ces tresses feuilletées !",
+      "rating": 5.0,
+      "date": "2020-07-15"
+    }
+  ],
   "addedAt": "2026-12-02T15:37:17Z"
 }

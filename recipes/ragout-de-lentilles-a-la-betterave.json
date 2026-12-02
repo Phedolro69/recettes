@@ -85,5 +85,35 @@
     "Pour 8 personnes."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 72
+  },
+  "comments": [
+    {
+      "author": "Clem",
+      "text": "Un grand merci pour cette nouvelle recette vraiment délicieuse. C'est tout ce que j'aime, très simple, avec ce qu'on a dans le frigo, et tellement bon. J'avais cette betterave chioggia de l'Amap qui trainait au fond du frigo et dont je ne savais pas quoi faire, elle est partie dans le ragout, et je me régale. J'en profite pour te dire que je viens d'acheter ton livre \"Obsessions Végétales\", j'ai déjà testé plusieurs recettes, QUEL PLAISIR je me régale à chaque fois. Mille mercis !",
+      "rating": 5.0,
+      "date": "2025-10-27"
+    },
+    {
+      "author": "Bosha",
+      "text": "Verdict : Nous avons adorés !!! Ce ragoût est vraiment Fabuleux, simple à réaliser, mais résultat éblouissant, goût extra avec l'association de la purée de pommes de terre, vraiment Top ... A refaire sans hésitation et je l'ai noter dans mon carnet de recette favorites à conserver !!! Na ! C'est une Tuerie, cette recette, Mille Mercis de l'avoir partagée, Reconnaissance éternelle et oui, ça le mérite... Ce week-end je teste le ragoût de châtaigne de Iannis et merci à lui, je sens que cela va être dément , cette recette pour moi qui adore les châtaignes !!!",
+      "rating": 5.0,
+      "date": "2025-10-24"
+    },
+    {
+      "author": "Maryline",
+      "text": "Bonjour , Hâte d’essayer mais devant les ingrédients - une petite question apparaît = Pouvez vous me dire si la betterave doit être cuite ou crue ? Je profite de ce message pour vous remercier pour ce site - tant pour le plaisir de vous lire que d’essayer de nouvelles recettes . Cldt",
+      "rating": 4.0,
+      "date": "2025-10-24"
+    },
+    {
+      "author": "Bosha",
+      "text": "J'ai pris des betteraves Bio avec mon panier AMAP, je vais pouvoir réaliser ton ragoût, qui me fait bien envie et j'aime la betterave alors ... Au départ, je voulais faire ta soupe façon Borscht, mais je n'ai plus de petit épeautre, c'est donc remis à la semaine prochaine et demain, je me lance à faire ce beau ragoût !!! On va se régaler et je trouve l'association avec la purée très percutante, cela doit-être succulent ... Merci pour cette recette attirante ...",
+      "rating": 5.0,
+      "date": "2025-10-21"
+    }
+  ],
   "addedAt": "2026-12-02T16:03:17Z"
 }

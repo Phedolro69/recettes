@@ -81,5 +81,17 @@
     "Laissez tiédir et même refroidir avant de servir. Ce sera encore meilleur le lendemain !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 59
+  },
+  "comments": [
+    {
+      "author": "Maud",
+      "text": "J'ai adoré cette recette et je la refais régulièrement, merci!",
+      "rating": 5.0,
+      "date": "2024-05-16"
+    }
+  ],
   "addedAt": "2026-12-02T15:53:47Z"
 }

@@ -108,5 +108,41 @@
     "viande",
     "cuisine d'hiver"
   ],
+  "rating": {
+    "value": 5.0,
+    "count": 63
+  },
+  "comments": [
+    {
+      "author": "Karina B.",
+      "text": "Parfait Par contre personnellement je mettrais moins long en cuissons car viandes ( bourguignon) en miettes.",
+      "rating": 5.0,
+      "date": "2025-12-21"
+    },
+    {
+      "author": "Aurélie R. E.",
+      "text": "Excellente recette ! Tout le monde a adoré ! Merci",
+      "rating": 5.0,
+      "date": "2025-12-08"
+    },
+    {
+      "author": "Obeldom",
+      "text": "Excellente retraite, plus rapide que sur le gaz, la viande est bonne et tendre. À refaire.",
+      "rating": 5.0,
+      "date": "2025-10-28"
+    },
+    {
+      "author": "Stephanie Orengo",
+      "text": "Rien à dire nous nous sommes régalé",
+      "rating": 5.0,
+      "date": "2024-11-01"
+    },
+    {
+      "author": "Geneviève Caroff Abela",
+      "text": "Il était excellent !!! Merci pour la recette",
+      "rating": 5.0,
+      "date": "2024-03-11"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:09Z"
 }

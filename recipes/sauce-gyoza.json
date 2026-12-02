@@ -45,5 +45,10 @@
     "Mélangez tous les ingrédients."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 41
+  },
+  "comments": [],
   "addedAt": "2026-12-02T16:11:56Z"
 }

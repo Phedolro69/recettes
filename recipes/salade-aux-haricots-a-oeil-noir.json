@@ -92,5 +92,23 @@
     "Bien mélanger !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 111
+  },
+  "comments": [
+    {
+      "author": "Fontaine Gilles",
+      "text": "Très intéressant. Du craquant, des douceurs, de l'acidité... Merci pour cette recette. Savez-vous de quel pays elle est ? Merci.",
+      "rating": 5.0,
+      "date": "2024-07-18"
+    },
+    {
+      "author": "Elodie",
+      "text": "Salade excellente, très fraîche. Tout le monde s’est régalé ! Merci pour cette recette.",
+      "rating": 5.0,
+      "date": "2022-08-24"
+    }
+  ],
   "addedAt": "2026-12-02T15:48:56Z"
 }

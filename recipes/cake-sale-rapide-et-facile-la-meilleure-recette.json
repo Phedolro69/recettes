@@ -1,6 +1,6 @@
 {
   "id": "cake-sale-rapide-et-facile-la-meilleure-recette",
-  "title": "Cake salé rapide et facile : la meilleure recette",
+  "title": "Cake salé rapide et facile",
   "url": "https://www.marmiton.org/recettes/recette_cake-sale_28510.aspx",
   "source": "marmiton.org",
   "prepTime": 15,
@@ -81,5 +81,10 @@
     "farine",
     "levure chimique"
   ],
+  "rating": {
+    "value": 4.5,
+    "count": 40
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:16Z"
 }

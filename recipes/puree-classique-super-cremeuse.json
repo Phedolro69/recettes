@@ -48,5 +48,17 @@
     "Ecraser les et ajouter tous les autres ingrédients. Mélanger. Goûter et ajuster l’assaisonnement."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 55
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera",
+      "text": "Tu me fais envie avec cette belle purée maison.",
+      "rating": 5.0,
+      "date": "2022-02-03"
+    }
+  ],
   "addedAt": "2026-12-02T15:46:29Z"
 }

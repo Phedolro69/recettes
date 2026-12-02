@@ -100,5 +100,23 @@
     "Servir chaud !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 78
+  },
+  "comments": [
+    {
+      "author": "Léa",
+      "text": "J'adore! J'ai testé hier soir et c'était délicieux ! La cuisson est vraiment parfaite et les textures et les goûts des légumes sont comme révélés. Merci pour cette découverte !!",
+      "rating": 5.0,
+      "date": "2023-01-23"
+    },
+    {
+      "author": "thenaisy",
+      "text": "coucou merci pour cette belle recette, juste une question le goût du choux fleur n'est pas trop fort ? car j'ai déjà tester le choux fleur rôti au four et je n'aime pas. douce année 2023, qu'elle vous apporte joie, bonheur, amour et santé belle journée bisous Véronique",
+      "rating": 5.0,
+      "date": "2023-01-04"
+    }
+  ],
   "addedAt": "2026-12-02T15:51:55Z"
 }

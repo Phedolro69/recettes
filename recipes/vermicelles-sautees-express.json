@@ -78,5 +78,17 @@
     "Faites revenir encore quelques minutes. C’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 104
+  },
+  "comments": [
+    {
+      "author": "Lou",
+      "text": "Excellent ! La sauce est top et c’est declinable à l’envi ! Merci",
+      "rating": 5.0,
+      "date": "2024-04-02"
+    }
+  ],
   "addedAt": "2026-12-02T15:55:26Z"
 }

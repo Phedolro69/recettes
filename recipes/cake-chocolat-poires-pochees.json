@@ -8,7 +8,7 @@
   "totalTime": 80,
   "servings": 8,
   "image": "https://freethepickle.fr/wp-content/uploads/2018/11/cake-poire-choco-7-of-8-scaled.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 4,
@@ -103,5 +103,10 @@
     "Réaliser la ganache : chauffer la crème liquide et verser sur le chocolat coupé en morceaux lisser et ajouter l’eau pour obtenir une consistance plutôt liquide pour nappage (ne vous inquiétez pas il vous restera suffisamment pour napper chaque part individuellement :p)."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 130
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:28:58Z"
 }

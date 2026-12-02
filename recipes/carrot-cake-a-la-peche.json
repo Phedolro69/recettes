@@ -8,7 +8,7 @@
   "totalTime": 110,
   "servings": null,
   "image": "https://freethepickle.fr/wp-content/uploads/2018/07/Carrot-cake-9-of-9.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 150,
@@ -122,5 +122,10 @@
     "Et pour les fanas de pêche, je vous propose aussi de découvrir ma pie à la pêche :)"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 34
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:25:45Z"
 }

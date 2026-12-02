@@ -1,6 +1,6 @@
 {
   "id": "quiche-aux-poireaux-et-lardons-la-meilleure-recette",
-  "title": "Quiche aux poireaux et lardons : la meilleure recette",
+  "title": "Quiche aux poireaux et lardons",
   "url": "https://www.marmiton.org/recettes/recette_quiche-aux-poireaux-et-lardons_87581.aspx",
   "source": "marmiton.org",
   "prepTime": 30,
@@ -71,5 +71,10 @@
     "lait",
     "lardons fumés"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 72
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:06Z"
 }

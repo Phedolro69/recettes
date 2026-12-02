@@ -96,5 +96,41 @@
     "Servir immédiatement et garnir d’oignons, de sésame et de piment (pour les plus chauds d’entre vous) avec un petit filet de citron vert !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 53
+  },
+  "comments": [
+    {
+      "author": "koshinage dit :",
+      "text": "pour la sauce, la c à s de mile, c’est quoi ? Chargement…",
+      "rating": null,
+      "date": "2018-09-18"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Oups, c’était une erreur de frappe. Merci de nous l’avoir fait remarquer. Il s’agit d’une c-à-s de MIEL 😉 et non pas de mile. Chargement…",
+      "rating": null,
+      "date": "2018-09-18"
+    },
+    {
+      "author": "Adèle dit :",
+      "text": "Bonjour ! Je découvre à l’instant l’existence du spiraliseur… et j’en veux un maintenant !! 🙂 Il en existe toutefois un très grand nombre, pourriez-vous m’en conseiller un en particulier ? Les ustensiles de ce genre ne sont pas toujours très ergonomiques… Merci ! Chargement…",
+      "rating": null,
+      "date": "2019-05-01"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Bonjour Adèle ! Effectivement, on trouve de tout, notamment sur le net… Nous, on a opté pour un spiraliseur « horizontal » et à manivelle. Ça nous paraissait plus simple de ne pas avoir a le brancher. On en est très satisfaites! Chargement…",
+      "rating": null,
+      "date": "2019-05-01"
+    },
+    {
+      "author": "Adèle Husson dit :",
+      "text": "Bonjour ! Je vous remercie de votre retour si rapide ! Préférant vous faire entièrement confiance, j’ai regardé sur internet ce que recouvraient vos indications. Argh, il y en a là encore un paquet ! Je vais donc prospecter… Bonne continuation à vous ! Chargement…",
+      "rating": null,
+      "date": "2019-05-02"
+    }
+  ],
   "addedAt": "2026-12-02T15:27:28Z"
 }

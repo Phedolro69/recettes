@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 8,
   "image": "https://freethepickle.fr/wp-content/uploads/2020/01/Flan-vegan-5-of-5-scaled.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 300,
@@ -100,5 +100,23 @@
     "Réserver le flan au frais pendant au moins 4h (l’idéal étant de le réaliser la veille) et voilà ! Dégustez-le bien frais !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 44
+  },
+  "comments": [
+    {
+      "author": "Henri",
+      "text": "Bonjour, Recette très facile et sympa à réaliser. J'ai utilisé du lait de soja vanillé et 1 gousse de vanille (au lieu des deux préconisées). La prochaine fois j'essaierai avec du lait d'amande. Par contre, j'ai juste fait un fond de tarte sans remonter sur les bords du moule. L'appareil à flan a une excellente tenue après refroidissement. Et bien plus savoureux encore le lendemain. Merci pour cette recette que j'adopte haut la main après beaucoup d'essais d'autres propositions moins abouties (à mon sens en tout cas).",
+      "rating": 5.0,
+      "date": "2025-03-10"
+    },
+    {
+      "author": "Mallem",
+      "text": "Excellente recette !",
+      "rating": 5.0,
+      "date": "2024-09-30"
+    }
+  ],
   "addedAt": "2026-12-02T15:34:51Z"
 }

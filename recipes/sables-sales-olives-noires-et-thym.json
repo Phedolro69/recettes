@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": null,
   "image": "https://freethepickle.fr/wp-content/uploads/2021/08/sables-olive-thym-2-of-2.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 175,
@@ -58,5 +58,35 @@
     "Laisser refroidir avant de servir. Vous pouvez les conserver jusqu’à 3 jours dans un contenant hermétique."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 67
+  },
+  "comments": [
+    {
+      "author": "Joël Gissy",
+      "text": "J'avais essayé la dernière fois au chorizo. Ils ont eu beaucoup de succès. Cette fois-ci, je suis en train d'en faire au munster, avec un peu de cumin pour assaisonner. Je crois qu'avec un bon amer-bière, mon beau-frère va apprécier. Vous l'avez compris, je teste une version alsacienne...",
+      "rating": 5.0,
+      "date": "2026-04-21"
+    },
+    {
+      "author": "Joël Gissy",
+      "text": "Je les ai faits exactement d'après la recette, avec une légère pincée de cumin moulu à la place du thym et de petits morceaux de chorizo, en quantité équivalente aux olives, mais j'essaierai votre recette originelle. C'est parfait. Il y en a pour toute la famille et un ami (boulanger) demain soir. Ah oui, avec une bière !",
+      "rating": 5.0,
+      "date": "2025-10-21"
+    },
+    {
+      "author": "Mariloé",
+      "text": "Je les ai essayé ce weekend : super résultat. Ils sont bien parfumés à l'olive et bien sablés. Rapide à faire en plus!",
+      "rating": 5.0,
+      "date": "2021-08-29"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Quelle jolie idée ces sablés",
+      "rating": 4.0,
+      "date": "2021-08-18"
+    }
+  ],
   "addedAt": "2026-12-02T15:43:03Z"
 }

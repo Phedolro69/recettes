@@ -81,5 +81,29 @@
     "Servir dans un joli plat de présentation en assemblant tous les ingrédients."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 123
+  },
+  "comments": [
+    {
+      "author": "Anne",
+      "text": "Un délice ! Cela fait 2 fois que je fais cette recette. Très sympa la vinaigrette au sirop d'érable qui donne un petit gout sucré. 6 sur 5 !!!",
+      "rating": 5.0,
+      "date": "2024-07-18"
+    },
+    {
+      "author": "Christine Z",
+      "text": "Autre succès à un repas de famille ! Merci.",
+      "rating": 5.0,
+      "date": "2023-04-01"
+    },
+    {
+      "author": "Mandoline",
+      "text": "Très belle salade épinard, agrume et fenouil. Idéal en hiver pour renforcer notre système immunitaire. Il est vrai qu'il est plus simple de couper ses oignons ou tomates à la mandoline avec un protège ou garde doigts car si non c'est direction l'hopital ! Merci pour le partage :)",
+      "rating": 5.0,
+      "date": "2023-02-27"
+    }
+  ],
   "addedAt": "2026-12-02T15:52:27Z"
 }

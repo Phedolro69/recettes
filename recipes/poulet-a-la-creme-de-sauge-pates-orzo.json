@@ -42,13 +42,13 @@
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce oignon jaune"
+      "unit": "pièce",
+      "name": "oignon jaune"
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "traits huile d'olive"
+      "unit": "trait",
+      "name": "huile d'olive"
     },
     {
       "qty": 2,
@@ -64,5 +64,7 @@
     "Goûtez et égouttez les pâtes puis arrosez-les d'un filet d'huile d'olive.Servez-les avec le poulet aux courgettes et régalez-vous !"
   ],
   "tags": [],
+  "rating": null,
+  "comments": [],
   "addedAt": "2026-12-02T10:43:23Z"
 }

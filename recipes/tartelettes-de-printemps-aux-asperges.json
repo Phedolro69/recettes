@@ -70,5 +70,17 @@
     "Saupoudrer avec un peu de fleurs de sel."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 57
+  },
+  "comments": [
+    {
+      "author": "Tine",
+      "text": "Délicieux. Pourrait-on utiliser des asperges en conserve?",
+      "rating": 5.0,
+      "date": "2022-07-03"
+    }
+  ],
   "addedAt": "2026-12-02T15:47:33Z"
 }

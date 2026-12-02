@@ -1,6 +1,6 @@
 {
   "id": "chow-mein-recette-facile-de-nouilles-sautees-aux-legumes",
-  "title": "Chow Mein (recette facile de nouilles sautées aux légumes)",
+  "title": "Chow Mein",
   "url": "https://freethepickle.fr/2021/03/17/chow-mein-recette-facile-de-nouilles-sautees-aux-legumes/",
   "source": "freethepickle.fr",
   "prepTime": 15,
@@ -95,5 +95,59 @@
     "C’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 194
+  },
+  "comments": [
+    {
+      "author": "Maryse Guay",
+      "text": "J'ai fait cette recette à deux reprises et j'adore! c'est super facile de l'ajuster en changeant les légumes et ça reste super bon!!! merci!!",
+      "rating": 5.0,
+      "date": "2026-05-25"
+    },
+    {
+      "author": "Lacerda",
+      "text": "Extrêmement bon , délicieux, un repas très complet. Merci beaucoup de partager cette recette Noté 10/10",
+      "rating": 5.0,
+      "date": "2026-01-11"
+    },
+    {
+      "author": "Flore",
+      "text": "Malheureusement on ne sentait que le vinaigre 😭 Je la retenterai avec beaucoup moins",
+      "rating": 2.0,
+      "date": "2025-12-18"
+    },
+    {
+      "author": "Lucy",
+      "text": "Je réduirais les quantités de vinaigre de riz, mais super bon et facile autrement !",
+      "rating": 4.0,
+      "date": "2025-09-24"
+    },
+    {
+      "author": "Clerveus aravna",
+      "text": "Good",
+      "rating": 4.0,
+      "date": "2025-07-29"
+    },
+    {
+      "author": "Claudia",
+      "text": "200g c'est pesé au moment où la quantité de nouilles est sèche ?",
+      "rating": 4.0,
+      "date": "2025-07-24"
+    },
+    {
+      "author": "Warem",
+      "text": "Moi aussi acide mais j'ai rajouté de la sauce poisson et plus de sauce soja. La prochaine fois je mettrai moins de vinaigre",
+      "rating": 4.0,
+      "date": "2025-01-01"
+    },
+    {
+      "author": "Laure",
+      "text": "Bonjour, A quel moment mettez-vous les pousses de soja car cela n’apparaît pas dans la recette? Merci",
+      "rating": 5.0,
+      "date": "2024-11-19"
+    }
+  ],
   "addedAt": "2026-12-02T14:50:25Z"
 }

@@ -76,5 +76,41 @@
     "Servir la purée avec du poivre du moulin (au goût) et les champignons par-dessus."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 74
+  },
+  "comments": [
+    {
+      "author": "Cel38290",
+      "text": "Un régal cette recette.",
+      "rating": 5.0,
+      "date": "2025-04-12"
+    },
+    {
+      "author": "Asuchan",
+      "text": "Un délice, tout simplement.",
+      "rating": 5.0,
+      "date": "2023-10-22"
+    },
+    {
+      "author": "Julia",
+      "text": "Très bon, validé par deux ados qui n’étaient pas emballés à l‘annonce du plat.",
+      "rating": 5.0,
+      "date": "2023-01-15"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Cette association céleri-rave/champignons n'est pas pour me déplaire...",
+      "rating": 5.0,
+      "date": "2023-01-09"
+    },
+    {
+      "author": "Christine",
+      "text": "Délicieux aussi avec une purée de panais!",
+      "rating": 5.0,
+      "date": "2023-01-08"
+    }
+  ],
   "addedAt": "2026-12-02T15:52:05Z"
 }

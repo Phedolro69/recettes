@@ -1,6 +1,6 @@
 {
   "id": "omelette-nature-la-meilleure-recette",
-  "title": "Omelette nature : la meilleure recette",
+  "title": "Omelette nature",
   "url": "https://www.marmiton.org/recettes/recette_omelette-nature_21255.aspx",
   "source": "marmiton.org",
   "prepTime": 5,
@@ -45,5 +45,10 @@
     "poivre",
     "sel"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 32
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:14Z"
 }

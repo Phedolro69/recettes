@@ -81,5 +81,29 @@
     "Sortir du four et laisser refroidir. A déguster encore tièdes ou réchauffés, ils se conservent au frais pendant 3 jours."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 84
+  },
+  "comments": [
+    {
+      "author": "Patricia",
+      "text": "Excellente recette de saison ! Bien moelleux, pas secs du tout ! A refaire sans hésitation !",
+      "rating": 5.0,
+      "date": "2026-11-08"
+    },
+    {
+      "author": "Carole",
+      "text": "Ils sont excellents tout le monde a aimé 🤗",
+      "rating": 5.0,
+      "date": "2023-12-17"
+    },
+    {
+      "author": "Stephanie",
+      "text": "Making these for the second time this week, they were a hit!",
+      "rating": 5.0,
+      "date": "2021-11-14"
+    }
+  ],
   "addedAt": "2026-12-02T15:44:12Z"
 }

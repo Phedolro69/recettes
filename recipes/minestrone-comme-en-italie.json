@@ -166,5 +166,47 @@
     "cuisine italienne",
     "cuisine du monde"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 17
+  },
+  "comments": [
+    {
+      "author": "jean-pierre henrotte",
+      "text": "top !!",
+      "rating": 4.0,
+      "date": "2023-03-01"
+    },
+    {
+      "author": "Guylene27",
+      "text": "Excellente recette soupe réconfortante et gourmande pour l hiver",
+      "rating": 4.0,
+      "date": "2024-11-09"
+    },
+    {
+      "author": "Fredcuisine",
+      "text": "Excellent. On peut même rajouter un peu d harissa pour relever, en fin de cuisson ou à l’assiette.",
+      "rating": 5.0,
+      "date": "2023-11-29"
+    },
+    {
+      "author": "Sonia Vanaudenaerde",
+      "text": "Excellente soupe réconfortante et nourrissante, plaît à tous en général. Merci beaucoup pour cette recette",
+      "rating": 5.0,
+      "date": "2023-01-20"
+    },
+    {
+      "author": "Dominique Chauvin",
+      "text": "Bonjour , dans le pas à pas de la recette où sont donc passés les haricots !!! ???",
+      "rating": 4.0,
+      "date": "2023-01-17"
+    },
+    {
+      "author": "Muguette Breault",
+      "text": "Il me manquent des légumes pour commencer",
+      "rating": 5.0,
+      "date": "2023-01-16"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:03Z"
 }

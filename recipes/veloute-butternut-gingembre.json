@@ -63,5 +63,10 @@
     "C’est prêt ! A déguster avec des croûtons ou des graines (ici des graines de courge)."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 44
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:28:27Z"
 }

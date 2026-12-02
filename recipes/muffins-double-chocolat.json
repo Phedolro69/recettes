@@ -78,5 +78,17 @@
     "Régalez-vous ! Vous pouvez les conserver dans une boîte hermétique à température ambiante ou au réfrigérateur si vous souhaitez les conserver plus longtemps."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 59
+  },
+  "comments": [
+    {
+      "author": "Hana",
+      "text": "Coucou Merci pour cette sublime recette Stp le fromage blanc c'est du 0% ou sinon a combien de pourcentage ? Merci beaucoup",
+      "rating": 5.0,
+      "date": "2020-10-01"
+    }
+  ],
   "addedAt": "2026-12-02T15:30:40Z"
 }

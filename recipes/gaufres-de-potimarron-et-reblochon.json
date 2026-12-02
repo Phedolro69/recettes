@@ -53,5 +53,17 @@
     "A déguster chaud ou froid avec une petite salade !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 36
+  },
+  "comments": [
+    {
+      "author": "Pierre de Cuisine à l'Ouest",
+      "text": "Quelles sont belles, ces gaufres ! Ça donne vraiment envie de s'y mettre, de sortir le gaufrier et de tester tout plein de choses ! Nous avons cité votre recette dans notre article consacré au potimarron ; https://cuisinealouest.com/le-potimarron/",
+      "rating": 5.0,
+      "date": "2020-10-15"
+    }
+  ],
   "addedAt": "2026-12-02T15:33:15Z"
 }

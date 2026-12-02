@@ -60,5 +60,17 @@
     "Servez chaud, avec une céréale de votre choix (boulgour, épeautre, quinoa…) ou tièdes dans une salade."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 61
+  },
+  "comments": [
+    {
+      "author": "TFS28",
+      "text": "Pas mal non plus avec du sarrasin !",
+      "rating": 5.0,
+      "date": "2026-03-19"
+    }
+  ],
   "addedAt": "2026-12-02T16:10:50Z"
 }

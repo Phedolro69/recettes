@@ -64,5 +64,23 @@
     "Servez tiède ou froid avec quelques feuilles de basilic."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 57
+  },
+  "comments": [
+    {
+      "author": "Sylvie M.",
+      "text": "Un régal. Je l'ai déjà faite plusieurs fois, toujours avec la tapenade maison. La tarte fait l'unanimité à chaque fois.",
+      "rating": 5.0,
+      "date": "2025-08-21"
+    },
+    {
+      "author": "Marie",
+      "text": "Recette faite hier soir et validée à 1000%, j'ai mis pesto vert comme base, c'était à se rouler par terre",
+      "rating": 5.0,
+      "date": "2025-05-22"
+    }
+  ],
   "addedAt": "2026-12-02T15:56:39Z"
 }

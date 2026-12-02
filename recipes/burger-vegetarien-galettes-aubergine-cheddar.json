@@ -152,5 +152,17 @@
     "Bon appétit !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 69
+  },
+  "comments": [
+    {
+      "author": "Marie-Laure",
+      "text": "Bonjour, Je suis intolérante au quinoa depuis quelques années, par quoi puis-je le remplacer ?",
+      "rating": 5.0,
+      "date": "2022-06-22"
+    }
+  ],
   "addedAt": "2026-12-02T15:25:24Z"
 }

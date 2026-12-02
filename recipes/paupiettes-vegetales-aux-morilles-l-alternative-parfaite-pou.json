@@ -145,5 +145,29 @@
     "Servez les paupiettes bien chaudes avec la sauce aux morilles."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 48
+  },
+  "comments": [
+    {
+      "author": "JOCELYNE",
+      "text": "Bonjour alors j'ai testé ce weekend mais j'ai retrouvé les feuilles de riz, cassées, trop cuites, dures et immangeable ! Je ne sais pas quelle bêtise j'ai fait ? Une cuisson moins longue peut être ? Merci de votre aide",
+      "rating": 4.0,
+      "date": "2025-11-18"
+    },
+    {
+      "author": "Syl",
+      "text": "C'est une merveille. Je les sort à chaque occasion festives et rends jaloux et jalouses les viandards",
+      "rating": 5.0,
+      "date": "2025-10-04"
+    },
+    {
+      "author": "Arabesque",
+      "text": "Super recette, je l'ai testée à Noël et je l'ai refaite pour des invités ce weekend et elle a fait son petit effet ! Merci !",
+      "rating": 5.0,
+      "date": "2025-03-24"
+    }
+  ],
   "addedAt": "2026-12-02T15:58:01Z"
 }

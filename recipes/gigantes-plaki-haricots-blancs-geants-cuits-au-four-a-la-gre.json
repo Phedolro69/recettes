@@ -106,5 +106,17 @@
     "Laissez refroidir et servez tiède ou froid avec de la feta."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 89
+  },
+  "comments": [
+    {
+      "author": "Noemie",
+      "text": "Merci pour cette délicieuse recette ! J’ai juste remplacé le concentré de tomate par quelques tomates séchées émincées 👌🏻 Mon mari en redemande 😁 Quelle herbe avez-vous utilisé pour décorer sur la photo ? Persil ou coriandre ?",
+      "rating": 5.0,
+      "date": "2025-12-05"
+    }
+  ],
   "addedAt": "2026-12-02T16:03:05Z"
 }

@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 6,
   "image": "https://freethepickle.fr/wp-content/uploads/2019/11/Cheesecake-marrons-3-of-10.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 60,
@@ -78,5 +78,17 @@
     "Pour la décoration, laissez libre cours à votre imagination, personnellement j’ai utilisé une poche à douille avec un petit bout en étoile pour faire de jolies petites pointes de crème de marron. Vous pouvez aussi déposer un marron glacé sur chacune des parts."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 57
+  },
+  "comments": [
+    {
+      "author": "muse_88_",
+      "text": "Bonsoir, c'est une très bonne recette. Je pensai que la recette serait dure et fastidieuse, mais pas du tout. Il suffit juste d'être patient. Très bon goût, et la texture bien épaisse, parfaire, un vrai cheesecake ! Bonne continuation à vous",
+      "rating": 5.0,
+      "date": "2020-12-13"
+    }
+  ],
   "addedAt": "2026-12-02T15:33:57Z"
 }

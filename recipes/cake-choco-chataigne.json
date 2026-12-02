@@ -8,7 +8,7 @@
   "totalTime": 60,
   "servings": 10,
   "image": "https://freethepickle.fr/wp-content/uploads/2018/10/Cake-choco-chataigne-6-of-8.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 150,
@@ -76,5 +76,23 @@
     "Laisser refroidir avant de démouler le cake."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 128
+  },
+  "comments": [
+    {
+      "author": "Amandine_dans_la_marmite",
+      "text": "Coucou, je viens de faire un grand cake en doublant les quantités ( l’outil disponible est très pratique). J’ai remplacé le lait de coco pour la même quantité de lait de soja nature et de 100g de petits suisses. Pour l’huile, j’ai remplacé par de l’huile d’olive. Le résultat est délicieux ! Une super recette sans gluten et sans œufs! Merci !",
+      "rating": 5.0,
+      "date": "2026-04-14"
+    },
+    {
+      "author": "Virginie",
+      "text": "Super recette ! Le gâteau est hyper moelleux et pas trop sucré. J'en referai sans aucun doute !",
+      "rating": 5.0,
+      "date": "2024-08-26"
+    }
+  ],
   "addedAt": "2026-12-02T15:28:04Z"
 }

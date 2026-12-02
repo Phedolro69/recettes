@@ -52,5 +52,23 @@
     "Si vous souhaitez la conserver quelques semaines, la mettre dans un bocal, couvrir d’huile, fermer et placer au frigo."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 75
+  },
+  "comments": [
+    {
+      "author": "Résé",
+      "text": "hello, coucou ! on peut mettre des algues si legoût iodé nous manque ! ce que je tenterai peut-être !! merci et gros bisous les filles ♥♥♥",
+      "rating": 5.0,
+      "date": "2023-05-29"
+    },
+    {
+      "author": "Carole",
+      "text": "J'adoore cette recette, je rajoute des noisettes écrasées et ou des amandes ! Un délice. Un grand merci pour tout votre travail...vos recettes sont extras !",
+      "rating": 5.0,
+      "date": "2023-05-29"
+    }
+  ],
   "addedAt": "2026-12-02T15:53:02Z"
 }

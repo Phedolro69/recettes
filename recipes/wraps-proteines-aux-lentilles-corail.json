@@ -72,5 +72,41 @@
     "Varier les garnitures en fonction de vos goûts et des saisons !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 126
+  },
+  "comments": [
+    {
+      "author": "Ariane",
+      "text": "Excellent et nutritif ! Je les ai mangés avec de la roquette, du thon, des carottes râpées et du houmous et des petits oignons, un vrai régal",
+      "rating": 5.0,
+      "date": "2023-05-06"
+    },
+    {
+      "author": "Mathilde",
+      "text": "Je test la recette ce soir, mais je voudrais savoir si vous savez combien de temps les wraps se conserve? Vu les temps de préparation ça serait génial de pouvoir les faires quelques jours avant",
+      "rating": 5.0,
+      "date": "2023-03-02"
+    },
+    {
+      "author": "Michèle",
+      "text": "Je ne suis ni bégan, ni végétarienne, mais je suis multiculturelle en cuisine et surtout... multicurieuse. Cette recette m'a beaucoup plu. J'ai juste ajouté des petits morceaux de chorizo dans l'omelette et des morceaux plus gros dans la farce... excellent !",
+      "rating": 4.0,
+      "date": "2022-11-28"
+    },
+    {
+      "author": "Tisserand",
+      "text": "Bonjour, J’ai eu le même soucis pour retourner les wraps, mais j’ai résolu le problème ! La matière des lentilles qui permet de faire tenir la pâte tombe au fond de la préparation. Il suffit donc de remuer un coup à chaque fois avant de commencer un nouveau wrap. Et ceux ci peuvent alors se retourner facilement. Merci beaucoup pour la recette, je me suis régalée ✨",
+      "rating": 5.0,
+      "date": "2022-07-19"
+    },
+    {
+      "author": "Stephanie",
+      "text": "Ok, these were amazing. I made extra tortillas and we used it for eating up your curry tonight, deeeelish!!",
+      "rating": 5.0,
+      "date": "2022-05-29"
+    }
+  ],
   "addedAt": "2026-12-02T15:48:04Z"
 }

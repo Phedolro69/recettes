@@ -63,5 +63,17 @@
     "Quand les lentilles sont fondantes, c’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 76
+  },
+  "comments": [
+    {
+      "author": "Luna Malmort",
+      "text": "Merci, excellente recette!",
+      "rating": 5.0,
+      "date": "2024-05-14"
+    }
+  ],
   "addedAt": "2026-12-02T15:30:13Z"
 }

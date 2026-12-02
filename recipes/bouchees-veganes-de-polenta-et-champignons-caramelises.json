@@ -84,5 +84,29 @@
     "Disposer la garniture sur les ronds, et voilà !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 132
+  },
+  "comments": [
+    {
+      "author": "Agnès",
+      "text": "Excellentes ces petites bouchées; celà m'a bien aidée car je n'avais pas d'idées pour un apéro sans gluten. Elles ont eu beaucoup de succès auprés de tous, elles sont originales. Je les trouve un peu trop salées cependant et désormais, je diminuerai la quantité de sauce soja.",
+      "rating": 5.0,
+      "date": "2022-12-22"
+    },
+    {
+      "author": "Aurélie",
+      "text": "Testé c&rsquo;était top. Merci pour le partage. Garniture préparée à l&rsquo;avance et réchauffée au dernier moment",
+      "rating": 5.0,
+      "date": "2021-02-13"
+    },
+    {
+      "author": "Florence D",
+      "text": "Elles me plaisent beaucoup ces petites bouchées, peut-on les préparer à l’avance (j’aimerai la faire comme entrée pour le repas de Noël).?",
+      "rating": 5.0,
+      "date": "2020-12-20"
+    }
+  ],
   "addedAt": "2026-12-02T15:29:13Z"
 }

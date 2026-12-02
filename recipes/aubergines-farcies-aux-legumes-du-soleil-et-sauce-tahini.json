@@ -90,5 +90,35 @@
     "Nappez les aubergines !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 114
+  },
+  "comments": [
+    {
+      "author": "Cindy",
+      "text": "Recette faite ce midi et j'ai adoré! Je n'avais pas trop de doutes vu que ce n'est pas la première recette de Natacha que je fais et pour une fois, je laisse un commentaire. Ma seule recommandation, quelle que soit la recette, c'est de faire 2 fois plus de sauce. Toujours, tout le temps, parce qu'elles sont trop bonnes ;-)",
+      "rating": 5.0,
+      "date": "2026-06-19"
+    },
+    {
+      "author": "Julie",
+      "text": "Délicieux! Merci pour cette recette d'aubergine protéinée et qui change ! On s'est régalés !",
+      "rating": 5.0,
+      "date": "2024-08-15"
+    },
+    {
+      "author": "Clémence",
+      "text": "Merci beaucoup pour cette recette, c'était excellent ! Par contre, une de mes aubergines a explosé dans le four après 30 minutes de cuisson (sans grande conséquence à part pour la propreté du four) donc je conseillerais peut-être de piquer un peu la peau des aubergines avant de les enfourner pour éviter ce genre de désagrément :-)",
+      "rating": 5.0,
+      "date": "2020-08-03"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Vraiment très sympa ces aubergines farcies...",
+      "rating": 5.0,
+      "date": "2020-07-16"
+    }
+  ],
   "addedAt": "2026-12-02T15:37:20Z"
 }

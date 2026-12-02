@@ -64,5 +64,47 @@
     "spéculoos",
     "desserts"
   ],
+  "rating": {
+    "value": 4.6,
+    "count": 418
+  },
+  "comments": [
+    {
+      "author": "Laucuisine83",
+      "text": "J'adore !",
+      "rating": 5.0,
+      "date": "2025-10-11"
+    },
+    {
+      "author": "Aicha Aboutine",
+      "text": "Très bonne recette, j’ai cependant diminuer le sucre car les spéculos font le taff ?",
+      "rating": 5.0,
+      "date": "2025-03-19"
+    },
+    {
+      "author": "Alexis Parisot",
+      "text": "Il était très bon",
+      "rating": 5.0,
+      "date": "2025-01-21"
+    },
+    {
+      "author": "Alexis Parisot",
+      "text": "sans café c'est meilleur",
+      "rating": 5.0,
+      "date": "2025-01-21"
+    },
+    {
+      "author": "Alexis Parisot",
+      "text": "mettre beaucoup de mascarpone et après si il y en a de trop lécher le plat?",
+      "rating": 5.0,
+      "date": "2025-01-21"
+    },
+    {
+      "author": "Alexis Parisot",
+      "text": "Il faut mettre beaucoup de mascarpone et après lécher si il y en a en trop",
+      "rating": 5.0,
+      "date": "2025-01-20"
+    }
+  ],
   "addedAt": "2026-12-02T14:54:44Z"
 }

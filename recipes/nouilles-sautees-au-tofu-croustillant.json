@@ -122,5 +122,29 @@
     "Servir avec l’oignon vert."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 50
+  },
+  "comments": [
+    {
+      "author": "Benedicte",
+      "text": "Délicieuse recette, pleine de saveurs. J’ai rajouté un filet de jus de citron pour apporter un peu d’acidité.",
+      "rating": 5.0,
+      "date": "2024-10-31"
+    },
+    {
+      "author": "Floriane",
+      "text": "Délicieux, mais j'ai mis deux carottes (j'aurais même pu en mettre trois) et le quart d'un chou chinois pour que cela soit un peu plus riche en légumes :) La prochaine j'ajouterai des cacahuètes concassées !",
+      "rating": 5.0,
+      "date": "2024-01-29"
+    },
+    {
+      "author": "Clem",
+      "text": "Super recette c'était exactement ce qu'il nous fallait pour ce soir on s'est régalés !",
+      "rating": 5.0,
+      "date": "2022-10-23"
+    }
+  ],
   "addedAt": "2026-12-02T15:50:53Z"
 }

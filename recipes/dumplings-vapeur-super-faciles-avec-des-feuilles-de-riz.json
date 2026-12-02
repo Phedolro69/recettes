@@ -101,5 +101,17 @@
     "Dégustez avec la sauce (mélangez tous les ingrédients dans un bol)."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 83
+  },
+  "comments": [
+    {
+      "author": "Franck",
+      "text": "Ils ont l'air délicieux. Hâte d'essayer",
+      "rating": 5.0,
+      "date": "2025-03-11"
+    }
+  ],
   "addedAt": "2026-12-02T15:59:21Z"
 }

@@ -129,5 +129,23 @@
     "Assemblez tous les ingrédients de la salade avec la vinaigrette, puis coupez les champignons en lamelles et disposez-les par-dessus. C’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 78
+  },
+  "comments": [
+    {
+      "author": "Bosha",
+      "text": "J'ai adoré votre ebook sur le Chou-Fleur, il est vraiment excellent !!! Bravo J'ai donc réalisée votre salade César au chou fleur pané,, on a tous trouvé cette idée géniale, et le goût est diabolique !!! Ici on aime beaucoup le chou fleur, donc on profite de sa saison de sept à mai pour en profiter un maximum J'ai don déjà réalisé quelques recettes de votre livre et Les filles c'est toujours sublime : le Gratin de Chou-Fleur Iodé façon brandade, le Dhal de Lentilles Corail et Chou-Fleur et Brochettes de Chou-Fleur au Saté, Fabuleux... Et ce n'est pas fini ! Merci et Belle et Bonne journée",
+      "rating": 5.0,
+      "date": "2021-11-01"
+    },
+    {
+      "author": "Sammy Georges",
+      "text": "Un grand merci j’adore la César salade et du coup je vais me préparer votre recette veggie et je vous tiens au courant du résultat bientôt. Cordialement Sammy",
+      "rating": 4.0,
+      "date": "2021-10-31"
+    }
+  ],
   "addedAt": "2026-12-02T15:44:06Z"
 }

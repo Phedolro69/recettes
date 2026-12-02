@@ -70,5 +70,41 @@
     "Servez avec du riz et la sauce de votre choix. Ici, c’est une sauce forestière."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 125
+  },
+  "comments": [
+    {
+      "author": "Sandra",
+      "text": "C'est une de mes recettes préférées de l'automne/hiver ! Ce sera aussi mon repas du soir, accompagné de la fameuse sauce forestière. Merci pour toutes ces bonnes recettes !",
+      "rating": 5.0,
+      "date": "2025-11-26"
+    },
+    {
+      "author": "Maeva",
+      "text": "Excellente recette comme toujours :) tout le monde a adoré même mes gnomes de 9 mois et 3 ans !",
+      "rating": 5.0,
+      "date": "2025-01-07"
+    },
+    {
+      "author": "thenaisy",
+      "text": "coucou merci pour toutes les recettes, petite question par quelle farine puis-je remplacée la farine de blé ? intolérante au gluten merci Véronique",
+      "rating": 5.0,
+      "date": "2024-10-08"
+    },
+    {
+      "author": "Bosha",
+      "text": "Extra, cette recette, c'est une bonne idée, facile à réaliser et si délicieuse !!! Perso, j'ai adoré, le côté croustillant de la panure ajoute un contraste au moelleux de la butternut, Fabuleux ! Par contre, il faut que je regarde si je trouve ta recette de sauce forestière, car j'aime les champignons et c'est la saison des champignons des bois, alors profitons en Merci pour ces belles recettes, toujours innovantes, Bravo",
+      "rating": 5.0,
+      "date": "2024-10-08"
+    },
+    {
+      "author": "Ysa",
+      "text": "Bonjour les filles. J’habite dans un pays où il n’y a pas de levure maltée. Par quoi puis je la remplacer? Merci beaucoup",
+      "rating": 5.0,
+      "date": "2024-10-07"
+    }
+  ],
   "addedAt": "2026-12-02T15:57:37Z"
 }

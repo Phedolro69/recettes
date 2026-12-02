@@ -114,5 +114,23 @@
     "Déguster les roulés encore chauds ou froids comme vous préférez dans les deux cas, ils sont délicieux ! Les rouleaux se conservent 2 jours max au frais."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 67
+  },
+  "comments": [
+    {
+      "author": "Stephanie",
+      "text": "The most delicate bread, lots of cinnamon, and just the perfect amount of sweetness!!",
+      "rating": 5.0,
+      "date": "2020-09-22"
+    },
+    {
+      "author": "Mathilde",
+      "text": "Juste parfait!",
+      "rating": 5.0,
+      "date": "2020-07-13"
+    }
+  ],
   "addedAt": "2026-12-02T15:30:22Z"
 }

@@ -107,5 +107,23 @@
     "Servir tiède ou froid avec la sauce au yaourt."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 83
+  },
+  "comments": [
+    {
+      "author": "Against",
+      "text": "Bonjour, Merci pour cette merveilleuse recette, c'est délicieux ! En revanche, je ne parviens à imprimer les recettes. Réponse du site : Il y a eu une erreur critique sur ce site. En apprendre plus sur le débogage de WordPress. Je en sais si vous pouvez aider sur cette question.... Bonne suite :)",
+      "rating": 5.0,
+      "date": "2025-10-10"
+    },
+    {
+      "author": "Marie",
+      "text": "Bjr !! Merciii pour cette recette.. je n’arrete pas de la faire tellement c bon 🤭",
+      "rating": 5.0,
+      "date": "2022-09-02"
+    }
+  ],
   "addedAt": "2026-12-02T15:37:02Z"
 }

@@ -67,5 +67,17 @@
     "Servir avec de la burrata, des feuilles de basilic, un filet de vinaigre balsamique et un peu de fleur de sel."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 42
+  },
+  "comments": [
+    {
+      "author": "Sylvie",
+      "text": "Excellent ! La recette est rapide à faire et c'est un régal. Le petit plus : quand il en reste et que l'on réchauffe, la burrata fondue est top. Merci pour ce plat qui va devenir un incontournable de nos repas.",
+      "rating": 5.0,
+      "date": "2022-07-29"
+    }
+  ],
   "addedAt": "2026-12-02T15:48:27Z"
 }

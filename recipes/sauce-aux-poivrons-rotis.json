@@ -56,5 +56,17 @@
     "Cette sauce se conserve parfaitement bien dans un bocal au congélateur."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 71
+  },
+  "comments": [
+    {
+      "author": "rick",
+      "text": "Bonjour, Je découvre votre monde culinaire : un grand merci pour le voyage.. Votre livre me fait de l'oeil aussi ! Je me demandais, pour cette sauce, combien de temps peut-on la conserver au congélateur svp =D Merci Belle journée Rick",
+      "rating": 5.0,
+      "date": "2024-11-19"
+    }
+  ],
   "addedAt": "2026-12-02T15:50:36Z"
 }

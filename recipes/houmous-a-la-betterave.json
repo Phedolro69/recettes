@@ -65,5 +65,23 @@
     "Pour les toppings vous avez le choix, voici quelques idées : 1 poignée de persil haché, du za'atar, des radis émincés, des pignons de pin, zestes de citron, du gomasio, de la fleur de sel, de l'huile d'olive (la base)..."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 130
+  },
+  "comments": [
+    {
+      "author": "Badmuzo",
+      "text": "Bonjour Les 400g de pois chiches ... ce sont des pois-chiches secs, ou des pois-chiches trempés et cuits ? Ou des pois-chiches sortis d'une boîte ? C'est la seule clarification, à part celle du bouillon, qui me semblerait nécessaire ! B",
+      "rating": 4.0,
+      "date": "2024-06-14"
+    },
+    {
+      "author": "Camille",
+      "text": "Délicieusement bon, c'était parfait merci !",
+      "rating": 5.0,
+      "date": "2023-10-30"
+    }
+  ],
   "addedAt": "2026-12-02T15:47:27Z"
 }

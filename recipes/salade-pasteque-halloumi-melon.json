@@ -71,5 +71,29 @@
     "Servez la salade avec le halloumi grillé, un filet d’huile d’olive et de crème de balsamique."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 50
+  },
+  "comments": [
+    {
+      "author": "Six",
+      "text": "J'ai adoré, super, merci ! C'est frais, léger, et ça nourrit en même temps.",
+      "rating": 5.0,
+      "date": "2026-07-14"
+    },
+    {
+      "author": "Stephanie",
+      "text": "J'adore cette recette mais je ne parviens pas toujours à trouver de l'Haloumi. Où le trouvez vous ? Peut on le remplacer par autre chose ?",
+      "rating": 5.0,
+      "date": "2026-06-27"
+    },
+    {
+      "author": "Sébastien",
+      "text": "Une belle association de saveurs, fraîche et originale. Parfait pour les repas d’été sans prise de tête.",
+      "rating": 5.0,
+      "date": "2025-07-29"
+    }
+  ],
   "addedAt": "2026-12-02T16:02:16Z"
 }

@@ -124,5 +124,59 @@
     "C’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.7,
+    "count": 89
+  },
+  "comments": [
+    {
+      "author": "Chloé",
+      "text": "C'était trop bon !! Effectivement, il vaut mieux avoir un mixeur ou aimer couper beaucoup de légumes. Je me suis armée de patience et c'était méditatif. À refaire avec un commis ou un mixeur., on s'est régalé.",
+      "rating": 5.0,
+      "date": "2026-02-04"
+    },
+    {
+      "author": "Martinelli",
+      "text": "Très bonne recette. J'ai rajouté du comté râpé dessus pour plus de gourmandise :)",
+      "rating": 5.0,
+      "date": "2025-12-13"
+    },
+    {
+      "author": "Adrienne",
+      "text": "Un vrai délice. Bravo! ¨Pas si simple , il faut bien suivre la recette. Tout le monde a aimé, les végan, les végétariens et les adeptes de viande! Personnellement j'ai mis plus de tout pour appuyer les goûts.",
+      "rating": 5.0,
+      "date": "2025-11-18"
+    },
+    {
+      "author": "Rehoboth",
+      "text": "Nice post",
+      "rating": 5.0,
+      "date": "2023-05-25"
+    },
+    {
+      "author": "Rehoboth",
+      "text": "Wonderful post",
+      "rating": 5.0,
+      "date": "2023-05-05"
+    },
+    {
+      "author": "Maëllys",
+      "text": "Recette faite ce jour pour demain midi, j'aime bien préparer ce genre de plat la veille, je trouve que ça se tient mieux au service le lendemain. Hâte de le goûter demain 😁",
+      "rating": 5.0,
+      "date": "2023-03-11"
+    },
+    {
+      "author": "Mattheo",
+      "text": "Une vrai tuerie !! Tout le monde s’est régalé à la maison, même les plus sceptiques... Il en ai pas resté une miette !! Merci pour cette super recette !!",
+      "rating": 5.0,
+      "date": "2021-04-23"
+    },
+    {
+      "author": "sylvie morgano",
+      "text": "Je viens de le sortir du four. .... Une tuerie !",
+      "rating": 5.0,
+      "date": "2021-04-03"
+    }
+  ],
   "addedAt": "2026-12-02T15:40:07Z"
 }

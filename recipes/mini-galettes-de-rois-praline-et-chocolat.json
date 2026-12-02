@@ -104,5 +104,23 @@
     "Dès que vous sortez les galettes du four, les badigeonner de ce sirop à l’aide d’un pinceau. Laisser refroidir avant de déguster."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 50
+  },
+  "comments": [
+    {
+      "author": "Stéphane Davesne",
+      "text": "Excellentes !! L'année commence bien !",
+      "rating": 5.0,
+      "date": "2022-01-18"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Trop mimies ces petites galettes.",
+      "rating": 5.0,
+      "date": "2022-01-06"
+    }
+  ],
   "addedAt": "2026-12-02T15:45:47Z"
 }

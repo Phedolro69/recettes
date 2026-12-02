@@ -100,5 +100,29 @@
     "Servir avec un trait de lait de coco et de la coriandre hachée. Parfait avec du riz en accompagnement."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 65
+  },
+  "comments": [
+    {
+      "author": "Sophie HC",
+      "text": "Très bonne recette. Merci pour ce partage :) Je n'étais pas certaine si le gingembre à ajouter était frais ou moulu, j'ai mis les 2 (le frais a du mal à etre mixé dans mon mixeur). Bien surveiller la cuisson, j'ai du rajouter 2x de l'eau pour ne pas que ça attache.",
+      "rating": 5.0,
+      "date": "2021-03-16"
+    },
+    {
+      "author": "Harold",
+      "text": "Merci beaucoup pour cette délicieuse recette. Depuis que je l’ai découverte, je la cuisine au moins une fois par semaine. Je l’ai faite à la famille ou des amis et elle a beaucoup de succès.",
+      "rating": 5.0,
+      "date": "2021-01-13"
+    },
+    {
+      "author": "Arineange",
+      "text": "Une de mes recettes préférées préparées à partir de celles sur votre site. :) Encore une qui tient toutes ses promesses ! On a vraiment adoré ce plat réconfortant et facile à faire. Merci pour cette recette, un coup de coeur dès sa lecture, maintenu à la dégustation &lt;3",
+      "rating": 5.0,
+      "date": "2020-12-16"
+    }
+  ],
   "addedAt": "2026-12-02T15:30:00Z"
 }

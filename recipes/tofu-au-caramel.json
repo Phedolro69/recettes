@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 2,
   "image": "https://freethepickle.fr/wp-content/uploads/2025/03/tofu-au-caramel-freethepickle-.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 1,
@@ -85,5 +85,35 @@
     "Bon app !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 111
+  },
+  "comments": [
+    {
+      "author": "Marine",
+      "text": "Un pur régal ! Une belle recette pour découvrir la cuisine à base de tofu :)",
+      "rating": 5.0,
+      "date": "2026-02-13"
+    },
+    {
+      "author": "Louise",
+      "text": "assez triste car mon tofu était tout dur... la sauce n'est pas mal mais j'ai l'impression que les proportions ne donnent pas assez de sauce... pourtant d'habitude j'adore toutes les recettes de ce site...",
+      "rating": 3.0,
+      "date": "2025-12-17"
+    },
+    {
+      "author": "Isabelle",
+      "text": "Bonjour. Cette astuce de cuisson du tofu est absolument merveilleuse. Merci pour ce précieux partage.",
+      "rating": 5.0,
+      "date": "2025-04-15"
+    },
+    {
+      "author": "Bosha",
+      "text": "Superbe recette, très attirante, je vais vite essayer, cela doit -être succulent, j'ai hâte ... Ton tofu de lentilles me fait de l'œil aussi, Bravo pour toutes ces belles idées, qui nous permette de changer de nos habitudes... Mille Mercis pour ce beau site",
+      "rating": 5.0,
+      "date": "2025-04-14"
+    }
+  ],
   "addedAt": "2026-12-02T16:00:18Z"
 }

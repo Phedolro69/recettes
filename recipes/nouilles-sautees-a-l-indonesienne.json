@@ -142,5 +142,41 @@
     "C’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 126
+  },
+  "comments": [
+    {
+      "author": "Griet Deleener",
+      "text": "Vraiment trop bon!!!!",
+      "rating": 5.0,
+      "date": "2026-04-04"
+    },
+    {
+      "author": "Dominique",
+      "text": "Délicieuse recette, une belle découverte, merci ! Je l'ai mise sur mon blog en vous citant bien sûr https://abcvosig2.blogspot.com/2022/11/vermicelles-de-soja-lindonesienne-ig-bas.html",
+      "rating": 4.0,
+      "date": "2026-04-02"
+    },
+    {
+      "author": "GRIET",
+      "text": "Super bon. J'ai utilisé du tofu lacto fermenté et diminué la quantité de kecap manis. Tout le monde a adoré...et ils m'ont dit :à refaire !!!!",
+      "rating": 5.0,
+      "date": "2025-06-02"
+    },
+    {
+      "author": "Stephanie",
+      "text": "Always looking for protein rich options, loved the flavour of the sauce, the star anise!",
+      "rating": 5.0,
+      "date": "2022-05-29"
+    },
+    {
+      "author": "Annhilde Quichaud",
+      "text": "très bon ! je n avais que des courgettes et des carottes, c'était bien quand même, merci !",
+      "rating": 5.0,
+      "date": "2022-05-24"
+    }
+  ],
   "addedAt": "2026-12-02T15:47:54Z"
 }

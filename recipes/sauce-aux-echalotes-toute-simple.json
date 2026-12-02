@@ -66,5 +66,17 @@
     "Laissez cuire encore 5min. Et c’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 110
+  },
+  "comments": [
+    {
+      "author": "weyland",
+      "text": "Sauce vraiment TOP. Merci",
+      "rating": 5.0,
+      "date": "2025-11-15"
+    }
+  ],
   "addedAt": "2026-12-02T16:10:28Z"
 }

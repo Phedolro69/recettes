@@ -28,5 +28,35 @@
     "cuisson",
     "cuisson des châtaignes"
   ],
+  "rating": {
+    "value": 4.9,
+    "count": 27
+  },
+  "comments": [
+    {
+      "author": "dominique ageron",
+      "text": "Comme j’ai un mini four à chaleur tournante, je pense que ça devrait être très facile à faire je vais faire les essais, je vous tiendrai au courant",
+      "rating": 5.0,
+      "date": "2025-10-05"
+    },
+    {
+      "author": "Maria Jose CUESTA ALONSO",
+      "text": "Super facile et délicieux, une belle dégustation de ces fruits d'automne.",
+      "rating": 5.0,
+      "date": "2025-09-17"
+    },
+    {
+      "author": "Laura Lumpicka",
+      "text": "Les faire bouillir 5 min dans l'eau bouillante salée les rendront moins sèches, moelleuses et tendres à l'intérieur et plus facile à éplucher. Un délice avec du sel !",
+      "rating": 5.0,
+      "date": "2024-11-29"
+    },
+    {
+      "author": "Oceane Guillon",
+      "text": "Top ! J'ai utilisé cette recette comme guide pour ma première cuisson de châtaignes maison. Réussie, merci.✅️",
+      "rating": 5.0,
+      "date": "2024-10-16"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:09Z"
 }

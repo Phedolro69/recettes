@@ -59,5 +59,35 @@
     "Vous pouvez ajouter quelques micro-pousses ou des herbes aromatiques à votre guise :)"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 131
+  },
+  "comments": [
+    {
+      "author": "Josiane",
+      "text": "Très bonne recette. J'apprécie vraiment votre site que je viens de découvrir, et j'ai déjà essayé quelques-unes de vos recettes. J'adore aussi la feta et je suis végétarienne. Donc, site parfait pour moi.",
+      "rating": 5.0,
+      "date": "2026-01-21"
+    },
+    {
+      "author": "Marine",
+      "text": "Testée et validée! Surtout pour les champignons... délicieux! J'ajouterais peut-être une touche d'ail dans la purée ou de piment la prochaine fois... Mais vraiment top!",
+      "rating": 4.0,
+      "date": "2022-02-12"
+    },
+    {
+      "author": "Bozu",
+      "text": "Comment te dire : Mortel !!! A la maison, tout le monde a adoré, c'est fabuleux le goût final de l'ensemble et vraiment Succulent !!! Bravo ! Différences : j'avais de Kabocha à la place du potimarron, des pousses de Pak choï, à la place de tes micro-pousses. A refaire, donc c'est prévu pour ce soir Merci, pour cette idée lumineuse",
+      "rating": 5.0,
+      "date": "2020-12-28"
+    },
+    {
+      "author": "Bozu",
+      "text": "Génial !!! Et j'ai tout ce qu'il faut sous la main ... Je n'ai plus qu'à mi mettre pour ce soir, On va se régaler Merci pour cette recette de saison et si gourmande",
+      "rating": 5.0,
+      "date": "2020-10-07"
+    }
+  ],
   "addedAt": "2026-12-02T15:38:48Z"
 }

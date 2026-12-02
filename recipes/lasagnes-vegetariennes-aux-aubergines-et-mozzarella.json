@@ -119,5 +119,59 @@
     "Si vous souhaitez que les lasagnes se tiennent bien lors du service, laissez-les refroidir complètement, puis réchauffez-les rapidement avant de servir."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 156
+  },
+  "comments": [
+    {
+      "author": "Béa",
+      "text": "Un vrai régal",
+      "rating": 5.0,
+      "date": "2025-09-06"
+    },
+    {
+      "author": "Anne",
+      "text": "Nous avons beaucoup aimé ces lasagnes végétariennes qui n'ont rien à envier aux lasagnes bolognaises classiques ! Merci infiniment de nous aider à manger le moins possible de viande avec de ce genre de recette qui fait de nos plats quotidiens de véritables réussites !",
+      "rating": 5.0,
+      "date": "2024-09-05"
+    },
+    {
+      "author": "Anne",
+      "text": "Recette respectée à la lettre. Résultat : un délice ! Merci .😘",
+      "rating": 5.0,
+      "date": "2024-08-18"
+    },
+    {
+      "author": "Jad",
+      "text": "Je confirme ... C'est une tuerie ! La recette de la sauce tomate est devenue ma recette de base pour accompagner des pâtes. Merci !",
+      "rating": 5.0,
+      "date": "2023-11-18"
+    },
+    {
+      "author": "Suzanna",
+      "text": "Top, merci pour la recette! Pour une version un peu plus light, je l'ai faite avec la moitié des quantités de fromage indiquées. C'était très bon tout de même et pour moi, suffisant. Je la referai, c'est certain :-)",
+      "rating": 5.0,
+      "date": "2022-09-13"
+    },
+    {
+      "author": "Lena",
+      "text": "J'ai tout suivi à la lettre et le résultat était au delà de mes attentes : vraiment DELICIEUX !!! Depuis que je suis végétarienne je n'avais pas trouvé une recette de lasagnes qui me donne vraiment satisfaction en comparaison des lasagnes classiques, c'est chose faite, les aubergines remplissent parfaitement leur rôle et elles sont tout aussi réconfortantes et délicieuses. En plus de cela, la recette est simple pour les débutants en cuisine et peu patients comme moi :) Je n'ai par contre pas fait en avance et réchauffé, mais les lasagnes se tenaient parfaitement. Un grand merci !!",
+      "rating": 5.0,
+      "date": "2021-10-10"
+    },
+    {
+      "author": "Marie-Chloé",
+      "text": "Une tuerie ces lasagnes!",
+      "rating": 5.0,
+      "date": "2021-09-05"
+    },
+    {
+      "author": "Joy",
+      "text": "Quel régal !! Comme d'hab avec vos recettes ceci dit :) Mon homme a adoré, à s'en rendre malade tellement il s'est resservi. On a suivi la recette à la lettre et c'était parfait ! Merci pour ces supers idées, on en veut toujours plus.",
+      "rating": 5.0,
+      "date": "2021-07-15"
+    }
+  ],
   "addedAt": "2026-12-02T15:42:04Z"
 }

@@ -53,5 +53,29 @@
     "Servez avec un généreux filet d’huile d’olive et des graines de sésame."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 110
+  },
+  "comments": [
+    {
+      "author": "Helene",
+      "text": "Bonjour ! Pour les personnes qui ont du mal à digérer les légumineuses il suffit juste de les faire germer avant cuisson et vous n'aurez plus aucun souci.",
+      "rating": 5.0,
+      "date": "2025-04-28"
+    },
+    {
+      "author": "Marie-Gabrielle",
+      "text": "Hello, Très bonne recette! Facile à faire et facile à digérer! Je l'ai préparé pour un apéro avec des amis et j'ai eu un succès fou, ils ont adoré. Je cherchais quelque chose un peu différent, et sain et c'était parfait.",
+      "rating": 5.0,
+      "date": "2024-06-03"
+    },
+    {
+      "author": "thenaisy",
+      "text": "coucou merci pour cette recette, je vais tester car comme toi difficulté à digérer les pois chiches. plusieurs mois en arrière je faisais du houmous régulièrement mais j'ai dû arrêter car la digestion plus possible, j'ai remplacé les pois chiches par des haricots blancs je trouve cela trop bon mais idem digestion hyper compliquée ! belle journée Véronique",
+      "rating": 5.0,
+      "date": "2024-02-13"
+    }
+  ],
   "addedAt": "2026-12-02T15:55:00Z"
 }

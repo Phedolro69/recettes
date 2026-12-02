@@ -8,7 +8,7 @@
   "totalTime": 45,
   "servings": 6,
   "image": "https://static.750g.com/images/1200-675/a896875c57e792de058e83c575f90461/sables-de-noel-et-glacage-blanc-comme-neige-r90473.png",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 200,
@@ -79,6 +79,24 @@
     "biscuits",
     "biscuits de noël",
     "desserts"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 33
+  },
+  "comments": [
+    {
+      "author": "Mamisa",
+      "text": "Parfait mais la prochaine fois je mettrais moins de sucre car avec le glaçage c est très sucré à mon goût",
+      "rating": 5.0,
+      "date": "2023-12-02"
+    },
+    {
+      "author": "Anna Natino",
+      "text": "j'ai essayé de les faire, délicieux, merci à vous",
+      "rating": 5.0,
+      "date": "2023-11-26"
+    }
   ],
   "addedAt": "2026-12-02T14:54:49Z"
 }

@@ -83,5 +83,17 @@
     "Servir avec la sauce au chocolat et un peu de chocolat râpé."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 57
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera",
+      "text": "Originaux ces raviolis sucrés !",
+      "rating": 5.0,
+      "date": "2022-11-28"
+    }
+  ],
   "addedAt": "2026-12-02T15:51:16Z"
 }

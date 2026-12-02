@@ -113,5 +113,59 @@
     "La sauce se conserve parfaitement au congélateur pour une utilisation ultérieure !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 138
+  },
+  "comments": [
+    {
+      "author": "Larry",
+      "text": "Après avoir récemment acheté une sauce bolognaise au soja, j'ai décidé d'en faire une à mon grès et j'ai ensuite trouvé votre recette. C'est en cours de finition et c'est sûr et certain que je vais me régaler avec mon déjeuner de dimanche. J'ai que changé un peu des herbes en rajoutant de la sarriette du jardin et de l'origan séché. Je vais congeler tous qui rest après (ou bien faire un lasagne au légumes !) Merci pour cette recette.",
+      "rating": 5.0,
+      "date": "2025-08-03"
+    },
+    {
+      "author": "Claire",
+      "text": "Je l'ai faite ce soir et c'était vraiment pas mal !",
+      "rating": 5.0,
+      "date": "2023-05-23"
+    },
+    {
+      "author": "Jean Sébastien FRANTZ",
+      "text": "Recette merveilleuse ! le goût est savoureux puissant et je me régale. Mon entourage est sous le charme ! Merci",
+      "rating": 5.0,
+      "date": "2023-05-15"
+    },
+    {
+      "author": "Paul",
+      "text": "Un délice tout simplement, ma compagne et moi sommes végétariens depuis quelques mois et c'est exactement le genre de recettes dont on a besoin. Je vais en refaire et en refaire encore !",
+      "rating": 5.0,
+      "date": "2023-03-15"
+    },
+    {
+      "author": "Amy",
+      "text": "Merci pour cette superbe recette. J’ai eu un doute en voyant « vin rouge » et finalement je comprends mieux…un gout de bolognaise classique mais vegan. Je me régale actuellement en commentant tant je suis ravis de ce plat. Merci vraiment ! Je la referai. PS : famille non vegan à gouter et aimer, ma mère m’a dit « ah oui, c’est bon » haha, en effet oui. Merci :)",
+      "rating": 5.0,
+      "date": "2022-08-24"
+    },
+    {
+      "author": "Cyrielle",
+      "text": "Meilleure recette de bolognaise vegane ! J'ai fait mijoter un peu plus longtemps (environ 1h) et j'ai mis du vin blanc car je n'avais pas de vin rouge.",
+      "rating": 5.0,
+      "date": "2022-05-30"
+    },
+    {
+      "author": "Gwenaelle",
+      "text": "Merci pour la recette, mon fils adore la bolo aux protéines de pois, mais pour le coup je n'ai plus que des protéines de soja donc on ne s'est jamais servi, on va tester ça :)",
+      "rating": 5.0,
+      "date": "2022-02-28"
+    },
+    {
+      "author": "Maëlle",
+      "text": "So good! Loved it, so easy and quick to make. I ate it with fresh tagliatelles!",
+      "rating": 5.0,
+      "date": "2021-06-01"
+    }
+  ],
   "addedAt": "2026-12-02T15:34:58Z"
 }

@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 25,
   "image": "https://freethepickle.fr/wp-content/uploads/2022/01/Kourabiedes-4-of-5-1.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 150,
@@ -73,5 +73,23 @@
     "Ils se conservent une bonne dizaine de jour dans du sucre dans une boite fermée."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 48
+  },
+  "comments": [
+    {
+      "author": "Barbara Daes",
+      "text": "J adore cette recette je la valide à 100% merci",
+      "rating": 5.0,
+      "date": "2022-06-02"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Ces jolis petits sablés me tentent bien...",
+      "rating": 4.0,
+      "date": "2022-01-26"
+    }
+  ],
   "addedAt": "2026-12-02T15:46:12Z"
 }

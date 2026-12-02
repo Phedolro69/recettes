@@ -110,5 +110,53 @@
     "Un délice !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 114
+  },
+  "comments": [
+    {
+      "author": "olivier",
+      "text": "Très bonne recette. J'ai cumulé tes 3 recettes (pita, tzatziki, gyros) et on a vraiment aimé. J'ai juste 2 petites remarques : - Bien que tu le dises dans ta recette du tzatziki, il faut bien exprimer le jus. Je ne l'ai sans doute pas assez fait et le \"jus\" coulais quand nous mangions les gyros. - Les pleurottes doivent être éffilochées de façon assez épaisse pour donner l'illusion de viande mais, même si c'est très bon, on fait quand même très bien la différence",
+      "rating": 4.0,
+      "date": "2024-10-06"
+    },
+    {
+      "author": "Saf",
+      "text": "Recette absolument génialissime. Merci pour cette délicieuse recette.",
+      "rating": 5.0,
+      "date": "2021-10-29"
+    },
+    {
+      "author": "Elodie",
+      "text": "Un délice !!! J'ai voyagé en Grèce l'année dernière avec mon chéri. On a sillonner tout le Peloponnese durant 1mois et demi en mode tente et rando. Juste avant le second confinement... Le retour à été difficile 😅 Nous sommes amoureux de ce pays et aussi des gyros. 😜 On a adoré les gyros si peu cher en plus. Et cette recette est vraiment super !!! Merci. 🙏",
+      "rating": 5.0,
+      "date": "2021-07-01"
+    },
+    {
+      "author": "Celine",
+      "text": "Juste génial ! .",
+      "rating": 5.0,
+      "date": "2021-05-08"
+    },
+    {
+      "author": "Emilie",
+      "text": "Mais quel délice incroyable! C'était tellement satisfaisant avec la tatziki maison! 6/5",
+      "rating": 5.0,
+      "date": "2021-03-15"
+    },
+    {
+      "author": "Charlotte",
+      "text": "Juste génial, un pur régal...",
+      "rating": 5.0,
+      "date": "2021-01-30"
+    },
+    {
+      "author": "Leclercq Mireille",
+      "text": "Merci beaucoup pour toutes ses recettes nous qui ne mangeons pas de viande je vais tester tout ça",
+      "rating": 5.0,
+      "date": "2020-08-30"
+    }
+  ],
   "addedAt": "2026-12-02T15:36:18Z"
 }

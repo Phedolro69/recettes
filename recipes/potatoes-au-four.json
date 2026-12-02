@@ -61,5 +61,35 @@
     "Déguster avec une sauce barbecue !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 128
+  },
+  "comments": [
+    {
+      "author": "GILLES",
+      "text": "Testé ce midi, la cuisson est parfaite !! Je la garde précieusement et je ferai varier les épices !",
+      "rating": 5.0,
+      "date": "2025-04-12"
+    },
+    {
+      "author": "Jerem",
+      "text": "Excellent ! Je laisse jamais de commentaire d'habitude sur les sites de recettes (shame on me) mais là je suis obligé ! J'ai aussi découvert par cette occasion le paprika fumé, un tuerie. Merci encore !",
+      "rating": 5.0,
+      "date": "2023-05-09"
+    },
+    {
+      "author": "Moulard",
+      "text": "Fait 2 fois la recette Enfin une recette de potatoes qui me convient à 1000% Je mets les épices que j'aime ce soir massallé paprika doux origan Franchement super recette Pour 4 personnes 700g de potatoes sur lèche frite c le max pour ma plaque + haricots verts à la poelle mmm....... Cuisson 25mn à surveiller",
+      "rating": 5.0,
+      "date": "2022-10-20"
+    },
+    {
+      "author": "thenaisy",
+      "text": "coucou oh la la cela doit être troooooooooop bon j'en ai l'eau à la bouche de si bon matin !!!!!!! il est 8h27 !!!!!!!!!:) : ) belle journée Véronique",
+      "rating": 5.0,
+      "date": "2022-06-16"
+    }
+  ],
   "addedAt": "2026-12-02T15:48:30Z"
 }

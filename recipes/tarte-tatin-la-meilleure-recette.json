@@ -8,7 +8,7 @@
   "totalTime": 105,
   "servings": 6,
   "image": "https://static.750g.com/images/1200-675/a3f822bf44d24ded156f6c5b6576e36a/tarte-tatin-la-meilleure-recette.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 250,
@@ -79,6 +79,60 @@
     "desserts aux pommes",
     "pâtisserie",
     "desserts"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 204
+  },
+  "comments": [
+    {
+      "author": "Labatut Marie",
+      "text": "Délicieux !",
+      "rating": 5.0,
+      "date": "2026-05-09"
+    },
+    {
+      "author": "Christine LAMARCHE-ARENE",
+      "text": "je ne fais jamais de caramel : je laisse les pommes \"caviarder\" dans le beurre et le sucre lentement jusqu'à ce qu'elle fassent leur propre caramel. Et la vraie Tatin se suffit à elle-même : ni crème ni glace.",
+      "rating": 3.0,
+      "date": "2025-10-31"
+    },
+    {
+      "author": "philsau",
+      "text": "Pour une première, ça a été une véritable réussite, tout le monde s’est régalé avec une boule de glace à la vanille, le choix de prendre des pommes golden non acides et particulièrement judicieux. Vous pouvez la servir légèrement tiède. Merci pour cette recette délicieuse.",
+      "rating": 5.0,
+      "date": "2025-02-23"
+    },
+    {
+      "author": "VladyslavaN",
+      "text": "Merci, Chef)",
+      "rating": 5.0,
+      "date": "2024-10-30"
+    },
+    {
+      "author": "Muriel",
+      "text": "Incroyable ! La meilleure recette",
+      "rating": 5.0,
+      "date": "2024-10-03"
+    },
+    {
+      "author": "Lauriane Jullien",
+      "text": "Délicieux",
+      "rating": 5.0,
+      "date": "2024-05-13"
+    },
+    {
+      "author": "mariah luavida",
+      "text": "Facile a faire. Délicieuse",
+      "rating": 5.0,
+      "date": "2024-03-29"
+    },
+    {
+      "author": "vincenU8",
+      "text": "Effectivement inratable puisque je ne l'ai pas raté... par contre 30% moins de beurre dans le caramel et une cuillère à soupe d'eau. La pâte quant à elle est super.",
+      "rating": 5.0,
+      "date": "2022-12-10"
+    }
   ],
   "addedAt": "2026-12-02T14:54:46Z"
 }

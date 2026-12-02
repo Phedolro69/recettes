@@ -67,5 +67,29 @@
     "Laisser refroidir complètement avant de casser le granola en gros morceau (les fameux chunks)."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 74
+  },
+  "comments": [
+    {
+      "author": "Christelle",
+      "text": "Très tentant !! J'adore le granola avec de gros chunks!! Je n'ai plus qu'à tester cette recette et mon palais sera comblé !! N'ayant plus d sirop d'érable je vais le remplacer par du sirop de cranberries, ça devrait le faire, ou par du miel ! Bonne soirée !",
+      "rating": 5.0,
+      "date": "2020-09-24"
+    },
+    {
+      "author": "Stephanie",
+      "text": "This is darn good, but it is really hard to overthrow your chocolate granola for top spot, it places a solid second..",
+      "rating": 5.0,
+      "date": "2020-09-01"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Voilà qui va me motiver pour me lever chaque matin !",
+      "rating": 5.0,
+      "date": "2020-08-30"
+    }
+  ],
   "addedAt": "2026-12-02T15:38:17Z"
 }

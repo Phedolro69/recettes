@@ -1,6 +1,6 @@
 {
   "id": "veloute-de-chou-fleur-la-meilleure-recette",
-  "title": "Velouté de chou- fleur : la meilleure recette",
+  "title": "Velouté de chou- fleur",
   "url": "https://www.marmiton.org/recettes/recette_veloute-de-chou-fleur_28185.aspx",
   "source": "marmiton.org",
   "prepTime": 15,
@@ -72,5 +72,10 @@
     "eau",
     "bouillon de volaille"
   ],
+  "rating": {
+    "value": 4.7,
+    "count": 247
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:22Z"
 }

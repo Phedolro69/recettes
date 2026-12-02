@@ -105,5 +105,17 @@
     "Servir tiède ou froid."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 128
+  },
+  "comments": [
+    {
+      "author": "Stéphanie",
+      "text": "Cette salade hivernale est parfaite, facile à réaliser et savoureuse elle a également l’avantage d’être agréable à l’œil. Encore une belle découverte. Merci 🤩",
+      "rating": 5.0,
+      "date": "2023-02-04"
+    }
+  ],
   "addedAt": "2026-12-02T15:51:13Z"
 }

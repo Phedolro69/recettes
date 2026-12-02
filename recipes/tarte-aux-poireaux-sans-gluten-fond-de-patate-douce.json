@@ -81,5 +81,29 @@
     "Laisser refroidir avant de démouler (si vous souhaitez démouler)"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 76
+  },
+  "comments": [
+    {
+      "author": "Food & Art sans blabla dit :",
+      "text": "Superbe cette recette et très jolie photo en passant ! Jessica Chargement…",
+      "rating": null,
+      "date": "2018-11-13"
+    },
+    {
+      "author": "AUDREY HARCHE dit :",
+      "text": "Bonjour, est il possible de faire le fond de tarte avec de la carotte? Merci d’avance Chargement…",
+      "rating": null,
+      "date": "2021-09-12"
+    },
+    {
+      "author": "Natacha dit :",
+      "text": "Bonjour Audrey, oui, je pense que ça peut marcher ! Chargement…",
+      "rating": null,
+      "date": "2021-09-13"
+    }
+  ],
   "addedAt": "2026-12-02T15:28:49Z"
 }

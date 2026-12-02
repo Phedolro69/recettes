@@ -1,6 +1,6 @@
 {
   "id": "buche-legere-aux-framboises-et-au-mascarpone-la-meilleure-re",
-  "title": "Bûche légère aux framboises et au mascarpone : la meilleure recette",
+  "title": "Bûche légère aux framboises et au mascarpone",
   "url": "https://www.marmiton.org/recettes/recette_buche-legere-aux-framboises-et-au-mascarpone_54255.aspx",
   "source": "marmiton.org",
   "prepTime": 30,
@@ -152,5 +152,10 @@
     "levure chimique",
     "beurre"
   ],
+  "rating": {
+    "value": 3.9,
+    "count": 18
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:33Z"
 }

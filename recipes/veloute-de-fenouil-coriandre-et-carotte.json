@@ -65,5 +65,17 @@
     "C’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 111
+  },
+  "comments": [
+    {
+      "author": "Aude",
+      "text": "Délicieux velouté ! Et moi, qui ne suis pas une fan du fenouil, j'ai adoré.",
+      "rating": 5.0,
+      "date": "2025-06-12"
+    }
+  ],
   "addedAt": "2026-12-02T16:00:24Z"
 }

@@ -8,7 +8,7 @@
   "totalTime": 30,
   "servings": null,
   "image": "https://freethepickle.fr/wp-content/uploads/2019/05/Riz-au-lait-fraise-6-of-7-scaled.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 160,
@@ -69,5 +69,17 @@
     "Réserver au frais dans un récipient avec couvercle ou recouvert de film plastique."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 117
+  },
+  "comments": [
+    {
+      "author": "Maud",
+      "text": "Simple et délicieux !",
+      "rating": 5.0,
+      "date": "2020-07-05"
+    }
+  ],
   "addedAt": "2026-12-02T15:31:24Z"
 }

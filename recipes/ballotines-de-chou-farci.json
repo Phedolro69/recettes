@@ -7,7 +7,7 @@
   "cookTime": null,
   "totalTime": 50,
   "servings": 4,
-  "image": "https://media.lescommis.com/936_Viande_Mini_choux_farc_r_a46487dbfd.jpg",
+  "image": "https://media.lescommis.com/9729_chou_farci_r_bo_4bc77add80.jpg",
   "category": "plat",
   "ingredients": [
     {
@@ -17,8 +17,8 @@
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce chou vert"
+      "unit": "pièce",
+      "name": "chou vert"
     },
     {
       "qty": 300,
@@ -37,23 +37,23 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "pièces oignon jaune"
+      "unit": "pièce",
+      "name": "oignon jaune"
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce ail"
+      "unit": "pièce",
+      "name": "ail"
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce ficelle de boucher"
+      "unit": "pièce",
+      "name": "ficelle de boucher"
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "traits huile d'olive"
+      "unit": "trait",
+      "name": "huile d'olive"
     },
     {
       "qty": 120,
@@ -75,5 +75,7 @@
     "Égouttez le riz et versez-y un filet* d'huile d'olive Servez les choux farcis avec du bouillon de légumes et dégustez avec le riz"
   ],
   "tags": [],
+  "rating": null,
+  "comments": [],
   "addedAt": "2026-12-02T10:43:22Z"
 }

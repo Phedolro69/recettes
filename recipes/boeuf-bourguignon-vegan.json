@@ -147,5 +147,59 @@
     "C’est prêt ! Vous pouvez servir le bourguignon avec des pommes de terre vapeur ou une purée et une salade verte !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 86
+  },
+  "comments": [
+    {
+      "author": "christelle",
+      "text": "Recette avec du goût effectivement on retrouve bien le bourguignon A refaire sans hésitation ni modération !",
+      "rating": 5.0,
+      "date": "2026-11-28"
+    },
+    {
+      "author": "Stefan p.",
+      "text": "Merci beaucoup pour cette recette ! Par contre il faut corriger vegan par végé (car beurre (et vin rouge))",
+      "rating": 5.0,
+      "date": "2025-11-23"
+    },
+    {
+      "author": "Bernard",
+      "text": "C'est très bon mais il faut Enlever le mot boeuf au nom de cette recette. Ça ne vous choque pas vous !? Boeuf bourguignon vegan SANS BOEUF",
+      "rating": 4.0,
+      "date": "2024-05-15"
+    },
+    {
+      "author": "Marjolaine",
+      "text": "Je n'avais pas mangé de bourguignon depuis des années, et ça me faisait envie... Cette recette est vraiment super, mon conjoint (pourtant pas un public facile !) a adoré également, et encore plus deux jours après quand nous avons terminé le restant avec des tagliatelles ! Je n'a pas trouvé de pleurotes ni de shiitake frais, mais j'avais un mix de champignons séchés dans lesquels il y en avait. Je les ai réhydratés et utilisés selon la recette, c'était parfait. Pour la prochaine fois, je mettrai un tout petit peu moins de concentré de tomates (le vin que j'ai utilisé étant ouvert depuis…",
+      "rating": 5.0,
+      "date": "2024-04-19"
+    },
+    {
+      "author": "Peggy",
+      "text": "Génial et super bon. Merci pour cette nouvelle recette familiale et que l on peut faire la veille",
+      "rating": 5.0,
+      "date": "2023-04-09"
+    },
+    {
+      "author": "Marie",
+      "text": "Superbe recette ! Réalisée déjà plusieurs fois... gros succès. J'ai à peu près suivi la recette à la lettre en augmentant la quantité de champignons car sinon c'est un peu\"chiche\" je trouve.... On retrouve vraiment les saveurs d'un bourguignon ! Apprécié par des omnis.... Merci !!",
+      "rating": 5.0,
+      "date": "2022-02-22"
+    },
+    {
+      "author": "Julie - forthemermaids",
+      "text": "J’ai fait la recette pour Noël en suivant les avis précédent et en faisant avec seulement des champignons de Paris car je n’ai trouvé que ça et c’était vraiment extra !!! Tour le monde à adoré, pour le côté un peu plus festif j’ai remplacé la moitié des oignons par des oignons grelots Merci !! Je pense avoir trouvé ma recette fétiche des fêtes",
+      "rating": 5.0,
+      "date": "2022-01-02"
+    },
+    {
+      "author": "Diana",
+      "text": "Délicieux ! Toute la famille a adoré. Je n'ai utilisé que des champignons de Paris (pas trouvé les autres variétés) mais c'était quand même délicieux. Il m'est resté pas mal de sauce que j'ai congelé pour la réutiliser sur une poêlée carotte-champignons un soir de flemme. Servi avec une purée maison au top.",
+      "rating": 5.0,
+      "date": "2021-11-28"
+    }
+  ],
   "addedAt": "2026-12-02T15:44:45Z"
 }

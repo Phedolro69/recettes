@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 10,
   "image": "https://freethepickle.fr/wp-content/uploads/2019/11/Cake-kitchenaid-4-of-7-scaled.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 240,
@@ -90,5 +90,29 @@
     "Laisser refroidir dans le moule pendant 30 minutes puis transférer sur une grille et laisser refroidir complètement. Se conserve dans un contenant hermétique à température ambiante jusqu'à 2 jours."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 120
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera dit :",
+      "text": "Comme il est gourmand ton beau cake ! Chargement…",
+      "rating": null,
+      "date": "2019-11-18"
+    },
+    {
+      "author": "Anne dit :",
+      "text": "Super bon! Très moelleux et pas sec du tout! Je l’ai fait en version vegan en substituant les œufs par des graines de chia! Tellement bon et réconfortant en cette période de confinement 🙂 Chargement…",
+      "rating": null,
+      "date": "2020-04-18"
+    },
+    {
+      "author": "Daniela dit :",
+      "text": "Aaaah super ! Merci pour votre retour 🙂 je suis contente que ça fonctionne tout aussi bien en version vegane (parfois pour remplacer les œufs je mets de la compote de pomme, des graines de lin moulues avec de l’eau ou une banane écrasée en fonction de la recette, et je vais essayer maintenant avec les graines de chia, merciii) Chargement…",
+      "rating": null,
+      "date": "2020-04-18"
+    }
+  ],
   "addedAt": "2026-12-02T15:33:44Z"
 }

@@ -66,5 +66,17 @@
     "Servez tiède ou froid."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 108
+  },
+  "comments": [
+    {
+      "author": "Louise",
+      "text": "Super recette et facile ! J’adore ! (J’ai mis en base parmesan/crème liquide/oeuf, car je n’avais pas de ricotta)",
+      "rating": 5.0,
+      "date": "2026-04-13"
+    }
+  ],
   "addedAt": "2026-12-02T15:56:16Z"
 }

@@ -142,5 +142,23 @@
     "Servir avec la sauce !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 112
+  },
+  "comments": [
+    {
+      "author": "Pauline",
+      "text": "Merci beaucoup pour cette recette! C'est devenu un classique à la maison avec des variations sans fin possible (farce, type de farine, cuisson vapeur ou à l'étoufée...) D'une manière générale, votre site est devenu pour moi une référence incontournable quand je cherche des idées de recettes&lt;;",
+      "rating": 5.0,
+      "date": "2023-01-20"
+    },
+    {
+      "author": "Laetitia",
+      "text": "Testé hier soir, une réussite ! merci pour toutes vos recettes, on se régale à chaque fois.",
+      "rating": 5.0,
+      "date": "2021-12-19"
+    }
+  ],
   "addedAt": "2026-12-02T15:45:04Z"
 }

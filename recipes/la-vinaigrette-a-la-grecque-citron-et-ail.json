@@ -45,5 +45,29 @@
     "Tout mélanger. C’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 76
+  },
+  "comments": [
+    {
+      "author": "carole",
+      "text": "génial toutes ces idées ! très envie d'essayer la tahini. merci beaucoup",
+      "rating": 5.0,
+      "date": "2022-02-23"
+    },
+    {
+      "author": "laurent",
+      "text": "très sympa cette compil de vinaigrettes origiales. Très envie d'essayer celle avec la levure maltée ... pourquoi pas sur une belle salade d'endives et salade de blés",
+      "rating": 4.0,
+      "date": "2022-02-22"
+    },
+    {
+      "author": "Marie",
+      "text": "Merci pour toutes ces bonnes idées de vinaigrette à tester",
+      "rating": 5.0,
+      "date": "2022-02-22"
+    }
+  ],
   "addedAt": "2026-12-02T15:46:46Z"
 }

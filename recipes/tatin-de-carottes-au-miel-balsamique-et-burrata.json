@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 4,
   "image": "https://freethepickle.fr/wp-content/uploads/2025/04/Tatin-carottes-pesto-3-of-3.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 6,
@@ -100,5 +100,23 @@
     "Déposez la burrata au centre, parsemez de pesto. Ajoutez un filet d’huile d’olive."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 126
+  },
+  "comments": [
+    {
+      "author": "Ttt",
+      "text": "Merci, c'était la tarte de l'été. On l'a faite et refaite, et les gens à qui on l'a faite l'ont refaite !",
+      "rating": 5.0,
+      "date": "2025-08-22"
+    },
+    {
+      "author": "Aude",
+      "text": "Délicieuse recette accompagnée de roquette, et la présentation fait son effet !",
+      "rating": 5.0,
+      "date": "2025-06-01"
+    }
+  ],
   "addedAt": "2026-12-02T16:00:37Z"
 }

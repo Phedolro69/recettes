@@ -48,5 +48,35 @@
     "recettes pas à pas",
     "feuilletés apéritifs"
   ],
+  "rating": {
+    "value": 4.8,
+    "count": 91
+  },
+  "comments": [
+    {
+      "author": "nadiapr",
+      "text": "Très sympa comme idée. C'est la version hivernale de la tarte soleil que l'on peut revisiter à sa guise.",
+      "rating": 5.0,
+      "date": "2016-12-03"
+    },
+    {
+      "author": "Pauline F",
+      "text": "210 degrés c est beaucoup, mon sapin est sorti du four carbonisé...",
+      "rating": 1.0,
+      "date": "2025-12-24"
+    },
+    {
+      "author": "Domy",
+      "text": "Simple à réaliser, délicieuse et joli effet.",
+      "rating": 5.0,
+      "date": "2025-12-20"
+    },
+    {
+      "author": "Nathalie Nogueira",
+      "text": "top",
+      "rating": 5.0,
+      "date": "2024-11-26"
+    }
+  ],
   "addedAt": "2026-12-02T14:54:48Z"
 }

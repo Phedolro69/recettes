@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 8,
   "image": "https://freethepickle.fr/wp-content/uploads/2024/09/Crinkle-Cake-myrtilles-nectarine-2-of-3.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 10,
@@ -81,5 +81,10 @@
     "Dégustez tiède ou froid."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 77
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:57:01Z"
 }

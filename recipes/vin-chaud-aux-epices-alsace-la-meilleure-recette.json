@@ -1,6 +1,6 @@
 {
   "id": "vin-chaud-aux-epices-alsace-la-meilleure-recette",
-  "title": "Vin chaud aux épices (Alsace) : la meilleure recette",
+  "title": "Vin chaud aux épices (Alsace)",
   "url": "https://www.marmiton.org/recettes/recette_vin-chaud-aux-epices-alsace_12995.aspx",
   "source": "marmiton.org",
   "prepTime": 15,
@@ -81,5 +81,10 @@
     "orange",
     "cannelle"
   ],
+  "rating": {
+    "value": 4.7,
+    "count": 140
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:35Z"
 }

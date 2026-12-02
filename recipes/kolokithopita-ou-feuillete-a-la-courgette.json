@@ -78,5 +78,29 @@
     "Vous pouvez la passer rapidement au four pour retrouver le croustillant des feuilles si besoin."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 119
+  },
+  "comments": [
+    {
+      "author": "Emilie",
+      "text": "Excellente recette, tout comme la spanakopita ! Un régal et un voyage des papilles en Grèce garanti ! Pour les feuilles filo j’ai longtemps galéré et maintenant je les trouve chez grand frais ou au Leclerc drive. Merci beaucoup free the pickle pour toutes tes délicieuses recettes !",
+      "rating": 5.0,
+      "date": "2026-07-16"
+    },
+    {
+      "author": "Gwendoline",
+      "text": "Bonjour, Merci pour ces recettes dans lesquelles je pioche très souvent. J'habite dans un endroit où il est difficile de trouver... A peu près tout😅 c'est une autre façon de cuisiner, pas de menus à la semaine mais plutôt en fonction de ce qu'on trouve au magasin. Bref pas de pâte filo ici j'ai donc testé avec des feuilles de brick et quand j'ai voulu faire la recette il n'y avait pas non plus de yaourt grec, j'ai donc remplacé par du fromage blanc,le résultat nous a plu et tout le monde a beaucoup aimé .",
+      "rating": 5.0,
+      "date": "2025-09-30"
+    },
+    {
+      "author": "Gatt",
+      "text": "Très bon mais difficulté à faire dorer les feuilles de filo dessus",
+      "rating": 4.0,
+      "date": "2025-07-08"
+    }
+  ],
   "addedAt": "2026-12-02T15:54:35Z"
 }

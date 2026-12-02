@@ -71,5 +71,23 @@
     "Vous pouvez ajouter un peu de fleur de sel sur les cookies !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 49
+  },
+  "comments": [
+    {
+      "author": "Rstg",
+      "text": "Recette testée ce soir même et elle est DELICIEUSE !! Un grand merci !",
+      "rating": 5.0,
+      "date": "2025-07-29"
+    },
+    {
+      "author": "Helene",
+      "text": "Délicieux",
+      "rating": 5.0,
+      "date": "2024-04-14"
+    }
+  ],
   "addedAt": "2026-12-02T15:54:41Z"
 }

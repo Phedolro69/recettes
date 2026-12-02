@@ -151,5 +151,29 @@
     "Pour une tenue idéale, il est préférable de laisser les lasagnes refroidir complètement puis de les réchauffer avant de les déguster !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 90
+  },
+  "comments": [
+    {
+      "author": "Stéphanie",
+      "text": "Encore une recette qui nous permets de régaler tout le monde avec des blettes. Ce sui n'est pas évident. Trop bon",
+      "rating": 5.0,
+      "date": "2026-02-04"
+    },
+    {
+      "author": "Aurélie",
+      "text": "J'ai suivi la recette à la lettre, c'était tellement bon !",
+      "rating": 5.0,
+      "date": "2023-08-08"
+    },
+    {
+      "author": "Pascal",
+      "text": "Réalisées hier, des lasagnes hyper fondantes, avec beaucoup de goût. J'ai juste rajouté un peu de chorizo pour ramener du piquant. Les cuire et les laisser refroidir avant de les réchauffer pour le service est une très bonne idée. Merci pour cette recette et cette astuce.",
+      "rating": 5.0,
+      "date": "2022-07-09"
+    }
+  ],
   "addedAt": "2026-12-02T15:48:41Z"
 }

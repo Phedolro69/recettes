@@ -50,5 +50,23 @@
     "Servez chaud ou tiède avec une salade."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 67
+  },
+  "comments": [
+    {
+      "author": "Bosha",
+      "text": "Réaliser ce week-end, Extra, léger et délicieux, j'ai juste mis du houmous à la place de la tapenade d'olive verte, car je venais d'en faire et puis cela apporte un peu de protéines ... Simple et rapide à faire, la prochaine fois, je la ferai plus grande, pour avoir des restes, je suis sûre qu'au petit-déjeuner cela doit être fameux ... Encore une belle recette à conserver, Bravo et Merci",
+      "rating": 5.0,
+      "date": "2025-06-02"
+    },
+    {
+      "author": "Fradom",
+      "text": "Merci pour cette recette qui fait l'unanimité à la maison. Top !",
+      "rating": 5.0,
+      "date": "2025-05-30"
+    }
+  ],
   "addedAt": "2026-12-02T16:01:17Z"
 }

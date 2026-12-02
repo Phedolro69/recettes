@@ -8,7 +8,7 @@
   "totalTime": 22,
   "servings": 4,
   "image": "https://freethepickle.fr/wp-content/uploads/2019/01/Fondants-choco-2-of-5-scaled.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 120,
@@ -46,5 +46,10 @@
     "A déguster de préférence chauds ou tièdes."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.7,
+    "count": 45
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:29:48Z"
 }

@@ -86,5 +86,47 @@
     "Faites cuire les galettes 2-3min de chaque côté (retournez les avec délicatesse), puis dégustez chaud avec l'accompagnement de votre choix ! Ou même dans un burger végétarien !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 112
+  },
+  "comments": [
+    {
+      "author": "Katia",
+      "text": "Simple à préparer et délicieux,nous les avons servis avec une sauce blanche. Pensez qu'il soit possible de les faire avec tous les légumes ou uniquement des légumes feuilles? Merci",
+      "rating": 5.0,
+      "date": "2025-06-22"
+    },
+    {
+      "author": "Tiphaine",
+      "text": "Très bonne recette! J ai utilisé une louche à crêpes pour les former dans la poêle. C était parfait !",
+      "rating": 5.0,
+      "date": "2025-04-30"
+    },
+    {
+      "author": "Celine",
+      "text": "Bonjour, Merci Natacha pour toutes ces recettes délicieuses. nous avons testé ce soir. La pâte était très liquide, ce qui a donné plutôt des petits pancakes. Est ce qu'en ne mettant pas de citron cela permettrait d'avoir la bonne consistance ?",
+      "rating": 3.0,
+      "date": "2025-03-24"
+    },
+    {
+      "author": "Marjorie32",
+      "text": "Super recette, facile, savoureuse et santé. Les enfants adorent!",
+      "rating": 5.0,
+      "date": "2022-04-09"
+    },
+    {
+      "author": "Gil.A",
+      "text": "Tout bonnement délicieux. J'ai ajouté l'équivalent de 4 bonnes cuillères à soupe de coriandre haché et légèrement plus de maïzena (car je craignais que ça soit trop liquide). Finalement les galette se tenait bien et tout le monde a adoré. On s'en est servi pour faire des burgers végétariens. Une belle recette, efficace. Merci!",
+      "rating": 5.0,
+      "date": "2021-04-29"
+    },
+    {
+      "author": "Fanny",
+      "text": "Recette testée ce soir, c’est délicieux !",
+      "rating": 5.0,
+      "date": "2021-04-28"
+    }
+  ],
   "addedAt": "2026-12-02T15:36:46Z"
 }

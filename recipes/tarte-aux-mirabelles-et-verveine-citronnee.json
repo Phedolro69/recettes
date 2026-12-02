@@ -134,5 +134,23 @@
     "Et voilà !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 124
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera dit :",
+      "text": "Une très jolie association de saveurs dans ces tartelettes… Chargement…",
+      "rating": null,
+      "date": "2019-09-27"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Merci ❤️ Chargement…",
+      "rating": null,
+      "date": "2019-09-27"
+    }
+  ],
   "addedAt": "2026-12-02T15:32:54Z"
 }

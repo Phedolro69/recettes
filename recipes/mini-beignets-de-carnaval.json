@@ -62,5 +62,23 @@
     "Une fois cuits, débarrasser les beignets sur un papier absorbant et saupoudrer de sucre en poudre. Et voilà, c’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 97
+  },
+  "comments": [
+    {
+      "author": "Zeny",
+      "text": "Incroyablement délicieux !! Un recette au top que je garde bien précieusement, merci 😄",
+      "rating": 5.0,
+      "date": "2026-02-25"
+    },
+    {
+      "author": "Séverine Chillon",
+      "text": "Super, bons et bien moelleux Merci pour cette recette Je recommande à tous les gourmands, petits et grands, qui souhaitent se regaller",
+      "rating": 5.0,
+      "date": "2021-02-14"
+    }
+  ],
   "addedAt": "2026-12-02T15:35:04Z"
 }

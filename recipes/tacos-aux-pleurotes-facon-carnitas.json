@@ -104,5 +104,35 @@
     "Ensuite, formez vos tacos : du guacamole/avocat, des pleurotes, un peu d’oignon rouge, un peu de coriandre et le tour est joué !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 115
+  },
+  "comments": [
+    {
+      "author": "Agathe",
+      "text": "Cette recette est vraiment top ! J'hésitais un peu au début parce qu'en général j'ai du mal avec les substituts de viande mais j'avais été convaincue par les gua bao aux pleurotes et je suis convaincue par celle-ci aussi !",
+      "rating": 5.0,
+      "date": "2021-04-27"
+    },
+    {
+      "author": "Isabelle",
+      "text": "Génial !! Tacos et gyros font partie de mes plats préférés. Je vais essayer une de tes superbes recette des ce week-end. Merci 👍😃",
+      "rating": 5.0,
+      "date": "2021-02-05"
+    },
+    {
+      "author": "Laura",
+      "text": "Recette testée ce midi : un régal ! Très simple à préparer, c’est une très bonne alternative pour des tacos végétariens. A refaire !!",
+      "rating": 5.0,
+      "date": "2020-11-29"
+    },
+    {
+      "author": "Stephanie",
+      "text": "If my grown children are coming for supper I am happy to take requests. I asked my daughter and her answer was, how about FreethePickle. Haha, these didn't disappoint!",
+      "rating": 5.0,
+      "date": "2020-11-02"
+    }
+  ],
   "addedAt": "2026-12-02T15:38:57Z"
 }

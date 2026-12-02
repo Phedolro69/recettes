@@ -82,5 +82,41 @@
     "Servir sur des tranches de pain avec des cornichons !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 83
+  },
+  "comments": [
+    {
+      "author": "Bonbek",
+      "text": "J'aime vraiment cette recette, j'ai déjà fait la recette 3 fois, incluant pour des gens qui ne sont pas du tout végétariens. Tout le monde à adoré !",
+      "rating": 5.0,
+      "date": "2025-04-11"
+    },
+    {
+      "author": "Meggie",
+      "text": "Merci pour cette recette, tres bon, Combien de temps se conserve la rillette au frigo une foisfaite ? Merci Meggie",
+      "rating": 5.0,
+      "date": "2024-12-26"
+    },
+    {
+      "author": "Christelle",
+      "text": "Mes rillettes sont prêtes pour demain. Merci Natacha 🥰",
+      "rating": 5.0,
+      "date": "2024-12-23"
+    },
+    {
+      "author": "Nathalie",
+      "text": "Super recette. J'ai juste remplacé les pleurotes par des champignons de Paris. Ma fille a adoré, je suis obligée d'en refaire !",
+      "rating": 5.0,
+      "date": "2024-11-02"
+    },
+    {
+      "author": "juicycarotte",
+      "text": "Merci beaucoup Elodie",
+      "rating": 5.0,
+      "date": "2024-02-03"
+    }
+  ],
   "addedAt": "2026-12-02T15:51:45Z"
 }

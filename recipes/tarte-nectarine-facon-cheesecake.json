@@ -8,7 +8,7 @@
   "totalTime": 48,
   "servings": 8,
   "image": "https://freethepickle.fr/wp-content/uploads/2018/08/tarte-nectarine-4-of-7.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 250,
@@ -74,5 +74,17 @@
     "Badigeonner de confiture. Servez ou réserver au frais (pas plus de 6h, une fois la crème garnie avec les nectarines, la tarte est à consommer dans la journée)."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 58
+  },
+  "comments": [
+    {
+      "author": "Arineange",
+      "text": "Elle a l'air trop bonne cette recette ! J'aimerais bien la faire en version vegan quand ce sera la saison. Avez-vous des suggestions pour remplacer les produits laitiers ? Peut être du yaourt végétal et de la crème à base de noix de cajou mixées ? Et pour le cream cheese, du yaourt végétal égoutté ? Qu'en pensez-vous ? Le biscuit beurre-spéculoos me fait très envie, ça doit être une tuerie avec les nectarines!",
+      "rating": 5.0,
+      "date": "2021-02-27"
+    }
+  ],
   "addedAt": "2026-12-02T15:26:52Z"
 }

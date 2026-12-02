@@ -75,5 +75,29 @@
     "Retirer la tarte du four et laisser refroidir sur une grille pendant quelques minutes. A servir accompagnée d’une grosse boule de glace à la vanille."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 51
+  },
+  "comments": [
+    {
+      "author": "Anaïs",
+      "text": "Recette incroyable ! Et surtout inratable grâce aux bonnes explications. Réellement un régal. Je n'ai jamais mangé une si bonne tarte! Mes invités ont adorés. Attention aux quantités. Je les ai respectées et elle est plus pour quatre personnes. A refaire et refaire !",
+      "rating": 5.0,
+      "date": "2022-11-11"
+    },
+    {
+      "author": "Anaïs",
+      "text": "Recette incroyable ! Et surtout inratable grâce aux bonnes explications. Réellement un régal. Je n'ai jamais mangé une si bonne tarte! Mes invités on adoré. Attention aux quantités. Je les ai respecté et elle est plus pour quatre personnes. A refaire et refaire !",
+      "rating": 5.0,
+      "date": "2022-11-11"
+    },
+    {
+      "author": "Christelle",
+      "text": "Une tarte succulente , partie en quelques minutes tellement c’était un régal !! Merci pour cette recette",
+      "rating": 5.0,
+      "date": "2021-07-11"
+    }
+  ],
   "addedAt": "2026-12-02T15:39:40Z"
 }

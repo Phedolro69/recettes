@@ -78,5 +78,17 @@
     "Et voilà ! Rien de plus simple !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 100
+  },
+  "comments": [
+    {
+      "author": "Dim",
+      "text": "très bonne cette petite recette, comme d'hab soit dit en passant",
+      "rating": 5.0,
+      "date": "2020-11-25"
+    }
+  ],
   "addedAt": "2026-12-02T15:39:28Z"
 }

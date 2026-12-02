@@ -91,5 +91,17 @@
     "Dans tous les cas, laissez refroidir le gâteau à température ambiante puis mettez-le au frais quelques heures (idéalement une nuit) pour qu’il finisse d’absorber le sirop."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 102
+  },
+  "comments": [
+    {
+      "author": "Benoit",
+      "text": "Testé et approuvé! Chez nous ce dessert à un succès fou.",
+      "rating": 5.0,
+      "date": "2026-01-14"
+    }
+  ],
   "addedAt": "2026-12-02T15:59:59Z"
 }

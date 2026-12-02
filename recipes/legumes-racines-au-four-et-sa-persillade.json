@@ -67,5 +67,23 @@
     "Attention, les légumes ne se conservent pas très longtemps (1 journée max), ils s’assèchent."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 52
+  },
+  "comments": [
+    {
+      "author": "Amélie",
+      "text": "Absolument délicieux et tellement facile à faire.",
+      "rating": 5.0,
+      "date": "2021-12-20"
+    },
+    {
+      "author": "Anna",
+      "text": "Un régal ! Simple, vite fait et délicieux. J'adore :-) Anna",
+      "rating": 5.0,
+      "date": "2021-12-06"
+    }
+  ],
   "addedAt": "2026-12-02T15:44:55Z"
 }

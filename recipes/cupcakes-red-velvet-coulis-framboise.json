@@ -8,7 +8,7 @@
   "totalTime": 78,
   "servings": 12,
   "image": "https://freethepickle.fr/wp-content/uploads/2018/10/Cupcakes-halloween-8-of-9.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 350,
@@ -124,5 +124,17 @@
     "Pour finir, verser un peu plus de coulis de framboises sur les cupcakes glacés."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 95
+  },
+  "comments": [
+    {
+      "author": "nathalie",
+      "text": "bonjour , très bonne recette de cupcakes pouvez vous svp m indiquez ou je pourrai trouver les memes caissettes rouge j en ai vu bien sur mais pas les memes , merci pour la reponse .bonne journee .",
+      "rating": 5.0,
+      "date": "2020-12-14"
+    }
+  ],
   "addedAt": "2026-12-02T15:28:34Z"
 }

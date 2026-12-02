@@ -54,5 +54,10 @@
     "Votre dukkah est prêt ! Servez-le comme accompagnement sur une soupe, des œufs, des salades, des légumes grillés ou tout autre plat de votre choix."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 121
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:58:55Z"
 }

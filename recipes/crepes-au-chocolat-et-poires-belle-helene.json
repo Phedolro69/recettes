@@ -98,5 +98,17 @@
     "Dans une assiette, déposer une crêpe ou deux crêpes pliées en 4, déposer une poire entière ou coupée en deux, verser la sauce au chocolat et saupoudrer d’amandes effilées grillées. C’est prêt !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 106
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera",
+      "text": "OMG, mais quelle belle idée ces crêpes !",
+      "rating": 5.0,
+      "date": "2022-02-02"
+    }
+  ],
   "addedAt": "2026-12-02T15:46:33Z"
 }

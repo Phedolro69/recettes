@@ -66,5 +66,10 @@
     "Déguster avec des beignets, dans un wrap, en accompagnement d’un curry etc…"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 48
+  },
+  "comments": [],
   "addedAt": "2026-12-02T15:54:10Z"
 }

@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 6,
   "image": "https://freethepickle.fr/wp-content/uploads/2024/05/Crinkle-cake-pistache-fraise-7-of-8.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 10,
@@ -93,5 +93,17 @@
     "Quand le crinkle a refroidi, répartissez-les par-dessus avec les pistaches."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 62
+  },
+  "comments": [
+    {
+      "author": "Hélène F",
+      "text": "Bonjour, puis-je préparer ce dessert la veille svp? Restera-t-il aussi croustillant? Merci infiniment pour vos recettes toutes plus originales et savoureuses les unes que les autres! Belle journée! Hélène",
+      "rating": 5.0,
+      "date": "2025-04-12"
+    }
+  ],
   "addedAt": "2026-12-02T15:56:07Z"
 }

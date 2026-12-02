@@ -68,5 +68,23 @@
     "Cette sauce sweet chili peut accompagner vos fritures, nems, onions rings, riz etc…"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 75
+  },
+  "comments": [
+    {
+      "author": "Patrick MERTES dit :",
+      "text": "Peut on remplacer le sucre de fleur de palmier par un autre Où peut on se le procurer ? Merci à vous Chargement…",
+      "rating": null,
+      "date": "2021-11-29"
+    },
+    {
+      "author": "Natacha dit :",
+      "text": "Bonjour Patrick, oui vous pouvez la remplacer pour du sucre de canne ou même du sucre blanc. Vous pouvez trouver le sucre de fleurs de palmier chez https://www.cafemichel.fr/ Chargement…",
+      "rating": null,
+      "date": "2021-11-30"
+    }
+  ],
   "addedAt": "2026-12-02T15:44:24Z"
 }

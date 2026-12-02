@@ -71,5 +71,17 @@
     "Démouler, servir avec une salade verte !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 56
+  },
+  "comments": [
+    {
+      "author": "Anaïs",
+      "text": "Cette recette fait partie des incontournables à la maison ! Je la fais très très régulièrement et tout le monde adore, froide ou chaude. Pour ma part je ne mets pas de bûche de chèvre en morceaux et c'est déjà très bon comme ça. Et en ce moment, je la fais avec de la farine de petit épeautre à la place de la maïzena : un délice !",
+      "rating": 5.0,
+      "date": "2026-01-24"
+    }
+  ],
   "addedAt": "2026-12-02T15:31:33Z"
 }

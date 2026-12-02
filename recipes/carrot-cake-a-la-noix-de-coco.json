@@ -8,7 +8,7 @@
   "totalTime": null,
   "servings": 1,
   "image": "https://freethepickle.fr/wp-content/uploads/2025/04/Carrot-Cake-Coco-7-of-8.jpg",
-  "category": "plat",
+  "category": "dessert",
   "ingredients": [
     {
       "qty": 3,
@@ -118,5 +118,17 @@
     "Laissez refroidir avant de démouler."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 32
+  },
+  "comments": [
+    {
+      "author": "Léa",
+      "text": "Il cuit actuellement dans mon four, très hâte de le goûter !! Il manque la partie de la recette sur le glaçage, non?",
+      "rating": 5.0,
+      "date": "2025-05-07"
+    }
+  ],
   "addedAt": "2026-12-02T16:00:28Z"
 }

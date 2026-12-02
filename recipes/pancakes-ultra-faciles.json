@@ -55,5 +55,17 @@
     "Déguster immédiatement avec un peu de beurre, de sirop d’érable, de confiture, de chocolat, de fruits frais variés, de noix concassées… euh toutes les combinaisons sont possibles !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 143
+  },
+  "comments": [
+    {
+      "author": "Emilie",
+      "text": "Excellent et surtout très rapide! Merci pour cette recette que je fais très régulièrement.",
+      "rating": 5.0,
+      "date": "2020-11-21"
+    }
+  ],
   "addedAt": "2026-12-02T15:25:30Z"
 }

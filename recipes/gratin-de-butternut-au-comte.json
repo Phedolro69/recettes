@@ -86,5 +86,59 @@
     "hiver",
     "au four"
   ],
+  "rating": {
+    "value": 4.9,
+    "count": 98
+  },
+  "comments": [
+    {
+      "author": "Michel Mahoux",
+      "text": "Super bon. Je l'ai fait pour la première fois et tout le monde s'est régalé. J'ai suivi la recette à la lettre. 4 jours après en avoir mangé nous l'avons refait avec une côte de bœuf pour des invités et tout le monde s'est à nouveau régalé. En plus c'est facile à faire. Merci pour le partage de la recette.",
+      "rating": 5.0,
+      "date": "2022-09-29"
+    },
+    {
+      "author": "Cisnes",
+      "text": "une note sucrée aurait été un plus.",
+      "rating": 2.0,
+      "date": "2026-11-12"
+    },
+    {
+      "author": "Naturel Edwige",
+      "text": "Excellente",
+      "rating": 5.0,
+      "date": "2026-11-11"
+    },
+    {
+      "author": "veronic",
+      "text": "Excellent",
+      "rating": 5.0,
+      "date": "2026-02-07"
+    },
+    {
+      "author": "vivi",
+      "text": "Juste excellent ! Recette que je fais très souvent et c’est juste un délice !!",
+      "rating": 5.0,
+      "date": "2025-11-17"
+    },
+    {
+      "author": "Annette",
+      "text": "Excellent, tout le monde a adoré ! Pour la cuisson préalable à la vapeur, comptez au moins 10min après déclenchement de la soupape.",
+      "rating": 5.0,
+      "date": "2025-11-09"
+    },
+    {
+      "author": "Martine FOULKES",
+      "text": "Super bon merci pour cette recette",
+      "rating": 5.0,
+      "date": "2025-10-18"
+    },
+    {
+      "author": "Hortensia",
+      "text": "j'ai ajouté des lardons, c'est bon.",
+      "rating": 5.0,
+      "date": "2025-10-16"
+    }
+  ],
   "addedAt": "2026-12-02T14:55:07Z"
 }

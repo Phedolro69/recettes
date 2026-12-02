@@ -17,8 +17,8 @@
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce citron vert"
+      "unit": "pièce",
+      "name": "citron vert"
     },
     {
       "qty": 300,
@@ -32,13 +32,13 @@
     },
     {
       "qty": 1,
-      "unit": "",
-      "name": "pièce oignon jaune"
+      "unit": "pièce",
+      "name": "oignon jaune"
     },
     {
       "qty": 4,
-      "unit": "",
-      "name": "pièces ail"
+      "unit": "pièce",
+      "name": "ail"
     },
     {
       "qty": 20,
@@ -72,8 +72,8 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "traits huile d'olive"
+      "unit": "trait",
+      "name": "huile d'olive"
     }
   ],
   "steps": [
@@ -85,5 +85,7 @@
     "Goûtez puis égouttez le riz.Servez-le dans des assiettes avec le cari de poisson.Ajoutez un peu de jus de citron vert si vous le souhaitez."
   ],
   "tags": [],
+  "rating": null,
+  "comments": [],
   "addedAt": "2026-12-02T10:43:30Z"
 }

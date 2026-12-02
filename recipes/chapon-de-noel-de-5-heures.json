@@ -77,5 +77,10 @@
     "chapon",
     "volaille"
   ],
+  "rating": {
+    "value": 4.2,
+    "count": 34
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:54:56Z"
 }

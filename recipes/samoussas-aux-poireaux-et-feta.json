@@ -74,5 +74,17 @@
     "Huiler le dessus des samoussas et enfourner pour 25min."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.7,
+    "count": 74
+  },
+  "comments": [
+    {
+      "author": "Camille",
+      "text": "Première fois que je fais une recette sur votre site, c'était une grande réussite ! Tout ce que j'aime. Sain et goûteux. Merci !",
+      "rating": 5.0,
+      "date": "2023-10-30"
+    }
+  ],
   "addedAt": "2026-12-02T15:50:42Z"
 }

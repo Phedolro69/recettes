@@ -82,5 +82,17 @@
     "Servez avec la feta émiettée et un filet de vinaigre balsamique."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 63
+  },
+  "comments": [
+    {
+      "author": "Odile",
+      "text": "Merci, j'aime enfin les choux de Bruxelles 😋🤭",
+      "rating": 5.0,
+      "date": "2026-02-09"
+    }
+  ],
   "addedAt": "2026-12-02T15:57:52Z"
 }

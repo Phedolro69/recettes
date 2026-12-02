@@ -1,6 +1,6 @@
 {
   "id": "tzatziki-sauce-au-concombre-et-yaourt-la-recette-de-ma-famil",
-  "title": "Tzatziki - Sauce au Concombre et Yaourt (la recette de ma famille)",
+  "title": "Tzatziki - Sauce au Concombre et Yaourt",
   "url": "https://freethepickle.fr/2020/05/05/tzatziki-sauce-au-concombre-et-yaourt-la-recette-de-ma-famille/",
   "source": "freethepickle.fr",
   "prepTime": 10,
@@ -59,5 +59,59 @@
     "Et voilà, c’est fini !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.6,
+    "count": 132
+  },
+  "comments": [
+    {
+      "author": "Flolarochelle",
+      "text": "Aujourd’hui gros repas de famille à 30 convives au jardin, buffet, canicule. Il fait très chaud! On avait prévu des galettes de sarasin farcies et j’ai pensé a cette recette pour apporter de la fraicheur. J’ai rapé 6 concombres pour 1kg de yaourt grec. Aneth séché (je préfère frais, mais il n’y en avait pas) et divisé l’ail par deux, car il était très fort. Super original dans une grande soupière. En France, on ne connait cette recette qu’en mini barquette. Là, le fait de se servir une large cuillère était exceptionnel. Tout le mode s’est régaler. À recommander pour les grandes tablées.",
+      "rating": 5.0,
+      "date": "2026-08-15"
+    },
+    {
+      "author": "Magikelly",
+      "text": "Super recette, merci beaucoup ! Petite astuce pour essorer parfaitement le concombre râpé, je l'ai mis dans un torchon sous forme d'une bande de 20 cm de long, j'ai roulé le torchon et je l'ai essoré : ça fonctionne !",
+      "rating": 5.0,
+      "date": "2025-09-05"
+    },
+    {
+      "author": "Lidurin Mikélig",
+      "text": "Excellente recette je l ai inscrite dans mon cahier de recettes pour ne pas la perdre merci vraiment les recettes familiales sont les meilleur merci à votre papa",
+      "rating": 5.0,
+      "date": "2025-06-28"
+    },
+    {
+      "author": "MaryFo",
+      "text": "Merci cette recette- une touche de soleil - j’y ai mis seulement 1/2 concombre ( reste de concombre ) et. pas d’aneth . Pour autant les saveurs étaient au rdv . Je recommencerai la prochaine fois avec de l’aneth .",
+      "rating": 5.0,
+      "date": "2024-05-08"
+    },
+    {
+      "author": "Yolanda",
+      "text": "Merci beaucoup pour cette recette de famille. Même si elle te paraît banale elle est excellente ! Je ne l'ai découverte que récemment. et je l'ai déjà faite 4 ou 5 fois. Je la recommande vivement.",
+      "rating": 5.0,
+      "date": "2023-08-01"
+    },
+    {
+      "author": "errabih",
+      "text": "Merci",
+      "rating": 5.0,
+      "date": "2023-03-19"
+    },
+    {
+      "author": "An",
+      "text": "Comment dire ? .... Ce TZATZIKI a changé MA VIE, si si si !! Je le fais en version vegan (avec un pot de yaourt de soja à la grecque de la marque Sojade), c'est un délice absolu. Je l'ai déjà refait 4 fois et un nouveau m'attend dans le frigo :D",
+      "rating": 5.0,
+      "date": "2020-07-06"
+    },
+    {
+      "author": "MAUD",
+      "text": "Simple, facile et tellement délicieux !!!",
+      "rating": 5.0,
+      "date": "2020-07-04"
+    }
+  ],
   "addedAt": "2026-12-02T14:49:49Z"
 }

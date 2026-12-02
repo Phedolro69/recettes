@@ -107,5 +107,29 @@
     "Laisser tiédir avant de déguster (ou pas, les gourmands se reconnaîtront)."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 69
+  },
+  "comments": [
+    {
+      "author": "Francois",
+      "text": "Bonjour, bravo pour votre site et vos délicieuses recettes. Je commence dans la pâtisserie et vos conseils sont très pertinents et bienvenus. La brioche en flocon a été réussi, ça m’a beaucoup étonné. J’ai remplacé le praliné par de la crème pâtissière mélangé avec du chocolat noir fondu. Je vais la réessayer avec votre praline chocolat quand j’en ferai.",
+      "rating": 5.0,
+      "date": "2026-06-27"
+    },
+    {
+      "author": "Chloé",
+      "text": "Super recette ! La présentation de cette brioche me faisait envie depuis un moment... Je l'ai enfin essayée aujourd'hui et je suis ravie ! J'ai remplacé la garniture par de la pâte à tartiner chocolat-noisettes, n'ayant pas de praliné sous la main, et un chéri qui n'aime pas le chocolat noir. C'est très bon comme ça, mais j'essaierai la garniture originale un de ces 4, le mélange épices-chocolat me fait de l'œil ! Seul petite mésaventure de mon côté, la première fois que j'ai mélangé, avant les œufs, je n'ai pas réussi à obtenir de boule mais une espèce de crumble épais. Heureusement, une…",
+      "rating": 5.0,
+      "date": "2022-03-20"
+    },
+    {
+      "author": "adeline",
+      "text": "Une perte de temps, et d’ingrédients. Visiblement il y a une grosse erreur dans les proportions. ( ce qui ne serait pas arriver avec le site que j'utilise depuis une quinzaine d'années merci mercotte ). Obligé de rajouter 150g de farine en plus la pâte est super collante une horreur!!! et non je me suis pas trompé dans les proportions.... ! La garniture est vraiment pas terrible non plus, mais chacun ces goûts. C'est la deuxieme recette que j'essaie sur ce site déçu les deux fois. ( pas pour les mêmes raisons... le roulé à la cannelle est complétement différent de celui que je mange en…",
+      "rating": 1.0,
+      "date": "2021-01-04"
+    }
+  ],
   "addedAt": "2026-12-02T15:34:25Z"
 }

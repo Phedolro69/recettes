@@ -39,5 +39,29 @@
     "Mélanger un peu et déguster avec une paille !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.4,
+    "count": 106
+  },
+  "comments": [
+    {
+      "author": "Roger",
+      "text": "Beaucoup trop d'eau, ça n'a plus de goût",
+      "rating": 1.0,
+      "date": "2025-09-06"
+    },
+    {
+      "author": "Amandinepicpic",
+      "text": "Coucou, je viens de tester pour mon chéri fan de café, en revenant d’Ikéa pour le mousseur ! C’est satisfaisant à faire et bon !! Je testerai avec de la chicorée et du lait de soja par curiosité ! Merci pour la recette !",
+      "rating": 5.0,
+      "date": "2023-08-23"
+    },
+    {
+      "author": "Dede",
+      "text": "J ai adoré Fait avec de la chicorée soluble pr éviter de boire trop de.cafeine Recette géniale Faire avec un mousser à lait manuel bodrum top Deux jours déjà fait deux fois",
+      "rating": 5.0,
+      "date": "2023-02-25"
+    }
+  ],
   "addedAt": "2026-12-02T15:49:16Z"
 }

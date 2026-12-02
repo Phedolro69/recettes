@@ -122,5 +122,29 @@
     "A servir avec un peu d’épices cajun par-dessus et pourquoi pas un œuf au plat !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 107
+  },
+  "comments": [
+    {
+      "author": "Chokomiel",
+      "text": "Recette testé et approuvé. Simple et efficace, surtout si on adore le riz.",
+      "rating": 5.0,
+      "date": "2021-10-15"
+    },
+    {
+      "author": "Stephanie",
+      "text": "This was delicious. The spice blend was perfect, love the heat. Will use this spice blend for other recipes. Happy Thanksgiving!",
+      "rating": 5.0,
+      "date": "2021-10-10"
+    },
+    {
+      "author": "Stéphanie",
+      "text": "Vous êtes extras. Vos recettes sont magnifiques Merciiiii",
+      "rating": 4.0,
+      "date": "2021-10-05"
+    }
+  ],
   "addedAt": "2026-12-02T15:43:33Z"
 }

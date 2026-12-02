@@ -103,5 +103,47 @@
     "Au moment de servir, égouttez et disposez les vermicelles dans 2 grands bols, versez du bouillon par dessus et ajoutez un peu de champignon, de chou, de coriandre et de menthe."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 124
+  },
+  "comments": [
+    {
+      "author": "Marie",
+      "text": "Bonsoir ! Je suis tombée récemment sur votre blog et depuis je fais entre 1 & 2 de vos recettes par semaine ! C’est un réel plaisir et régal. Et justement, mention toute particulière pour cette soupe rapide efficace et terriblement bonne !! J’ai ajouté des germes de soja parce que j’adore ça et franchement je pourrais en manger tous les jours ahah ! Hâte de continuer à tester vos recettes :) A bientôt, Marie",
+      "rating": 5.0,
+      "date": "2021-11-29"
+    },
+    {
+      "author": "Maure",
+      "text": "Bonjour, nous venons avec ma fille de 8 ans de faire votre délicieuse recette. Mais je me demande si vous ne vous êtes pas trompée dans la quantité d'eau ! :-o 900ml ont noyé la délicieuse préparation émincée et mixée avec amour juste avant. Et j'ai de quoi remplir 4 grands bols (des petits salaires en réalité) au lieu de 2.",
+      "rating": 4.0,
+      "date": "2021-02-09"
+    },
+    {
+      "author": "Stephanie",
+      "text": "This was absolutely delicious, everyone served was in agreement. I think rice vermicelli is my new favourite thing. The combination of flavours and textures are on point!",
+      "rating": 5.0,
+      "date": "2020-10-23"
+    },
+    {
+      "author": "Bozu",
+      "text": "J'aime cette cuisine , je crois que c'est ce qui m'a plus, quand j'ai découvert votre site, Cela voyage !!! Et j'aime ça. J'ai hâte de faire cette soupe, comme j'aime cette cuisine, j'ai tout ce qu'il faut, il n'y a plus qu'à si mettre pour ce soir... Merci, beau voyage",
+      "rating": 5.0,
+      "date": "2020-10-23"
+    },
+    {
+      "author": "LadyMilonguera",
+      "text": "Hummmmmmm... Ton assiette me donne faim !",
+      "rating": 5.0,
+      "date": "2020-10-22"
+    },
+    {
+      "author": "Lauriane",
+      "text": "Merci pour cette recette, elle a l'air délicieuse. Je vais tester au plus vite 😍",
+      "rating": 5.0,
+      "date": "2020-10-22"
+    }
+  ],
   "addedAt": "2026-12-02T15:39:00Z"
 }

@@ -63,5 +63,17 @@
     "noël",
     "verrines salées"
   ],
+  "rating": {
+    "value": 4.9,
+    "count": 55
+  },
+  "comments": [
+    {
+      "author": "genet3",
+      "text": "Excellent, très apprécié",
+      "rating": 5.0,
+      "date": "2026-02-20"
+    }
+  ],
   "addedAt": "2026-12-02T14:54:52Z"
 }

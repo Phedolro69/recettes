@@ -79,5 +79,47 @@
     "Laisser refroidir sur la plaque pendant 15 minutes, puis transférer les cookies sur une grille pour qu'ils refroidissent complètement. Ils se conservent dans un contenant hermétique jusqu'à 3 jours."
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 94
+  },
+  "comments": [
+    {
+      "author": "Anne-Sophie",
+      "text": "Des cookies terriblement bons ! J’ai essayé la cuisson au air fryer, top. L’huile d’olive leur donne un croquant incroyable. Merci pour cette recette que je vais partager.",
+      "rating": 5.0,
+      "date": "2025-07-29"
+    },
+    {
+      "author": "clara Malenfant",
+      "text": "Grand succès pour cette recette que j'ai fait avec de la farine de seigle, merci de proposer des recettes vegan aussi top !!",
+      "rating": 5.0,
+      "date": "2021-11-08"
+    },
+    {
+      "author": "Romain",
+      "text": "J'ai fait 60 cookies pour mes collègues, il n'en reste plus un seul. Je n'ai eu que des compliments, une excellente recette !",
+      "rating": 5.0,
+      "date": "2021-10-13"
+    },
+    {
+      "author": "Davanh Zoo",
+      "text": "La meilleure recette de cookies testée jusqu’à aujourd’hui. Merci !",
+      "rating": 5.0,
+      "date": "2021-06-07"
+    },
+    {
+      "author": "Stephanie",
+      "text": "Well credit where credit is due. You have changed the way we eat, and dozens of your recipes have become absolute staples in our house.",
+      "rating": 5.0,
+      "date": "2021-05-28"
+    },
+    {
+      "author": "Stephanie",
+      "text": "I had to try them, and present them to my panel of judges. Amazing and delicious. You gals are something else!!",
+      "rating": 5.0,
+      "date": "2021-05-27"
+    }
+  ],
   "addedAt": "2026-12-02T15:41:28Z"
 }

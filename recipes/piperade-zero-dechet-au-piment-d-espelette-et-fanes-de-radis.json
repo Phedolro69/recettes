@@ -92,5 +92,23 @@
     "Dégustez tiède avec de la semoule ou du riz !"
   ],
   "tags": [],
+  "rating": {
+    "value": 4.5,
+    "count": 128
+  },
+  "comments": [
+    {
+      "author": "LadyMilonguera dit :",
+      "text": "Ta piperade me fait terriblement envie ! Chargement…",
+      "rating": null,
+      "date": "2020-05-26"
+    },
+    {
+      "author": "Free The Pickle dit :",
+      "text": "Merci 🙂 Tiens nous au courant si tu l’as cuisine ! Chargement…",
+      "rating": null,
+      "date": "2020-05-26"
+    }
+  ],
   "addedAt": "2026-12-02T15:36:27Z"
 }

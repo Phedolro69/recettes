@@ -1,6 +1,6 @@
 {
   "id": "salade-cesar-la-meilleure-recette",
-  "title": "Salade César : la meilleure recette",
+  "title": "Salade César",
   "url": "https://www.marmiton.org/recettes/recette_salade-cesar_32442.aspx",
   "source": "marmiton.org",
   "prepTime": 15,
@@ -96,5 +96,10 @@
     "pain",
     "huile"
   ],
+  "rating": {
+    "value": 4.7,
+    "count": 115
+  },
+  "comments": [],
   "addedAt": "2026-12-02T14:53:13Z"
 }
