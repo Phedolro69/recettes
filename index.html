@@ -76,8 +76,11 @@ textarea { min-height: 120px; resize: vertical; }
 .filters .grp { display: grid; gap: 6px; }
 
 .list { display: grid; gap: 0; border-top: 1px solid var(--line); }
-.item { display: grid; grid-template-columns: 76px 1fr auto; gap: 14px; align-items: center; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; color: inherit; }
+.item { display: grid; grid-template-columns: 120px 1fr auto; gap: 14px; align-items: center; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; color: inherit; }
 .item:hover { background: var(--sunk); }
+.thumb { position: relative; aspect-ratio: 4 / 3; max-width: 100%; border-radius: 8px; overflow: hidden; background: var(--sunk); display: grid; place-items: center; }
+.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.thumb .pill { position: absolute; left: 6px; bottom: 6px; background: var(--time-soft); color: var(--time); font-weight: 700; font-size: .78rem; padding: 1px 7px; border-radius: 999px; font-variant-numeric: tabular-nums; }
 .item > div { min-width: 0; }
 .mins { text-align: center; color: var(--time); font-family: var(--f-display); font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
 .mins b { display: block; font-size: 1.7rem; }
@@ -100,7 +103,7 @@ textarea { min-height: 120px; resize: vertical; }
 .fact { display: grid; }
 .fact b { font-family: var(--f-display); font-size: 1.4rem; font-variant-numeric: tabular-nums; }
 .cols { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 28px; align-items: start; }
-@media (max-width: 640px) { .cols { grid-template-columns: minmax(0, 1fr); } .item { grid-template-columns: 58px 1fr auto; gap: 10px; } }
+@media (max-width: 640px) { .cols { grid-template-columns: minmax(0, 1fr); } .item { grid-template-columns: 96px 1fr auto; gap: 12px; } }
 .ing { list-style: none; padding: 0; margin: 0; display: grid; }
 .ing li { padding: 8px 0; border-bottom: 1px solid var(--line); display: flex; gap: 10px; }
 .ing .q { min-width: 72px; font-weight: 700; font-variant-numeric: tabular-nums; }
@@ -244,6 +247,16 @@ function timeBadge(r) {
   return t ? h("div", { class: "mins", title: "Temps total" }, h("b", {}, t), h("span", {}, "min"))
     : h("div", { class: "mins unknown" }, h("b", {}, "?"), h("span", {}, "min"));
 }
+function thumb(r) {
+  const src = safeUrl(r.image);
+  if (!src) return h("div", { class: "thumb" }, timeBadge(r));
+  const t = totalOf(r);
+  const box = h("div", { class: "thumb" });
+  const img = h("img", { src, alt: "", loading: "lazy", decoding: "async", referrerpolicy: "no-referrer",
+    onerror: () => box.replaceChildren(timeBadge(r)) });
+  box.append(img, h("span", { class: "pill" }, t ? t + " min" : "? min"));
+  return box;
+}
 function allIngredients() {
   const s = new Set();
   recipes.forEach(r => (r.ingredients || []).forEach(i => i.name && i.name.length < 40 && s.add(i.name)));
@@ -303,7 +316,7 @@ function viewList() {
           onclick: () => { ui.ings = ui.ings.filter(x => x !== i); render(); } }, i, h("span", { class: "x" }, "×")))) : null)),
     h("p", { class: "muted small" }, list.length + " recette" + (list.length > 1 ? "s" : "") + (list.length !== recipes.size ? " sur " + recipes.size : "")),
     list.length ? h("div", { class: "list" }, ...list.map(r => h("a", { class: "item", href: "#r-" + r.id },
-      timeBadge(r),
+      thumb(r),
       h("div", {}, h("div", { class: "tags" }, h("span", { class: "cat" }, r.category || ""), dietBadge(r)), h("div", { class: "title" }, r.title),
         h("div", { class: "meta" }, [r.prepTime ? "Prépa " + r.prepTime + " min" : null, r.cookTime ? "cuisson " + r.cookTime + " min" : null, (r.ingredients || []).length + " ingrédients", r.source || null].filter(Boolean).join(" · "))),
       h("button", { class: "add-btn", "aria-pressed": String(inMenu(r.id)), title: "Ajouter au menu",

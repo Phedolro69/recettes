@@ -138,6 +138,7 @@ def parse_ingredient(raw: str) -> dict:
 
 def clean_title(title: str) -> str:
     t = re.sub(r"^(recette\s*[-:–]\s*|recette de\s+)", "", text_of(title), flags=re.I).strip()
+    t = re.sub(r"\s*[:–-]\s*(la )?(meilleure|vraie|bonne) recette.*$|\s*[:–-]\s*recette (facile|rapide|inratable).*$", "", t, flags=re.I).strip()
     t = re.sub(r"\s*\((?:[^()]*\b(?:recette|version|vegan|v[ée]g[ée]|express|facile|simple|z[ée]ro d[ée]chet|anti-gaspi|sans gluten)\b[^()]*)\)\s*$", "", t, flags=re.I).strip()
     return t[:1].upper() + t[1:]
 
@@ -153,6 +154,7 @@ def guess_category(text: str, title: str = "") -> str:
         if re.search(rx, t.replace(name, "")):
             return cat
     rules = [
+        (r"cocktail|smoothie|limonade|mojito|sangria|punch\b", "boisson"),
         (r"soupe|velout|potage|gaspacho", "soupe"),
         (r"verrine|carpaccio|foie gras|pickles|tartinade|rillettes|toast", "entrée"),
         (r"g[aâ]teau|tiramisu|brownie|crumble|cookie|mousse au chocolat|glac[ée]s\b|cr[eê]pes?\b|tarte (aux|au) (pommes?|fraises?|citron|chocolat|poires?)|muffin|cake au citron|panna cotta|fondant au chocolat|compote", "dessert"),
