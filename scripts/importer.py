@@ -138,6 +138,7 @@ def parse_ingredient(raw: str) -> dict:
 
 def clean_title(title: str) -> str:
     t = re.sub(r"^(recette\s*[-:–]\s*|recette de\s+)", "", text_of(title), flags=re.I).strip()
+    t = re.sub(r"\s*\((?:[^()]*\b(?:recette|version|vegan|v[ée]g[ée]|express|facile|simple|z[ée]ro d[ée]chet|anti-gaspi|sans gluten)\b[^()]*)\)\s*$", "", t, flags=re.I).strip()
     return t[:1].upper() + t[1:]
 
 
@@ -483,8 +484,10 @@ def sitemap_urls(start: str) -> list[str]:
             elif urlparse(loc).netloc == p.netloc:
                 pages.append(clean_url(loc))
     pages = list(dict.fromkeys(pages))
-    likely = [u for u in pages if re.search(r"recett|recipe", urlparse(u).path, re.I)]
-    return likely if len(likely) >= 5 else pages
+    skip = re.compile(r"/(categor|tag|page|auteur|author|contact|a-propos|about|mentions|cgu|cgv|politique|privacy|panier|cart|compte|account|boutique|shop)\b|/$", re.I)
+    pages = [u for u in pages if urlparse(u).path not in ("", "/") and not skip.search(urlparse(u).path.rstrip("/") + ("/" if False else ""))]
+    likely = re.compile(r"recett|recipe", re.I)
+    return sorted(pages, key=lambda u: 0 if likely.search(urlparse(u).path) else 1)
 
 
 def fetch(url: str, quiet: bool = False) -> str | None:
