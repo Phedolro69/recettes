@@ -36,7 +36,7 @@ UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/124.0 Safari/537.36")
 CATS = ["entrée", "salade", "soupe", "plat", "accompagnement", "dessert", "petit-déjeuner", "boisson"]
 MAX_FOLLOW = int(os.environ.get("MAX_FOLLOW", "60"))  # liens suivis au maximum depuis une page de liste
-MAX_SITE = int(os.environ.get("MAX_SITE", "400"))  # pages lues au maximum quand on parcourt un site entier
+MAX_SITE = int(os.environ.get("MAX_SITE", "800"))  # pages lues au maximum quand on parcourt un site entier
 RECIPE_PATH = re.compile(r"recett|recipe|/r/|cuisine|plat|dessert", re.I)
 
 session = requests.Session()
@@ -604,7 +604,8 @@ def run(urls: list[str]) -> list[str]:
             print(f"  page de liste : {len(links)} liens à suivre")
             got = import_many(links, known, lines, skip_known=False)
         else:
-            links = sitemap_urls(start)[:MAX_SITE]
+            have = {r.get("url") for r in known.values()}
+            links = [u for u in sitemap_urls(start) if u not in have][:MAX_SITE]
             if not links:
                 home = fetch(start) or ""
                 links = recipe_links(home, start)[:MAX_FOLLOW]

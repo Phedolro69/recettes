@@ -52,10 +52,14 @@ jobs:
         run: |
           git config user.name "robot-recettes"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add recipes recettes.json
-          if git diff --cached --quiet; then echo "Rien de nouveau"; exit 0; fi
-          git commit -m "Recettes : mise à jour automatique"
+          # les fiches d'abord, puis la liste est recalculée après avoir récupéré les derniers changements
+          git add recipes
+          git diff --cached --quiet || git commit -q -m "Recettes : import automatique"
+          git checkout -- recettes.json 2>/dev/null || true
           git pull --rebase origin main
+          python scripts/importer.py --build
+          git add recettes.json
+          git diff --cached --quiet || git commit -q -m "Recettes : liste mise à jour"
           git push origin HEAD:main
 
       - name: Répondre sur le ticket
