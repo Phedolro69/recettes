@@ -1,0 +1,73 @@
+{
+  "id": "pad-thai-sauce-cacahuete",
+  "title": "Pad Thaï Sauce Cacahuète",
+  "url": "https://lescommis.com/recettes/pad-thai-copy-et-sauce-cacahuete/",
+  "source": "lescommis.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://lescommis-strapi-media.s3.eu-west-3.amazonaws.com/6014_Pad_Thai_and_Sauce_Cacahuete_site_r_bo_b26ce6b369.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "nouilles de riz"
+    },
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pièce citron vert"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre de cacahuète"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pièce cébette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pièce sauce soja salée bio"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "cacahuètes"
+    },
+    {
+      "qty": 200,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "c.s. huile neutre"
+    },
+    {
+      "qty": 2,
+      "unit": "pincée",
+      "name": "sel & poivre"
+    }
+  ],
+  "steps": [
+    "Portez à ébullition une casserole d’eau salée pour les nouilles de riz.Concassez* grossièrement les cacahuètes. Lavez, épluchez et coupez les carottes en fins bâtonnets.Coupez les poivrons grillés en fines lanières. Pelez et ciselez* l'oignon cébette (cf. quantité).Réservez le vert pour la sauce.",
+    "Dans un wok* ou une sauteuse*, à feu moyen, chauffez un filet* d'huile neutre* puis faites revenir l'oignon cébette avec les carottes et les poivrons pendant 10 à 15 min, en mélangeant régulièrement.Vérifiez la cuisson des carottes en les piquant, elles doivent rester légèrement fermes.",
+    "Dans un bol, lavez, zestez* et pressez le citron vert (cf. quantité). Ajoutez le vert de l'oignon cébette, la sauce soja, l'eau (cf. quantités) et le beurre de cacahuète.Ajoutez du sel et du poivre. Mélangez le tout et réservez.Versez les nouilles de riz dans la casserole d'eau et faites-les cuire le temps indiqué sur le paquet.",
+    "Après 10 min, versez la sauce dans la sauteuse.Mélangez et poursuivez la cuisson de 3 min supplémentaires, à feu doux, en remuant régulièrement. Rectifiez l'assaisonnement selon votre goût avec du sel et du poivre.",
+    "Une fois les nouilles de riz cuites, égouttez-les puis incorporez-les au wok de légumes. Servez le pad thaï bien chaud et parsemez-le de cacahuètes concassées. Bon appétit !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T10:33:46Z"
+}
