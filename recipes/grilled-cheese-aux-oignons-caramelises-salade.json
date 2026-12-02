@@ -1,0 +1,68 @@
+{
+  "id": "grilled-cheese-aux-oignons-caramelises-salade",
+  "title": "Grilled Cheese aux Oignons Caramélisés & Salade",
+  "url": "https://lescommis.com/recettes/grilled-cheese-aux-oignons-caramelises-et-salade/",
+  "source": "lescommis.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 21,
+  "servings": 4,
+  "image": "https://media.lescommis.com/9720_Grilled_cheese_sucrine_r_bo_20eb7ce6f0.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "comté râpé"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pièces pains briochés"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pièces sucrine"
+    },
+    {
+      "qty": 8,
+      "unit": "tige",
+      "name": "ciboulette fraîche"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pièces oignon jaune"
+    },
+    {
+      "qty": 30,
+      "unit": "",
+      "name": "pièces beurre demi-sel"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "sucre ou miel"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre balsamique"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    }
+  ],
+  "steps": [
+    "Épluchez et émincez* finement les oignons. Ciselez* les herbes fraîches. Dans un saladier, préparez une rapide vinaigrette avec une pincée de sel, du poivre, 1 c.s. de vinaigre balsamique (cf. quantité) et 2 c.s. d'huile d'olive. Réservez les jeunes pousses à côté.",
+    "Chauffez une poêle à feu moyen avec un filet d'huile d’olive. Faites-y revenir* les oignons avec une pincée de sel pendant 5 min à couvert pour les rendre fondants. Ajoutez le sucre (ou miel) et le reste de vinaigre balsamique. Laissez caraméliser 3 min sans couvrir.",
+    "Sur votre plan de travail, coupez les tranches de pain bruschetta en 2 et tartinez de beurre une seule face de chaque demie tranche . Sur la face non beurrée, répartissez la moitié du fromage râpé, les oignons caramélisés et les herbes fraîches. Couvrez avec le reste de fromage puis le pain (face beurrée vers l'extérieur).",
+    "Essuyez rapidement la poêle et chauffez-la à feu doux*. Déposez-y les sandwichs. Faites-les dorer 3 à 4 min de chaque côté en pressant légèrement avec une spatule. Le pain doit être bien croustillant et le fromage totalement fondu à cœur*. Coupez-les en deux.",
+    "Mélangez la mâche dans le saladier avec la vinaigrette. Servez la immédiatement avec les grilled cheese croustillants et chauds dans les assiettes."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T10:43:27Z"
+}

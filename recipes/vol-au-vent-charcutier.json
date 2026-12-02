@@ -1,0 +1,104 @@
+{
+  "id": "vol-au-vent-charcutier",
+  "title": "Vol au vent charcutier",
+  "url": "https://www.ecomiam.com/recettes-recette-vol-vent-charcutier-xml-373-3419.html",
+  "source": "ecomiam.com",
+  "prepTime": 30,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://www.ecomiam.com/images/Image/photo-fiche-site-1000x757-7.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pâtes feuilletées pur beurre décongelées (3h"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "au réfrigérateur)"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "boudins blancs au canard fumé décongelés (24h"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "aiguillettes de canard décongelées (24h"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sauce au foie gras décongelée (3min"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "au micro-onde à 900w)"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "cèpes en morceaux surgelés"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "oignons blancs émincés surgelés"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "vin blanc liquoreux type"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sauterne"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sucre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à 180°C.",
+    "Détaillez les pâtes feuilletées en 8 ronds de taille identique et placez-en 4 sur une plaque allant au four.",
+    "Évidez les 4 autres ronds de pâte feuilletée de leur centre en laissant un bord de 3cm.",
+    "Badigeonnez un peu d’eau au pinceau sur bords des ronds de pâte et disposez chaque cercle de pâte évidé sur un rond de pâte pour coller les 2 parties entre elles.",
+    "Placez votre plaque dans le four sous une grille pour éviter que le feuilletage ne montre trop haut. Laissez cuire pendant 20min.",
+    "Après cuisson, découpez le centre du vol-au-vent pour obtenir une belle cavité. Réservez.",
+    "Préparation de la garniture",
+    "Faites pocher les boudins blancs dans une casserole d’eau fremissante pendant 20min.",
+    "Après cuisson, épluchez-les et détaillez-les en petits morceaux. Réservez.",
+    "Dans une autre casserole, ajoutez les oignons, une pincée de sel, le sucre et le beurre. Couvrir à hauteur avec de l’eau.",
+    "Faites cuire à feu fort jusqu’à évaporation de l’eau de cuisson et poursuivez en mélangeant jusqu’à caramélisation brune. Réservez.",
+    "Ajoutez les aiguillettes de canard coupées en fin morceaux et les cèpes. Faites cuire 10min à feu moyen.",
+    "Ajoutez le vin blanc et faites cuire 1min.",
+    "Ajoutez la sauce foie gras, les boudins blancs et les oignons.",
+    "Faites cuire à feu doux pendant 10min. Rectifiez l’assaisonnement au besoin.",
+    "Maintenez au chaud jusqu’au service."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T10:42:43Z"
+}

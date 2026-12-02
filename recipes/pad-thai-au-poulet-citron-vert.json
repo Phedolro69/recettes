@@ -1,0 +1,93 @@
+{
+  "id": "pad-thai-au-poulet-citron-vert",
+  "title": "Pad Thaï au Poulet & Citron Vert",
+  "url": "https://lescommis.com/recettes/pad-thai-au-poulet-citron-vert/",
+  "source": "lescommis.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://media.lescommis.com/9710_pad_thai_poulet_carotte_r_bo_6fc89383af.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "aiguillettes de poulet"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "nouilles de riz"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "sauce soja salée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pièce citron vert"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "carotte"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "cacahuète"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "nuoc mam"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pièce ail"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "traits huile d'olive"
+    },
+    {
+      "qty": 100,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pièces œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "traits huile neutre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sucre"
+    },
+    {
+      "qty": 2,
+      "unit": "pincée",
+      "name": "sel & poivre"
+    }
+  ],
+  "steps": [
+    "Faites bouillir une casserole d'eau salée pour cuire les nouilles de riz.Épluchez et hachez* l'ail (cf. quantité).Coupez le poulet en cubes.",
+    "Concassez* les cacahuètes.Coupez le citron vert en quartiers (cf. quantité).Ciselez* la coriandre avec les tiges (cf. quantité).Râpez la carotte avec une râpe à gros trous dans un saladier.Assaisonnez les carottes avec un filet* d'huile d'olive, salez et poivrez.",
+    "Chauffez une sauteuse* à feu moyen avec un filet d'huile neutre*.Faites-y cuire le poulet 5 min.Ajoutez l'ail, puis le nuoc-mâm, la sauce soja, le sucre et l'eau (cf. quantités).",
+    "Plongez les nouilles de riz dans l'eau bouillante 3 min.Égouttez les nouilles, ajoutez-les dans la sauteuse, puis cassez l’œuf dedans (cf. quantité). Remuez bien jusqu’à ce que le mélange devienne homogène et presque onctueux.",
+    "Servez bien chaud, parsemé de cacahuètes concassées, de coriandre, de carottes et d’un quart de citron à presser par-dessus."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T10:43:35Z"
+}

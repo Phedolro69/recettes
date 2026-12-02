@@ -1,0 +1,102 @@
+{
+  "id": "paella-revisitee",
+  "title": "Paëlla revisitée",
+  "url": "https://www.ecomiam.com/recettes-recette-paella-revisitee-xml-373-3280.html",
+  "source": "ecomiam.com",
+  "prepTime": 20,
+  "cookTime": 40,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://www.ecomiam.com/images/Image/Recette-Gigot-d-agneau-comme-un-tajine-1.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pensez à faire décongeler préalablement vos produits 24 h dans votre réfrigérateur."
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "cuisses de poulet marinées paprika"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "chorizos à griller"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "gambas françaises crevettes bleues"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "moules de bouchot décortiquées précuites"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "mix poivrons surgelés"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "oignons émincés surgelés"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "ail de france surgelé"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "persil plat surgelé"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "bouillon de légumes décongelé"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "sauce tomate cuisinée décongelée"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "petits pois surgelés"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "riz long"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "épices à paëlla"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile neutre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [],
+  "tags": [],
+  "addedAt": "2026-12-02T10:42:52Z"
+}

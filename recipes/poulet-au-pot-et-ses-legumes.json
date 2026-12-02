@@ -1,0 +1,93 @@
+{
+  "id": "poulet-au-pot-et-ses-legumes",
+  "title": "Poulet au pot et ses légumes",
+  "url": "https://www.ecomiam.com/recettes-recette-poulet-pot-ses-legumes-xml-373-3412.html",
+  "source": "ecomiam.com",
+  "prepTime": 10,
+  "cookTime": 70,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://www.ecomiam.com/images/Image/photo-fiche-site-1000x757-2-1.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poulet jaune décongelé"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "oignons blancs émincés surgelés"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "ail surgelée"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "carottes en rondelles surgelées"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "poireaux surgelés"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "fonds d’artichauts de bretagne surgelés"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "châtaignes surgelées"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre décongelé"
+    },
+    {
+      "qty": 3,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "clous de girofle"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Dans un grand faitout, faites dorer le beurre.",
+    "Ajoutez la volaille, le laurier, les oignons, l’ail, le thym, les clous de girofle,",
+    "le poivre et le sel.",
+    "Couvrez d’eau froide et mettez en cuisson à feu fort jusqu’à frémissement.",
+    "Baissez ensuite le feu et poursuivez la cuisson à feu moyen pendant 1h.",
+    "Ajoutez les légumes et poursuivez la cuisson à feu moyen pendant 1h supplémentaire.",
+    "En fin de cuisson, la volaille doit presque s’effilocher.",
+    "Retirez la viande du bouillon de cuisson et dressez-la dans un plat de service.",
+    "Filtrez le bouillon et réservez les légumes dans un saladier de service.",
+    "Récupérer 30cl du bouillon et versez-le dans une casserole. Faites-le réduire d’un tiers et ajouter le beurre tout en fouettant énergiquement."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T10:42:40Z"
+}

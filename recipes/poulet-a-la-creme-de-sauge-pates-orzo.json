@@ -1,0 +1,68 @@
+{
+  "id": "poulet-a-la-creme-de-sauge-pates-orzo",
+  "title": "Poulet à la Crème de Sauge & Pâtes Orzo",
+  "url": "https://lescommis.com/recettes/poulet-a-la-creme-de-sauge-orzo/",
+  "source": "lescommis.com",
+  "prepTime": 25,
+  "cookTime": null,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://media.lescommis.com/9728_poulet_sauge_orzo_pleurotes_r_bo_1aafd7e14b.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "aiguillettes de poulet"
+    },
+    {
+      "qty": 160,
+      "unit": "g",
+      "name": "pleurotes"
+    },
+    {
+      "qty": 200,
+      "unit": "ml",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "orzo semi-complet"
+    },
+    {
+      "qty": 4,
+      "unit": "tige",
+      "name": "sauge fraîche"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "parmesan râpé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pièce oignon jaune"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "traits huile d'olive"
+    },
+    {
+      "qty": 2,
+      "unit": "pincée",
+      "name": "sel & poivre"
+    }
+  ],
+  "steps": [
+    "Faites bouillir une casserole d'eau salée pour cuire les pâtes orzo. Effeuillez* la sauge (cf. quantité) puis émincez-la*. Coupez la courgette en 2 puis en biseaux*. Épluchez et émincez l'oignon (cf. quantité).",
+    "Chauffez une grande poêle à feu moyen avec un filet* d'huile d'olive.Faites-y revenir l'oignon 2 min.Ajoutez ensuite la courgette et la sauge.Laissez cuire 3 min en remuant.",
+    "Plongez les pâtes orzo dans l'eau bouillante le temps indiqué sur le paquet.Dans la poêle, ajoutez les aiguillettes de poulet et faites-les cuire 3 min par face.Salez et poivrez-les. Elles doivent bien dorer et être chaudes à cœur*.",
+    "Une fois le poulet doré et bien chaud, versez la crème (cf. quantité) et portez à petite ébullition.Ajoutez le parmesan râpé, remuez bien le tout et laissez frémir* pendant 1 min.",
+    "Goûtez et égouttez les pâtes puis arrosez-les d'un filet d'huile d'olive.Servez-les avec le poulet aux courgettes et régalez-vous !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T10:43:23Z"
+}
