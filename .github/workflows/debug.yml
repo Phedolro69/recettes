@@ -1,0 +1,19 @@
+name: Debug (temporaire)
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        required: true
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          URL: ${{ github.event.inputs.url }}
+        run: |
+          curl -sL -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36" "$URL" -o page.html
+          wc -c page.html
+          echo "== ld+json"; grep -o 'application/ld+json[^>]*>.\{0,1500\}' page.html | head -5
+          echo "== itemprop"; grep -o 'itemprop="[^"]*"' page.html | sort | uniq -c | head -30
+          echo "== ingredients context"; grep -n -i -o '.\{0,300\}ingr[ée]dients.\{0,1500\}' page.html | head -4
+          echo "== links"; grep -o 'href="[^"]*"' page.html | grep -i 'recipe\|recette' | sort -u | head -40
