@@ -134,19 +134,31 @@ def parse_ingredient(raw: str) -> dict:
     return {"qty": qty, "unit": unit, "name": (s or text_of(raw)).lower()}
 
 
-def guess_category(text: str) -> str:
+def clean_title(title: str) -> str:
+    t = re.sub(r"^(recette\s*[-:–]\s*|recette de\s+)", "", text_of(title), flags=re.I).strip()
+    return t[:1].upper() + t[1:]
+
+
+def guess_category(text: str, title: str = "") -> str:
+    """Devine le type. `text` peut contenir la catégorie du site ; `title` est le nom de la recette."""
     t = (text or "").lower()
+    name = (title or text or "").lower()
+    direct = [(r"\bdessert", "dessert"), (r"\bentr[ée]e|ap[ée]ritif", "entrée"), (r"\bsoupe|velout", "soupe"),
+              (r"accompagnement", "accompagnement"), (r"petit[- ]d[ée]j|brunch", "petit-déjeuner"),
+              (r"plat principal|plat\b", "plat")]
+    for rx, cat in direct:
+        if re.search(rx, t.replace(name, "")):
+            return cat
     rules = [
-        (r"dessert|g[aâ]teau|tarte (aux|au) (pomme|fraise|citron|chocolat|poire)|cookie|mousse au|tiramisu|brownie|crumble|sucr", "dessert"),
-        (r"salade", "salade"),
         (r"soupe|velout|potage|gaspacho", "soupe"),
-        (r"entr[ée]e|ap[ée]ritif|verrine|starter", "entrée"),
-        (r"accompagnement|garniture", "accompagnement"),
-        (r"petit[- ]d[ée]j|brunch|breakfast|granola|pancake", "petit-déjeuner"),
-        (r"boisson|cocktail|smoothie", "boisson"),
+        (r"verrine|carpaccio|foie gras|pickles|tartinade|rillettes|toast", "entrée"),
+        (r"g[aâ]teau|tiramisu|brownie|crumble|cookie|mousse au chocolat|glac[ée]s\b|cr[eê]pes?\b|tarte (aux|au) (pommes?|fraises?|citron|chocolat|poires?)|muffin|cake au citron|panna cotta|fondant au chocolat|compote", "dessert"),
+        (r"^salade", "salade"),
+        (r"petit[- ]d[ée]j|granola|pancake|porridge", "petit-déjeuner"),
+        (r"cocktail|smoothie|limonade", "boisson"),
     ]
     for rx, cat in rules:
-        if re.search(rx, t):
+        if re.search(rx, name):
             return cat
     return "plat"
 
@@ -224,7 +236,7 @@ def from_jsonld(ld: dict, url: str) -> dict:
     if isinstance(keywords, str):
         keywords = keywords.split(",")
     tags = [k.strip().lower() for k in keywords if isinstance(k, str) and 0 < len(k.strip()) < 24][:6]
-    cat_text = " ".join(str(x) for x in [ld.get("recipeCategory"), ld.get("name"), ld.get("keywords")] if x)
+    cat_text = " ".join(str(x) for x in [ld.get("recipeCategory"), ld.get("name")] if x)
     return {
         "title": text_of(ld.get("name")),
         "prepTime": iso_minutes(ld.get("prepTime")),
@@ -232,7 +244,7 @@ def from_jsonld(ld: dict, url: str) -> dict:
         "totalTime": iso_minutes(ld.get("totalTime")),
         "servings": servings,
         "image": image_from(ld.get("image")),
-        "category": guess_category(cat_text),
+        "category": guess_category(cat_text, clean_title(ld.get("name"))),
         "ingredients": [parse_ingredient(i) for i in (ld.get("recipeIngredient") or ld.get("ingredients") or []) if text_of(i)],
         "steps": steps_from(ld.get("recipeInstructions")),
         "tags": tags,
@@ -260,7 +272,7 @@ def from_microdata(soup: BeautifulSoup) -> dict | None:
     return {
         "title": text_of(title), "prepTime": iso_minutes(prop("prepTime")), "cookTime": iso_minutes(prop("cookTime")),
         "totalTime": iso_minutes(prop("totalTime")), "servings": int(m.group()) if m else None, "image": "",
-        "category": guess_category(" ".join(filter(None, [prop("recipeCategory"), title]))),
+        "category": guess_category(" ".join(filter(None, [prop("recipeCategory"), title])), clean_title(title)),
         "ingredients": [parse_ingredient(i) for i in ingredients if text_of(i)],
         "steps": [s for s in steps if s], "tags": [],
     }
@@ -358,7 +370,7 @@ def from_headings(soup: BeautifulSoup) -> dict | None:
         "totalTime": find_minutes(page, r"(?:temps total|total)"),
         "servings": int(serv.group(1)) if serv and 0 < int(serv.group(1)) < 30 else None,
         "image": (img.get("content") if img and str(img.get("content", "")).startswith("https://") else ""),
-        "category": guess_category(title), "ingredients": [parse_ingredient(i) for i in ingredients],
+        "category": guess_category(clean_title(title), clean_title(title)), "ingredients": [parse_ingredient(i) for i in ingredients],
         "steps": steps, "tags": [],
     }
 
@@ -425,6 +437,7 @@ def existing() -> dict[str, dict]:
 
 
 def save(recipe: dict, url: str, known: dict[str, dict]) -> tuple[str, bool]:
+    recipe["title"] = clean_title(recipe["title"])
     by_url = {r.get("url"): k for k, r in known.items()}
     rid = by_url.get(url)
     created = rid is None
@@ -435,8 +448,6 @@ def save(recipe: dict, url: str, known: dict[str, dict]) -> tuple[str, bool]:
             rid = f"{slugify(recipe['title'])}-{n}"
             n += 1
     method = recipe.pop("_method", "")
-    recipe["title"] = re.sub(r"^(recette\s*[-:–]\s*|recette de\s+)", "", recipe["title"], flags=re.I).strip()
-    recipe["title"] = recipe["title"][:1].upper() + recipe["title"][1:]
     for k in ("prepTime", "cookTime", "totalTime"):
         if recipe.get(k) is not None and not (0 < recipe[k] <= 24 * 60):
             recipe[k] = None
@@ -446,7 +457,6 @@ def save(recipe: dict, url: str, known: dict[str, dict]) -> tuple[str, bool]:
         data["addedAt"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     else:
         data["addedAt"] = known[rid].get("addedAt")
-        data["category"] = known[rid].get("category", data["category"])  # garde une correction manuelle
     (RECIPES_DIR / f"{rid}.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     known[rid] = data
     print(f"  ✓ {data['title']} ({method})")
