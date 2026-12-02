@@ -35,7 +35,9 @@ REPORT = ROOT / "import-report.md"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/124.0 Safari/537.36")
 CATS = ["entrée", "salade", "soupe", "plat", "accompagnement", "dessert", "petit-déjeuner", "boisson"]
-MAX_FOLLOW = 60  # liens suivis au maximum depuis une page de liste
+MAX_FOLLOW = int(os.environ.get("MAX_FOLLOW", "60"))  # liens suivis au maximum depuis une page de liste
+MAX_SITE = int(os.environ.get("MAX_SITE", "400"))  # pages lues au maximum quand on parcourt un site entier
+RECIPE_PATH = re.compile(r"recett|recipe|/r/|cuisine|plat|dessert", re.I)
 
 session = requests.Session()
 session.headers.update({"User-Agent": UA, "Accept-Language": "fr-FR,fr;q=0.9"})
@@ -93,7 +95,7 @@ UNITS = [
     (r"pinc[ée]es?", "pincée"), (r"gousses?", "gousse"), (r"tranches?", "tranche"), (r"bo[îi]tes?", "boîte"),
     (r"sachets?", "sachet"), (r"bottes?", "botte"), (r"brins?", "brin"), (r"branches?", "branche"),
     (r"feuilles?", "feuille"), (r"pots?", "pot"), (r"verres?", "verre"), (r"tasses?", "tasse"),
-    (r"poign[ée]es?", "poignée"), (r"morceaux?", "morceau"), (r"tiges?", "tige"),
+    (r"poign[ée]es?", "poignée"), (r"morceaux?", "morceau"), (r"tiges?", "tige"), (r"pi[èe]ces?", "pièce"), (r"traits?", "trait"),
 ]
 UNIT_RX = re.compile(r"^(" + "|".join(p for p, _ in UNITS) + r")(?=\s|$|\.)\.?\s*", re.I)
 LOOKS_LIKE_INGREDIENT = re.compile(r"^\s*[\d½¼¾⅓⅔]|\b(g|kg|ml|cl|l|c\.|cuill|pinc|gousse|tranche|sachet)\b", re.I)
@@ -161,6 +163,49 @@ def guess_category(text: str, title: str = "") -> str:
         if re.search(rx, name):
             return cat
     return "plat"
+
+
+# ------------------------------------------------------------ végé / vegan
+def _norm(t: str) -> str:
+    t = (t or "").lower().replace("œ", "oe").replace("æ", "ae").replace("’", "'")
+    t = unicodedata.normalize("NFD", t)
+    return "".join(c for c in t if unicodedata.category(c) != "Mn")
+
+
+MEAT_FISH = re.compile(r"\b(" + "|".join([
+    r"poulets?", r"volailles?", r"b(oe)?ufs?", r"porcs?", r"veaux?", r"agneaux?", r"moutons?", r"canards?", r"dindes?",
+    r"lapins?", r"chapons?", r"pintades?", r"cailles?", r"jambons?", r"lardons?", r"lards?", r"bacon", r"pancetta",
+    r"coppa", r"speck", r"saucisses?", r"saucissons?", r"chorizos?", r"merguez", r"diots?", r"andouilles?", r"boudins?",
+    r"viandes?", r"steaks?", r"escalopes?", r"magrets?", r"foie gras", r"gesiers?", r"rillettes", r"pates? de campagne",
+    r"chair a saucisse", r"egrene", r"kefta", r"cordon bleu", r"filet mignon", r"salami", r"pepperoni", r"knacks?",
+    r"poissons?", r"saumons?", r"thons?", r"cabillauds?", r"truites?", r"lottes?", r"colins?", r"merlus?", r"sardines?",
+    r"anchois", r"crevettes?", r"gambas", r"moules?", r"saint[- ]jacques", r"noix de st", r"poulpes?", r"calamars?",
+    r"encornets?", r"seiches?", r"crabes?", r"homards?", r"langoustines?", r"mulets?", r"dorades?", r"maquereaux?",
+    r"harengs?", r"surimi", r"bars?", r"haddock", r"eglefin", r"lieu", r"tilapia", r"huitres?", r"bulots?", r"coques?",
+    r"nuoc[- ]?mam", r"sauce (de )?poisson", r"gelatine", r"fond de veau", r"bouillon de (volaille|poule|boeuf|viande)",
+    r"bisque", r"oeufs? de lump", r"tarama",
+]) + r")\b")
+VEGAN_OK = re.compile(r"(lait|creme|beurre|yaourt|fromage)s? (de |d'|vegeta|végéta|de soja|d'amande|d'avoine|de coco|de riz|de cacahuete|de cajou)|lait de coco|creme de coco|beurre de cacahuete|creme de marrons?|beurre vegetal|creme vegetale|lait vegetal")
+ANIMAL = re.compile(r"\b(" + "|".join([
+    r"oeufs?", r"jaunes? d'oeufs?", r"blancs? d'oeufs?", r"lait", r"laits", r"beurre", r"creme", r"cremes", r"chantilly",
+    r"fromages?", r"emmental", r"comte", r"parmesan", r"parmigiano", r"grana padano", r"mozzarella", r"burrata", r"feta",
+    r"chevre", r"reblochon", r"cheddar", r"ricotta", r"mascarpone", r"gruyere", r"raclette", r"camembert", r"brie",
+    r"roquefort", r"gorgonzola", r"tomme", r"cantal", r"halloumi", r"pecorino", r"st moret", r"boursin", r"kiri",
+    r"yaourts?", r"skyr", r"faisselle", r"petits? suisses?", r"miel", r"ghee", r"glace", r"mayonnaise", r"brioches?",
+    r"biscuits? a la cuillere", r"crepes?", r"pesto", r"lait concentre", r"sauce beurre blanc", r"bechamel", r"quenelles?",
+]) + r")\b")
+
+
+def diet_of(recipe: dict) -> str:
+    """'vegan', 'vegetarien' ou '' d'après les ingrédients (et les indications du site)."""
+    names = [_norm(i.get("name", "")) for i in recipe.get("ingredients") or []]
+    if not names:
+        return ""
+    text = " | ".join(names) + " | " + _norm(recipe.get("title", ""))
+    if MEAT_FISH.search(text):
+        return ""
+    animal = [n for n in names if ANIMAL.search(VEGAN_OK.sub(" ", n))]
+    return "vegetarien" if animal else "vegan"
 
 
 # ---------------------------------------------------------------- extraction
@@ -400,27 +445,60 @@ def recipe_links(html: str, base: str) -> list[str]:
         p = urlparse(u)
         if p.netloc != host or u == clean_url(base) or u in seen:
             continue
-        if not re.search(r"recett|recipe|/posts?/", p.path, re.I):
+        if not re.search(r"recett|recipe|/posts?/|-r\d+\.htm", p.path, re.I):
             continue
         if re.search(r"/(categor|tag|page|auteur|author|search|recherche)", p.path, re.I) or p.path.rstrip("/").endswith(("recettes", "recipes")):
             continue
         seen.add(u)
         out.append(u)
     # d'abord les liens qui ressemblent le plus à une fiche recette
-    likely = re.compile(r"recette-|/recettes?/[^/]+/?$|/recipes?/[^/]+", re.I)
+    likely = re.compile(r"recette[-_]|/recettes?/[^/]+/?$|/recipes?/[^/]+|-r\d+\.htm", re.I)
     return sorted(out, key=lambda u: 0 if likely.search(urlparse(u).path) else 1)
 
 
-def fetch(url: str) -> str | None:
+def sitemap_urls(start: str) -> list[str]:
+    """Toutes les pages listées dans le plan du site (sitemap), en privilégiant les recettes."""
+    p = urlparse(start)
+    root = f"{p.scheme}://{p.netloc}"
+    maps: list[str] = []
+    robots = fetch(root + "/robots.txt", quiet=True) or ""
+    maps += re.findall(r"(?im)^\s*sitemap:\s*(\S+)", robots)
+    maps += [root + "/sitemap.xml", root + "/sitemap_index.xml", root + "/wp-sitemap.xml"]
+    pages: list[str] = []
+    seen: set[str] = set()
+    while maps and len(seen) < 60:
+        sm = maps.pop(0)
+        if sm in seen:
+            continue
+        seen.add(sm)
+        xml = fetch(sm, quiet=True)
+        if not xml:
+            continue
+        for loc in re.findall(r"<loc>\s*(?:<!\[CDATA\[)?([^<\]]+)", xml):
+            loc = loc.strip().replace("&amp;", "&")
+            if re.search(r"\.xml(\.gz)?(\?|$)", loc):
+                # sous-plan : on garde ceux des recettes / articles, pas les images ni les auteurs
+                if not re.search(r"image|video|author|auteur|tag|categor|taxonom|attachment", loc, re.I):
+                    (maps.insert(0, loc) if re.search(r"recett|recipe", loc, re.I) else maps.append(loc))
+            elif urlparse(loc).netloc == p.netloc:
+                pages.append(clean_url(loc))
+    pages = list(dict.fromkeys(pages))
+    likely = [u for u in pages if re.search(r"recett|recipe", urlparse(u).path, re.I)]
+    return likely if len(likely) >= 5 else pages
+
+
+def fetch(url: str, quiet: bool = False) -> str | None:
     try:
         r = session.get(url, timeout=25)
         if r.status_code != 200:
-            print(f"  ! {url} : HTTP {r.status_code}")
+            if not quiet:
+                print(f"  ! {url} : HTTP {r.status_code}")
             return None
         r.encoding = r.apparent_encoding if not r.encoding or r.encoding.lower() == "iso-8859-1" else r.encoding
         return r.text
     except requests.RequestException as e:
-        print(f"  ! {url} : {e}")
+        if not quiet:
+            print(f"  ! {url} : {e}")
         return None
 
 
@@ -466,37 +544,59 @@ def save(recipe: dict, url: str, known: dict[str, dict]) -> tuple[str, bool]:
 def build() -> int:
     recipes = sorted(existing().values(), key=lambda r: r.get("title", "").lower())
     recipes = [r for r in recipes if r.get("title")]
+    for r in recipes:
+        r["diet"] = r["dietManual"] if r.get("dietManual") in ("vegan", "vegetarien", "") else diet_of(r)
     OUTPUT.write_text(json.dumps(recipes, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     return len(recipes)
 
 
 # --------------------------------------------------------------------- main
+def import_many(links: list[str], known: dict[str, dict], lines: list[str], skip_known: bool) -> int:
+    got = 0
+    have = {r.get("url") for r in known.values()}
+    for n, link in enumerate(links, 1):
+        if skip_known and link in have:
+            continue
+        time.sleep(0.4)
+        sub = fetch(link)
+        r = extract(sub) if sub else None
+        if r:
+            _, created = save(r, link, known)
+            got += 1
+            lines.append(f"- {'✅' if created else '🔄'} [{r['title']}]({link})")
+        if n % 50 == 0:
+            print(f"  … {n}/{len(links)} pages lues, {got} recettes")
+    return got
+
+
 def run(urls: list[str]) -> list[str]:
     known = existing()
     lines: list[str] = []
     for start in urls:
         start = clean_url(start)
         print(f"→ {start}")
-        html = fetch(start)
-        if html is None:
-            lines.append(f"- ❌ {start} : page inaccessible")
-            continue
-        r = extract(html)
-        if r:
-            _, created = save(r, start, known)
-            lines.append(f"- {'✅' if created else '🔄'} [{r['title']}]({start}) ({len(r['ingredients'])} ingrédients)")
-            continue
-        links = recipe_links(html, start)[:MAX_FOLLOW]
-        print(f"  page de liste : {len(links)} liens à suivre")
-        got = 0
-        for link in links:
-            time.sleep(0.5)
-            sub = fetch(link)
-            r = extract(sub) if sub else None
+        whole_site = urlparse(start).path in ("", "/")
+        html = None if whole_site else fetch(start)
+        if not whole_site:
+            if html is None:
+                lines.append(f"- ❌ {start} : page inaccessible")
+                continue
+            r = extract(html)
             if r:
-                _, created = save(r, link, known)
-                got += 1
-                lines.append(f"- {'✅' if created else '🔄'} [{r['title']}]({link})")
+                _, created = save(r, start, known)
+                lines.append(f"- {'✅' if created else '🔄'} [{r['title']}]({start}) ({len(r['ingredients'])} ingrédients)")
+                continue
+            links = recipe_links(html, start)[:MAX_FOLLOW]
+            print(f"  page de liste : {len(links)} liens à suivre")
+            got = import_many(links, known, lines, skip_known=False)
+        else:
+            links = sitemap_urls(start)[:MAX_SITE]
+            if not links:
+                home = fetch(start) or ""
+                links = recipe_links(home, start)[:MAX_FOLLOW]
+            print(f"  site entier : {len(links)} pages à lire")
+            got = import_many(links, known, lines, skip_known=True)
+            lines.append(f"- 🌐 {host_of(start)} : {got} recettes importées sur {len(links)} pages lues")
         if not got:
             lines.append(f"- ⚠️ {start} : aucune recette reconnue sur cette page ni dans ses liens")
     return lines
