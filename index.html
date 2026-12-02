@@ -54,6 +54,7 @@ h1 { font-size: 1.9rem; } h2 { font-size: 1.3rem; } h3 { font-size: 1.05rem; }
 .section { display: grid; gap: 16px; padding-top: 20px; }
 .muted { color: var(--muted); }
 .small { font-size: .875rem; }
+a { color: var(--accent); }
 .label { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; }
 
 button, .btn { font: inherit; font-weight: 700; cursor: pointer; border-radius: var(--r); border: 1px solid var(--line); background: var(--surface); color: var(--fg); padding: 8px 14px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
@@ -88,6 +89,10 @@ textarea { min-height: 120px; resize: vertical; }
 .mins.unknown { color: var(--muted); }
 .item .title { font-weight: 700; font-size: 1.05rem; overflow-wrap: anywhere; }
 .item .meta { font-size: .85rem; color: var(--muted); }
+.stars { color: var(--time); font-weight: 700; font-variant-numeric: tabular-nums; }
+.comments { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.comments li { background: var(--sunk); border-radius: var(--r); padding: 10px 14px; }
+.comments p { margin: 4px 0 0; max-width: 65ch; overflow-wrap: anywhere; }
 .tags { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .diet { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; padding: 1px 8px; border-radius: 999px; background: var(--veg-soft); color: var(--veg); }
 .diet.vegan { background: var(--veg); color: var(--veg-fg); }
@@ -167,7 +172,7 @@ const recipes = new Map();
 let loaded = false, loadNote = "";
 let state = { people: 2, slots: [], checked: {}, extras: [] };
 try { const s = JSON.parse(localStorage.getItem("menu-state") || "null"); if (s && Array.isArray(s.slots)) state = { people: s.people || 2, slots: s.slots, checked: s.checked || {}, extras: s.extras || [] }; } catch (e) {}
-const ui = { shown: 60, q: "", cat: "", maxTime: 0, ings: [], diet: "", source: "", sort: "time", plan: { days: 3, perDay: 1, cats: ["plat","salade"], maxTime: 0, start: 1, diet: "" }, servings: {} };
+const ui = { shown: 60, minRating: 0, q: "", cat: "", maxTime: 0, ings: [], diet: "", source: "", sort: "time", plan: { days: 3, perDay: 1, cats: ["plat","salade"], maxTime: 0, start: 1, diet: "" }, servings: {} };
 const DIET = { vegan: "Vegan", vegetarien: "Végétarien" };
 const dietOk = (r, want) => !want || r.diet === want || (want === "vegetarien" && r.diet === "vegan");
 const dietRank = r => r.diet === "vegan" ? 0 : r.diet === "vegetarien" ? 1 : 2;
@@ -266,6 +271,7 @@ function matches(r) {
   if (ui.cat && r.category !== ui.cat) return false;
   if (!dietOk(r, ui.diet)) return false;
   if (ui.source && r.source !== ui.source) return false;
+  if (ui.minRating && !(r.rating && r.rating.value >= ui.minRating)) return false;
   if (ui.maxTime) { const t = totalOf(r); if (!t || t > ui.maxTime) return false; }
   const names = (r.ingredients || []).map(i => i.name).join(" | ");
   for (const ing of ui.ings) if (!names.includes(ing.toLowerCase())) return false;
@@ -278,7 +284,7 @@ function matches(r) {
 
 let lastSig = "";
 function viewList() {
-  const sig = JSON.stringify([ui.q, ui.cat, ui.maxTime, ui.ings, ui.diet, ui.source, ui.sort]);
+  const sig = JSON.stringify([ui.q, ui.cat, ui.maxTime, ui.ings, ui.diet, ui.source, ui.sort, ui.minRating]);
   if (sig !== lastSig) { ui.shown = 60; lastSig = sig; }
   if (!loaded) return h("div", { class: "section" }, h("p", { class: "muted" }, loadNote || "Chargement des recettes…"));
   if (!recipes.size) return h("div", { class: "section" },
@@ -289,7 +295,7 @@ function viewList() {
   const present = CATS.filter(c => [...recipes.values()].some(r => r.category === c));
   const sources = [...new Set([...recipes.values()].map(r => r.source).filter(Boolean))].sort();
   let list = [...recipes.values()].filter(matches);
-  list.sort(ui.sort === "diet" ? (a, b) => dietRank(a) - dietRank(b) || (totalOf(a) || 999) - (totalOf(b) || 999) : ui.sort === "time" ? (a, b) => (totalOf(a) || 999) - (totalOf(b) || 999) : ui.sort === "az" ? (a, b) => a.title.localeCompare(b.title, "fr") : (a, b) => String(b.addedAt).localeCompare(String(a.addedAt)));
+  list.sort(ui.sort === "rating" ? (a, b) => ((b.rating ? b.rating.value - 1 / (1 + b.rating.count) : 0) - (a.rating ? a.rating.value - 1 / (1 + a.rating.count) : 0)) : ui.sort === "diet" ? (a, b) => dietRank(a) - dietRank(b) || (totalOf(a) || 999) - (totalOf(b) || 999) : ui.sort === "time" ? (a, b) => (totalOf(a) || 999) - (totalOf(b) || 999) : ui.sort === "az" ? (a, b) => a.title.localeCompare(b.title, "fr") : (a, b) => String(b.addedAt).localeCompare(String(a.addedAt)));
   const chip = (label, pressed, on, cls) => h("button", { class: "chip " + (cls || ""), "aria-pressed": String(pressed), onclick: on }, label);
   const ingInput = h("input", { id: "ingIn", list: "ingList", placeholder: "Ajouter un ingrédient (ex. tomate)…", autocomplete: "off",
     onkeydown: e => { if (e.key === "Enter") { addIng(e.target.value); } }, onchange: e => { if (allIngredients().includes(e.target.value)) addIng(e.target.value); } });
@@ -299,7 +305,7 @@ function viewList() {
       h("input", { id: "q", class: "grow", type: "search", placeholder: "Chercher une recette, un ingrédient…", value: ui.q,
         oninput: e => { ui.q = e.target.value; render(); } }),
       h("select", { id: "sort", style: "width:auto", "aria-label": "Trier", onchange: e => { ui.sort = e.target.value; render(); } },
-        ...[["time", "Plus rapides d’abord"], ["diet", "Vegan et végé d’abord"], ["recent", "Plus récentes"], ["az", "A → Z"]].map(([v, l]) => h("option", { value: v, selected: ui.sort === v }, l)))),
+        ...[["time", "Plus rapides d’abord"], ["rating", "Mieux notées"], ["diet", "Vegan et végé d’abord"], ["recent", "Plus récentes"], ["az", "A → Z"]].map(([v, l]) => h("option", { value: v, selected: ui.sort === v }, l)))),
     h("div", { class: "filters" },
       h("div", { class: "grp" }, h("span", { class: "label" }, "Type"),
         h("div", { class: "chips" }, chip("Toutes", !ui.cat, () => { ui.cat = ""; render(); }),
@@ -310,9 +316,12 @@ function viewList() {
       h("div", { class: "grp" }, h("span", { class: "label" }, "Temps total"),
         h("div", { class: "chips" }, ...[[0, "Peu importe"], [15, "≤ 15 min"], [30, "≤ 30 min"], [45, "≤ 45 min"], [60, "≤ 1 h"]]
           .map(([v, l]) => chip(l, ui.maxTime === v, () => { ui.maxTime = v; render(); }, "time")))),
+      h("div", { class: "grp" }, h("span", { class: "label" }, "Note"),
+        h("div", { class: "chips" }, ...[[0, "Toutes"], [4, "★ 4 et +"], [4.5, "★ 4,5 et +"]]
+          .map(([v, l]) => chip(l, ui.minRating === v, () => { ui.minRating = v; render(); }, "time")))),
       sources.length > 1 ? h("div", { class: "grp" }, h("span", { class: "label" }, "Site"),
         h("div", { class: "chips" }, chip("Tous", !ui.source, () => { ui.source = ""; render(); }),
-          ...sources.map(src => chip(src, ui.source === src, () => { ui.source = ui.source === src ? "" : src; render(); })))) : null,
+          ...sources.map(src => chip(src + " (" + [...recipes.values()].filter(r => r.source === src).length + ")", ui.source === src, () => { ui.source = ui.source === src ? "" : src; render(); })))) : null,
       h("div", { class: "grp" }, h("span", { class: "label" }, "Avec les ingrédients"),
         ingInput, h("datalist", { id: "ingList" }, ...allIngredients().map(i => h("option", { value: i }))),
         ui.ings.length ? h("div", { class: "chips" }, ...ui.ings.map(i => h("button", { class: "chip", "aria-pressed": "true", "aria-label": "Retirer " + i,
@@ -321,7 +330,7 @@ function viewList() {
     list.length ? h("div", { class: "list" }, ...list.slice(0, ui.shown).map(r => h("a", { class: "item", href: "#r-" + r.id },
       thumb(r),
       h("div", {}, h("div", { class: "tags" }, h("span", { class: "cat" }, r.category || ""), dietBadge(r)), h("div", { class: "title" }, r.title),
-        h("div", { class: "meta" }, [r.prepTime ? "Prépa " + r.prepTime + " min" : null, r.cookTime ? "cuisson " + r.cookTime + " min" : null, (r.ingredients || []).length + " ingrédients", r.source || null].filter(Boolean).join(" · "))),
+        h("div", { class: "meta" }, r.rating ? stars(r.rating, false) : null, r.rating ? " · " : null, [r.prepTime ? "Prépa " + r.prepTime + " min" : null, r.cookTime ? "cuisson " + r.cookTime + " min" : null, (r.ingredients || []).length + " ingrédients", r.source || null].filter(Boolean).join(" · "))),
       h("button", { class: "add-btn", "aria-pressed": String(inMenu(r.id)), title: "Ajouter au menu",
         onclick: e => { e.preventDefault(); toggleMenu(r.id); } }, inMenu(r.id) ? "✓ Menu" : "+ Menu"))))
       : null,
@@ -341,7 +350,8 @@ function viewRecipe(id) {
   return h("div", { class: "section" },
     h("a", { href: "#recettes", class: "small" }, "← Toutes les recettes"),
     h("div", { style: "display:grid;gap:6px" }, h("div", { class: "tags" }, h("span", { class: "cat" }, r.category || ""), dietBadge(r)), h("h1", {}, r.title),
-      link ? h("a", { href: link, target: "_blank", rel: "noopener", class: "small muted" }, "Source : " + (r.source || hostOf(link))) : null),
+      h("div", { class: "row small muted" }, r.rating ? stars(r.rating, true) : null,
+        link ? h("a", { href: link, target: "_blank", rel: "noopener", class: "muted" }, (r.source || hostOf(link)) + " ↗") : null)),
     h("div", { class: "facts" },
       ...[["Total", totalOf(r)], ["Préparation", r.prepTime], ["Cuisson", r.cookTime]].filter(([, v]) => v)
         .map(([l, v]) => h("div", { class: "fact" }, h("span", { class: "label" }, l), h("b", {}, v + " min"))),
@@ -353,6 +363,7 @@ function viewRecipe(id) {
     r.image && safeUrl(r.image) ? h("img", { class: "hero-img", src: safeUrl(r.image), alt: "", loading: "lazy", referrerpolicy: "no-referrer", onerror: e => e.target.remove() }) : null,
     h("div", { class: "row" },
       h("button", { class: inMenu(id) ? "" : "primary", onclick: () => toggleMenu(id) }, inMenu(id) ? "✓ Dans le menu (retirer)" : "Ajouter au menu"),
+      link ? h("a", { class: "btn", href: link, target: "_blank", rel: "noopener" }, "Recette originale ↗") : null,
       h("a", { class: "btn", href: "https://github.com/" + REPO + "/edit/main/recipes/" + encodeURIComponent(id) + ".json", target: "_blank", rel: "noopener" }, "Modifier"),
       h("a", { class: "btn ghost danger", href: "https://github.com/" + REPO + "/delete/main/recipes/" + encodeURIComponent(id) + ".json", target: "_blank", rel: "noopener" }, "Supprimer")),
     h("div", { class: "cols" },
@@ -360,7 +371,22 @@ function viewRecipe(id) {
         h("ul", { class: "ing" }, ...(r.ingredients || []).map(i => h("li", {}, h("span", { class: "q" }, fmtIng(i, factor)), h("span", {}, i.name))))),
       h("div", { style: "display:grid;gap:8px" }, h("h2", {}, "Préparation"),
         (r.steps || []).length ? h("ol", { class: "steps" }, ...r.steps.map(s => h("li", {}, h("span", {}, s))))
-          : h("p", { class: "muted" }, "Pas d’étapes enregistrées.", link ? " Voir la page source." : ""))));
+          : h("p", { class: "muted" }, "Les étapes n’ont pas pu être récupérées. ", link ? h("a", { href: link, target: "_blank", rel: "noopener" }, "Voir les étapes sur " + (r.source || hostOf(link)) + " ↗") : null))),
+    h("div", { style: "display:grid;gap:10px" },
+      h("h2", {}, "Avis"),
+      r.rating ? h("p", { class: "row" }, stars(r.rating, true), h("span", { class: "muted" }, "sur " + (r.source || "le site d’origine"))) : null,
+      (r.comments || []).length ? h("ul", { class: "comments" }, ...r.comments.map(c => h("li", {},
+          h("div", { class: "small muted" }, [c.author || "Anonyme", c.rating ? "★ " + String(c.rating).replace(".", ",") : null, fmtDate(c.date)].filter(Boolean).join(" · ")),
+          h("p", {}, c.text))))
+        : h("p", { class: "muted" }, "Pas de commentaire récupéré. ", link ? h("a", { href: link, target: "_blank", rel: "noopener" }, "Lire les avis sur " + (r.source || hostOf(link)) + " ↗") : null)));
+}
+function fmtDate(d) {
+  if (!/^\d{4}-\d{2}-\d{2}/.test(d || "")) return null;
+  try { return new Date(d.slice(0, 10)).toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric" }); } catch (e) { return null; }
+}
+function stars(rt, withCount) {
+  const v = Math.round(rt.value * 10) / 10;
+  return h("span", { class: "stars", title: v + " sur 5" }, "★ " + String(v).replace(".", ","), withCount && rt.count ? h("span", { class: "muted" }, " (" + rt.count + " avis)") : null);
 }
 
 /* ---------- menu ---------- */

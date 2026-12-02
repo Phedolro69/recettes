@@ -143,6 +143,38 @@ def clean_title(title: str) -> str:
     return t[:1].upper() + t[1:]
 
 
+DESSERT_TITLE = (r"g[aâ]teau|tiramisu|brownie|crumble|cookie|mousse au chocolat|glac[ée]s?\b|cr[eê]pes?\b|muffin|panna cotta|"
+                 r"fondant|moelleux|compote|madeleine|financier|biscuit|sabl[ée]s?\b|clafoutis|\bflan\b|\bcake\b|cheesecake|"
+                 r"macaron|b[uû]che|galette des rois|pudding|riz au lait|[iî]le flottante|profiterole|[ée]clairs?\b|"
+                 r"cr[eè]me (br[uû]l[ée]e|dessert|cuite|catalane|anglaise|p[aâ]tissi[eè]re)|truffes? (au|en|de|v)|confiture|"
+                 r"tartelettes? (aux|au|à la) (fraise|framboise|citron|chocolat|pomme|poire|fruits)|tarte (tatin|aux|au|à la) ?"
+                 r"(pommes?|fraises?|framboises?|citron|chocolat|poires?|abricots?|prunes?|myrtilles?|fruits|sucre|noix|amandine)|"
+                 r"tatin|fraisier|charlotte|bavarois|entremets?|cupcakes?|donuts?|beignets? (sucr|aux pommes|au chocolat)|"
+                 r"sorbet|granit[ée]|mousse (au|aux) (chocolat|citron|fruits|fraises|framboises|mangue)|carrot cake|banana bread|"
+                 r"pain d'[ée]pices?|kouign|far breton|cannel[ée]s?|meringue|pavlova|nougat|caramel|chocolat chaud")
+SAVORY_TITLE = r"sal[ée]e?s?\b|fromage|ch[eè]vre|jambon|lardons?|thon|saumon|l[ée]gumes|courgettes?|tomates?|olives?|poulet|oignons?|chorizo|feta|parmesan|ap[ée]ritif|poivrons?|carottes?|tofu|patates?|brie|burrata|balsamique|[ée]chalotes?|tomato|\bpains?\b(?! d['’][ée]pices| perdu)|\bpitas?\b|\bbao\b"
+
+
+def refine_category(r: dict) -> str:
+    """Corrige le type au moment de reconstruire la liste (titre + ingrédients)."""
+    cat = r.get("category") or "plat"
+    title = (r.get("title") or "").lower()
+    if cat not in ("plat", "accompagnement"):
+        return cat
+    if re.search(r"caf[ée] (frapp|glac|latte)|\blatte\b|chocolat chaud|smoothie|milkshake|limonade|cocktail|th[ée] glac", title):
+        return "boisson"
+    if re.search(DESSERT_TITLE, title) and not re.search(SAVORY_TITLE, title):
+        return "dessert"
+    names = " | ".join(_norm(i.get("name", "")) for i in r.get("ingredients") or [])
+    if re.search(SAVORY_TITLE, title):
+        return cat
+    sweet = re.search(r"\bsucre|cassonade|chocolat|sirop d'erable|vergeoise|miel\b", names)
+    savory = re.search(r"\boignon|\bail\b|echalote|poivre|moutarde|bouillon|soja|curry|cumin|paprika|tomate|poireau|epinard|courgette|champignon|\bolives\b|lardon|parmesan|gruyere|emmental|comte|chevre|feta|mozzarella|burrata|\bbrie\b|balsamique|poivron|tofu", names)
+    if sweet and not savory and not MEAT_FISH.search(names):
+        return "dessert"
+    return cat
+
+
 def guess_category(text: str, title: str = "") -> str:
     """Devine le type. `text` peut contenir la catégorie du site ; `title` est le nom de la recette."""
     t = (text or "").lower()
@@ -157,7 +189,7 @@ def guess_category(text: str, title: str = "") -> str:
         (r"cocktail|smoothie|limonade|mojito|sangria|punch\b", "boisson"),
         (r"soupe|velout|potage|gaspacho", "soupe"),
         (r"verrine|carpaccio|foie gras|pickles|tartinade|rillettes|toast", "entrée"),
-        (r"g[aâ]teau|tiramisu|brownie|crumble|cookie|mousse au chocolat|glac[ée]s\b|cr[eê]pes?\b|tarte (aux|au) (pommes?|fraises?|citron|chocolat|poires?)|muffin|cake au citron|panna cotta|fondant au chocolat|compote", "dessert"),
+        (DESSERT_TITLE, "dessert"),
         (r"^salade", "salade"),
         (r"petit[- ]d[ée]j|granola|pancake|porridge", "petit-déjeuner"),
         (r"cocktail|smoothie|limonade", "boisson"),
@@ -304,7 +336,69 @@ def from_jsonld(ld: dict, url: str) -> dict:
         "ingredients": [parse_ingredient(i) for i in (ld.get("recipeIngredient") or ld.get("ingredients") or []) if text_of(i)],
         "steps": steps_from(ld.get("recipeInstructions")),
         "tags": tags,
+        "rating": rating_from(ld.get("aggregateRating")),
+        "comments": reviews_from(ld.get("review")),
     }
+
+
+def _num(v) -> float | None:
+    try:
+        return float(str(v).replace(",", "."))
+    except (TypeError, ValueError):
+        return None
+
+
+def rating_from(agg) -> dict | None:
+    agg = first(agg) if isinstance(agg, list) else agg
+    if not isinstance(agg, dict):
+        return None
+    value, best = _num(agg.get("ratingValue")), _num(agg.get("bestRating")) or 5
+    count = _num(agg.get("ratingCount")) or _num(agg.get("reviewCount")) or 0
+    if value is None or value <= 0 or count <= 0:
+        return None
+    if best and best != 5:
+        value = value * 5 / best
+    return {"value": round(value, 1), "count": int(count)}
+
+
+def short(t: str, n: int = 600) -> str:
+    t = text_of(t)
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + "…"
+
+
+def reviews_from(reviews) -> list[dict]:
+    out = []
+    for rv in reviews if isinstance(reviews, list) else [reviews] if isinstance(reviews, dict) else []:
+        if not isinstance(rv, dict):
+            continue
+        body = short(rv.get("reviewBody") or rv.get("description") or "")
+        if not body:
+            continue
+        author = rv.get("author")
+        if isinstance(author, list):
+            author = first(author)
+        author = text_of(author.get("name") if isinstance(author, dict) else author)
+        rr = rv.get("reviewRating")
+        stars = _num(rr.get("ratingValue")) if isinstance(rr, dict) else None
+        out.append({"author": author[:60], "text": body, "rating": stars, "date": str(rv.get("datePublished") or "")[:10]})
+    return out[:8]
+
+
+def comments_from_html(soup: BeautifulSoup) -> list[dict]:
+    """Commentaires visibles sur la page (WordPress et thèmes proches)."""
+    out = []
+    for c in soup.select("li.comment, article.comment-body, div.comment-body, .wprm-comment")[:30]:
+        body = c.select_one(".comment-content, .comment-text, .wprm-comment-text")
+        if not body:
+            continue
+        text = short(body.get_text(" ", strip=True))
+        if not text or any(o["text"] == text for o in out):
+            continue
+        a = c.select_one(".fn, .comment-author, .wprm-comment-author")
+        d = c.select_one("time")
+        out.append({"author": text_of(a.get_text(" ", strip=True) if a else "")[:60], "text": text, "rating": None,
+                    "date": (d.get("datetime") or "")[:10] if d else ""})
+    return out[:8]
 
 
 def from_microdata(soup: BeautifulSoup) -> dict | None:
@@ -434,17 +528,27 @@ def from_headings(soup: BeautifulSoup) -> dict | None:
 def extract(html: str) -> dict | None:
     soup = BeautifulSoup(html, "html.parser")
     ld = find_jsonld_recipe(soup)
+    found = None
     if ld:
         r = from_jsonld(ld, "")
         if r["title"] and r["ingredients"]:
             r["_method"] = "JSON-LD"
-            return r
-    for fn, label in ((from_microdata, "microdonnées"), (from_headings, "titres de la page")):
-        r = fn(soup)
-        if r and r["title"]:
-            r["_method"] = label
-            return r
-    return None
+            found = r
+    if not found:
+        for fn, label in ((from_microdata, "microdonnées"), (from_headings, "titres de la page")):
+            r = fn(soup)
+            if r and r["title"]:
+                r["_method"] = label
+                found = r
+                break
+    if not found:
+        return None
+    if not found.get("steps"):  # étapes absentes des données : on les cherche dans la page
+        found["steps"] = section_after(soup, r"(pr[ée]paration|[ée]tapes?|instructions?|d[ée]roul[ée]|r[ée]alisation|la recette)\b")
+    if not found.get("comments"):
+        found["comments"] = comments_from_html(soup)
+    found.setdefault("rating", None)
+    return found
 
 
 def recipe_links(html: str, base: str) -> list[str]:
@@ -558,6 +662,7 @@ def build() -> int:
     recipes = sorted(existing().values(), key=lambda r: r.get("title", "").lower())
     recipes = [r for r in recipes if r.get("title")]
     for r in recipes:
+        r["category"] = r["categoryManual"] if r.get("categoryManual") in CATS else refine_category(r)
         r["diet"] = r["dietManual"] if r.get("dietManual") in ("vegan", "vegetarien", "") else diet_of(r)
         r["title"] = clean_title(r["title"])
     OUTPUT.write_text(json.dumps(recipes, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
@@ -617,7 +722,33 @@ def run(urls: list[str]) -> list[str]:
     return lines
 
 
+def refresh(host: str) -> list[str]:
+    """Relit les pages des recettes déjà importées (toutes, ou celles d'un site) pour compléter leurs données."""
+    known = existing()
+    urls = [r["url"] for r in known.values() if r.get("url") and (host in ("", "tout") or host_of(r["url"]) == host)]
+    print(f"→ rafraîchissement de {len(urls)} recettes")
+    lines: list[str] = []
+    ok = 0
+    for n, u in enumerate(urls, 1):
+        time.sleep(0.3)
+        html = fetch(u)
+        r = extract(html) if html else None
+        if r:
+            save(r, u, known)
+            ok += 1
+        if n % 100 == 0:
+            print(f"  … {n}/{len(urls)}")
+    lines.append(f"- 🔄 {ok} recettes mises à jour sur {len(urls)}")
+    return lines
+
+
 def main(argv: list[str]) -> int:
+    if os.environ.get("RAFRAICHIR"):
+        lines = refresh(os.environ["RAFRAICHIR"].strip().removeprefix("www."))
+        total = build()
+        REPORT.write_text("\n".join(lines) + f"\n\nLe site compte maintenant **{total} recettes**.\n", encoding="utf-8")
+        print(REPORT.read_text(encoding="utf-8"))
+        return 0
     if argv[:1] == ["--build"]:
         print(f"recettes.json : {build()} recettes")
         return 0
