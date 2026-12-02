@@ -35,7 +35,7 @@ REPORT = ROOT / "import-report.md"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/124.0 Safari/537.36")
 CATS = ["entrée", "salade", "soupe", "plat", "accompagnement", "dessert", "petit-déjeuner", "boisson"]
-MAX_FOLLOW = 40  # liens suivis au maximum depuis une page de liste
+MAX_FOLLOW = 60  # liens suivis au maximum depuis une page de liste
 
 session = requests.Session()
 session.headers.update({"User-Agent": UA, "Accept-Language": "fr-FR,fr;q=0.9"})
@@ -54,7 +54,8 @@ def host_of(url: str) -> str:
 
 
 def slugify(text: str) -> str:
-    t = unicodedata.normalize("NFD", text.lower())
+    t = text.lower().replace("œ", "oe").replace("æ", "ae")
+    t = unicodedata.normalize("NFD", t)
     t = "".join(c for c in t if unicodedata.category(c) != "Mn")
     t = re.sub(r"[^a-z0-9]+", "-", t).strip("-")
     return t[:60] or "recette"
@@ -87,14 +88,15 @@ def iso_minutes(value) -> int | None:
 UNITS = [
     (r"kg|kilos?|kilogrammes?", "kg"), (r"g|gr|grammes?", "g"), (r"mg", "mg"),
     (r"l|litres?", "l"), (r"cl", "cl"), (r"dl", "dl"), (r"ml", "ml"),
-    (r"c\.?\s?à\.?\s?s\.?|cas|càs|cs|cuill?[èe]res?\s+à\s+soupe|c\.\s?à\s?soupe|cuil\.?\s?à\s?soupe", "c. à soupe"),
-    (r"c\.?\s?à\.?\s?c\.?|cac|càc|cc|cuill?[èe]res?\s+à\s+caf[ée]|c\.\s?à\s?caf[ée]|cuil\.?\s?à\s?caf[ée]", "c. à café"),
+    (r"c\.\s?s\.?|c\.?\s?à\.?\s?s\.?|cas|càs|cs|cuill?[èe]res?\s+à\s+soupe|c\.\s?à\s?soupe|cuil\.?\s?à\s?soupe", "c. à soupe"),
+    (r"c\.\s?c\.?|c\.?\s?à\.?\s?c\.?|cac|càc|cc|cuill?[èe]res?\s+à\s+caf[ée]|c\.\s?à\s?caf[ée]|cuil\.?\s?à\s?caf[ée]", "c. à café"),
     (r"pinc[ée]es?", "pincée"), (r"gousses?", "gousse"), (r"tranches?", "tranche"), (r"bo[îi]tes?", "boîte"),
     (r"sachets?", "sachet"), (r"bottes?", "botte"), (r"brins?", "brin"), (r"branches?", "branche"),
     (r"feuilles?", "feuille"), (r"pots?", "pot"), (r"verres?", "verre"), (r"tasses?", "tasse"),
     (r"poign[ée]es?", "poignée"), (r"morceaux?", "morceau"), (r"tiges?", "tige"),
 ]
 UNIT_RX = re.compile(r"^(" + "|".join(p for p, _ in UNITS) + r")(?=\s|$|\.)\.?\s*", re.I)
+LOOKS_LIKE_INGREDIENT = re.compile(r"^\s*[\d½¼¾⅓⅔]|\b(g|kg|ml|cl|l|c\.|cuill|pinc|gousse|tranche|sachet)\b", re.I)
 FRAC = {"½": 0.5, "¼": 0.25, "¾": 0.75, "⅓": 1 / 3, "⅔": 2 / 3}
 QTY_RX = re.compile(r"^(\d+\s?[½¼¾⅓⅔]|[½¼¾⅓⅔]|\d+/\d+|\d+(?:[.,]\d+)?)(?:\s?(?:à|-)\s?\d+(?:[.,]\d+)?)?\s*")
 
@@ -128,6 +130,7 @@ def parse_ingredient(raw: str) -> dict:
     s = re.sub(r"^(de |d'|d’|du |des )", "", s.strip(), flags=re.I).strip()
     if qty is not None and qty == int(qty):
         qty = int(qty)
+    s = re.sub(r"\s*\([^)]*\)", "", s).strip(" ,")
     return {"qty": qty, "unit": unit, "name": (s or text_of(raw)).lower()}
 
 
@@ -263,42 +266,100 @@ def from_microdata(soup: BeautifulSoup) -> dict | None:
     }
 
 
-def list_after_heading(soup: BeautifulSoup, pattern: str) -> list[str]:
+HEADING_TAGS = ["h1", "h2", "h3", "h4", "h5"]
+
+
+def clean_heading(txt: str) -> str:
+    return re.sub(r"^[^A-Za-zÀ-ÿ]+", "", txt or "").strip()
+
+
+def section_lines(heading) -> list[str]:
+    """Lignes (li, ou paragraphes coupés aux <br> et puces) jusqu'au titre suivant."""
+    import copy
+    lines: list[str] = []
+    level = heading.name if heading.name in HEADING_TAGS else None
+    for n, el in enumerate(heading.find_all_next()):
+        if n > 3000 or len(lines) > 80:
+            break
+        if el.name in HEADING_TAGS and clean_heading(el.get_text(" ", strip=True)):
+            if level is None or el.name <= level or el.name in ("h1", "h2", "h3"):
+                break
+        if el.find_parent(["nav", "header", "footer"]):
+            continue
+        if el.name == "li":
+            lines.append(el.get_text(" ", strip=True))
+        elif el.name == "p" and not el.find_parent("li"):
+            c = copy.copy(el)
+            for br in c.find_all("br"):
+                br.replace_with("\n")
+            for part in re.split(r"\n|•", c.get_text("")):
+                lines.append(part)
+    merged: list[str] = []
+    for line in lines:
+        line = re.sub(r"\s+", " ", line).strip(" -–*·•\t")
+        if merged and line[:1].islower() and not LOOKS_LIKE_INGREDIENT.search(line):
+            merged[-1] += " " + line  # suite d'une phrase coupée par un <br>
+        else:
+            merged.append(line)
+    out, seen = [], set()
+    for line in merged:
+        line = re.sub(r"\s+", " ", line).strip(" -–*·•\t")
+        if not line or line.startswith(">") or len(line) > 600 or line in seen:
+            continue
+        seen.add(line)
+        out.append(line)
+    return out
+
+
+def section_after(soup: BeautifulSoup, pattern: str, need_qty: bool = False) -> list[str]:
     rx = re.compile(pattern, re.I)
-    for heading in soup.find_all(["h1", "h2", "h3", "h4", "strong", "p", "div", "span"]):
-        if heading.find(["ul", "ol"]):
+    for heading in soup.find_all(HEADING_TAGS + ["strong", "p", "div", "span"]):
+        if heading.find(["ul", "ol", "p", "div"]):
             continue
-        txt = heading.get_text(" ", strip=True)
-        if not txt or len(txt) > 40 or not rx.search(txt):
+        txt = clean_heading(heading.get_text(" ", strip=True))
+        if not txt or len(txt) > 40 or not rx.match(txt) or heading.find_parent(["nav", "header", "footer"]):
             continue
-        nxt = heading.find_next(["ul", "ol"])
-        if nxt:
-            items = [li.get_text(" ", strip=True) for li in nxt.find_all("li")]
-            items = [i for i in items if 1 < len(i) < 400]
-            if len(items) >= 2:
-                return items
+        items = [i for i in section_lines(heading) if 1 < len(i)]
+        if len(items) < 2:
+            continue
+        if need_qty and sum(bool(LOOKS_LIKE_INGREDIENT.search(i)) for i in items) < len(items) * 0.4:
+            continue
+        return items
     return []
 
 
+def find_minutes(text: str, word: str) -> int | None:
+    dur = r"(\d+\s*h(?:eures?)?\s*\d*|\d+)\s*(?:min\w*)?"
+    for rx in (dur + r"\.?\s*(?:de\s+)?" + word, word + r"\s*:?\s*" + dur):
+        m = re.search(rx, text, re.I)
+        if m:
+            v = iso_minutes(m.group(1) + ("" if "h" in m.group(1).lower() else " min"))
+            if v and 0 < v <= 24 * 60:
+                return v
+    return None
+
+
 def from_headings(soup: BeautifulSoup) -> dict | None:
-    ingredients = list_after_heading(soup, r"^ingr[ée]dients?\b")
+    ingredients = section_after(soup, r"ingr[ée]dients?\b", need_qty=True)
     if len(ingredients) < 2:
         return None
-    steps = list_after_heading(soup, r"^(pr[ée]paration|[ée]tapes?|instructions?|recette)\b")
+    steps = section_after(soup, r"(pr[ée]paration|[ée]tapes?|instructions?|d[ée]roul[ée])\b")
     h1 = soup.find("h1")
     og = soup.find("meta", property="og:title")
-    title = (h1.get_text(" ", strip=True) if h1 else "") or (og.get("content") if og else "")
+    title = (og.get("content") if og else "") or (h1.get_text(" ", strip=True) if h1 else "")
     img = soup.find("meta", property="og:image")
-    page_text = soup.get_text(" ", strip=True)[:4000]
-    total = None
-    m = re.search(r"(\d+\s*h\s*\d*|\d+\s*min)", page_text, re.I)
-    if m:
-        total = iso_minutes(m.group(1))
+    alts = " ".join(i.get("alt", "") for i in soup.find_all("img") if i.get("alt"))
+    page = text_of(soup.get_text(" ", strip=True)[:20000] + " " + alts)
+    serv = re.search(r"(\d+)\s*(?:pers\b|personnes?|portions?|parts?)", page, re.I)
     return {
-        "title": text_of(title), "prepTime": None, "cookTime": None, "totalTime": total, "servings": None,
+        "title": text_of(title),
+        "prepTime": find_minutes(page, r"pr[ée]paration"),
+        "cookTime": find_minutes(page, r"cuisson"),
+        "totalTime": find_minutes(page, r"(?:temps total|total)"),
+        "servings": int(serv.group(1)) if serv and 0 < int(serv.group(1)) < 30 else None,
         "image": (img.get("content") if img and str(img.get("content", "")).startswith("https://") else ""),
         "category": guess_category(title), "ingredients": [parse_ingredient(i) for i in ingredients],
-        "steps": steps, "tags": ["à vérifier"],
+        "steps": steps, "tags": [],
     }
 
 
@@ -333,7 +394,9 @@ def recipe_links(html: str, base: str) -> list[str]:
             continue
         seen.add(u)
         out.append(u)
-    return out
+    # d'abord les liens qui ressemblent le plus à une fiche recette
+    likely = re.compile(r"recette-|/recettes?/[^/]+/?$|/recipes?/[^/]+", re.I)
+    return sorted(out, key=lambda u: 0 if likely.search(urlparse(u).path) else 1)
 
 
 def fetch(url: str) -> str | None:
@@ -372,6 +435,11 @@ def save(recipe: dict, url: str, known: dict[str, dict]) -> tuple[str, bool]:
             rid = f"{slugify(recipe['title'])}-{n}"
             n += 1
     method = recipe.pop("_method", "")
+    recipe["title"] = re.sub(r"^(recette\s*[-:–]\s*|recette de\s+)", "", recipe["title"], flags=re.I).strip()
+    recipe["title"] = recipe["title"][:1].upper() + recipe["title"][1:]
+    for k in ("prepTime", "cookTime", "totalTime"):
+        if recipe.get(k) is not None and not (0 < recipe[k] <= 24 * 60):
+            recipe[k] = None
     data = {"id": rid, "title": recipe["title"], "url": url, "source": host_of(url), **{k: v for k, v in recipe.items() if k != "title"}}
     data["category"] = data.get("category") if data.get("category") in CATS else "plat"
     if created:
