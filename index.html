@@ -167,7 +167,7 @@ const recipes = new Map();
 let loaded = false, loadNote = "";
 let state = { people: 2, slots: [], checked: {}, extras: [] };
 try { const s = JSON.parse(localStorage.getItem("menu-state") || "null"); if (s && Array.isArray(s.slots)) state = { people: s.people || 2, slots: s.slots, checked: s.checked || {}, extras: s.extras || [] }; } catch (e) {}
-const ui = { q: "", cat: "", maxTime: 0, ings: [], diet: "", source: "", sort: "time", plan: { days: 3, perDay: 1, cats: ["plat","salade"], maxTime: 0, start: 1, diet: "" }, servings: {} };
+const ui = { shown: 60, q: "", cat: "", maxTime: 0, ings: [], diet: "", source: "", sort: "time", plan: { days: 3, perDay: 1, cats: ["plat","salade"], maxTime: 0, start: 1, diet: "" }, servings: {} };
 const DIET = { vegan: "Vegan", vegetarien: "Végétarien" };
 const dietOk = (r, want) => !want || r.diet === want || (want === "vegetarien" && r.diet === "vegan");
 const dietRank = r => r.diet === "vegan" ? 0 : r.diet === "vegetarien" ? 1 : 2;
@@ -276,7 +276,10 @@ function matches(r) {
   return true;
 }
 
+let lastSig = "";
 function viewList() {
+  const sig = JSON.stringify([ui.q, ui.cat, ui.maxTime, ui.ings, ui.diet, ui.source, ui.sort]);
+  if (sig !== lastSig) { ui.shown = 60; lastSig = sig; }
   if (!loaded) return h("div", { class: "section" }, h("p", { class: "muted" }, loadNote || "Chargement des recettes…"));
   if (!recipes.size) return h("div", { class: "section" },
     h("div", { class: "empty" },
@@ -315,12 +318,15 @@ function viewList() {
         ui.ings.length ? h("div", { class: "chips" }, ...ui.ings.map(i => h("button", { class: "chip", "aria-pressed": "true", "aria-label": "Retirer " + i,
           onclick: () => { ui.ings = ui.ings.filter(x => x !== i); render(); } }, i, h("span", { class: "x" }, "×")))) : null)),
     h("p", { class: "muted small" }, list.length + " recette" + (list.length > 1 ? "s" : "") + (list.length !== recipes.size ? " sur " + recipes.size : "")),
-    list.length ? h("div", { class: "list" }, ...list.map(r => h("a", { class: "item", href: "#r-" + r.id },
+    list.length ? h("div", { class: "list" }, ...list.slice(0, ui.shown).map(r => h("a", { class: "item", href: "#r-" + r.id },
       thumb(r),
       h("div", {}, h("div", { class: "tags" }, h("span", { class: "cat" }, r.category || ""), dietBadge(r)), h("div", { class: "title" }, r.title),
         h("div", { class: "meta" }, [r.prepTime ? "Prépa " + r.prepTime + " min" : null, r.cookTime ? "cuisson " + r.cookTime + " min" : null, (r.ingredients || []).length + " ingrédients", r.source || null].filter(Boolean).join(" · "))),
       h("button", { class: "add-btn", "aria-pressed": String(inMenu(r.id)), title: "Ajouter au menu",
         onclick: e => { e.preventDefault(); toggleMenu(r.id); } }, inMenu(r.id) ? "✓ Menu" : "+ Menu"))))
+      : null,
+    list.length > ui.shown ? h("button", { style: "justify-self:center", onclick: () => { ui.shown += 60; render(); } }, "Voir plus de recettes (" + (list.length - ui.shown) + " restantes)") : null,
+    list.length ? null
       : h("div", { class: "empty" }, h("p", {}, "Aucune recette ne correspond à ces filtres."),
           h("button", { onclick: () => { ui.q = ""; ui.cat = ""; ui.maxTime = 0; ui.ings = []; render(); } }, "Effacer les filtres")));
 }
