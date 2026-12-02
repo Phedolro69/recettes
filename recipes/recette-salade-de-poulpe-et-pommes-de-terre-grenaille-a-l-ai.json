@@ -1,0 +1,99 @@
+{
+  "id": "recette-salade-de-poulpe-et-pommes-de-terre-grenaille-a-l-ai",
+  "title": "Salade de poulpe et pommes de terre grenaille à l'aïoli",
+  "url": "https://www.ecomiam.com/recettes-recette-salade-poulpe-pommes-terre-grenaille-aioli-xml-373-3271.html",
+  "source": "ecomiam.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": null,
+  "servings": 6,
+  "image": "https://www.ecomiam.com/images/Image/Recette-Salade-de-poulpe-a-l-aioli.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "tentacules de poulpe décongelés"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "mix ratatouille surgelé"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "oignons émincés surgelés"
+    },
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "grenaille huile d’olive et sel de guérande surgelée"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "ail de france surgelé"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "ciboulette de bretagne surgelée"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "citrons"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "càs** de moutarde"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "càc* de vinaigre de vin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d’œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre cuillère à café"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cuillère à soupe"
+    }
+  ],
+  "steps": [
+    "Salez légèrement le poulpe, et faites-le griller au barbecue bien chaud, 1min sur chaque face.",
+    "Découpez en petits tronçons et placez-les dans un grand saladier.",
+    "Dans une casserole, faites cuire le mix ratatouille jusqu’à ce qu’il soit fondant.",
+    "Ajoutez les légumes dans le saladier.",
+    "Sans décongélation préalable et sans ajout de matière grasse, faites revenir les pommes de terre grenaille dans une poêle à feu moyen pendant 20min. Réservez.",
+    "Hachez grossièrement l’oignon, ciselez la ciboulette et ajoutez au poulpe dans le saladier.",
+    "Assaisonnez d’un trait d’huile d’olive et du jus des citrons.",
+    "Dans un saladier, ajoutez le jaune d’œuf, le vinaigre et le sel. Mélangez.",
+    "Ajoutez, petit à petit, l’huile d’olive jusqu’à obtenir une texture ferme et tenue.",
+    "Ajoutez-y l’ail ainsi qu’une pincée de sel et de poivre. Réservez.",
+    "Mélangez la sauce à votre mélange poulpe - pommes de terre grenaille."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T10:39:32Z"
+}

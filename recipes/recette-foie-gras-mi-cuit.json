@@ -1,0 +1,54 @@
+{
+  "id": "recette-foie-gras-mi-cuit",
+  "title": "Foie gras mi-cuit",
+  "url": "https://www.ecomiam.com/recettes-recette-foie-gras-micuit-xml-373-3423.html",
+  "source": "ecomiam.com",
+  "prepTime": 35,
+  "cookTime": 30,
+  "totalTime": null,
+  "servings": 8,
+  "image": "https://www.ecomiam.com/images/Image/Foie-gras-mi-cuit.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "lobe de foie gras de canard du sud-ouest extra cru décongelé"
+    },
+    {
+      "qty": 8,
+      "unit": "g",
+      "name": "sel fin"
+    },
+    {
+      "qty": 2,
+      "unit": "g",
+      "name": "poivre"
+    },
+    {
+      "qty": 2,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "bouchons de cognac"
+    }
+  ],
+  "steps": [
+    "Sortez le foie gras décongelé du réfrigérateur 15 min avant de le travailler.",
+    "Préchauffez le four à 140° C.",
+    "Dans un plat, détaillez le foie gras en 6 morceaux et arrosez-les de cognac.",
+    "Dans un petit récipient, mélangez le sel, le sucre et le poivre.",
+    "Assaisonnez les morceaux avec ce mélange.",
+    "Dans une terrine allant au four, répartissez vos morceaux de foie gras. Tassez bien et égalisez la surface.",
+    "Dans un plat à four plus grand que la terrine, ajoutez de l’eau tiède et placez la terrine au centre pour une cuisson au bain-marie.",
+    "Enfournez pendant 30 min.",
+    "Pour vérifier la cuisson, plantez la lame d’un couteau au centre du foie gras. Contrôlez la température de la lame sur votre poignet. Si elle ressort tiède, le foie-gras mi-cuit est parfait.",
+    "Après cuisson, plongez la terrine pendant 15 min dans un bac d’eau glacée pour couper la cuisson.",
+    "Réservez au réfrigérateur 48 h minimum."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T10:39:16Z"
+}

@@ -1,0 +1,100 @@
+{
+  "id": "recette-chapon-en-croute-de-sel-aux-epices",
+  "title": "Chapon en croûte de sel aux épices",
+  "url": "https://www.ecomiam.com/recettes-recette-chapon-croute-sel-epices-xml-373-3420.html",
+  "source": "ecomiam.com",
+  "prepTime": 30,
+  "cookTime": 60,
+  "totalTime": null,
+  "servings": 6,
+  "image": "https://www.ecomiam.com/images/Image/Chapon-croute-de-sel-aux-epices.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "chapon décongelé (48h"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "au réfrigérateur)"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "fonds d’artichauts de bretagne décongelés"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "(4h au réfrigérateur)"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "châtaignes entières aop d’ardèche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "surgelées"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre salé décongelé (2h"
+    },
+    {
+      "qty": 4,
+      "unit": "kg",
+      "name": "gros sel"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "mélange 4 épices"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "œufs"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème liquide entière"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile neutre"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four à 180° C.",
+    "Dans un grand plat allant au four, mélangez le gros sel, le mélange 4 épices et les blancs de 4 œufs.",
+    "Répartissez le mélange sel, épices et œuf pour faire un lit au fond du plat.",
+    "Déposez-y la volaille. Recouvrez complètement la volaille du mélange de gros sel, épices et œuf, puis enfournez à 160° C pendant 3h. Adaptez le temps de cuisson au poids de votre chapon. Comptez environ 1h de cuisson par kilogramme de viande.",
+    "Préparation des flans d’artichaut à la châtaigne :",
+    "Placez les fonds d’artichauts dans une assiette plate, salez et huilez légèrement.",
+    "Filmez-les hermétiquement et faites-les cuire pendant 8min à 900 W.",
+    "Contrôlez la cuisson à l’aide d’un couteau : la lame doit pénétrer facilement et les artichauts doivent rester fondants.",
+    "Dans une casserole, portez de l’eau salée à ébullition. Ajoutez les châtaignes puis faites cuire pendant 25 à 30min. Les châtaignes doivent être fondantes.",
+    "Dans un saladier, ajoutez les fonds d’artichaut préalablement hachés au couteau ou au robot, les châtaignes, les œufs, la crème, du sel et du poivre. Mélangez en écrasant légèrement les châtaignes et les artichauts.",
+    "Graissez des petits moules individuels allant au four et versez-y la préparation.",
+    "Faites cuire 20 min. Démoulez et servez avec le chapon."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T10:39:12Z"
+}

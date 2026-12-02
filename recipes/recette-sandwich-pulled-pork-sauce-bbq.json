@@ -1,0 +1,95 @@
+{
+  "id": "recette-sandwich-pulled-pork-sauce-bbq",
+  "title": "Sandwich pulled pork sauce bbq",
+  "url": "https://www.ecomiam.com/recettes-recette-sandwich-pulled-pork-sauce-bbq-xml-373-3281.html",
+  "source": "ecomiam.com",
+  "prepTime": 20,
+  "cookTime": 25,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://www.ecomiam.com/images/Image/Sandwich-pulled-pork-sauce-bbq.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "baguettines précuites décongelées"
+    },
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "effiloché de porc à la sauce barbecue décongelé"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "sauce tomate cuisinée surgelée"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "oignons émincés surgelés"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "ail de france surgelé"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "pickles de légumes"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "huile neutre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sucrine"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "sucre roux"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "sauce worcestershire"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "paprika classique ou fumé"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre balsamique"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Faites cuire les baguettines pendant une dizaine de minutes dans un four préchauffé à 200°C.",
+    "Pendant ce temps, plongez le sachet d'effiloché de porc dans un bain-marie pendant 15 minutes.",
+    "Mixez les oignons émincés et l'ail.",
+    "Mélangez-les avec la sauce tomate cuisinée, l'huile, le sucre roux, la sauce Worcestershire, le paprika, le vinaigre balsamique, le sel et le poivre.",
+    "Coupez les baguettines en deux dans le sens de la longueur.",
+    "Taillez la sucrine en fines lanières.",
+    "Préparez les pickles de légumes ou, à défaut, des légumes crus finement émincés (carottes, chou-fleur...)."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T10:39:24Z"
+}

@@ -42,18 +42,18 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "c.c. sucre ou miel"
+      "unit": "c. à café",
+      "name": "sucre ou miel"
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "c.s. vinaigre balsamique"
+      "unit": "c. à soupe",
+      "name": "vinaigre balsamique"
     },
     {
       "qty": 4,
-      "unit": "",
-      "name": "c.s. huile d'olive"
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
     }
   ],
   "steps": [

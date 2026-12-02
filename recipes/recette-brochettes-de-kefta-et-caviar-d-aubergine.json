@@ -1,0 +1,97 @@
+{
+  "id": "recette-brochettes-de-kefta-et-caviar-d-aubergine",
+  "title": "Brochettes de kefta et caviar d’aubergine",
+  "url": "https://www.ecomiam.com/recettes-recette-brochettes-kefta-caviar-daubergine-xml-373-3272.html",
+  "source": "ecomiam.com",
+  "prepTime": 20,
+  "cookTime": 40,
+  "totalTime": null,
+  "servings": 4,
+  "image": "https://www.ecomiam.com/images/Image/Recette-Salade-de-poulpe-a-l-aioli-1.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "égrené de bœuf 5% mg décongelé"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "aubergines en morceaux surgelées"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "ail de france surgelé"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "càs** de persil haché surgelé"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "oignons rouges surgelés"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "càs** de miel"
+    },
+    {
+      "qty": 5,
+      "unit": "g",
+      "name": "cannelle"
+    },
+    {
+      "qty": 5,
+      "unit": "g",
+      "name": "cumin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "le jus d’un citron jaune cuillère à soupe"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four à 180°C.",
+    "Sur une plaque allant au four, étalez les morceaux d’aubergine, salez puis ajoutez de l’huile d’olive et enfournez à 180°C pendant 35 min.",
+    "En attendant, hachez finement les oignons rouges.",
+    "Dans un saladier, ajoutez la viande hachée, 25 g d’ail, l’œuf, les oignons, le persil, la cannelle, le cumin, le miel, 2 càs d’huile d’olive, du sel et du poivre.",
+    "Mélangez pour obtenir une pâte homogène.",
+    "Formez de petites boules d’environ 5 cm de diamètre en les pressant bien.",
+    "Des boules bien compactes tiendront mieux à la cuisson.",
+    "Enfilez sur des piques à brochettes (3 boulettes de viande par pique).",
+    "Dans une poêle, à la plancha ou au barbecue bien chauds, faites revenir les brochettes 3 min par face.",
+    "Contrôlez la cuisson des aubergines ; elles doivent s’écraser sous la fourchette.",
+    "Dans un mixeur, ajoutez les aubergines, l’ail, le jus de citron, un filet d’huile d’olive, du sel et du poivre.",
+    "Mixez jusqu’à obtenir une purée lisse et crémeuse.",
+    "Présentez le caviar d’aubergine dans un bol et les brochettes de kefta autour.",
+    "Décorez de paprika moulu, de persil haché et de zestes de citron."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T10:39:31Z"
+}

@@ -27,8 +27,8 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "c.s. sauce soja salée bio"
+      "unit": "c. à soupe",
+      "name": "sauce soja salée bio"
     },
     {
       "qty": 2,
@@ -52,8 +52,8 @@
     },
     {
       "qty": 2,
-      "unit": "",
-      "name": "c.s. huile neutre"
+      "unit": "c. à soupe",
+      "name": "huile neutre"
     }
   ],
   "steps": [
