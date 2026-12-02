@@ -205,8 +205,16 @@ def diet_of(recipe: dict) -> str:
     text = " | ".join(names) + " | " + _norm(recipe.get("title", ""))
     if MEAT_FISH.search(text):
         return ""
-    animal = [n for n in names if ANIMAL.search(VEGAN_OK.sub(" ", n))]
-    return "vegetarien" if animal else "vegan"
+    if re.search(r"\bvegan|\bvegane?s?\b|\bvegetalien", _norm(recipe.get("title", "")) + " " + " ".join(recipe.get("tags") or [])):
+        return "vegan"  # le site l'annonce, et aucune viande ni poisson
+
+    def animal(n: str) -> bool:
+        if re.search(r"vegeta|vegan|\bsoja\b", n):
+            return False
+        parts = re.split(r"\s+ou\s+", n)  # « yaourt grec ou yaourt végétal » : une option végétale suffit
+        return all(ANIMAL.search(VEGAN_OK.sub(" ", x)) for x in parts)
+
+    return "vegetarien" if any(animal(n) for n in names) else "vegan"
 
 
 # ---------------------------------------------------------------- extraction
@@ -548,8 +556,8 @@ def build() -> int:
     recipes = sorted(existing().values(), key=lambda r: r.get("title", "").lower())
     recipes = [r for r in recipes if r.get("title")]
     for r in recipes:
-        r["title"] = clean_title(r["title"])
         r["diet"] = r["dietManual"] if r.get("dietManual") in ("vegan", "vegetarien", "") else diet_of(r)
+        r["title"] = clean_title(r["title"])
     OUTPUT.write_text(json.dumps(recipes, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     return len(recipes)
 
