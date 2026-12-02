@@ -1,0 +1,86 @@
+{
+  "id": "oeufs-mimosa-la-meilleure-recette",
+  "title": "Oeufs mimosa : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_oeufs-mimosa_28602.aspx",
+  "source": "marmiton.org",
+  "prepTime": 25,
+  "cookTime": 10,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://assets.afcdn.com/recipe/20130924/17648_w1024h1024c1cx1328cy1928.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit bol de mayonnaise"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "laitues"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "persil haché"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "olives noires pour décorer les oeufs"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d'oeuf"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "moutarde"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "huile"
+    },
+    {
+      "qty": 2,
+      "unit": "cl",
+      "name": "jus de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Faire cuire les oeufs 10 mn dans l'eau bouillante, puis les mettre dans l'eau froide pour arrêter la cuisson.",
+    "Monter une mayonnaise avec 1 jaune d'oeuf, 1 cuillère à café de moutarde, 1/4 l d'huile et du jus de citron (facultatif), ou utiliser une mayonnaise prête vendue dans le commerce. Le jus de citron s'ajoute au dernier moment.",
+    "Ecaler les oeufs, les couper dans le sens de la longueur, puis séparer les blancs des jaunes.",
+    "Dans une assiette creuse, émietter les jaunes à la fourchette, mélanger la moitié de ces jaunes émiettés avec la mayonnaise et réserver le reste.",
+    "Remplir les demi-blancs de cette préparation, puis saupoudrer chaque demi-oeuf du reste de jaunes émiettés (ce qui fait le mimosa !!).",
+    "Disposer les oeufs sur des feuilles de laitue, mettre sur chaque oeuf un peu de persil et une olive noire. Servir frais."
+  ],
+  "tags": [
+    "oeufs mimosa",
+    "oeufs cuits",
+    "oeuf",
+    "mayonnaise",
+    "laitue",
+    "persil"
+  ],
+  "addedAt": "2026-12-02T14:53:20Z"
+}

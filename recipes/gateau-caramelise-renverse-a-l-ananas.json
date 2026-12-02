@@ -1,0 +1,68 @@
+{
+  "id": "gateau-caramelise-renverse-a-l-ananas",
+  "title": "Gâteau caramélisé renversé à l'ananas",
+  "url": "https://www.750g.com/gateau-renverse-a-lananas-r90488.htm",
+  "source": "750g.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://static.750g.com/images/1200-675/4204bff4c2655af06ebfcbadeebf3797/gateau-renverse-a-l-ananas.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "boîte",
+      "name": "ananas en tranches"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 180°C. Dans un saladier, mélanger le beurre ramolli avec le sucre et le sucre vanillé.",
+    "Ajouter les œufs un à un en mélangeant bien à chaque ajout. Ajouter la farine tamisée et la levure et mélanger.",
+    "Dans une poêle, faites votre caramel : laisser le sucre fondre (sans eau) puis caraméliser. Il doit devenir bien ambré. Le verser dans le moule puis l'incliner pour le tapisser de caramel. Ajouter les rondelles d'ananas. S'il vous reste de l'ananas, le mettre en petits morceaux dans la pâte.",
+    "Verser la pâte à gâteau dans le moule et enfourner pour 30 à 40 min. Démouler le gâteau. Vous pouvez éventuellement l'imbiber du jus d'ananas que vous aurez dans votre boîte d'ananas."
+  ],
+  "tags": [
+    "gâteau à l'ananas",
+    "gâteau renversé",
+    "ananas",
+    "desserts",
+    "desserts à l'ananas"
+  ],
+  "addedAt": "2026-12-02T14:55:08Z"
+}

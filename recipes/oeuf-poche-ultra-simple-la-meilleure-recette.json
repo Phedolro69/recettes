@@ -1,0 +1,41 @@
+{
+  "id": "oeuf-poche-ultra-simple-la-meilleure-recette",
+  "title": "Oeuf poché ultra simple : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_oeuf-poche-plus-simple-pas-possible_174102.aspx",
+  "source": "marmiton.org",
+  "prepTime": null,
+  "cookTime": 5,
+  "totalTime": 5,
+  "servings": 1,
+  "image": "https://assets.afcdn.com/recipe/20251006/163201_w1024h1024c1cx3000cy2000cxt0cyt0cxb6000cyb4000.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Faites bouillir de l'eau dans une casserole (il faut une quantité d'eau assez importante de manière à ce que l’œuf soit recouvert lorsqu'il y sera plongé).",
+    "Quand l'eau bout fort, éteignez le feu, cassez l'œuf et mettez le délicatement dans l'eau sans la coquille (bien sûr) et n'y touchez pas !",
+    "Comptez 3 min pour le jaune très coulant, 4 min pour le jaune un peu plus pris et un peu plus pour le jaune dur.",
+    "laisser le feu au minimum sous la casserole quand il y a plusieurs oeufs, compter 5 minutes pour une cuisson parfaite.",
+    "Sortez-le ensuite à l'aide d'une écumoire.",
+    "Et voilà, il n'y plus rien à faire, il est prêt !"
+  ],
+  "tags": [
+    "oeuf poché ultra simple",
+    "œuf poché",
+    "oeuf",
+    "eau",
+    "facile",
+    "bon marché"
+  ],
+  "addedAt": "2026-12-02T14:53:09Z"
+}

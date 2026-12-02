@@ -1,0 +1,87 @@
+{
+  "id": "soupe-aux-7-legumes-la-meilleure-recette",
+  "title": "Soupe aux 7 légumes : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_soupe-aux-7-legumes_65063.aspx",
+  "source": "marmiton.org",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://assets.afcdn.com/recipe/20130204/35645_w1024h1024c1cx1250cy1875.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poireau"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "carottes"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "navet"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "céleri"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pommes de terre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tomates"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouillon"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    }
+  ],
+  "steps": [
+    "Peler, laver et couper les légumes en petits morceaux.",
+    "Faire revenir le poireau dans le beurre 10 minutes environ.",
+    "Dans une autre marmite, mettre les autres légumes et les recouvrir d'eau. Ajouter la moitié du bouillon cube et faire cuire 30 minutes ou 10 minutes à l'autocuiseur.",
+    "Recouvrir le poireau d'eau et y ajouter le reste du bouillon cube. Faire cuire 20 minutes environ.",
+    "Lorsque les légumes (carottes, navet, tomates... mais pas le poireau !) sont cuits, les mixer et assaisonner à votre goût.",
+    "Ajouter la crème fraiche et le poireau non mixé.",
+    "Mélanger le tout et déguster. Bon appétit."
+  ],
+  "tags": [
+    "soupe aux 7 légumes",
+    "soupe",
+    "poireau",
+    "carotte",
+    "navet",
+    "céleri"
+  ],
+  "addedAt": "2026-12-02T14:53:05Z"
+}

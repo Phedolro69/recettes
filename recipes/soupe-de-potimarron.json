@@ -1,0 +1,73 @@
+{
+  "id": "soupe-de-potimarron",
+  "title": "Soupe de potimarron",
+  "url": "https://www.750g.com/soupe-de-potimarron-r100333.htm",
+  "source": "750g.com",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://static.750g.com/images/1200-675/4b32bbe21b3eba104db07abad0ac2695/recette-soupe-de-potimarron.png",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "potimarron"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "bouillon de volaille ou 1 l de bouillon de légumes"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "orange"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "céleri"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel ou sel fin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Lavez le potimarron et la branche de céleri. Préchauffez une cocotte avec un filet d'huile d'olive. Emincez l'oignon et coupez le céleri branche en dés. Ajoutez-les dans la cocotte et faites suer 4 à 5 minutes.",
+    "Coupez le potimarron en quartiers sans enlever la peau, enlevez les pépins puis taillez en petits cubes. Ajoutez-les dans la cocotte. Laissez mijoter une dizaine de minutes. Ajoutez un peu de thym, 2 gousses d'ail dégermées, un peu de zeste d'orange et le jus d'une orange. Laissez réduire puis mouillez avec un bouillon de volaille ou de légume. Assaisonnez avec un peu de sel.",
+    "Mettez le couvercle et portez à ébullition pendant 15 minutes. Quand la pointe d'un couteau entre facilement dans un morceau de potimarron, mixez le tout jusqu'à obtenir la consistance désirée (mouliné ou soupe) et servez !"
+  ],
+  "tags": [
+    "soupe de potimarron",
+    "soupe",
+    "automne",
+    "entrées",
+    "chef damien",
+    "750green"
+  ],
+  "addedAt": "2026-12-02T14:55:01Z"
+}

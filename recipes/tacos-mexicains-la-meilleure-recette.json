@@ -1,0 +1,93 @@
+{
+  "id": "tacos-mexicains-la-meilleure-recette",
+  "title": "Tacos mexicains : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_tacos-mexicains_34389.aspx",
+  "source": "marmiton.org",
+  "prepTime": 30,
+  "cookTime": 25,
+  "totalTime": 55,
+  "servings": 4,
+  "image": "https://assets.afcdn.com/recipe/20190212/87658_w1024h1024c1cx1663cy2227cxt0cyt0cxb6236cyb4154.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "tortillas pour tacos"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon blanc"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tomates"
+    },
+    {
+      "qty": 1,
+      "unit": "verre",
+      "name": "coulis de tomate"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "boeuf haché"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petite boîte de haricots rouges"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "poivron vert"
+    },
+    {
+      "qty": 8,
+      "unit": "feuille",
+      "name": "laitues"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cumin en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tabasco"
+    }
+  ],
+  "steps": [
+    "A la poêle, faire dorer l'oignon émincé dans un peu d'huile d'olive.",
+    "Rajouter la viande, assaisonner et laisser cuire 5 min.",
+    "Laver les feuilles de laitue.",
+    "Couper les tomates et le poivron en petits dés.",
+    "Incorporer le tout à la poêlée avec le coulis de tomate, et poursuivre la cuisson pendant 5 min.",
+    "Egoutter les haricots rouges et les ajouter 2 min avant la fin de cuisson.",
+    "Hors du feu, ajuster l'assaisonnement et saupoudrer généreusement de cumin; on peut aussi rajouter quelques gouttes de Tabasco.",
+    "Garnir les tortillas de préparation et les refermer en les roulant comme des crêpes. Disposer 1 feuille de laitue sur chaque tacos avant de servir."
+  ],
+  "tags": [
+    "tacos mexicains",
+    "plats mexicains",
+    "tortilla",
+    "oignon blanc",
+    "tomate",
+    "coulis de tomate"
+  ],
+  "addedAt": "2026-12-02T14:53:25Z"
+}

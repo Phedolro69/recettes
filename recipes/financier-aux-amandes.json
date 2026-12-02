@@ -1,0 +1,66 @@
+{
+  "id": "financier-aux-amandes",
+  "title": "Financier aux amandes",
+  "url": "https://www.750g.com/financier-aux-amandes-r30088.htm",
+  "source": "750g.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 32,
+  "servings": 20,
+  "image": "https://static.750g.com/images/1200-675/7b7076a1cd5ef0e0ee3cc20f3a01a3a4/photocuisine-60577921-1-2-.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "blancs d’oeufs"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "poudre d'amandes"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel ou sel fin"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four à 200°C (thermostat 6-7).",
+    "Faites fondre le beurre.",
+    "Laissez refroidir.",
+    "Dans un saladier, mélangez la farine tamisée, la poudre d'amandes, le sucre glace et 1 pincée de sel.",
+    "Ajoutez les blancs d'œufs un à un en remuant à la cuillère en bois.",
+    "Sans cesser de remuer, ajoutez le beurre fondu.",
+    "Baissez le four à 180°C (thermostat 6).",
+    "Versez dans des moules beurrés.",
+    "Enfournez 15 min sans les laisser trop cuire.",
+    "Une fois cuits, démoulez les financiers.",
+    "Laissez refroidir sur une grille."
+  ],
+  "tags": [
+    "financier",
+    "financiers",
+    "moelleux",
+    "amandes",
+    "moelleux aux amandes",
+    "financiers aux amandes"
+  ],
+  "addedAt": "2026-12-02T14:55:00Z"
+}

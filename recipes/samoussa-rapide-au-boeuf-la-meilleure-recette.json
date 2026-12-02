@@ -1,0 +1,87 @@
+{
+  "id": "samoussa-rapide-au-boeuf-la-meilleure-recette",
+  "title": "Samoussa rapide au boeuf : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_samoussa-au-boeuf-rapides_171841.aspx",
+  "source": "marmiton.org",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 10,
+  "image": "https://assets.afcdn.com/recipe/20250304/158722_w1024h1024c1cx2736cy1824cxt0cyt0cxb5472cyb3648.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 5,
+      "unit": "feuille",
+      "name": "brick"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "boeuf haché"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "curry"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "gingembre en poudre"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d'oeuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile de friture"
+    }
+  ],
+  "steps": [
+    "Dans une poêle à feu vif, faire revenir l'oignon, l'ail et la carotte hachés dans de l'huile d'olive.",
+    "Ajouter la viande de bœuf et laisser dorer un peu.",
+    "Assaisonner avec le curry, le gingembre puis ajouter la sauce soja. Bien mélanger et laisser cuire à feu doux 2 à 3 min.",
+    "Répartir la farce dans les feuilles de brick (2 samoussas par feuille) et procéder au pliage (souvent expliqué sur les paquets de feuilles de brick).",
+    "Coller le dernier revers avec un jaune d'œuf.",
+    "Faire cuire dans un fond d'huile de friture, 2 min de chaque côté.",
+    "En fin de cuisson, déposer les samoussas sur une assiette avec du papier absorbant afin de retirer l'excès d'huile de cuisson. Bon appétit !"
+  ],
+  "tags": [
+    "entrée rapide",
+    "brick",
+    "boeuf haché",
+    "carotte",
+    "oignon",
+    "ail"
+  ],
+  "addedAt": "2026-12-02T14:53:17Z"
+}

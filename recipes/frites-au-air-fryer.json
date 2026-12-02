@@ -1,0 +1,51 @@
+{
+  "id": "frites-au-air-fryer",
+  "title": "Frites au Air Fryer",
+  "url": "https://www.750g.com/frites-au-air-fryer-r209269.htm",
+  "source": "750g.com",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://static.750g.com/images/1200-675/9f97013ddb9c664ca1445ab179681b55/frites-airfryer-img-1603.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 800,
+      "unit": "g",
+      "name": "pommes de terre farineuses"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 2,
+      "unit": "pincée",
+      "name": "sel ou sel fin"
+    }
+  ],
+  "steps": [
+    "Lavez et épluchez les pommes de terre.",
+    "Coupez-les en bâtonnets de 9 mm d'épaisseur.",
+    "Mettez-les dans un saladier, couvrez-les d'eau froide et laissez-les tremper pendant 30 minutes.",
+    "Ensuite, égouttez-les et sechez-les soigneusement avec du papier absorbant.",
+    "Mettez les frites dans un saladier, ajoutez l'huile d'olive et mélangez pour les enduire.",
+    "Transférez les frites dans le panier du Air Fryer.",
+    "Glissez le panier dans le Air Fryer et faites cuire les frites pendant 10 minutes à 160°C.",
+    "Ensuite, sortez le panier et secouez-le, pour que les frites se mélangent.",
+    "Remettez le panier dans le Air Fryer, poursuivez la cuisson pendant 20 minutes à 180°C.",
+    "Sortez le panier à mi-cuisson et secouez-le de nouveau, pour que la cuisson des frites soit uniforme.",
+    "Une fois les frites prêtes, mettez le panier de l'Air Fryer sur un dessous de plat, puis, à l'aide d'une grande cuillère, transférez les frites dans une grande assiette.",
+    "Assaisonnez avec le sel, mélangez délicatement et servez les frites aussitôt, chaudes."
+  ],
+  "tags": [
+    "frites",
+    "frites au four",
+    "pommes de terre au four",
+    "pommes de terre",
+    "air fryer"
+  ],
+  "addedAt": "2026-12-02T14:55:11Z"
+}

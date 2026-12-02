@@ -1,0 +1,72 @@
+{
+  "id": "wrap-au-saumon-fume-la-meilleure-recette",
+  "title": "Wrap au saumon fumé : la meilleure recette",
+  "url": "https://www.marmiton.org/dossier-recettes-aperitif",
+  "source": "marmiton.org",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": 4,
+  "image": "https://assets.afcdn.com/recipe/20230614/143432_w1024h1024c1cx3958cy2758cxt0cyt0cxb5760cyb3840.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tortillas de blé nature"
+    },
+    {
+      "qty": 4,
+      "unit": "tranche",
+      "name": "saumon fumé"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "fromage frais"
+    },
+    {
+      "qty": 4,
+      "unit": "feuille",
+      "name": "salades"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tomates"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "poivre"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "aneth"
+    }
+  ],
+  "steps": [
+    "Tartiner les tortillas de blé avec le fromage frais.",
+    "Parsemer d'aneth.",
+    "Répartir le saumon fumé sur toute la surface.",
+    "Ajouter la salade, les tomates.",
+    "Saler, poivrer",
+    "Rouler très serré le wrap et le mettre dans du film étirable.",
+    "Réserver au frais, servir."
+  ],
+  "tags": [
+    "wrap au saumon fumé",
+    "plat principal",
+    "tortilla",
+    "saumon fumé",
+    "fromage frais",
+    "salade"
+  ],
+  "addedAt": "2026-12-02T14:53:40Z"
+}

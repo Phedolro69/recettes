@@ -1,0 +1,63 @@
+{
+  "id": "souffle-au-fromage-la-meilleure-recette",
+  "title": "Soufflé au fromage : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_souffle-au-fromage_69641.aspx",
+  "source": "marmiton.org",
+  "prepTime": 15,
+  "cookTime": 35,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://assets.afcdn.com/recipe/20230630/143911_w1024h1024c1cx960cy540cxt0cyt0cxb1920cyb1080.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "oeufs ou 5 moyens"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "emmental ou gruyère râpé"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 40,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "muscade"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 180°C (thermostat 6). Beurrer le moule.",
+    "Chauffer le beurre dans une casserole, ajouter la farine et remuer rapidement pendant 1 min. Ajouter le lait tiédi, remuer au fouet pendant quelques minutes à feu doux.",
+    "Retirer la casserole du feu.",
+    "Séparer les blancs et les battre fermement (avec une pincée de sel).",
+    "Dans la casserole refroidie, ajouter les jaunes d'oeufs un à un, puis le fromage râpé. Mettre une pincée de muscade, poivrer. Saler peu car le fromage contient déjà du sel.",
+    "Incorporer les blancs d'oeufs battus en mélangeant délicatement.",
+    "Verser dans le moule, au maximum jusqu'à 4 cm du bord.",
+    "Enfourner pendant 35 minutes en position chaleur tournante."
+  ],
+  "tags": [
+    "soufflé au fromage",
+    "soufflé",
+    "oeuf",
+    "emmental",
+    "beurre",
+    "farine"
+  ],
+  "addedAt": "2026-12-02T14:53:21Z"
+}

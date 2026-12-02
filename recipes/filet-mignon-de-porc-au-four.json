@@ -1,0 +1,74 @@
+{
+  "id": "filet-mignon-de-porc-au-four",
+  "title": "Filet mignon de porc au four",
+  "url": "https://www.750g.com/filet-mignon-de-porc-au-four-r99713.htm",
+  "source": "750g.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://static.750g.com/images/1200-675/a1fcb8ecdf1b00075dbcdbf2532f2dd7/filet-mignon-de-porc-au-four.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "filets mignon de porc"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 2,
+      "unit": "brin",
+      "name": "thym"
+    },
+    {
+      "qty": 2,
+      "unit": "brin",
+      "name": "romarin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet d'huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel ou sel fin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "salade de mesclun"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à 200°C. Dans une poêle bien chaude, versez un filet d'huile d'olive.",
+    "Salez le filet mignon puis déposez-le dans la poêle bien chaude.",
+    "Faites colorer la viande sur toutes les faces, c'est important pour donner du goût.",
+    "Une fois bien saisi, poivrez-le.",
+    "Placez les deux filets mignon dans un plat à gratin.",
+    "Ajoutez les brins de thym.",
+    "Ainsi que les brins de romarin.",
+    "Disposez quelques morceaux de beurre sur les filets mignon.",
+    "Enfournez pendant environ 20 minutes. Retournez les filets à mi cuisson et arrosez-les. A la sortie du four, laissez reposer à couvert pendant environ 10 minutes. Servez avec un gratin, une purée ou une salade de type mesclun."
+  ],
+  "tags": [
+    "filet mignon au four",
+    "filet mignon",
+    "filet mignon de porc",
+    "porc",
+    "viande",
+    "recettes pas à pas"
+  ],
+  "addedAt": "2026-12-02T14:55:08Z"
+}

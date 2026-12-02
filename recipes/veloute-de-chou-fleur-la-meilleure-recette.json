@@ -1,0 +1,76 @@
+{
+  "id": "veloute-de-chou-fleur-la-meilleure-recette",
+  "title": "Velouté de chou- fleur : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_veloute-de-chou-fleur_28185.aspx",
+  "source": "marmiton.org",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 6,
+  "image": "https://assets.afcdn.com/recipe/20160404/63539_w1024h1024c1cx1500cy1001.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "chou-fleur"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pommes de terre"
+    },
+    {
+      "qty": 750,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouillon de volaille"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "origan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    }
+  ],
+  "steps": [
+    "Détailler le chou-fleur.",
+    "Mettre dans une casserole, le chou-fleur découpé (\"en fleurs\"), les pommes de terre, le bouillon cube, 750 ml d'eau, l'origan et le sel.",
+    "Faire cuire jusqu'à ce que le tout soit cuit (piquer avec un couteau, qui doit rentrer facilement).",
+    "Mixer le tout avec le beurre et la crème fraîche.",
+    "Assaisonner avec du sel et du poivre.",
+    "Bon appétit !"
+  ],
+  "tags": [
+    "velouté de chou- fleur",
+    "soupe",
+    "chou-fleur",
+    "pomme de terre",
+    "eau",
+    "bouillon de volaille"
+  ],
+  "addedAt": "2026-12-02T14:53:22Z"
+}

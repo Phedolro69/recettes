@@ -1,0 +1,59 @@
+{
+  "id": "pate-a-crepes-la-meilleure-recette-facile-et-rapide",
+  "title": "Pâte à crêpes : la meilleure recette facile et rapide",
+  "url": "https://www.750g.com/pate-a-crepes-r1370.htm",
+  "source": "750g.com",
+  "prepTime": 10,
+  "cookTime": 5,
+  "totalTime": 10,
+  "servings": 6,
+  "image": "https://static.750g.com/images/1200-675/6ceb6d48f71012ab5c09ae0ac5275aa2/photo-crepes.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 50,
+      "unit": "cl",
+      "name": "lait demi-écrémé"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "beurre"
+    }
+  ],
+  "steps": [
+    "Versez la farine dans un saladier avec le sucre et 1 pincée de sel.",
+    "Creusez ensuite une fontaine.",
+    "Mettez-y 2 gros œufs et 2 jaunes.",
+    "Mélangez en versant lentement 50 cl de lait tiède.",
+    "Laisser reposer 10 minutes.",
+    "Au moment de faire les crêpes, faites fondre 25g de beurre dans une casserole.",
+    "Versez-le une fois refroidi dans la pâte et mélangez.",
+    "Faites cuire la pâte louche par louche dans une poêle beurrée.",
+    "Retournez les crêpes lorsqu'elles sont colorées, soit environ 2 minutes 30 par côté."
+  ],
+  "tags": [
+    "pâte à crêpes",
+    "desserts",
+    "desserts faciles",
+    "chandeleur",
+    "mardi gras",
+    "enfants"
+  ],
+  "addedAt": "2026-12-02T14:54:56Z"
+}

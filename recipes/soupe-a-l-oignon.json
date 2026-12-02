@@ -1,0 +1,68 @@
+{
+  "id": "soupe-a-l-oignon",
+  "title": "Soupe à l'oignon",
+  "url": "https://www.750g.com/soupe-a-loignon-r4165.htm",
+  "source": "750g.com",
+  "prepTime": 20,
+  "cookTime": 60,
+  "totalTime": 80,
+  "servings": 4,
+  "image": "https://static.750g.com/images/1200-675/497e691b2bb3354c54402777efea983b/photocuisine-60029105-1-.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "bouillon de volaille ou bouillon de bœuf"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "vin blanc sec ou 10 cl de bière"
+    },
+    {
+      "qty": 1,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel ou sel fin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre du moulin"
+    }
+  ],
+  "steps": [
+    "Épluchez et coupez finement les oignons. Puis, faites-les suer 10 minutes au beurre en évitant la coloration. Déglacez avec le vin blanc et réduisez de moitié.",
+    "Ajoutez le bouillon de volaille et salez légèrement. Ajoutez le thym, le laurier et la gousse d'ail.",
+    "Laissez frémir pendant 40 à 50 minutes. Poivrez en fin de cuisson. Servez aussitôt !"
+  ],
+  "tags": [
+    "soupe à l'oignon",
+    "soupes",
+    "oignon",
+    "hiver",
+    "classiques",
+    "entrées chaudes"
+  ],
+  "addedAt": "2026-12-02T14:55:01Z"
+}

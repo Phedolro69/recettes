@@ -1,0 +1,73 @@
+{
+  "id": "roti-de-boeuf-rosbeef-au-four",
+  "title": "Rôti de boeuf (rosbeef) au four",
+  "url": "https://www.750g.com/rosbif-au-four-r40482.htm",
+  "source": "750g.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://static.750g.com/images/1200-675/f89205648974d7edb0df10608fcb7997/photocuisine-60419789-1-.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1.2,
+      "unit": "kg",
+      "name": "rosbif"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignons"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre mou"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel ou sel fin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à 210°C.",
+    "Piquez le rosbif avec une fourchette.",
+    "Glissez-y des lamelles d'ail.",
+    "Badigeonnez-le de beurre.",
+    "Placez le rosbif dans un plat allant au four.",
+    "Ajoutez l'ail restant.",
+    "Coupez les oignons en quartiers.",
+    "Ajoutez-les.",
+    "Versez 1/2 verre d'eau dans le plat.",
+    "Enfournez pour 30 min environ.",
+    "Arrosez de temps en temps avec le jus de cuisson.",
+    "A la sortie du four, recouvrez le plat de papier d'aluminium.",
+    "Laissez reposer 5 minutes avant de déguster."
+  ],
+  "tags": [
+    "rosbif",
+    "rosbif facile",
+    "rosbif au four",
+    "rôti de boeuf au four",
+    "boeuf rosé",
+    "buffet de viande"
+  ],
+  "addedAt": "2026-12-02T14:54:42Z"
+}

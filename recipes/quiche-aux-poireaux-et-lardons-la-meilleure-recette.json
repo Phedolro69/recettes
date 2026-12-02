@@ -1,0 +1,75 @@
+{
+  "id": "quiche-aux-poireaux-et-lardons-la-meilleure-recette",
+  "title": "Quiche aux poireaux et lardons : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_quiche-aux-poireaux-et-lardons_87581.aspx",
+  "source": "marmiton.org",
+  "prepTime": 30,
+  "cookTime": 30,
+  "totalTime": 60,
+  "servings": 8,
+  "image": "https://assets.afcdn.com/recipe/20180621/79714_w1024h1024c1cx1944cy2592cxt0cyt0cxb3888cyb5184.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte brisée"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "lardons fumés ou nature"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "poireaux"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "gruyère râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four à 200°C (thermostat 6-7). Coupez les poireaux en fines rondelles et faites-les cuire à la vapeur 10 minutes.",
+    "Faites dorer les lardons à la poêle, ajoutez les poireaux cuits, poursuivez la cuisson à feu moyen durant 5 minutes puis réservez.",
+    "Dans un grand saladier, mélangez les oeufs, la crème, le lait, la farine (si vous n'utilisez pas de pâte brisée) et le gruyère.",
+    "Beurrez un moule à tarte, recouvrez de la pâte ou tapissez directement le fond avec le mélange poireau-lardons.",
+    "Versez par dessus votre appareil fait avec le reste des ingrédients. Enfournez pendant environ 30 minutes tout en surveillant la cuisson."
+  ],
+  "tags": [
+    "quiche aux poireaux",
+    "pâte brisée",
+    "oeuf",
+    "crème liquide",
+    "lait",
+    "lardons fumés"
+  ],
+  "addedAt": "2026-12-02T14:53:06Z"
+}

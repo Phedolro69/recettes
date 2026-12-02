@@ -1,0 +1,82 @@
+{
+  "id": "artichaut-vinaigrette-la-meilleure-recette",
+  "title": "Artichaut vinaigrette : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_artichaut-vinaigrette_392547.aspx",
+  "source": "marmiton.org",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://assets.afcdn.com/recipe/20200602/111626_w1024h1024c1cx1425cy804cxt0cyt0cxb2850cyb1607.png",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "artichauts camus"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gros sel gris"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "moutarde à l’estragon"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "vinaigre de cidre"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "huile de pépin de raisin"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile de colza"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "estragon quelques branches"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel gris fin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre du moulin"
+    }
+  ],
+  "steps": [
+    "Mettez un grand faitout avec de l’eau bien salée et le jus de citron à bouillir.",
+    "Lavez les artichauts. Sectionnez la tige d’un coup sec, ceci afin d’extraire les possibles fils, ôtez les petites feuilles.",
+    "Plongez les artichauts dans le faitout, maintenez-les immergés avec un objet lourd (passoire par exemple) et cuisez pendant 20 minutes. Laissez-les refroidir dans le faitout.",
+    "Pendant ce temps, préparez votre vinaigrette en mélangeant tous les ingrédients dans un bol afin d’obtenir une jolie émulsion.",
+    "Lavez et effeuillez l’estragon, ciselez et ajoutez à la vinaigrette.",
+    "Egouttez et séchez vos artichauts. Délicatement, ouvrez-le par le centre en veillant à ce que les feuilles restent accrochées entre elles.",
+    "Dégagez la partie avec le foin et ôtez-la avec une cuillère. Versez la vinaigrette dans le creux, dressez sur plat et dégustez."
+  ],
+  "tags": [
+    "artichaut vinaigrette",
+    "entrée",
+    "artichaut",
+    "jus de citron",
+    "gros sel",
+    "moutarde"
+  ],
+  "addedAt": "2026-12-02T14:53:27Z"
+}

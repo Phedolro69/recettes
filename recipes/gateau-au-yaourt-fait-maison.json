@@ -1,0 +1,73 @@
+{
+  "id": "gateau-au-yaourt-fait-maison",
+  "title": "Gâteau au yaourt fait maison",
+  "url": "https://www.750g.com/gateau-au-yaourt-r45540.htm",
+  "source": "750g.com",
+  "prepTime": 10,
+  "cookTime": 35,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://static.750g.com/images/1200-675/ceb41af19c90f19ec99711aeb63cb690/gettyimages-171270433.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "pot",
+      "name": "yaourt de farine"
+    },
+    {
+      "qty": 2,
+      "unit": "pot",
+      "name": "yaourt de sucre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "yaourt nature"
+    },
+    {
+      "qty": 0.5,
+      "unit": "pot",
+      "name": "yaourt d'huile"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 0.5,
+      "unit": "sachet",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel ou sel fin"
+    }
+  ],
+  "steps": [
+    "Préchauffer votre four à 180°C (thermostat 6).",
+    "Beurrer un moule rond ou un moule à cake.",
+    "Verser le yaourt dans un saladier. Ajouter les sucres et mélanger.",
+    "Ajouter les œufs un à un, et mélanger après l'ajout de chaque oeuf.",
+    "A jouter la farine et la levure, mélanger.",
+    "Ajouter le sel et l'huile, mélanger.",
+    "Mettre la préparation dans le moule beurré et faire cuire 35 minutes.",
+    "Laisser refroidir et démouler."
+  ],
+  "tags": [
+    "gâteau au yaourt",
+    "yaourt",
+    "classiques",
+    "gâteaux",
+    "desserts",
+    "gourmandises"
+  ],
+  "addedAt": "2026-12-02T14:54:45Z"
+}

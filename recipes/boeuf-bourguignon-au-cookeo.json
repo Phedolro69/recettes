@@ -1,0 +1,112 @@
+{
+  "id": "boeuf-bourguignon-au-cookeo",
+  "title": "Bœuf Bourguignon au Cookeo",
+  "url": "https://www.750g.com/boeuf-bourguignon-au-cookeo-r205045.htm",
+  "source": "750g.com",
+  "prepTime": 15,
+  "cookTime": 60,
+  "totalTime": 75,
+  "servings": 6,
+  "image": "https://static.750g.com/images/1200-675/47403c289972d9033efdfc0c9d19970a/boeuf-bourguignon-au-cookeo.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "collier de boeuf"
+    },
+    {
+      "qty": 50,
+      "unit": "cl",
+      "name": "vin de bourgogne rouge"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "lardons"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "oignons grelot ou 20 oignons grelots"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "carottes"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "champignons de paris"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile de tournesol"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel ou sel fin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fond brun de veau lié en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "persil frais"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "fécule de maïs"
+    }
+  ],
+  "steps": [
+    "Sortez la viande à température ambiante au moins 1 heure avant de commencer la recette.",
+    "Si la viande n'est pas coupée, détaillez-la en cubes assez gros (3 cm environ).",
+    "Épluchez les oignons grelots.",
+    "Mettez-les dans le Cookeo et sélectionnez le mode \"dorer\".",
+    "Versez un beau filet d'huile.",
+    "Épluchez et lavez les carottes.",
+    "Coupez-les en rondelles d'1/2 cm d'épaisseur.",
+    "Laissez dorer 10 minutes.",
+    "Ajoutez la viande, les lardons et les oignons dans la cuve.",
+    "Brossez les champignons.",
+    "Coupez les pieds des champignons.",
+    "Faites des lamelles avec champignons.",
+    "Ajoutez les carottes, les champignons et le bouquet garni dans le Cookeo.",
+    "Mélangez avec une cuillère en bois.",
+    "Saupoudrez la viande avec la cuillère de fond de veau.",
+    "Versez le vin rouge.",
+    "Basculer en mode cuisson sous pression (ou cuisson rapide) pour 50 minutes.",
+    "Une fois que la vapeur est échappée, ouvrez le Cookeo.",
+    "Retirez le bouquet garni.",
+    "Diluez la cuillère de fécule de maïs avec une cuillère de sauce de viande dans la cuve.",
+    "Après avoir sélectionné le mode \"Dorer\", laissez bouillonner quelques instants en remuant un peu le temps que la sauce épaississe.",
+    "Servez le bœuf Bourguignon avec des pommes de terre vapeur."
+  ],
+  "tags": [
+    "boeuf bourguignon",
+    "boeuf en sauce",
+    "boeuf mijoté",
+    "viande en sauce",
+    "viande",
+    "cuisine d'hiver"
+  ],
+  "addedAt": "2026-12-02T14:55:09Z"
+}

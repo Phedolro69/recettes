@@ -1,0 +1,67 @@
+{
+  "id": "verrines-de-noel",
+  "title": "Verrines de Noël",
+  "url": "https://www.750g.com/verrines-de-noel-r32561.htm",
+  "source": "750g.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 5,
+  "image": "https://static.750g.com/images/1200-675/a6cd0631bc317c7d7ce06002fa40d640/recette-verrines-noel-2.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "tranche",
+      "name": "saumon fumé"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "chèvre frais"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "crème de soja"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "ciboulette fraîche"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "pomme granny smith"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oeufs de lompe ou lump rouge"
+    }
+  ],
+  "steps": [
+    "Dans un saladier, mettez le chèvre.",
+    "Émiettez-le à l'aide d'une fourchette.",
+    "Ajoutez la ciboulette ciselée et la crème.",
+    "Mélangez le tout.",
+    "Coupez le saumon en petits morceaux.",
+    "Dans chaque verrine, mettez dans le fond du verre le saumon fumé.",
+    "Dans chaque verrine, mettez une couche de la mousse de crème.",
+    "Dans chaque verrine, mettez des œufs de lump.",
+    "Dans chaque verrine, mettez des morceaux de pommes.",
+    "Dans chaque verrine, mettez une dernière fois du saumon.",
+    "Enfin, dans chaque verrine, mettez de la mousse de crème.",
+    "Décorez avec un peu d'œufs de lump !"
+  ],
+  "tags": [
+    "verrine de saumon",
+    "saumon froid",
+    "verrines",
+    "verrines de noël",
+    "noël",
+    "verrines salées"
+  ],
+  "addedAt": "2026-12-02T14:54:52Z"
+}

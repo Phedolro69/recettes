@@ -1,0 +1,97 @@
+{
+  "id": "lapin-facile-a-la-moutarde",
+  "title": "Lapin facile à la moutarde",
+  "url": "https://www.750g.com/lapin-a-la-moutarde-r204072.htm",
+  "source": "750g.com",
+  "prepTime": 20,
+  "cookTime": 25,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://static.750g.com/images/1200-675/bfb466efe9e2bb968a9f1f79c705cb2d/lapin.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "lapin"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "crème liquide entière"
+    },
+    {
+      "qty": 7,
+      "unit": "",
+      "name": "échalotes"
+    },
+    {
+      "qty": 1,
+      "unit": "verre",
+      "name": "vin blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "verre",
+      "name": "eau"
+    },
+    {
+      "qty": 5,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à café",
+      "name": "moutarde fine et forte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet d'huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "herbes aromatiques"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel ou sel fin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Faites chauffer un filet d'huile dans une cocotte en fonte.",
+    "Ajoutez les morceaux de lapin.",
+    "Ajoutez du sel, du poivre et une pointe de piment d'Espelette.",
+    "Remuez la viande pour bien la colorer de chaque côté.",
+    "Coupez les échalotes en 4.",
+    "Ajoutez les herbes aromatiques, l'ail et les échalotes.",
+    "Laissez bien mijoter pour faire suer les échalotes.",
+    "Déglacez au vin blanc.",
+    "Laissez évaporer.",
+    "Ajoutez un verre d'eau.",
+    "Laissez mijoter 25 minutes à feu doux.",
+    "Débarrassez les morceaux de viande sur une passoire.",
+    "Ajoutez la crème dans la casserole, mélangez-bien.",
+    "Ajoutez la moutarde.",
+    "Laissez réduire.",
+    "Ajoutez la viande.",
+    "Laissez imbiber la viande dans la sauce."
+  ],
+  "tags": [
+    "lapin à la moutarde",
+    "lapin",
+    "moutarde",
+    "vin blanc",
+    "vidéo",
+    "chef damien"
+  ],
+  "addedAt": "2026-12-02T14:55:06Z"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cocktail-au-prosecco-facon-soupe-champenoise",
+  "title": "Cocktail au prosecco façon soupe champenoise",
+  "url": "https://www.750g.com/cocktail-au-prosecco-facon-soupe-champenoise-r208285.htm",
+  "source": "750g.com",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": 5,
+  "servings": 6,
+  "image": "https://static.750g.com/images/1200-675/9be534f160fa17b8b5db9ffb441cf769/adobestock-310061466.jpeg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouteille de prosecco"
+    },
+    {
+      "qty": 15,
+      "unit": "cl",
+      "name": "cointreau"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "jus de citron ou boisson pulco"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "sirop de sucre de canne"
+    }
+  ],
+  "steps": [
+    "Mélanger le Cointreau, le jus de citron et le sirop de sucre de canne. Laisser macérer à couvert au réfrigérateur minimum 2 heures, au mieux toute une nuit.",
+    "Dans un saladier, verser la préparation macérée et ajouter doucement le Prosecco. Servir très frais."
+  ],
+  "tags": [
+    "soupe toscane",
+    "soupe de prosecco",
+    "cocktails",
+    "cocktail au prosecco",
+    "prosecco",
+    "boissons apéritives"
+  ],
+  "addedAt": "2026-12-02T14:55:14Z"
+}

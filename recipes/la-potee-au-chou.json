@@ -1,0 +1,85 @@
+{
+  "id": "la-potee-au-chou",
+  "title": "La potée au chou",
+  "url": "https://www.750g.com/potee-au-chou-r204230.htm",
+  "source": "750g.com",
+  "prepTime": 20,
+  "cookTime": 150,
+  "totalTime": 170,
+  "servings": 4,
+  "image": "https://static.750g.com/images/1200-675/c5d45e2bb618d9546acc1d6851b165d7/potee-au-chou-r204230.png",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "jarret de porc salé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "chou vert"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "pommes de terre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "carottes"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "poitrine de porc salée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon clouté"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "saucisses fumées"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "grain de grain de poivre"
+    },
+    {
+      "qty": 1,
+      "unit": "branche",
+      "name": "thym"
+    },
+    {
+      "qty": 1,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "clous de girofle"
+    }
+  ],
+  "steps": [
+    "Faites blanchir le chou en quartiers dans de l'eau bouillante, pendant 3 à 4 minutes.",
+    "Dans une cocotte d'eau froide, ajoutez les saucisses piquées, le lard, le jarret de porc et la palette pendant 4 à 5 minutes dès ébullition.",
+    "Retirez tous les morceaux de viande et les saucisses.",
+    "Dans le fond de la cocotte, déposez la viande, ajoutez le chou, les pommes de terre et les carottes coupées en 2, un oignon piqué avec 2 clous de girofle, 3 gousses d'ail en chemise, le thym, le laurier et un peu de sel.",
+    "Couvrez d'eau et laissez cuire au moins 2 heures."
+  ],
+  "tags": [
+    "potée au chou",
+    "potée",
+    "plats uniques",
+    "cuisine hivernale",
+    "plats mijotés",
+    "choux"
+  ],
+  "addedAt": "2026-12-02T14:55:07Z"
+}

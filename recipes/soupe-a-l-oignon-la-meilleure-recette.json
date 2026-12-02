@@ -1,0 +1,83 @@
+{
+  "id": "soupe-a-l-oignon-la-meilleure-recette",
+  "title": "Soupe à l'oignon : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_soupe-a-l-oignon_10891.aspx",
+  "source": "marmiton.org",
+  "prepTime": 25,
+  "cookTime": 20,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://assets.afcdn.com/recipe/20210104/116953_w1024h1024c1cx800cy706cxt0cyt297cxb1641cyb1265.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "oignons"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "vin blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "eau"
+    },
+    {
+      "qty": 6,
+      "unit": "tranche",
+      "name": "pains de mie"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "comté râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Pelez et émincez les oignons.",
+    "Faites-les revenir dans le mélange beurre et huile jusqu'à ce qu'ils soient tendres et légèrement dorés.",
+    "Saupoudrez le mélange de farine, mouillez d'eau chaude et de vin blanc et assaisonnez.",
+    "Couvrez et laissez bouillonner doucement pendant 20 minutes.",
+    "Faites grillez le pain.",
+    "Disposez chaque tranche dans le fond de 4 petits bols individuels supportant le passage au four.",
+    "Saupoudrez d'un peu de fromage râpé. Versez la soupe par-dessus.",
+    "Saupoudrez à nouveau de fromage et faites gratiner."
+  ],
+  "tags": [
+    "soupe à l'oignon",
+    "soupe",
+    "oignon",
+    "beurre",
+    "huile",
+    "farine"
+  ],
+  "addedAt": "2026-12-02T14:53:08Z"
+}

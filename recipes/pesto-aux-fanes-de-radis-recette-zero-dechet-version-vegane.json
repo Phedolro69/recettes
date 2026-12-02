@@ -1,0 +1,53 @@
+{
+  "id": "pesto-aux-fanes-de-radis-recette-zero-dechet-version-vegane",
+  "title": "Pesto aux Fanes de Radis (recette zéro déchet, version vegane)",
+  "url": "https://freethepickle.fr/2020/07/01/pesto-aux-fanes-de-radis-recette-zero-dechet-version-vegane/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 5,
+  "totalTime": 10,
+  "servings": null,
+  "image": "https://freethepickle.fr/wp-content/uploads/2020/07/pesto-fanes-vegan-2-of-4-1-scaled.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "pignons de pin"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "fanes de radis"
+    },
+    {
+      "qty": 4,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 80,
+      "unit": "ml",
+      "name": "huile d’olive"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "parmesan végétal"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Faites chauffer une poêle à feu moyen fort et faites y griller les pignons. Cela va prendre environ 5 min. Attention, au début, on a l’impression qu’il ne se passe rien, mais dès que les pignons commencent à brunir, ça va très vite ! Attention de ne pas les brûler et remuez en permanence !",
+    "Réservez.",
+    "Nettoyez vos fanes et hachez les grossièrement.",
+    "Mettez les dans le bol du mixeur, avec tous les autres ingrédients (les pignons aussi), et mixez jusqu’à obtenir une consistance qui vous plaît.",
+    "Goûtez et ajustez l'assaisonnement."
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T14:49:52Z"
+}

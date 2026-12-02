@@ -1,0 +1,93 @@
+{
+  "id": "buche-citron-meringuee-la-meilleure-recette",
+  "title": "Bûche citron meringuée : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_buche-citron-meringuee_68090.aspx",
+  "source": "marmiton.org",
+  "prepTime": 60,
+  "cookTime": 50,
+  "totalTime": 110,
+  "servings": 8,
+  "image": "https://assets.afcdn.com/recipe/20171019/73655_w1024h1024c1cx2989cy1993cxt0cyt0cxb5979cyb3986.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "citrons"
+    },
+    {
+      "qty": 3,
+      "unit": "feuille",
+      "name": "gélatine"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "blancs d'oeuf"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "vermicelles en chocolat"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "meringue"
+    }
+  ],
+  "steps": [
+    "Préparation de la mousse au citron :",
+    "Faire tremper la gélatine dans de l'eau froide.",
+    "Dans une casserole, mélanger le jus des citrons, le sucre et les jaunes d'oeufs. Faire bouillir pendant 1 min.",
+    "Hors du feu, ajouter la gélatine essorée et mélanger. Laisser refroidir quelques minutes.",
+    "Battre les blancs en neige et préparer la crème chantilly (battre la crème liquide avec le sucre vanillé).",
+    "Ajouter les blancs puis la chantilly au mélange refroidi. Réserver au réfrigérateur.",
+    "Préparation de la meringue :",
+    "Fouetter les blancs en neige avec une pincée de sel et lorsqu'ils sont mousseux, ajouter peu à peu le sucre. Quand les blancs sont très fermes, incorporer le sucre glace avec une spatule sans casser les blancs.",
+    "Recouvrir deux plaques à pâtisserie avec du papier sulfurisé. Dessiner deux rectangles de 25 cm sur 10 cm sur l'une, un rectangle et deux ronds de 10 cm de diamètre sur l'autre.",
+    "Saupoudrer avec une pincée de farine puis remplir une poche à douille avec la meringue et remplir les rectangles en traçant des bandes les unes à côté des autres (des spirales pour les cercles).",
+    "Faire cuire 50 min à 150°C (th 4-5). Laisser refroidir avant de les décoller du papier.",
+    "Assemblage :",
+    "Déposer un rectangle sur un plat de service puis étaler 1/4 de la mousse dessus. Recommencer avec un deuxième rectangle et étaler le reste de la mousse sur le 3ème rectangle. Couper les spirales de meringue pour les adapter aux bouts de la bûche."
+  ],
+  "tags": [
+    "bûche citron meringuée",
+    "autres bûches",
+    "oeuf",
+    "citron",
+    "gélatine",
+    "sucre en poudre"
+  ],
+  "addedAt": "2026-12-02T14:53:34Z"
+}

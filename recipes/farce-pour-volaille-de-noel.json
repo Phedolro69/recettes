@@ -1,0 +1,90 @@
+{
+  "id": "farce-pour-volaille-de-noel",
+  "title": "Farce pour volaille de Noël",
+  "url": "https://www.750g.com/farce-pour-volaille-de-noel-r100316.htm",
+  "source": "750g.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://static.750g.com/images/1200-675/747bc79b49f11c7ef1071d503ad73c7a/farce-pour-volaille-de-noel-r100316.png",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "chair à saucisse"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "marrons entiers au naturel"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "pain rassis"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 15,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "cognac"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "échalotes"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym frais"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "laurier"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel ou sel fin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Trempez le pain coupé en morceaux dans le lait.",
+    "Ciselez les échalotes.",
+    "Faites-les revenir dans le beurre sans coloration.",
+    "Ajoutez le thym et le laurier.",
+    "Ajoutez la chair à saucisse.",
+    "Cuisez doucement.",
+    "Ajoutez le cognac et la châtaigne.",
+    "Mélangez l'ensemble des ingrédients.",
+    "Égouttez le pain.",
+    "Ajoutez-le au reste."
+  ],
+  "tags": [
+    "farce",
+    "farce pour volaille",
+    "farce de noël",
+    "marrons",
+    "accompagnements",
+    "farce pour chapon"
+  ],
+  "addedAt": "2026-12-02T14:54:50Z"
+}

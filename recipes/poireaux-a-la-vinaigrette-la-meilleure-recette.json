@@ -1,0 +1,56 @@
+{
+  "id": "poireaux-a-la-vinaigrette-la-meilleure-recette",
+  "title": "Poireaux à la vinaigrette : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_poireaux-a-la-vinaigrette_35177.aspx",
+  "source": "marmiton.org",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": 25,
+  "servings": 2,
+  "image": "https://assets.afcdn.com/recipe/20220421/131344_w1024h1024c1cx2120cy1416cxt0cyt0cxb4240cyb2832.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "poireaux"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre"
+    }
+  ],
+  "steps": [
+    "Faire cuire dur l'oeuf 10 mn dans de l'eau avec un peu de vinaigre.",
+    "Faire cuire les poireaux à la cocotte-minute dans le panier vapeur pendant 15 mn.",
+    "Dans un saladier, mettre l'huile et le vinaigre.",
+    "Ajouter le jaune d'oeuf écrasé avec l'échalote et bien mélanger pour obtenir une préparation homogène.",
+    "Ajouter le blanc d'oeuf coupé en morceaux.",
+    "Mettre un blanc de poireau tiède dans chaque assiette et napper de vinaigrette."
+  ],
+  "tags": [
+    "poireau",
+    "oeuf",
+    "échalote",
+    "huile",
+    "vinaigre",
+    "très facile"
+  ],
+  "addedAt": "2026-12-02T14:53:09Z"
+}

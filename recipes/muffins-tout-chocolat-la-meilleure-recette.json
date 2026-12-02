@@ -1,0 +1,70 @@
+{
+  "id": "muffins-tout-chocolat-la-meilleure-recette",
+  "title": "Muffins tout chocolat : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_muffins-tout-chocolat_56020.aspx",
+  "source": "marmiton.org",
+  "prepTime": 25,
+  "cookTime": 10,
+  "totalTime": 35,
+  "servings": 6,
+  "image": "https://assets.afcdn.com/recipe/20130909/1163_w1024h1024c1cx1433cy2150.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "farine avec levure incorporée"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "lait écrémé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf entier + un blanc d'oeuf"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "chocolat pour la pâte"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "pépites de chocolat"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à 200°C (thermostat 6-7).",
+    "Faites fondre le beurre avec les 60 g de chocolat pour la pâte, ajoutez-y le lait puis le jaune d'oeuf et mélangez bien.",
+    "Dans un saladier, mélangez la farine, le sucre et la levure puis incorporez la préparation au chocolat.",
+    "Mélangez bien.",
+    "Vous obtiendrez une pâte assez solide.",
+    "Battez les blancs en neige avec une pincée de sel et incorporez-les délicatement à la pâte.",
+    "Coupez les 100 g de chocolat en petits morceaux et mélangez-les à la pâte.",
+    "Beurrez les moules et remplissez-les de pâte à la moitié.",
+    "Faites cuire 10 à 15 min à 200°C.",
+    "Laissez refroidir et démoulez."
+  ],
+  "tags": [
+    "muffins tout chocolat",
+    "muffin",
+    "farine",
+    "sucre en poudre",
+    "lait écrémé",
+    "oeuf"
+  ],
+  "addedAt": "2026-12-02T14:53:38Z"
+}

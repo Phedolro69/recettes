@@ -1,0 +1,48 @@
+{
+  "id": "veloute-de-potimarron-express-avec-3-ingredients-recette-veg",
+  "title": "Velouté de Potimarron Express avec 3 ingrédients (recette vegan, simplissime)",
+  "url": "https://freethepickle.fr/2021/01/04/veloute-de-potimarron-express-avec-3-ingredients-recette-vegan-simplissime/",
+  "source": "freethepickle.fr",
+  "prepTime": 5,
+  "cookTime": 25,
+  "totalTime": 30,
+  "servings": 3,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/01/Veloute-potimarron.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit potimarron"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignons jaunes"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouillon cube de légumes"
+    },
+    {
+      "qty": 600,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c-à-s de crème végétale pour le service"
+    }
+  ],
+  "steps": [
+    "Épluchez, évidez puis coupez le potimarron en gros morceaux.",
+    "Épluchez puis coupez les oignons en quatre.",
+    "Mettez les légumes et le bouillon cube dans une casserole avec l’eau et faites cuire à petits bouillons 20 à 25min.",
+    "Quand le potimarron est bien mou, mixez.",
+    "C’est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T14:50:02Z"
+}

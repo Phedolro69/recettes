@@ -1,0 +1,77 @@
+{
+  "id": "tarte-thon-tomate-et-moutarde-la-meilleure-recette",
+  "title": "Tarte thon, tomate et moutarde : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_tarte-thon-tomate-et-moutarde_17226.aspx",
+  "source": "marmiton.org",
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": 55,
+  "servings": 4,
+  "image": "https://assets.afcdn.com/recipe/20180503/79010_w1024h1024c1cx1920cy2880.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 2,
+      "unit": "boîte",
+      "name": "thon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tomates rondes"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "moutarde"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs entiers"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche semi-liquide ou épaisse"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel"
+    },
+    {
+      "qty": 2,
+      "unit": "pincée",
+      "name": "poivre + 5 baies"
+    }
+  ],
+  "steps": [
+    "Etaler la pâte feuilletée sur un moule à quiche, piquer le fond de la pâte, puis recouvrir le fond avec la moutarde.",
+    "Emietter le thon et le répartir sur le fond de la pâte.",
+    "Laver les tomates et les essuyer, puis les couper en rondelles moyennes, et les disposer sur le thon.",
+    "Battre les oeufs en omelette, ajouter la crème fraîche plus le lait.",
+    "Saler et poivrer.",
+    "Ajouter ce mélange sur la pâte, thon, tomate.",
+    "Mettre au four (pré-chauffé à 200°C/th 6-7), et cuire environ 40 min (jusqu'à ce que la tarte soit dorée sans être trop brunie!)."
+  ],
+  "tags": [
+    "tarte thon",
+    "tomate et moutarde",
+    "tarte au thon",
+    "pâte feuilletée",
+    "thon",
+    "tomate"
+  ],
+  "addedAt": "2026-12-02T14:53:04Z"
+}

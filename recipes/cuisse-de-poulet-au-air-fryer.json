@@ -1,0 +1,60 @@
+{
+  "id": "cuisse-de-poulet-au-air-fryer",
+  "title": "Cuisse de poulet au Air Fryer",
+  "url": "https://www.750g.com/cuisse-de-poulet-au-air-fryer-r209257.htm",
+  "source": "750g.com",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://static.750g.com/images/1200-675/33e0ef465b1069d36f08a48603b69cee/cuisses-poulet-airfryer.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "cuisses de poulet"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "beurre mou"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "ail en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "thym séché"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel ou sel fin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Dans un bol, mélangez le beurre mou avec l'ail en poudre, le thym séché, le sel et le poivre.",
+    "Badigeonnez les cuisses de poulet avec le beurre à l'ail.",
+    "Mettez les cuisses de poulet dans le panier de votre Air Fryer.",
+    "Mettez le programme \"Roast\".",
+    "Réglez la température à 190°C et faites cuire les cuisses de poulet pendant 30 minutes.",
+    "Dégustez les cuisses de poulet avec une salade ou une purée de légumes ou des frites."
+  ],
+  "tags": [
+    "cuisses de poulet",
+    "cuisses de volaille",
+    "cuisses",
+    "air fryer",
+    "poulet rôti"
+  ],
+  "addedAt": "2026-12-02T14:55:12Z"
+}

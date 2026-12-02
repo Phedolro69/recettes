@@ -1,0 +1,63 @@
+{
+  "id": "muffins-au-chocolat",
+  "title": "Muffins au chocolat",
+  "url": "https://www.750g.com/muffins-au-chocolat-r7027.htm",
+  "source": "750g.com",
+  "prepTime": 7,
+  "cookTime": 20,
+  "totalTime": 17,
+  "servings": 6,
+  "image": "https://static.750g.com/images/1200-675/a2812436abe03d3d9eb2424364b6810b/photo-muffins-au-chocolat.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre salé fondu"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "levure"
+    }
+  ],
+  "steps": [
+    "Faire fondre le chocolat avec le beurre au micro-ondes pendant 2 min.",
+    "Lisser le mélange.",
+    "Ajouter le sucre et les oeufs un par un.",
+    "Fouetter à chaque ajout.",
+    "Verser la farine et la levure.",
+    "Fouetter juste assez pour que l'on ne voit plus la farine.",
+    "Verser la préparation dans des petits moules à muffins en silicone.",
+    "Enfourner pour 18 minutes à 180°C."
+  ],
+  "tags": [
+    "muffins au chocolat",
+    "muffins tout chocolat",
+    "muffins",
+    "chocolat",
+    "gouters",
+    "desserts"
+  ],
+  "addedAt": "2026-12-02T14:55:00Z"
+}

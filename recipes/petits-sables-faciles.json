@@ -1,0 +1,61 @@
+{
+  "id": "petits-sables-faciles",
+  "title": "Petits sablés faciles",
+  "url": "https://www.750g.com/petits-sables-r23034.htm",
+  "source": "750g.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 24,
+  "image": "https://static.750g.com/images/1200-675/1510306f7e73846c2de772d8e1a770e6/petits-sables.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel ou sel fin"
+    }
+  ],
+  "steps": [
+    "Mélanger le beurre et le sucre.",
+    "Ajouter l’oeuf et mélanger.",
+    "Ajouter toute la farine.",
+    "Malaxer à la main.",
+    "Emballer la pâte dans un film alimentaire.",
+    "Réserver la pâte au frais pendant au moins 1 heure.",
+    "Étaler au rouleau sur un plan de travail fariné sur une épaisseur de 5 mm environ.",
+    "Utiliser des emporte-pièces pour faire les découpes.",
+    "Recouvrir la plaque du four avec du papier cuisson.",
+    "Enfourner pendant 10 min à 180°C.",
+    "Placer aussitôt les sablés sur une grille de refroidissement."
+  ],
+  "tags": [
+    "petits sablés",
+    "sables ausstecherle",
+    "sablés",
+    "enfants",
+    "classiques",
+    "cuisine facile"
+  ],
+  "addedAt": "2026-12-02T14:54:59Z"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "genoise-pour-buche-de-noel-ou-gateau-roule",
+  "title": "Génoise pour bûche de Noël ou gâteau roulé",
+  "url": "https://www.750g.com/genoise-r47713.htm",
+  "source": "750g.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 6,
+  "image": "https://static.750g.com/images/1200-675/c9605d7e28cde4c84ebdd7bb33fb814d/genoise-r47713.png",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel ou sel fin"
+    },
+    {
+      "qty": 1,
+      "unit": "pot",
+      "name": "confiture"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "mousse au chocolat"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 200°C. Dans un saladier, mélanger le sucre et les jaunes d'œufs jusqu'à ce que le mélange blanchisse et fasse un ruban.",
+    "Ajouter petit à petit la levure, la farine puis le lait.",
+    "Monter les blancs en neige bien fermes avec une pincée de sel et les incorporer au mélange précédent.",
+    "Beurrer et fariner le plat à génoise, y verser la préparation et mettre à four chaud pendant 10 min. Une fois la génoise cuite, laisser refroidir quelques minutes, puis démouler sur un torchon propre et humidifié.",
+    "Badigeonner le gâteau de confiture puis le rouler sur lui-même. Saucissonner le roulé obtenu dans le torchon en serrant bien et mettre au frais 2h avant de consommer afin que le gâteau se maintienne. Pensez à sortir le gâteau 1h avant de déguster qu'il soit bien moelleux."
+  ],
+  "tags": [
+    "pâte à génoise",
+    "roulé au chocolat",
+    "génoise",
+    "gâteau roulé",
+    "pâte à génoise",
+    "desserts"
+  ],
+  "addedAt": "2026-12-02T14:54:48Z"
+}

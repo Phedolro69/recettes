@@ -1,0 +1,72 @@
+{
+  "id": "cake-sale-au-jambon-et-aux-olives-la-meilleure-recette",
+  "title": "Cake salé au jambon et aux olives : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_cake-sale-au-jambon-et-aux-olives_18876.aspx",
+  "source": "marmiton.org",
+  "prepTime": 20,
+  "cookTime": 45,
+  "totalTime": 65,
+  "servings": 6,
+  "image": "https://assets.afcdn.com/recipe/20130206/48875_w1024h1024c1cx862cy997.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "dés de jambon"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "olives vertes dénoyautées"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "gruyère râpé"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 180°C (thermostat 6).",
+    "Couper les olives en rondelles.",
+    "Verser les oeufs dans la farine et mélanger.",
+    "Ajouter le lait et l'huile puis mélanger.",
+    "Ajouter le jambon, les olives et le gruyère puis mélanger.",
+    "Ajouter la levure et, pour ne pas changer, mélanger.",
+    "Mettre le tout dans un plat à cake au préalable beurré et placer au four 45 min."
+  ],
+  "tags": [
+    "cake salé apéritif",
+    "farine",
+    "dés de jambon",
+    "olives vertes",
+    "gruyère râpé",
+    "oeuf"
+  ],
+  "addedAt": "2026-12-02T14:53:07Z"
+}

@@ -1,0 +1,103 @@
+{
+  "id": "lasagnes-a-la-bolognaise",
+  "title": "Lasagnes à la bolognaise",
+  "url": "https://www.750g.com/lasagnes-a-la-bolognaise-r1545.htm",
+  "source": "750g.com",
+  "prepTime": 30,
+  "cookTime": 40,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://static.750g.com/images/1200-675/913a3710ba891d53b74a1045789d7cd4/lasagnes-a-la-bolognaise.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 20,
+      "unit": "feuille",
+      "name": "lasagnes"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "gruyère râpé igp"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "viande hachée"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "tomates pelées concassées"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oignons"
+    },
+    {
+      "qty": 8,
+      "unit": "cl",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "persil haché"
+    },
+    {
+      "qty": 50,
+      "unit": "cl",
+      "name": "lait demi-écrémé"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel ou sel fin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noix de muscade"
+    }
+  ],
+  "steps": [
+    "Faites précuire les feuilles de lasagne deux par deux dans de l'eau bouillante pendant 1 minute.",
+    "Égouttez sur du papier absorbant.",
+    "Faites revenir les oignons ciselés dans de l'huile d'olive pendant 5 minutes.",
+    "Ajoutez ensuite la viande hachée, et faire revenir. pendant 4 minutes, pour la colorer.",
+    "Ajoutez la pulpe de tomates, saler, poivrer et laisser mijoter pendant 10 minutes.",
+    "Faites fondre le beurre dans une casserole à feu doux.",
+    "Ajoutez la farine.",
+    "Faites chauffer tout en mélangeant, jusqu'à ce que le mélange ressemble à un nid d'abeille.",
+    "Ajoutez le lait froid petit à petit, tout en mélangeant.",
+    "Remuez constamment jusqu'à ce que la sauce s'épaississe.",
+    "Dans chaque plat individuel (ou un grand plat collectif), alternez : un peu de sauce béchamel, une couche de lasagne, une couche de sauce bolognaise, une couche de béchamel, une couche de lasagne, et recommencer jusqu'à mettre une dernière couche de béchamel",
+    "Recouvrir de fromage râpé.",
+    "Enfournez pour 20 minutes environ à 210°C, jusqu'à ce que la béchamel soit bien dorée."
+  ],
+  "tags": [
+    "lasagnes",
+    "réussir ses lasagnes",
+    "de pâtes",
+    "pâtes",
+    "tomates",
+    "italie"
+  ],
+  "addedAt": "2026-12-02T14:55:13Z"
+}

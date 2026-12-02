@@ -1,0 +1,85 @@
+{
+  "id": "vin-chaud-aux-epices-alsace-la-meilleure-recette",
+  "title": "Vin chaud aux épices (Alsace) : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_vin-chaud-aux-epices-alsace_12995.aspx",
+  "source": "marmiton.org",
+  "prepTime": 15,
+  "cookTime": 5,
+  "totalTime": 20,
+  "servings": 12,
+  "image": "https://assets.afcdn.com/recipe/20221214/138438_w1024h1024c1cx1060cy707cxt124cyt118cxb1902cyb1262.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1.5,
+      "unit": "l",
+      "name": "vin rouge"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sucre roux"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "zeste de citron"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "zeste d'orange"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "bâtons de cannelle"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "étoiles de badiane"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "clous de girofle"
+    },
+    {
+      "qty": 1,
+      "unit": "morceau",
+      "name": "gingembre émincé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pointe de couteau de noix muscade râpée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "orange"
+    }
+  ],
+  "steps": [
+    "Mélanger tous les ingrédients directement dans la casserole : vin,",
+    "sucre",
+    "cannelle",
+    "étoiles de badiane",
+    "clous de girofle",
+    "gingembre",
+    "noix de muscade et zestes.",
+    "Porter à ébullition très doucement et laisser frémir 5 minutes",
+    "Servir très chaud dans des verres en filtrant à l'aide d'une passoire.",
+    "Disposer une rondelle d'orange par verre."
+  ],
+  "tags": [
+    "vin chaud",
+    "vin rouge",
+    "sucre roux",
+    "citron",
+    "orange",
+    "cannelle"
+  ],
+  "addedAt": "2026-12-02T14:53:35Z"
+}

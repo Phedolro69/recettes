@@ -1,0 +1,59 @@
+{
+  "id": "tarte-a-l-oignon-rapide-la-meilleure-recette",
+  "title": "Tarte à l'oignon rapide : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_tarte-a-l-oignon-rapide_26201.aspx",
+  "source": "marmiton.org",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 5,
+  "image": "https://assets.afcdn.com/recipe/20180711/80679_w1024h1024c1cx1944cy2592cxt0cyt0cxb3888cyb5184.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte brisée"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "oignons"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    }
+  ],
+  "steps": [
+    "Faire suer les oignons émincés finement dans une poêle avec de l'huile, saler et poivrer.",
+    "Battre les oeufs avec la crème fraîche.",
+    "Lorsque les oignons ont blondi, ajouter hors du feu le mélange oeufs/crème.",
+    "Verser le tout sur la pâte brisée étalée dans un moule, faire cuire 30 min au four à 200°C (thermostat 6-7)."
+  ],
+  "tags": [
+    "tarte à l'oignon rapide",
+    "entrée rapide",
+    "pâte brisée",
+    "oignon",
+    "poivre",
+    "sel"
+  ],
+  "addedAt": "2026-12-02T14:53:28Z"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "recettes-de-noel",
+  "title": "Recettes de Noël",
+  "url": "https://www.marmiton.org/recettes-noel-sc40.html",
+  "source": "marmiton.org",
+  "prepTime": 120,
+  "cookTime": 60,
+  "totalTime": 180,
+  "servings": 8,
+  "image": "https://assets.afcdn.com/recipe/20251119/164208_w1024h576c1cx1332cy2312cxt0cyt0cxb2708cyb3879.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "chapons de 4 kg du gers, à la graisse très jaune."
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "échalote"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouteilles de vin de paille ou si l'on aime, de vin de l'etoile, sinon, une bouteille de riesling."
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bocaux de morilles ou morilles séchées"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "crème fraîche de bonne qualité"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "paquets de marrons pré-cuits sous vide"
+    }
+  ],
+  "steps": [
+    "La veille, découper le chapon en morceaux. Lier ensemble la carcasse et les ailerons qui cuiront avec les morceaux nobles pour donner du jus.",
+    "Faire revenir les morceaux soigneusement dans un peu de beurre salé, dans une cocotte en fonte assez grande.",
+    "Si le chapon est de bonne qualité, la peau doit se crisper comme celle d'un magret de canard. Laisser bien fondre la graisse.",
+    "Quand tous les morceaux sont revenus, ajouter les échalotes ciselées fines (pas de mixer, SVP) et les laisser fondre.",
+    "Ajouter sel et poivre.",
+    "Ajouter la bouteille de vin de paille et laisser cuire doucement, à couvert 1 heure 30.",
+    "Laisser refroidir et confire une nuit.",
+    "Le lendemain, enlever une bonne partie de la graisse qui est remontée sur le dessus et la réserver dans une sauteuse.",
+    "Faire sauter les marrons dans cette graisse. Réserver.",
+    "Enlever les morceaux de chapon. jeter la carcasse. Faire réduire un peu la sauce et ajuster l'assaisonnement.",
+    "Ecraser 2 ou 3 marrons dans la sauce pour la lier. Remettre les morceaux de chapon et laisser réchauffer doucement.",
+    "Pendant ce temps, rincer les morilles (si elles sont en bocal) ou bien faire gonfler les morilles séchées dans de l'eau tiède environ 45 min et bien les rincer.",
+    "Dans une petite casserole en cuivre, mélanger la crème, un peu de sauce et les morilles et faire chauffer.",
+    "Dresser dans un plat de service les morceaux de chapon, les marrons et napper avec la sauce aux morilles."
+  ],
+  "tags": [
+    "chapon au vin de paille",
+    "volaille de noël",
+    "chapon",
+    "échalote",
+    "vin",
+    "morilles"
+  ],
+  "addedAt": "2026-12-02T14:53:41Z"
+}

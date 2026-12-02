@@ -1,0 +1,68 @@
+{
+  "id": "tiramisu-speculoos-rapide",
+  "title": "Tiramisu spéculoos rapide",
+  "url": "https://www.750g.com/tiramisu-speculoos-r85780.htm",
+  "source": "750g.com",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": 4,
+  "image": "https://static.750g.com/images/1200-675/d0ee2233b62aee369d55e40c80c0a833/img-1066.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "mascarpone"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 25,
+      "unit": "",
+      "name": "spéculoos"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "café très fort ou extrait de vanille liquide"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cacao en poudre"
+    }
+  ],
+  "steps": [
+    "Séparer les blancs des jaunes.",
+    "Dans un bol, mélanger les jaunes avec le sucre.",
+    "Ajouter le mascarpone.",
+    "Ajouter 3 cuillères à café de café.",
+    "Monter les blancs en neige.",
+    "Les incorporer délicatement au mélange précédent.",
+    "Écraser grossièrement les biscuits.",
+    "Dans chaque verrine, mettre une couche de biscuit.",
+    "Mettre une couche de mélange au mascarpone.",
+    "Mettre une couche de biscuit.",
+    "Terminer par le mélange au mascarpone.",
+    "Réserver au frais pendant une nuit.",
+    "Avant de servir, saupoudrer de cacao."
+  ],
+  "tags": [
+    "verrines au spéculoos",
+    "tiramisu de spéculoos",
+    "verrines au tiramisu",
+    "tiramisu",
+    "spéculoos",
+    "desserts"
+  ],
+  "addedAt": "2026-12-02T14:54:44Z"
+}

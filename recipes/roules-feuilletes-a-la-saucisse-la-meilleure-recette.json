@@ -1,0 +1,66 @@
+{
+  "id": "roules-feuilletes-a-la-saucisse-la-meilleure-recette",
+  "title": "Roulés feuilletés à la saucisse : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_roules-feuilletes-a-la-saucisse_26507.aspx",
+  "source": "marmiton.org",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": 30,
+  "servings": 8,
+  "image": "https://assets.afcdn.com/recipe/20200219/107869_w1024h1024c1cx1850cy1635cxt0cyt0cxb3439cyb3439.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "knacks fines"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d'oeuf"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "moutarde"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Etalez la pâte feuilletée.",
+    "Coupez huit rectangles de la longueur des saucisses sur environ 5 cm de large.",
+    "Badigeonnez les morceaux de moutarde et de crème fraîche. Poivrez. Posez les saucisses dessus et enroulez la pâte autour. Découpez 4 à 5 tronçons pour chaque.",
+    "Dorez les feuilletés avec le jaune d'oeuf délayé dans le lait.",
+    "Faites cuire 15 à 20 minutes au four à 180°C (thermostat 6).",
+    "Servez chaud à l'apéritif ou avec une salade."
+  ],
+  "tags": [
+    "beignets salés",
+    "knack",
+    "pâte feuilletée",
+    "jaune d'oeuf",
+    "lait",
+    "moutarde"
+  ],
+  "addedAt": "2026-12-02T14:53:31Z"
+}

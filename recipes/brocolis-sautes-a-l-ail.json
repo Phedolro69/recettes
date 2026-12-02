@@ -1,0 +1,62 @@
+{
+  "id": "brocolis-sautes-a-l-ail",
+  "title": "Brocolis sautés à l'ail",
+  "url": "https://www.750g.com/brocolis-sautes-a-l-ail-r201362.htm",
+  "source": "750g.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://static.750g.com/images/1200-675/7ceac227de9cf018f792765053c79319/brooclis.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "brocolis"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile végétale"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "poivre du sichuan ou poivre chinois"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "huile de sésame"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel ou sel fin"
+    }
+  ],
+  "steps": [
+    "Faire bouillir de l'eau dans une grande cocotte avec une belle pincée de sel.",
+    "Quand l'eau est à ébullition, baisser le feu et plonger les brocolis.",
+    "Les laisser cuire 1 minute.",
+    "Dans un wok bien chaud, verser un filet d'huile d'olive.",
+    "Ajouter les brocolis, remuer et ajouter l'ail haché et le poivre.",
+    "Faire plonger immédiatement dans une eau glacée et égoutter.",
+    "Avant de servir, ajouter une cuillère d'huile de sésame."
+  ],
+  "tags": [
+    "brocolis sauté",
+    "brocolis sauté a l'ail",
+    "ail",
+    "brocolis",
+    "poêlée de légumes",
+    "brocolis a la poele"
+  ],
+  "addedAt": "2026-12-02T14:54:43Z"
+}

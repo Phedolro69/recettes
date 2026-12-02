@@ -1,0 +1,86 @@
+{
+  "id": "pancakes-la-recette-facile-rapide-et-moelleuse",
+  "title": "Pancakes : la recette facile, rapide et moelleuse",
+  "url": "https://www.750g.com/pancakes-r12530.htm",
+  "source": "750g.com",
+  "prepTime": 15,
+  "cookTime": 2,
+  "totalTime": 17,
+  "servings": 8,
+  "image": "https://static.750g.com/images/1200-675/7cc19a2fcda675ab73d17124c8a8bf1d/pancakes.jpg",
+  "category": "petit-déjeuner",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 30,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "rhum"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "kirsch"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel ou sel fin"
+    },
+    {
+      "qty": 0.5,
+      "unit": "sachet",
+      "name": "levure chimique"
+    }
+  ],
+  "steps": [
+    "Dans un saladier, mettre la farine, le sucre, le sucre vanillé, le sel et la levure et faire un puits.",
+    "Séparez les blancs des jaunes et monter les blancs en neige.",
+    "Ajouter 15 cl de lait très progressivement sur les ingrédients secs. Fouetter.",
+    "Ajouter les jaunes d'oeufs et fouettez pour éviter les grumeaux.",
+    "Une fois la pâte est homogène, ajouter doucement en remuant les 15 cl de lait restants. Fouetter.",
+    "Ajouter le beurre que vous avez préalablement fondu et tiédi. Mélanger.",
+    "Incorporer délicatement les blancs montés en neige, puis ajouter le rhum et le kirsh si vous le souhaitez.",
+    "Votre pâte est prête, elle est épaisse et très aérée. Mettre au frais pendant une trentaine de minutes.",
+    "Chauffer et graisser une poêle avec un peu de beurre ou d'huile à l'aide d'un papier absorbant.",
+    "Déposer une petite louche de pâte dans la poêle. Dès qu'une multitude de petites bulles apparaissent à la surface vous pouvez retourner le pancake et poursuivre la cuisson.",
+    "Server les pancakes avec du sirop d'érable ou du miel."
+  ],
+  "tags": [
+    "pancakes",
+    "classiques",
+    "angleterre",
+    "cuisine du monde",
+    "goûter",
+    "enfants"
+  ],
+  "addedAt": "2026-12-02T14:54:57Z"
+}

@@ -1,0 +1,100 @@
+{
+  "id": "salade-cesar-la-meilleure-recette",
+  "title": "Salade César : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_salade-cesar_32442.aspx",
+  "source": "marmiton.org",
+  "prepTime": 15,
+  "cookTime": 5,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://assets.afcdn.com/recipe/20190704/94705_w1024h1024c1cx2336cy1552cxt0cyt0cxb4672cyb3104.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "coeurs de laitues effeuillé"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "parmesan"
+    },
+    {
+      "qty": 4,
+      "unit": "tranche",
+      "name": "pains écroûtées"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "parmesan râpé"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "câpres"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "moutarde"
+    },
+    {
+      "qty": 1,
+      "unit": "trait",
+      "name": "tabasco"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail pelée"
+    },
+    {
+      "qty": 15,
+      "unit": "cl",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Faites dorer le pain, coupé en cubes, 3 min dans un peu d'huile.",
+    "Déchirez les feuilles de romaine dans un saladier, et ajoutez les croûtons préalablement épongés dans du papier absorbant.",
+    "Préparez la sauce : Faites cuire l'oeuf 1 min 30 dans l'eau bouillante, et rafraîchissez-le.",
+    "Cassez-le dans le bol d'un mixeur et mixez, avec tous les autres ingrédients; rectifiez l'assaissonnement et incorporez à la salade.",
+    "Décorez de copeaux de parmesan, et servez."
+  ],
+  "tags": [
+    "salade césar",
+    "salade cesar",
+    "laitue",
+    "parmesan",
+    "pain",
+    "huile"
+  ],
+  "addedAt": "2026-12-02T14:53:13Z"
+}

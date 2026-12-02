@@ -1,0 +1,93 @@
+{
+  "id": "falafel-croquettes-de-pois-chiches-la-meilleure-recette",
+  "title": "Falafel (croquettes de pois chiches) : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_falafel-croquettes-de-pois-chiches_23038.aspx",
+  "source": "marmiton.org",
+  "prepTime": 60,
+  "cookTime": 20,
+  "totalTime": 80,
+  "servings": 4,
+  "image": "https://assets.afcdn.com/recipe/20170124/571_w1024h1024c1cx1500cy1000.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "pois chiches"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "fèves sèches"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon moyen"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet de persil"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "cumin en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "coriandre en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "paprika"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "basilic frais haché"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile de friture"
+    }
+  ],
+  "steps": [
+    "Faites tremper les pois chiches et les fèves dans l'eau 12 h, les égoutter et les cuire 45 mn à l'auto cuiseur.",
+    "Peler oignon et ail, les hacher ainsi que le persil.",
+    "Passer les fèves et les pois chiches au mixer (ou robot).",
+    "Mélanger avec le persil, l'oignon, l'ail, la farine, les épices, le sel.",
+    "Pétrissez le tout avec vos mains en ajoutant un peu d'eau si nécessaire. Rassemblez la pâte et laisser reposer au réfrigérateur pendant minimum 30 mn.",
+    "Façonner une trentaine de boulettes de la grosseur d'une pièce de 2 euros.",
+    "Les faire frire 2/3 mn puis les égoutter sur du papier absorbant.",
+    "Servir chaud ou froid avec des petites sauces tomates aux herbes, ou sauces yaourts."
+  ],
+  "tags": [
+    "falafel",
+    "pois chiches",
+    "fèves",
+    "oignon",
+    "ail",
+    "persil"
+  ],
+  "addedAt": "2026-12-02T14:53:19Z"
+}

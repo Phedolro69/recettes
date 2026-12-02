@@ -1,0 +1,70 @@
+{
+  "id": "madeleines-a-l-ancienne",
+  "title": "Madeleines à l'ancienne",
+  "url": "https://www.750g.com/madeleines-a-lancienne-r1918.htm",
+  "source": "750g.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 23,
+  "servings": 24,
+  "image": "https://static.750g.com/images/1200-675/b13e812d0b6391d674dca5aab0a25fab/photo-horizontale-madeleine.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 225,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 175,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel ou sel fin"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "levure chimique"
+    }
+  ],
+  "steps": [
+    "Dans un saladier, fouettez les oeufs entiers et le sucre jusqu'à ce que ce dernier soit entièrement dissous.",
+    "Ajoutez la farine, le sel, la levure et mélangez.",
+    "Ajoutez le zeste râpé du citron bien lavé puis le beurre fondu et mélangez.",
+    "Beurrez avec un pinceau les moules à madeleine.",
+    "Saupoudrez-les de farine.",
+    "Secouez-les pour faire tomber l'excédent.",
+    "À l'aide d'une poche à douille ou d'une cuillère à café, remplissez chaque moule au 3/4.",
+    "Laissez reposer la pâte à madeleine 20 minutes au frigo.",
+    "Pendant ce temps, préchauffez le four à 200°C (7 au thermostat).",
+    "Enfournez pour 5 minutes ou jusqu'à ce que la bosse soit bien formée.",
+    "Baissez le four à 170°C pour terminer la cuisson.",
+    "La cuisson dure environ 10 minutes selon les fours."
+  ],
+  "tags": [
+    "madeleines",
+    "gourmandises",
+    "petits gâteaux",
+    "desserts"
+  ],
+  "addedAt": "2026-12-02T14:54:58Z"
+}

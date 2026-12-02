@@ -1,0 +1,83 @@
+{
+  "id": "soupe-poireaux-pommes-de-terre",
+  "title": "Soupe poireaux pommes de terre",
+  "url": "https://www.750g.com/soupe-poireaux-pommes-de-terre-r12320.htm",
+  "source": "750g.com",
+  "prepTime": 10,
+  "cookTime": 40,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://static.750g.com/images/1200-675/7113236eb55dffb1987c3c7ef591185b/soupe-aux-poireaux.jpeg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 50,
+      "unit": "cl",
+      "name": "eau"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "pommes de terre"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "poireaux"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "oignons"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noix de muscade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel ou sel fin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Éplucher et émincer les poireaux.",
+    "Éplucher et émincer les oignons.",
+    "Dans une casserole, faire fondre le beurre.",
+    "Ajouter les poireaux et les oignons émincés.",
+    "Laisser étuver 10 minutes.",
+    "Peler les pommes de terre.",
+    "Les couper en lamelles.",
+    "Les ajouter à la casserole.",
+    "Assaisonner de sel, poivre, muscade.",
+    "Ajouter le lait et l'eau.",
+    "Mélanger.",
+    "Faire cuire à feu doux 30 minutes.",
+    "Mixer le tout."
+  ],
+  "tags": [
+    "soupe de poireaux",
+    "soupe aux poireaux",
+    "poireaux",
+    "pommes de terre",
+    "classiques",
+    "entrées"
+  ],
+  "addedAt": "2026-12-02T14:55:02Z"
+}

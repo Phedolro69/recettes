@@ -1,0 +1,81 @@
+{
+  "id": "chapon-de-noel-de-5-heures",
+  "title": "Chapon de Noël de 5 heures",
+  "url": "https://www.750g.com/chapon-de-noel-de-5-heures-r44020.htm",
+  "source": "750g.com",
+  "prepTime": 15,
+  "cookTime": 300,
+  "totalTime": 315,
+  "servings": 8,
+  "image": "https://static.750g.com/images/1200-675/a220a3387740ef1f5a3df418924808d5/chapon-5h.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "kg",
+      "name": "chapons"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "morille"
+    },
+    {
+      "qty": 1,
+      "unit": "verre",
+      "name": "vin blanc sec ou pinot gris"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": 2,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel ou sel fin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Commencez par salez et poivrez généreusement l'extérieur et l'intérieur de la bête.",
+    "Introduisez un bouquet garni, 2 gousses d'ail et une échalote dans le chapon.",
+    "Mettez le chapon dans un sac cuisson.",
+    "A défaut, recouvrez le plat avec du film alimentaire de cuisson.",
+    "Faites cuire au four pendant 3 heures à 150°C.",
+    "Au bout de ces 3 heures, découvrez (ou sortez du sac).",
+    "Entourez des pommes de terre et des morilles.",
+    "Arrosez avec le vin blanc.",
+    "Pendant les deux dernières heures, laissez à découvert.",
+    "Arrosez environ toutes les 15 minutes avec le jus.",
+    "Les 15 dernières minutes, faites cuire au four à 220°C."
+  ],
+  "tags": [
+    "chapon facile",
+    "chapon au four",
+    "chapon de noël",
+    "chapon de noël 5 heures",
+    "chapon",
+    "volaille"
+  ],
+  "addedAt": "2026-12-02T14:54:56Z"
+}

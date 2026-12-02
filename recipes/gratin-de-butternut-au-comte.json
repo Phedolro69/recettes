@@ -1,0 +1,90 @@
+{
+  "id": "gratin-de-butternut-au-comte",
+  "title": "Gratin de butternut au comté",
+  "url": "https://www.750g.com/gratin-de-butternut-au-comte-r205922.htm",
+  "source": "750g.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://static.750g.com/images/1200-675/66d5a234e34af85410b6ea029f20a0f1/gratin-de-butternut-au-comte.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "courge butternut"
+    },
+    {
+      "qty": 50,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème liquide entière"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "comté râpé"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "noix de muscade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel ou sel fin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Épluchez la courge butternut.",
+    "Coupez-la en deux.",
+    "Retirez les graines.",
+    "Coupez la chair en petits dés.",
+    "Faites cuire les dés de butternut à la vapeur.",
+    "Faites fondre le beurre dans une casserole.",
+    "Ajoutez la farine et mélangez.",
+    "Ajoutez le lait.",
+    "Mélangez jusqu'à obtenir une sauce onctueuse.",
+    "Hors du feu, ajoutez la crème, l’œuf, la muscade et 100 g de comté râpé.",
+    "Beurrez un plat à gratin.",
+    "Ajoutez les dés de butternut.",
+    "Versez la sauce par-dessus.",
+    "Parsemez avec le reste de comté.",
+    "Enfournez pendant 20 minutes à 180°C."
+  ],
+  "tags": [
+    "gratin de butternut",
+    "gratin",
+    "un plat chaud",
+    "plat à partager",
+    "hiver",
+    "au four"
+  ],
+  "addedAt": "2026-12-02T14:55:07Z"
+}

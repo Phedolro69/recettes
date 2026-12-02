@@ -1,0 +1,84 @@
+{
+  "id": "tarte-tatin-la-meilleure-recette",
+  "title": "Tarte tatin, la meilleure recette",
+  "url": "https://www.750g.com/la-meilleure-facon-de-faire-une-tarte-tatin-r207437.htm",
+  "source": "750g.com",
+  "prepTime": 20,
+  "cookTime": 85,
+  "totalTime": 105,
+  "servings": 6,
+  "image": "https://static.750g.com/images/1200-675/a3f822bf44d24ded156f6c5b6576e36a/tarte-tatin-la-meilleure-recette.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "eau"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "sel ou sel fin"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "pommes golden"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "sucre en poudre ou sucre semoule"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "vanille"
+    }
+  ],
+  "steps": [
+    "Posez un moule à manqué sur feu moyen.",
+    "Ajoutez le beurre.",
+    "Quand il est partiellement fondu, versez le sucre et les graines grattées de la gousse de vanille.",
+    "Pelez vos pommes, coupez-les en deux et retirez le cœur.",
+    "Quand le caramel est brun, rangez les demi pommes dans le moule, sur la tranche, en formant une rosace puis en complétant au centre.",
+    "Faites cuire à feux doux pendant 20 minutes OU au four pendant 30 minutes à 170°C.",
+    "Préparation de la pâte magique",
+    "Délayez le sel dans l’eau froide.",
+    "Versez la farine, le beurre froid coupé en dés et l’eau salée dans un bol.",
+    "Formez une boule sans trop travailler la pâte.",
+    "Étalez la pâte sur un plan de travail fariné, sur une épaisseur de 5 mm en lui donnant une forme ronde.",
+    "Posez la pâte sur les pommes tièdes.",
+    "A l’aide d’une petite cuillère, enfoncez l'excédent de pâte entre les pommes et le bord du moule.",
+    "Faites un trou au centre afin de permettre à la vapeur de s'échapper.",
+    "Dans un four préchauffé à 170°C, faites cuire la tarte tatin pendant un peu près une heure.",
+    "Recouvrez-la avec votre plat de service ayant une légère bordure pour recueillir le jus.",
+    "Attrapez-en même temps les deux plats avec deux torchons secs.",
+    "Retournez l'ensemble d’un mouvement rapide.",
+    "Servez tiède."
+  ],
+  "tags": [
+    "tarte tatin aux pommes",
+    "tarte tatin",
+    "tarte aux pommes",
+    "desserts aux pommes",
+    "pâtisserie",
+    "desserts"
+  ],
+  "addedAt": "2026-12-02T14:54:46Z"
+}

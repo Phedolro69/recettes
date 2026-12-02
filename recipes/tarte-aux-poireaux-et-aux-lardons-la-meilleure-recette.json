@@ -1,0 +1,84 @@
+{
+  "id": "tarte-aux-poireaux-et-aux-lardons-la-meilleure-recette",
+  "title": "Tarte aux poireaux et aux lardons : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_tarte-aux-poireaux-et-aux-lardons_12850.aspx",
+  "source": "marmiton.org",
+  "prepTime": 25,
+  "cookTime": 25,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://assets.afcdn.com/recipe/20160325/58176_w1024h1024c1cx2808cy1872.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 140,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "eau"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "poireaux"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "lardons"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "fromage râpé"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 210°C (thermostat 7).",
+    "Faire la pâte à tarte : malaxer le beurre et la farine, l'eau, étaler puis mettre dans le plat.",
+    "Émincer les poireaux. Les faire dorer dans un peu de beurre.",
+    "Faire dorer les lardons à part.",
+    "Les égoutter soigneusement avant de les ajouter aux poireaux.",
+    "Faire l'appareil : mêler les oeufs, la crème, le sel et le poivre.",
+    "Étaler les poireaux et les lardons sur la pâte.",
+    "Parsemer de gruyère râpé, couvrir avec l'appareil.",
+    "Mettre au four 25 min."
+  ],
+  "tags": [
+    "tarte aux poireaux",
+    "farine",
+    "beurre",
+    "eau",
+    "poireau",
+    "lardons"
+  ],
+  "addedAt": "2026-12-02T14:53:03Z"
+}

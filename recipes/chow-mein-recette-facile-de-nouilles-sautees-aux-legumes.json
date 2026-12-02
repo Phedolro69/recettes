@@ -1,0 +1,99 @@
+{
+  "id": "chow-mein-recette-facile-de-nouilles-sautees-aux-legumes",
+  "title": "Chow Mein (recette facile de nouilles sautées aux légumes)",
+  "url": "https://freethepickle.fr/2021/03/17/chow-mein-recette-facile-de-nouilles-sautees-aux-legumes/",
+  "source": "freethepickle.fr",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": null,
+  "servings": 2,
+  "image": "https://freethepickle.fr/wp-content/uploads/2021/03/chow-mein-vegetarien-3-of-3.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "nouilles aux oeufs ou nouilles de riz"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "champignons shiitaké"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "chou blanc"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "pousses de soja"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignons nouveaux"
+    },
+    {
+      "qty": 4,
+      "unit": "gousse",
+      "name": "ail pressées"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile de tournesol"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "graines de sésame"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile de sésame"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sucre"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "vinaigre de riz"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piment au goût"
+    }
+  ],
+  "steps": [
+    "Faites cuire les nouilles en suivant les indications du paquet. Puis, réservez dans de l’eau froide.",
+    "Préparez les légumes :",
+    "Nettoyez puis émincez les champignons en fines lamelles. Réservez.",
+    "Épluchez puis coupez la carotte en julienne. Coupez le chou blanc en julienne. Réservez.",
+    "Émincez les oignons nouveaux, tiges incluses. Réservez.",
+    "Mélangez tous les ingrédients de la sauce dans un bol. Réservez.",
+    "Faites chauffer un wok à feu moyen-fort et versez-y l’huile. Faites revenir l’ail pressé pendant 1 ou 2 min, sans le faire brûler. Ajoutez les champignons et faites-les revenir 3-4min en remuant constamment.",
+    "Ajoutez la carotte et le chou blanc et wokez encore 2min.",
+    "Ajoutez les nouilles, et la sauce en même temps et wokez encore 4-5min.",
+    "Éteignez le feu et ajoutez les oignons et le sésame.",
+    "C’est prêt !"
+  ],
+  "tags": [],
+  "addedAt": "2026-12-02T14:50:25Z"
+}

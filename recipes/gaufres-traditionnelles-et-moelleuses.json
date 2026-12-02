@@ -1,0 +1,76 @@
+{
+  "id": "gaufres-traditionnelles-et-moelleuses",
+  "title": "Gaufres traditionnelles et moelleuses",
+  "url": "https://www.750g.com/gaufres-r81521.htm",
+  "source": "750g.com",
+  "prepTime": 10,
+  "cookTime": 4,
+  "totalTime": 14,
+  "servings": 6,
+  "image": "https://static.750g.com/images/1200-675/cfd2cdaef7207812d7821ff8fb607cc1/gaufres-r81521.png",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 45,
+      "unit": "g",
+      "name": "sucre en poudre ou sucre semoule"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "lait entier"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "rhum rhum negrita"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "levure chimique"
+    }
+  ],
+  "steps": [
+    "Dans un saladier, mélangez la levure, le sucre, le sucre vanillé et la farine.",
+    "Séparez les blancs des jaunes. Dans un premier bol, mettez les jaunes. Dans un second bol, mettez les jaunes.",
+    "Fouettez les jaunes d'œufs avec le lait.",
+    "Versez le contenu du premier saladier.",
+    "Mélangez afin d'obtenir une consistance plus épaisse qu'une pâte à crêpes.",
+    "Faites fondre le beurre dans une casserole.",
+    "Versez-le dans le saladier tout en mélangeant.",
+    "Montez les blancs en neige, puis incorporer délicatement à la pâte.",
+    "Ajoutez le rhum.",
+    "Laissez reposer 45 minutes à température ambiante.",
+    "Faites cuire au gaufrier."
+  ],
+  "tags": [
+    "gaufres nature",
+    "gaufres",
+    "rhum",
+    "desserts",
+    "gouters",
+    "mardi gras"
+  ],
+  "addedAt": "2026-12-02T14:54:57Z"
+}

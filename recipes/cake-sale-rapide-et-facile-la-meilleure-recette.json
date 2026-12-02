@@ -1,0 +1,85 @@
+{
+  "id": "cake-sale-rapide-et-facile-la-meilleure-recette",
+  "title": "Cake salé rapide et facile : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_cake-sale_28510.aspx",
+  "source": "marmiton.org",
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": 55,
+  "servings": 4,
+  "image": "https://assets.afcdn.com/recipe/20221004/135711_w1024h1024c1cx1826cy1247cxt0cyt0cxb3600cyb2400.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "lardons en lamelles"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "dés de jambon"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oeufs"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "sachet",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 7,
+      "unit": "cl",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "basilic"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "noisette de beurre pour le moule"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tomate coupée en dés"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "olives vertes dénoyautées"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 180°C (thermostat 6). Dans un saladier, mélanger la farine, les oeufs, la levure. Ajouter progressivement l'huile d'olive ainsi que le lait. Mélanger jusqu'à obtention d'une pâte lisse.",
+    "Dans une poêle, faire revenir les lardons, sans rajouter de gras, cela permet de les dégraisser un peu.",
+    "Verser dans la pâte, les lardons, les dés de jambon, les dés de tomates, le basilic ciselé et les olives coupées en morceaux. Mélanger le tout.",
+    "Avec la noix de beurre, graisser le moule à cake, puis versez-y la pâte.",
+    "Mettre au four (qui aura été préchauffé), sur 180°C pendant 40 mn (faire cuire davantage si besoin). Régalez vous!!!"
+  ],
+  "tags": [
+    "cake salé apéritif",
+    "lardons",
+    "dés de jambon",
+    "oeuf",
+    "farine",
+    "levure chimique"
+  ],
+  "addedAt": "2026-12-02T14:53:16Z"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "oeufs-cocottes-la-meilleure-recette",
+  "title": "Oeufs cocottes : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_oeufs-cocottes_66170.aspx",
+  "source": "marmiton.org",
+  "prepTime": 5,
+  "cookTime": 10,
+  "totalTime": 15,
+  "servings": 1,
+  "image": "https://assets.afcdn.com/recipe/20200218/107798_w1024h1024c1cx960cy540cxt0cyt0cxb1920cyb1080.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oeuf"
+    },
+    {
+      "qty": 1,
+      "unit": "tranche",
+      "name": "jambon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gruyère râpé"
+    }
+  ],
+  "steps": [
+    "Préchauffer le four à 180°C (thermostat 6). Pendant ce temps beurrer un ramequin. Couper la tranche de jambon en 2 puis déposer les 2 morceaux dans le ramquin.",
+    "Y ajouter l'oeuf.",
+    "Recouvrir de crème fraîche.",
+    "Saler, poivrer.",
+    "Parsemer de gruyère pour terminer.",
+    "Enfourner et surveiller la cuisson."
+  ],
+  "tags": [
+    "oeufs cocottes",
+    "œuf cocotte",
+    "oeuf",
+    "jambon",
+    "crème fraîche",
+    "poivre"
+  ],
+  "addedAt": "2026-12-02T14:53:23Z"
+}

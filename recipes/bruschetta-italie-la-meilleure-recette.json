@@ -1,0 +1,53 @@
+{
+  "id": "bruschetta-italie-la-meilleure-recette",
+  "title": "Bruschetta (Italie) : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_bruschetta-italie_11272.aspx",
+  "source": "marmiton.org",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://assets.afcdn.com/recipe/20170112/42222_w1024h1024c1cx1500cy1000.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "tranche",
+      "name": "pains de campagne un peu épaisses"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "tomates de la variété 'roma'"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "gousse",
+      "name": "ail"
+    }
+  ],
+  "steps": [
+    "Découper les tomates en petits dés après avoir retiré la partie verte en haut, les mettre dans un petit saladier avec une bonne huile d'olive et du sel.",
+    "Faire griller les tranches de pain de campagne, puis les frotter d'ail.",
+    "Disposer le mélange tomate/huile d'olive généreusement sur la tartine, à déguster aussitôt (tiède)."
+  ],
+  "tags": [
+    "bruschetta (italie)",
+    "bruschetta",
+    "pain de campagne",
+    "tomate",
+    "huile d'olive",
+    "sel"
+  ],
+  "addedAt": "2026-12-02T14:53:24Z"
+}

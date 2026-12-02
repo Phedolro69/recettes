@@ -1,0 +1,54 @@
+{
+  "id": "oeufs-brouilles-nature-la-meilleure-recette",
+  "title": "Oeufs brouillés nature : la meilleure recette",
+  "url": "https://www.marmiton.org/recettes/recette_oeufs-brouilles-nature_30569.aspx",
+  "source": "marmiton.org",
+  "prepTime": 5,
+  "cookTime": 15,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://assets.afcdn.com/recipe/20160719/4753_w1024h1024c1cx1125cy1500.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "oeufs frais"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "lait"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Dans une casserole à fond épais, casser les œufs puis ajouter le lait, 30 g de beurre, le sel et le poivre.",
+    "Laisser cuire à feu très doux sans cesser de fouetter les œufs jusqu’à ce qu’ils prennent la consistance d’une crème.",
+    "Hors du feu, incorporer le reste du beurre en continuant de fouetter.",
+    "Déguster immédiatement."
+  ],
+  "tags": [
+    "oeufs brouillés nature",
+    "œufs brouillés",
+    "oeuf",
+    "lait",
+    "beurre",
+    "poivre"
+  ],
+  "addedAt": "2026-12-02T14:53:18Z"
+}

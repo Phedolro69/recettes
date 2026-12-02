@@ -1,0 +1,87 @@
+{
+  "id": "cassoulet-traditionnel",
+  "title": "Cassoulet traditionnel",
+  "url": "https://www.750g.com/cassoulet-r98605.htm",
+  "source": "750g.com",
+  "prepTime": 35,
+  "cookTime": 160,
+  "totalTime": 195,
+  "servings": 6,
+  "image": "https://static.750g.com/images/1200-675/0ed2e88c83811daea7c60e278de11b08/adobestock-28409562.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "haricots lingot ou mogettes"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "cuisses de canard confites"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "poitrine de porc"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "saucisses de toulouse"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "couenne de porc"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "lard salé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 6,
+      "unit": "gousse",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "graisse de canard"
+    },
+    {
+      "qty": 1,
+      "unit": "pincée",
+      "name": "bicarbonate de sodium"
+    }
+  ],
+  "steps": [
+    "Placez les mogettes ou les haricots lingot dans un saladier et recouvrez d’eau. Laissez tremper toute une nuit.",
+    "Le jour J, égouttez les haricots, versez-les dans une cocotte et recouvrez d’eau froide. Faites-les cuire 10 minutes à feu doux.",
+    "Épluchez et coupez grossièrement la carotte et l’oignon. Coupez la poitrine en gros morceaux et les saucisses en rondelles épaisses.",
+    "Égouttez les haricots cuits, puis remettez-les dans la cocotte. Ajoutez la carotte, l’oignon, les gousses d’ail, quelques morceaux de lard et le bicarbonate. Recouvrez d’eau et faites cuire à petits frémissements pendant 1 heure. Attention, cela ne doit pas bouillir !",
+    "Pendant ce temps, faites revenir la poitrine de porc dans une casserole chaude, jusqu’à ce qu’elle soit bien dorée. Retirez de la cocotte et répétez l’opération pour les saucisses et les cuisses de canard. Préchauffez le four à 150°C.",
+    "Sortez avec une écumoire les ingrédients de la cocotte et réservez. Récupérez le bouillon et réservez. Tapissez le fond de la cocotte avec la couenne et recouvrez d’une couche de haricots. Répartissez les morceaux de lard et de confit de canard. Terminez en couvrant avec le reste des haricots.",
+    "Ajoutez le bouillon, déposez les saucisses et le reste de lard sur le dessus. Couvrez et enfournez pendant 1 heure, voir 1 heure 30 minutes. Plus il va mijoter, meilleur il sera."
+  ],
+  "tags": [
+    "cassoulet",
+    "plats uniques",
+    "francais",
+    "plats",
+    "chef damien",
+    "videos"
+  ],
+  "addedAt": "2026-12-02T14:55:04Z"
+}

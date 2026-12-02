@@ -1,0 +1,102 @@
+{
+  "id": "blanquette-de-poulet-au-cookeo",
+  "title": "Blanquette de poulet au Cookeo",
+  "url": "https://www.750g.com/blanquette-de-poulet-au-cookeo-r208845.htm",
+  "source": "750g.com",
+  "prepTime": 20,
+  "cookTime": 26,
+  "totalTime": 46,
+  "servings": 4,
+  "image": "https://static.750g.com/images/1200-675/5e61022ff4fb0e96a5ece01e9e5ebd33/adobestock-551500280.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 800,
+      "unit": "g",
+      "name": "filets de poulet"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "carottes"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": 40,
+      "unit": "cl",
+      "name": "bouillon de légumes"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d'oeuf"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "crème fraîche épaisse"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 2,
+      "unit": "branche",
+      "name": "persil"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel ou sel fin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Coupez les filets de poulet en gros cubes.",
+    "Epluchez et coupez les carottes en rondelles.",
+    "Epluchez l'oignon et coupez-le en grosses lamelles.",
+    "Lancez le Cookeo en mode Dorer avec le beurre dans la cuve.",
+    "Ajoutez les morceaux de poulet avec un peu de sel et faites-les revenir 5 minutes en remuant régulièrement.",
+    "Ajoutez la farine et laissez dorer 1 minute.",
+    "Ajoutez le vin blanc, le bouillon, les carottes, les oignons et le bouquet garni.",
+    "Fermez le Cookeo puis mettez-le en mode cuisson Sous pression pendant 20 minutes.",
+    "Dans un bol, mélangez la crème fraîche avec le jus de citron et le jaune d’œuf.",
+    "Ajoutez cette préparation à votre blanquette et mélangez.",
+    "Mettez le Cookeo en mode Maintient au chaud pendant 10 minutes. Mélangez régulièrement.",
+    "Servez votre blanquette en l’agrémentant de persil. Poivrez."
+  ],
+  "tags": [
+    "blanquette de poulet",
+    "blanquette facile",
+    "blanquette",
+    "plats mijotés",
+    "mijoté de légumes",
+    "robot"
+  ],
+  "addedAt": "2026-12-02T14:55:11Z"
+}
