@@ -1,0 +1,13 @@
+name: Ajouter des recettes
+description: Le robot importe les recettes de ces liens dans le site.
+title: "Importer des recettes"
+labels: ["import"]
+body:
+  - type: textarea
+    id: liens
+    attributes:
+      label: Liens
+      description: Un lien par ligne. Une page de recette, ou une page qui liste des recettes.
+      placeholder: https://lescommis.com/recettes/salade-grecque-tomate-concombre-feta/
+    validations:
+      required: true

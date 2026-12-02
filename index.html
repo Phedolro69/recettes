@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Mes Recettes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&display=swap">
+<style>
+/* Layout: one column notebook, time-first recipe rows, sticky tab bar */
+:root {
+  --bg: #f6f7f3; --surface: #ffffff; --sunk: #eceee7; --line: #d9ddd2;
+  --fg: #1d221b; --muted: #5d6658;
+  --accent: #2e6b45; --accent-fg: #ffffff; --accent-soft: #dcebdf;
+  --time: #8a5a00; --time-soft: #f6e7c4;
+  --danger: #a8322a;
+  --f-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --f-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --r: 10px;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #141814; --surface: #1c211c; --sunk: #232923; --line: #333b33;
+  --fg: #e8ece4; --muted: #a2ac9c;
+  --accent: #7cc494; --accent-fg: #0f1a12; --accent-soft: #233a29;
+  --time: #f0c36a; --time-soft: #3a2f17; --danger: #ef8a80; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #141814; --surface: #1c211c; --sunk: #232923; --line: #333b33;
+  --fg: #e8ece4; --muted: #a2ac9c;
+  --accent: #7cc494; --accent-fg: #0f1a12; --accent-soft: #233a29;
+  --time: #f0c36a; --time-soft: #3a2f17; --danger: #ef8a80; color-scheme: dark }
+
+* { box-sizing: border-box; }
+html { color-scheme: light; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+[hidden] { display: none !important; }
+img { max-width: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--f-body); font-size: 16px; line-height: 1.5; }
+.hero-img { width: 100%; max-height: 320px; object-fit: cover; border-radius: var(--r); background: var(--sunk); }
+textarea.urls { min-height: 140px; font-size: .95rem; }
+.wrap { max-width: 760px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 48px; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+header { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+.bar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding-block: 12px; }
+.brand { font-family: var(--f-display); font-weight: 700; font-size: 1.35rem; letter-spacing: -0.01em; margin-right: auto; color: var(--fg); text-decoration: none; }
+nav { display: flex; gap: 4px; flex-wrap: wrap; }
+nav a { font-weight: 700; text-decoration: none; color: var(--muted); padding: 6px 12px; border-radius: 999px; font-size: .95rem; }
+nav a[aria-current="page"] { background: var(--accent); color: var(--accent-fg); }
+nav a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.count { font-variant-numeric: tabular-nums; opacity: .85; }
+
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; letter-spacing: -0.01em; line-height: 1.2; margin: 0; }
+h1 { font-size: 1.9rem; } h2 { font-size: 1.3rem; } h3 { font-size: 1.05rem; }
+.section { display: grid; gap: 16px; padding-top: 20px; }
+.muted { color: var(--muted); }
+.small { font-size: .875rem; }
+.label { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; }
+
+button, .btn { font: inherit; font-weight: 700; cursor: pointer; border-radius: var(--r); border: 1px solid var(--line); background: var(--surface); color: var(--fg); padding: 8px 14px; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+button.primary, .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-fg); }
+button.ghost, .btn.ghost { background: transparent; border-color: transparent; color: var(--muted); padding: 6px 8px; }
+button.danger, .btn.danger { color: var(--danger); }
+button:disabled { opacity: .5; cursor: default; }
+input, select, textarea { font: inherit; color: var(--fg); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 9px 12px; width: 100%; box-sizing: border-box; }
+textarea { min-height: 120px; resize: vertical; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.grow { flex: 1 1 200px; min-width: 0; }
+
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { font: inherit; font-size: .9rem; font-weight: 700; border-radius: 999px; padding: 5px 12px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--fg); }
+.chip.time[aria-pressed="true"] { background: var(--time-soft); border-color: var(--time); }
+.chip .x { margin-left: 4px; color: var(--muted); }
+
+.filters { display: grid; gap: 12px; background: var(--sunk); border-radius: var(--r); padding: 14px; }
+.filters .grp { display: grid; gap: 6px; }
+
+.list { display: grid; gap: 0; border-top: 1px solid var(--line); }
+.item { display: grid; grid-template-columns: 76px 1fr auto; gap: 14px; align-items: center; padding: 14px 4px; border-bottom: 1px solid var(--line); text-decoration: none; color: inherit; }
+.item:hover { background: var(--sunk); }
+.item > div { min-width: 0; }
+.mins { text-align: center; color: var(--time); font-family: var(--f-display); font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+.mins b { display: block; font-size: 1.7rem; }
+.mins span { font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; }
+.mins.unknown { color: var(--muted); }
+.item .title { font-weight: 700; font-size: 1.05rem; overflow-wrap: anywhere; }
+.item .meta { font-size: .85rem; color: var(--muted); }
+.cat { display: inline-block; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
+.add-btn[aria-pressed="true"] { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+
+.empty { text-align: center; padding: 40px 16px; border: 1px dashed var(--line); border-radius: var(--r); display: grid; gap: 10px; justify-items: center; }
+.note { font-size: .9rem; padding: 10px 12px; border-radius: var(--r); background: var(--time-soft); }
+
+/* recipe page */
+.facts { display: flex; gap: 20px; flex-wrap: wrap; }
+.fact { display: grid; }
+.fact b { font-family: var(--f-display); font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+.cols { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 28px; align-items: start; }
+@media (max-width: 640px) { .cols { grid-template-columns: minmax(0, 1fr); } .item { grid-template-columns: 58px 1fr auto; gap: 10px; } }
+.ing { list-style: none; padding: 0; margin: 0; display: grid; }
+.ing li { padding: 8px 0; border-bottom: 1px solid var(--line); display: flex; gap: 10px; }
+.ing .q { min-width: 72px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.steps { padding-left: 0; margin: 0; list-style: none; counter-reset: s; display: grid; gap: 14px; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 32px 1fr; gap: 10px; }
+.steps li::before { content: counter(s); font-family: var(--f-display); font-weight: 700; color: var(--accent); font-size: 1.3rem; line-height: 1.2; }
+.steps li > span { min-width: 0; max-width: 65ch; }
+.stepper { display: inline-flex; align-items: center; gap: 6px; }
+.stepper button { padding: 4px 10px; }
+.stepper output { min-width: 2ch; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+/* menu */
+.slot { display: grid; grid-template-columns: 110px 1fr auto; gap: 12px; align-items: center; padding: 12px 4px; border-bottom: 1px solid var(--line); }
+.slot .day { font-weight: 700; font-size: .9rem; }
+.slot .day small { display: block; color: var(--muted); font-weight: 400; }
+.slot > div { min-width: 0; }
+@media (max-width: 520px) { .slot { grid-template-columns: 1fr auto; } .slot .day { grid-column: 1 / -1; } }
+.planner { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; background: var(--sunk); padding: 14px; border-radius: var(--r); }
+.planner .grp { display: grid; gap: 6px; align-content: start; }
+
+/* shopping */
+.shop { list-style: none; padding: 0; margin: 0; }
+.shop li { border-bottom: 1px solid var(--line); }
+.shop label { display: flex; gap: 12px; align-items: baseline; padding: 10px 4px; cursor: pointer; }
+.shop input { width: auto; transform: scale(1.25); accent-color: var(--accent); }
+.shop .q { min-width: 80px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.shop .for { margin-left: auto; font-size: .8rem; color: var(--muted); text-align: right; }
+.shop li.done .txt, .shop li.done .q { text-decoration: line-through; color: var(--muted); }
+
+.form { display: grid; gap: 14px; }
+.form .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; }
+.form label { display: grid; gap: 4px; font-weight: 700; font-size: .9rem; }
+.status { min-height: 1.5em; }
+@media (prefers-reduced-motion: no-preference) { .item, .chip, nav a { transition: background-color .15s; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#recettes">Mes Recettes</a>
+    <nav aria-label="Sections">
+      <a href="#recettes" data-v="recettes">Recettes</a>
+      <a href="#menu" data-v="menu">Menu <span class="count" id="menuCount"></span></a>
+      <a href="#courses" data-v="courses">Courses</a>
+      <a href="#ajouter" data-v="ajouter">+ Ajouter</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="app">
+  <div class="section"><p class="muted">Chargement des recettes…</p></div>
+</main>
+
+<script>
+(() => {
+"use strict";
+const CATS = ["entrée","salade","soupe","plat","accompagnement","dessert","petit-déjeuner","boisson"];
+const app = document.getElementById("app");
+const REPO = "Phedolro69/recettes";
+const recipes = new Map();
+let loaded = false, loadNote = "";
+let state = { people: 2, slots: [], checked: {}, extras: [] };
+try { const s = JSON.parse(localStorage.getItem("menu-state") || "null"); if (s && Array.isArray(s.slots)) state = { people: s.people || 2, slots: s.slots, checked: s.checked || {}, extras: s.extras || [] }; } catch (e) {}
+const ui = { q: "", cat: "", maxTime: 0, ings: [], sort: "time", plan: { days: 3, perDay: 1, cats: ["plat","salade"], maxTime: 0, start: 1 }, servings: {} };
+try { const s = JSON.parse(localStorage.getItem("ui-prefs") || "null"); if (s && s.plan) Object.assign(ui.plan, s.plan); } catch (e) {}
+const savePrefs = () => { try { localStorage.setItem("ui-prefs", JSON.stringify({ plan: ui.plan })); } catch (e) {} };
+
+/* ---------- tiny DOM helper (text only, never HTML) ---------- */
+function h(tag, attrs, ...kids) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v == null || v === false) continue;
+    if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
+    else if (k === "class") el.className = v;
+    else el.setAttribute(k, v === true ? "" : v);
+  }
+  for (const k of kids.flat()) if (k != null && k !== false) el.append(k instanceof Node ? k : String(k));
+  return el;
+}
+const safeUrl = u => (typeof u === "string" && u.startsWith("https://")) ? u : null;
+
+/* ---------- helpers ---------- */
+const totalOf = r => r.totalTime || ((r.prepTime || 0) + (r.cookTime || 0)) || null;
+function fmtQty(q) {
+  if (q == null) return "";
+  const r = Math.round(q * 100) / 100;
+  const frac = { .25: "¼", .5: "½", .75: "¾" }, whole = Math.floor(r), rest = Math.round((r - whole) * 100) / 100;
+  if (frac[rest] && r < 10) return (whole ? whole + " " : "") + frac[rest];
+  return String(r >= 10 ? Math.round(r) : r).replace(".", ",");
+}
+function fmtIng(i, factor) {
+  const q = i.qty != null ? i.qty * factor : null;
+  let unit = i.unit;
+  let qq = q;
+  if (q != null && unit === "g" && q >= 1000) { qq = q / 1000; unit = "kg"; }
+  if (q != null && unit === "ml" && q >= 1000) { qq = q / 1000; unit = "l"; }
+  return [fmtQty(qq), unit].filter(Boolean).join(" ");
+}
+function slug(s) {
+  return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60) || "recette";
+}
+function hostOf(u) { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } }
+
+/* ---------- local state (menu & courses, kept on this device) ---------- */
+function saveState() { try { localStorage.setItem("menu-state", JSON.stringify(state)); } catch (e) {} }
+
+/* ---------- views ---------- */
+function setView() {
+  const v = (location.hash || "#recettes").slice(1);
+  document.querySelectorAll("nav a").forEach(a => {
+    const on = a.dataset.v === v || (a.dataset.v === "recettes" && v.startsWith("r-"));
+    if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+  });
+  const n = state.slots.length;
+  document.getElementById("menuCount").textContent = n ? "· " + n : "";
+  app.replaceChildren(
+    v === "menu" ? viewMenu() : v === "courses" ? viewShop() : v === "ajouter" ? viewAdd()
+    : v.startsWith("r-") ? viewRecipe(v.slice(2)) : viewList()
+  );
+}
+function render() {
+  const a = document.activeElement, id = a && a.id, pos = a && a.selectionStart;
+  setView();
+  if (id) { const el = document.getElementById(id); if (el) { el.focus(); try { if (pos != null) el.setSelectionRange(pos, pos); } catch (e) {} } }
+}
+window.addEventListener("hashchange", () => { setView(); window.scrollTo(0, 0); });
+
+function inMenu(id) { return state.slots.some(s => s.id === id); }
+function toggleMenu(id) {
+  if (inMenu(id)) state.slots = state.slots.filter(s => s.id !== id);
+  else state.slots.push({ id, label: "En plus", sub: "" });
+  saveState(); render();
+}
+
+function timeBadge(r) {
+  const t = totalOf(r);
+  return t ? h("div", { class: "mins", title: "Temps total" }, h("b", {}, t), h("span", {}, "min"))
+    : h("div", { class: "mins unknown" }, h("b", {}, "?"), h("span", {}, "min"));
+}
+function allIngredients() {
+  const s = new Set();
+  recipes.forEach(r => (r.ingredients || []).forEach(i => i.name && i.name.length < 40 && s.add(i.name)));
+  return [...s].sort((a, b) => a.localeCompare(b, "fr"));
+}
+function matches(r) {
+  if (ui.cat && r.category !== ui.cat) return false;
+  if (ui.maxTime) { const t = totalOf(r); if (!t || t > ui.maxTime) return false; }
+  const names = (r.ingredients || []).map(i => i.name).join(" | ");
+  for (const ing of ui.ings) if (!names.includes(ing.toLowerCase())) return false;
+  if (ui.q) {
+    const q = ui.q.toLowerCase();
+    if (!(r.title || "").toLowerCase().includes(q) && !names.includes(q) && !(r.tags || []).join(" ").includes(q)) return false;
+  }
+  return true;
+}
+
+function viewList() {
+  if (!loaded) return h("div", { class: "section" }, h("p", { class: "muted" }, loadNote || "Chargement des recettes…"));
+  if (!recipes.size) return h("div", { class: "section" },
+    h("div", { class: "empty" },
+      h("h2", {}, "Aucune recette pour l’instant"),
+      h("p", { class: "muted" }, "Ajoutez vos premières recettes en collant des liens : le robot d’import s’occupe du reste."),
+      h("a", { class: "btn primary", href: "#ajouter" }, "Ajouter une recette")));
+  const present = CATS.filter(c => [...recipes.values()].some(r => r.category === c));
+  let list = [...recipes.values()].filter(matches);
+  list.sort(ui.sort === "time" ? (a, b) => (totalOf(a) || 999) - (totalOf(b) || 999) : ui.sort === "az" ? (a, b) => a.title.localeCompare(b.title, "fr") : (a, b) => String(b.addedAt).localeCompare(String(a.addedAt)));
+  const chip = (label, pressed, on, cls) => h("button", { class: "chip " + (cls || ""), "aria-pressed": String(pressed), onclick: on }, label);
+  const ingInput = h("input", { id: "ingIn", list: "ingList", placeholder: "Ajouter un ingrédient (ex. tomate)…", autocomplete: "off",
+    onkeydown: e => { if (e.key === "Enter") { addIng(e.target.value); } }, onchange: e => { if (allIngredients().includes(e.target.value)) addIng(e.target.value); } });
+  function addIng(v) { v = v.trim().toLowerCase(); if (v && !ui.ings.includes(v)) ui.ings.push(v); ingInput.value = ""; render(); }
+  return h("div", { class: "section" },
+    h("div", { class: "row" },
+      h("input", { id: "q", class: "grow", type: "search", placeholder: "Chercher une recette, un ingrédient…", value: ui.q,
+        oninput: e => { ui.q = e.target.value; render(); } }),
+      h("select", { id: "sort", style: "width:auto", "aria-label": "Trier", onchange: e => { ui.sort = e.target.value; render(); } },
+        ...[["time", "Plus rapides d’abord"], ["recent", "Plus récentes"], ["az", "A → Z"]].map(([v, l]) => h("option", { value: v, selected: ui.sort === v }, l)))),
+    h("div", { class: "filters" },
+      h("div", { class: "grp" }, h("span", { class: "label" }, "Type"),
+        h("div", { class: "chips" }, chip("Toutes", !ui.cat, () => { ui.cat = ""; render(); }),
+          ...present.map(c => chip(c, ui.cat === c, () => { ui.cat = ui.cat === c ? "" : c; render(); })))),
+      h("div", { class: "grp" }, h("span", { class: "label" }, "Temps total"),
+        h("div", { class: "chips" }, ...[[0, "Peu importe"], [15, "≤ 15 min"], [30, "≤ 30 min"], [45, "≤ 45 min"], [60, "≤ 1 h"]]
+          .map(([v, l]) => chip(l, ui.maxTime === v, () => { ui.maxTime = v; render(); }, "time")))),
+      h("div", { class: "grp" }, h("span", { class: "label" }, "Avec les ingrédients"),
+        ingInput, h("datalist", { id: "ingList" }, ...allIngredients().map(i => h("option", { value: i }))),
+        ui.ings.length ? h("div", { class: "chips" }, ...ui.ings.map(i => h("button", { class: "chip", "aria-pressed": "true", "aria-label": "Retirer " + i,
+          onclick: () => { ui.ings = ui.ings.filter(x => x !== i); render(); } }, i, h("span", { class: "x" }, "×")))) : null)),
+    h("p", { class: "muted small" }, list.length + " recette" + (list.length > 1 ? "s" : "") + (list.length !== recipes.size ? " sur " + recipes.size : "")),
+    list.length ? h("div", { class: "list" }, ...list.map(r => h("a", { class: "item", href: "#r-" + r.id },
+      timeBadge(r),
+      h("div", {}, h("span", { class: "cat" }, r.category || ""), h("div", { class: "title" }, r.title),
+        h("div", { class: "meta" }, [r.prepTime ? "Prépa " + r.prepTime + " min" : null, r.cookTime ? "cuisson " + r.cookTime + " min" : null, (r.ingredients || []).length + " ingrédients", r.source || null].filter(Boolean).join(" · "))),
+      h("button", { class: "add-btn", "aria-pressed": String(inMenu(r.id)), title: "Ajouter au menu",
+        onclick: e => { e.preventDefault(); toggleMenu(r.id); } }, inMenu(r.id) ? "✓ Menu" : "+ Menu"))))
+      : h("div", { class: "empty" }, h("p", {}, "Aucune recette ne correspond à ces filtres."),
+          h("button", { onclick: () => { ui.q = ""; ui.cat = ""; ui.maxTime = 0; ui.ings = []; render(); } }, "Effacer les filtres")));
+}
+
+function viewRecipe(id) {
+  const r = recipes.get(id);
+  if (!r) return h("div", { class: "section" }, h("p", { class: "muted" }, loaded ? "Cette recette n’existe plus." : "Chargement…"), h("a", { href: "#recettes" }, "← Toutes les recettes"));
+  const base = r.servings || 0;
+  const cur = ui.servings[id] || base || 0;
+  const factor = base && cur ? cur / base : 1;
+  const link = safeUrl(r.url);
+  return h("div", { class: "section" },
+    h("a", { href: "#recettes", class: "small" }, "← Toutes les recettes"),
+    h("div", { style: "display:grid;gap:6px" }, h("span", { class: "cat" }, r.category || ""), h("h1", {}, r.title),
+      link ? h("a", { href: link, target: "_blank", rel: "noopener", class: "small muted" }, "Source : " + (r.source || hostOf(link))) : null),
+    h("div", { class: "facts" },
+      ...[["Total", totalOf(r)], ["Préparation", r.prepTime], ["Cuisson", r.cookTime]].filter(([, v]) => v)
+        .map(([l, v]) => h("div", { class: "fact" }, h("span", { class: "label" }, l), h("b", {}, v + " min"))),
+      base ? h("div", { class: "fact" }, h("span", { class: "label" }, "Personnes"),
+        h("div", { class: "stepper" },
+          h("button", { "aria-label": "Moins", onclick: () => { ui.servings[id] = Math.max(1, cur - 1); render(); } }, "−"),
+          h("output", {}, cur),
+          h("button", { "aria-label": "Plus", onclick: () => { ui.servings[id] = cur + 1; render(); } }, "+"))) : null),
+    r.image && safeUrl(r.image) ? h("img", { class: "hero-img", src: safeUrl(r.image), alt: "", loading: "lazy", referrerpolicy: "no-referrer", onerror: e => e.target.remove() }) : null,
+    h("div", { class: "row" },
+      h("button", { class: inMenu(id) ? "" : "primary", onclick: () => toggleMenu(id) }, inMenu(id) ? "✓ Dans le menu (retirer)" : "Ajouter au menu"),
+      h("a", { class: "btn", href: "https://github.com/" + REPO + "/edit/main/recipes/" + encodeURIComponent(id) + ".json", target: "_blank", rel: "noopener" }, "Modifier"),
+      h("a", { class: "btn ghost danger", href: "https://github.com/" + REPO + "/delete/main/recipes/" + encodeURIComponent(id) + ".json", target: "_blank", rel: "noopener" }, "Supprimer")),
+    h("div", { class: "cols" },
+      h("div", { style: "display:grid;gap:8px" }, h("h2", {}, "Ingrédients"),
+        h("ul", { class: "ing" }, ...(r.ingredients || []).map(i => h("li", {}, h("span", { class: "q" }, fmtIng(i, factor)), h("span", {}, i.name))))),
+      h("div", { style: "display:grid;gap:8px" }, h("h2", {}, "Préparation"),
+        (r.steps || []).length ? h("ol", { class: "steps" }, ...r.steps.map(s => h("li", {}, h("span", {}, s))))
+          : h("p", { class: "muted" }, "Pas d’étapes enregistrées.", link ? " Voir la page source." : ""))));
+}
+
+/* ---------- menu ---------- */
+function dayLabel(offset) {
+  const d = new Date(); d.setDate(d.getDate() + offset);
+  const txt = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "short" });
+  return offset === 0 ? "Aujourd’hui" : offset === 1 ? "Demain" : txt.charAt(0).toUpperCase() + txt.slice(1);
+}
+function pool(exclude) {
+  const p = ui.plan;
+  return [...recipes.values()].filter(r => (!p.cats.length || p.cats.includes(r.category)) && (!p.maxTime || (totalOf(r) && totalOf(r) <= p.maxTime)) && !exclude.has(r.id));
+}
+function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+let planMsg = "";
+function generate() {
+  const p = ui.plan, n = p.days * p.perDay;
+  const picks = shuffle(pool(new Set())).slice(0, n);
+  const slots = [];
+  let k = 0;
+  for (let d = 0; d < p.days; d++) for (let m = 0; m < p.perDay; m++) {
+    const r = picks[k++]; if (!r) break;
+    slots.push({ id: r.id, label: dayLabel(p.start + d), sub: p.perDay > 1 ? (m === 0 ? "midi" : "soir") : "" });
+  }
+  planMsg = picks.length < n ? "Seulement " + picks.length + " recette(s) correspondent à ces critères sur les " + n + " demandées." : "";
+  state.slots = slots; state.checked = {}; saveState(); render();
+}
+function swap(i) {
+  const used = new Set(state.slots.map(s => s.id));
+  const c = shuffle(pool(used))[0];
+  if (!c) { planMsg = "Aucune autre recette ne correspond aux critères."; render(); return; }
+  state.slots[i] = { ...state.slots[i], id: c.id }; saveState(); render();
+}
+function viewMenu() {
+  const p = ui.plan;
+  const num = (id, label, val, min, max, set) => h("div", { class: "grp" }, h("label", { class: "label", for: id }, label),
+    h("div", { class: "stepper" },
+      h("button", { "aria-label": label + " moins", onclick: () => { set(Math.max(min, val - 1)); savePrefs(); render(); } }, "−"),
+      h("output", { id }, val),
+      h("button", { "aria-label": label + " plus", onclick: () => { set(Math.min(max, val + 1)); savePrefs(); render(); } }, "+")));
+  const total = p.days * p.perDay;
+  return h("div", { class: "section" },
+    h("h1", {}, "Menu"),
+    h("div", { class: "planner" },
+      h("div", { class: "grp" }, h("span", { class: "label" }, "À partir de"),
+        h("div", { class: "chips" }, ...[[0, "Aujourd’hui"], [1, "Demain"]].map(([v, l]) => h("button", { class: "chip", "aria-pressed": String(p.start === v), onclick: () => { p.start = v; savePrefs(); render(); } }, l))),
+        h("div", { class: "chips" }, ...[[1, "1 jour"], [3, "3 jours"], [7, "Semaine"]].map(([v, l]) => h("button", { class: "chip", "aria-pressed": String(p.days === v), onclick: () => { p.days = v; savePrefs(); render(); } }, l)))),
+      num("days", "Jours", p.days, 1, 14, v => p.days = v),
+      h("div", { class: "grp" }, h("span", { class: "label" }, "Repas par jour"),
+        h("div", { class: "chips" }, ...[[1, "1 (soir)"], [2, "2 (midi + soir)"]].map(([v, l]) => h("button", { class: "chip", "aria-pressed": String(p.perDay === v), onclick: () => { p.perDay = v; savePrefs(); render(); } }, l)))),
+      h("div", { class: "grp" }, h("span", { class: "label" }, "Types"),
+        h("div", { class: "chips" }, ...CATS.filter(c => c !== "boisson").map(c => h("button", { class: "chip", "aria-pressed": String(p.cats.includes(c)),
+          onclick: () => { p.cats = p.cats.includes(c) ? p.cats.filter(x => x !== c) : [...p.cats, c]; savePrefs(); render(); } }, c)))),
+      h("div", { class: "grp" }, h("span", { class: "label" }, "Temps max"),
+        h("div", { class: "chips" }, ...[[0, "Tout"], [20, "20 min"], [30, "30 min"], [45, "45 min"]].map(([v, l]) => h("button", { class: "chip time", "aria-pressed": String(p.maxTime === v), onclick: () => { p.maxTime = v; savePrefs(); render(); } }, l)))),
+      h("div", { class: "grp", style: "align-content:end" }, h("button", { class: "primary", onclick: generate, disabled: !recipes.size }, "Proposer " + total + " recette" + (total > 1 ? "s" : "")))),
+    planMsg ? h("p", { class: "note" }, planMsg) : null,
+    state.slots.length ? h("div", { style: "display:grid;gap:12px" },
+      h("div", { class: "row" },
+        h("h2", { class: "grow" }, state.slots.length + " repas prévus"),
+        h("a", { class: "btn primary", href: "#courses" }, "Liste de courses →"),
+        h("button", { class: "ghost", onclick: () => { state.slots = []; state.checked = {}; planMsg = ""; saveState(); render(); } }, "Vider")),
+      h("div", { class: "list" }, ...state.slots.map((s, i) => {
+        const r = recipes.get(s.id);
+        return h("div", { class: "slot" },
+          h("div", { class: "day" }, s.label, s.sub ? h("small", {}, s.sub) : null),
+          r ? h("a", { href: "#r-" + r.id, style: "color:inherit;text-decoration:none" }, h("div", { style: "font-weight:700" }, r.title),
+                h("div", { class: "small muted" }, [r.category, totalOf(r) ? totalOf(r) + " min" : null].filter(Boolean).join(" · ")))
+            : h("div", { class: "muted" }, "Recette supprimée"),
+          h("div", { class: "row" },
+            h("button", { class: "ghost", title: "Proposer une autre recette", onclick: () => swap(i) }, "↻ Changer"),
+            h("button", { class: "ghost", "aria-label": "Retirer", onclick: () => { state.slots.splice(i, 1); saveState(); render(); } }, "×")));
+      })))
+    : h("div", { class: "empty" }, h("p", { class: "muted" }, recipes.size ? "Choisissez le nombre de jours et de repas, puis « Proposer ». Vous pouvez aussi ajouter des recettes depuis la liste avec « + Menu »." : "Ajoutez d’abord quelques recettes.")));
+}
+
+/* ---------- courses ---------- */
+const BASE = { g: ["g", 1], kg: ["g", 1000], mg: ["g", .001], ml: ["ml", 1], cl: ["ml", 10], dl: ["ml", 100], l: ["ml", 1000] };
+const keyName = n => n.split(" ").map(w => w.length > 3 ? w.replace(/(s|x)$/, "") : w).join(" ");
+function shoppingList() {
+  const map = new Map();
+  for (const s of state.slots) {
+    const r = recipes.get(s.id); if (!r) continue;
+    const f = r.servings ? state.people / r.servings : 1;
+    for (const i of r.ingredients || []) {
+      const [bu, mult] = BASE[i.unit] || [i.unit, 1];
+      const key = keyName(i.name) + "|" + bu;
+      const e = map.get(key) || { key, name: i.name, unit: bu, qty: 0, hasQty: false, from: new Set() };
+      if (i.qty != null) { e.qty += i.qty * mult * f; e.hasQty = true; }
+      e.from.add(r.title); map.set(key, e);
+    }
+  }
+  return [...map.values()].sort((a, b) => a.name.localeCompare(b.name, "fr"));
+}
+function viewShop() {
+  const items = shoppingList();
+  const lineTxt = e => (e.hasQty ? fmtIng({ qty: e.qty, unit: e.unit }, 1) + " " : (e.unit ? e.unit + " " : "")) + e.name;
+  const done = k => !!state.checked[k];
+  const toggle = k => { if (state.checked[k]) delete state.checked[k]; else state.checked[k] = true; saveState(); render(); };
+  const extraIn = h("input", { id: "extra", class: "grow", placeholder: "Ajouter un article (ex. pain, lessive)…",
+    onkeydown: e => { if (e.key === "Enter" && e.target.value.trim()) { state.extras.push(e.target.value.trim()); saveState(); e.target.value = ""; render(); } } });
+  const status = h("span", { class: "small muted", "aria-live": "polite" });
+  const copy = () => {
+    const txt = ["Liste de courses (" + state.people + " pers.)", ...items.filter(e => !done(e.key)).map(e => "- " + lineTxt(e)), ...state.extras.filter((x, i) => !done("x" + i)).map(x => "- " + x)].join("\n");
+    const fallback = () => { ta.hidden = false; ta.value = txt; ta.select(); status.textContent = "Texte sélectionné : copiez-le."; };
+    try { navigator.clipboard.writeText(txt).then(() => status.textContent = "Liste copiée.", fallback); } catch (e) { fallback(); }
+  };
+  const ta = h("textarea", { id: "copyArea", hidden: true, readonly: true });
+  return h("div", { class: "section" },
+    h("h1", {}, "Liste de courses"),
+    h("div", { class: "row" },
+      h("span", { class: "label" }, "Pour"),
+      h("div", { class: "stepper" },
+        h("button", { "aria-label": "Moins de personnes", onclick: () => { state.people = Math.max(1, state.people - 1); saveState(); render(); } }, "−"),
+        h("output", {}, state.people),
+        h("button", { "aria-label": "Plus de personnes", onclick: () => { state.people += 1; saveState(); render(); } }, "+")),
+      h("span", { class: "muted" }, "personnes · " + state.slots.length + " recette" + (state.slots.length > 1 ? "s" : "") + " au menu")),
+    items.length || state.extras.length ? h("div", { class: "row" }, h("button", { class: "primary", onclick: copy }, "Copier la liste"),
+      h("button", { class: "ghost", onclick: () => { state.checked = {}; saveState(); render(); } }, "Tout décocher"), status) : null,
+    ta,
+    items.length ? h("ul", { class: "shop" }, ...items.map(e => h("li", { class: done(e.key) ? "done" : "" },
+      h("label", {}, h("input", { type: "checkbox", id: "c-" + slug(e.key), checked: done(e.key), onchange: () => toggle(e.key) }),
+        h("span", { class: "q" }, e.hasQty ? fmtIng({ qty: e.qty, unit: e.unit }, 1) : (e.unit || "")),
+        h("span", { class: "txt" }, e.name),
+        h("span", { class: "for" }, e.from.size > 1 ? e.from.size + " recettes" : [...e.from][0])))))
+      : h("div", { class: "empty" }, h("p", { class: "muted" }, "Le menu est vide. Préparez un menu pour remplir la liste."), h("a", { class: "btn", href: "#menu" }, "Préparer un menu")),
+    h("h2", {}, "En plus"),
+    h("div", { class: "row" }, extraIn),
+    state.extras.length ? h("ul", { class: "shop" }, ...state.extras.map((x, i) => h("li", { class: done("x" + i) ? "done" : "" },
+      h("label", {}, h("input", { type: "checkbox", id: "cx-" + i, checked: done("x" + i), onchange: () => toggle("x" + i) }), h("span", { class: "txt" }, x),
+        h("button", { class: "ghost for", "aria-label": "Retirer " + x, onclick: e => { e.preventDefault(); state.extras.splice(i, 1); state.checked = Object.fromEntries(Object.entries(state.checked).filter(([k]) => !k.startsWith("x"))); saveState(); render(); } }, "×"))))) : null);
+}
+
+/* ---------- ajouter ---------- */
+function issueUrl(urls) {
+  const p = new URLSearchParams({ template: "ajouter-recette.yml", title: "Importer : " + (urls[0] || "recette") + (urls.length > 1 ? " (+" + (urls.length - 1) + ")" : ""), liens: urls.join("\n") });
+  return "https://github.com/" + REPO + "/issues/new?" + p.toString();
+}
+function viewAdd() {
+  const ta = h("textarea", { id: "impUrls", class: "urls", placeholder: "https://www.ecomiam.com/recettes-recette-…html\nhttps://lescommis.com/recettes/…/\nhttps://jow.fr/recipes/…" });
+  const go = h("a", { class: "btn primary", href: issueUrl([]), target: "_blank", rel: "noopener" }, "Envoyer au robot d’import");
+  const upd = () => {
+    const urls = ta.value.split(/\s+/).map(s => s.trim()).filter(s => /^https?:\/\//.test(s));
+    go.href = issueUrl(urls);
+  };
+  ta.addEventListener("input", upd);
+  return h("div", { class: "section" },
+    h("h1", {}, "Ajouter des recettes"),
+    h("p", {}, "Collez un ou plusieurs liens, un par ligne. Ça marche avec une page de recette, ou avec une page qui liste des recettes : le robot suit alors les liens et importe chaque recette trouvée."),
+    ta,
+    h("div", { class: "row" }, go),
+    h("ol", { class: "small muted", style: "display:grid;gap:4px;padding-left:20px;margin:0" },
+      h("li", {}, "GitHub s’ouvre avec vos liens déjà remplis : cliquez sur « Create »."),
+      h("li", {}, "Le robot lit les pages, garde seulement la recette (sans publicité) et l’enregistre."),
+      h("li", {}, "Après une à deux minutes, rechargez cette page : les recettes apparaissent.")),
+    h("p", { class: "note" }, "Pour corriger ou supprimer une recette, ouvrez-la puis utilisez « Modifier » ou « Supprimer » : la modification se fait sur GitHub et le site se met à jour tout seul."));
+}
+
+/* ---------- boot ---------- */
+setView();
+fetch("recettes.json", { cache: "no-cache" })
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(list => { (Array.isArray(list) ? list : []).forEach(r => r && r.title && r.id && recipes.set(r.id, r)); loaded = true; render(); })
+  .catch(() => { loaded = true; loadNote = ""; render(); });
+})();
+</script>
+</body>
+</html>
