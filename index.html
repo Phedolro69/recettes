@@ -177,7 +177,9 @@ let state = { people: 2, slots: [], checked: {}, extras: [] };
 try { const s = JSON.parse(localStorage.getItem("menu-state") || "null"); if (s && Array.isArray(s.slots)) state = { people: s.people || 2, slots: s.slots, checked: s.checked || {}, extras: s.extras || [] }; } catch (e) {}
 const ui = { shown: 60, minRating: 0, q: "", cat: "", maxTime: 0, ings: [], diet: "", source: "", sort: "time", plan: { days: 3, perDay: 1, cats: ["plat","salade"], maxTime: 0, start: 1, diet: "" }, servings: {} };
 const DIET = { vegan: "Vegan", vegetarien: "Végétarien" };
-const dietOk = (r, want) => !want || r.diet === want || (want === "vegetarien" && r.diet === "vegan");
+const dietOk = (r, want) => !want || r.diet === want || (want === "vegetarien" && r.diet === "vegan")
+  || (want === "nonveg" && !r.diet) || (want === "nonvegan" && r.diet !== "vegan");
+const DIET_CHOICES = [["", "Tout"], ["vegetarien", "Végétarien"], ["vegan", "Vegan"], ["nonveg", "Non végétarien"], ["nonvegan", "Non vegan"]];
 const dietRank = r => r.diet === "vegan" ? 0 : r.diet === "vegetarien" ? 1 : 2;
 const dietBadge = r => r.diet ? h("span", { class: "diet " + r.diet }, DIET[r.diet]) : null;
 try { const s = JSON.parse(localStorage.getItem("ui-prefs") || "null"); if (s && s.plan) Object.assign(ui.plan, s.plan); } catch (e) {}
@@ -331,7 +333,7 @@ function viewList() {
         h("div", { class: "chips" }, chip("Toutes", !ui.cat, () => { ui.cat = ""; render(); }),
           ...present.map(c => chip(c, ui.cat === c, () => { ui.cat = ui.cat === c ? "" : c; render(); })))),
       h("div", { class: "grp" }, h("span", { class: "label" }, "Régime"),
-        h("div", { class: "chips" }, ...[["", "Tout"], ["vegetarien", "Végétarien"], ["vegan", "Vegan"]]
+        h("div", { class: "chips" }, ...DIET_CHOICES
           .map(([v, l]) => chip(l + " (" + [...recipes.values()].filter(r => dietOk(r, v)).length + ")", ui.diet === v, () => { ui.diet = v; render(); }, "veg")))),
       h("div", { class: "grp" }, h("span", { class: "label" }, "Temps total"),
         h("div", { class: "chips" }, ...[[0, "Peu importe"], [15, "≤ 15 min"], [30, "≤ 30 min"], [45, "≤ 45 min"], [60, "≤ 1 h"]]
@@ -461,7 +463,7 @@ function viewMenu() {
         h("div", { class: "chips" }, ...CATS.filter(c => c !== "boisson").map(c => h("button", { class: "chip", "aria-pressed": String(p.cats.includes(c)),
           onclick: () => { p.cats = p.cats.includes(c) ? p.cats.filter(x => x !== c) : [...p.cats, c]; savePrefs(); render(); } }, c)))),
       h("div", { class: "grp" }, h("span", { class: "label" }, "Régime"),
-        h("div", { class: "chips" }, ...[["", "Tout"], ["vegetarien", "Végétarien"], ["vegan", "Vegan"]].map(([v, l]) => h("button", { class: "chip veg", "aria-pressed": String((p.diet || "") === v), onclick: () => { p.diet = v; savePrefs(); render(); } }, l)))),
+        h("div", { class: "chips" }, ...DIET_CHOICES.map(([v, l]) => h("button", { class: "chip veg", "aria-pressed": String((p.diet || "") === v), onclick: () => { p.diet = v; savePrefs(); render(); } }, l)))),
       h("div", { class: "grp" }, h("span", { class: "label" }, "Temps max"),
         h("div", { class: "chips" }, ...[[0, "Tout"], [20, "20 min"], [30, "30 min"], [45, "45 min"]].map(([v, l]) => h("button", { class: "chip time", "aria-pressed": String(p.maxTime === v), onclick: () => { p.maxTime = v; savePrefs(); render(); } }, l)))),
       h("div", { class: "grp", style: "align-content:end" }, h("button", { class: "primary", onclick: generate, disabled: !recipes.size }, "Proposer " + total + " recette" + (total > 1 ? "s" : "")))),
