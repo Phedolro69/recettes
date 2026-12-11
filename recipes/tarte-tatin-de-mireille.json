@@ -1,0 +1,70 @@
+{
+  "id": "tarte-tatin-de-mireille",
+  "title": "Tarte tatin de Mireille",
+  "url": "https://www.cuisineaz.com/recettes/tarte-tatin-de-mireille-9059.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 35,
+  "totalTime": 55,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i100774-photo-de-tarte-tatin-aux-pommes.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "kg",
+      "name": "pomme golden"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "poudre d'amandes"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Pelez les pommes, épépinez-les et coupez-les en 8 (quartiers).",
+    "Dans une sauteuse, mettez 50 g de beurre, faites fondre doucement et ajoutez 130 g de sucre, laissez légérement caraméliser et ajoutez les pommes, remuez réguliérement, arrêtez la cuisson lorsque les pommes sont moelleuses.",
+    "Faire une pâte sablée avec en plus la poudre d'amandes, beurrez un moule, mettez les pommes au fond et recouvrez de la pâte.",
+    "Enfournez pendant 35 min.",
+    "Une fois tiéde, démoulez sur un plat."
+  ],
+  "tags": [
+    "tarte tatin de mireille",
+    "desserts",
+    "tartes",
+    "tartes tatin",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:58Z"
+}

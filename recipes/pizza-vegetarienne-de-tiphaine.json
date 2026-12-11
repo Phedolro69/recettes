@@ -1,0 +1,61 @@
+{
+  "id": "pizza-vegetarienne-de-tiphaine",
+  "title": "Pizza végétarienne de Tiphaine",
+  "url": "https://www.cuisineaz.com/recettes/pizza-vegetarienne-de-tiphaine-8759.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2015/06/10/i17026-pizza-vegetarienne-de-tiphaine.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte à pizza"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte tomate pelée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte champignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet gruyère"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.7 (210°C).",
+    "Faites revenir les tomates et les champignons à la poêle, dans un peu d'huile. Salez et poivrez.",
+    "Etalez la pâte et déposez-la sur une feuille de papier sulfurisé. Répartissez-y le contenu de la poêle et parsemez de fromage.",
+    "Enfournez pour 20 min."
+  ],
+  "tags": [
+    "plats",
+    "pizzas",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:13Z"
+}

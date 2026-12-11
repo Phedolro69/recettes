@@ -1,0 +1,71 @@
+{
+  "id": "salade-de-poires-citronnees-a-l-huile-de-noix",
+  "title": "Salade de poires citronnées à l'huile de noix",
+  "url": "https://www.cuisineaz.com/recettes/salade-de-poires-citronnees-a-l-huile-de-noix-8763.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": 5,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/667x667/2017/01/03/i115180-salade-de-poires-citronnees-a-l-huile-de-noix.jpeg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "poire"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "mélange de salade"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poignée cerneaux de noix"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noix huile de noix"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "morceau parmesan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel de guérande"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre blanc"
+    }
+  ],
+  "steps": [
+    "Pelez, épépinez et coupez les poires en cubes. Concassez les cerneaux de noix. Lavez le mesclun et essorez-le.",
+    "Dans un bol, mélangez le jus de citron, 2 c. à soupe d'huile, du sel et du poivre.",
+    "Mélangez la sauce et les ingrédients dans un saladier, puis parsemez de copeaux de parmesan.",
+    "Servez immédiatement."
+  ],
+  "tags": [
+    "plats",
+    "salades",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:11Z"
+}

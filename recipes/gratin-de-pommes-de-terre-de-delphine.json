@@ -1,0 +1,55 @@
+{
+  "id": "gratin-de-pommes-de-terre-de-delphine",
+  "title": "Gratin de pommes de terre de Delphine",
+  "url": "https://www.cuisineaz.com/recettes/gratin-de-pommes-de-terre-de-delphine-8798.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": 55,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/564x564/2013/12/20/i34356-gratin-de-pommes-de-terre-de-delphine.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 30,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "ail en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à th.6 (180°C).",
+    "Épluchez les pommes de terre, coupez-les en fines rondelles et disposez-les dans un plat allant au four.",
+    "Mélangez le lait et la crème fraîche, l'ail en poudre, du sel et du poivre. Versez sur les pommes de terre et enfournez pendant 40 min."
+  ],
+  "tags": [
+    "plats",
+    "gratins",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:51Z"
+}

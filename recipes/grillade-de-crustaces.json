@@ -1,0 +1,80 @@
+{
+  "id": "grillade-de-crustaces",
+  "title": "Grillade de crustacés",
+  "url": "https://www.cuisineaz.com/recettes/grillade-de-crustaces-759.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 11,
+  "totalTime": 31,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "gambas"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noix de saint jacques"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "seiche"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "champignon"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "piment vert"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "sauce"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "mirin"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "saké"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "gouttes jus de citron"
+    }
+  ],
+  "steps": [
+    "Décortiquez les gambas. Incisez les queues du côté interne.",
+    "Nettoyez la seiche : coupez la tête et les tentacules, enlevez la poche d'encre, l'os et la membrane qui recouvre la chair.",
+    "Nettoyez les shiitaké et coupez les pieds. Coupez la base des piments et coupez-les en 2.",
+    "Disposez tous les ingrédients sur une grille de barbecue.",
+    "Dans un bol, mélangez la sauce usukuchi, le mirin, le saké et le citron.",
+    "Faites cuire, de chaque côté, les Saint-Jacques et les seiches 2 min, les gambas et le piment 3 min et les shiitaké 6 min.",
+    "Servez aussitôt avec la sauce à part."
+  ],
+  "tags": [
+    "grillade de crustacés",
+    "plats",
+    "viandes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:18Z"
+}

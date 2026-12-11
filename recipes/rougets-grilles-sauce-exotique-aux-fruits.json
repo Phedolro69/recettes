@@ -1,0 +1,77 @@
+{
+  "id": "rougets-grilles-sauce-exotique-aux-fruits",
+  "title": "Rougets grillés sauce exotique aux fruits",
+  "url": "https://www.cuisineaz.com/recettes/rougets-grilles-sauce-exotique-aux-fruits-834.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 40,
+  "totalTime": 60,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "",
+      "name": "filet de rouget"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "boîte ananas"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée curry"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "oignon émincé"
+    },
+    {
+      "qty": 40,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "dl",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Pelez, épépinez les pommes et coupez-les en tranches épaisses.",
+    "Egouttez et coupez les tranches d'ananas en quartiers.",
+    "Dans une poêle, faites fondre le beurre et faites revenir les fruits 10 min puis ajoutez l'eau, le curry, salez, poivrez et prolongez la cuisson de 15 min.",
+    "Badigeonnez les rougets d'huile. Salez et poivrez.",
+    "Sur un barbecue, faites cuire les rougets, 8 min d'un coté et 4 min de l'autre.",
+    "Servez les rougets accompagnés de leur sauce aux fruits épicée et d'un riz parfumé."
+  ],
+  "tags": [
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:06Z"
+}

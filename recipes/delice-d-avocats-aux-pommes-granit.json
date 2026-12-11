@@ -1,0 +1,62 @@
+{
+  "id": "delice-d-avocats-aux-pommes-granit",
+  "title": "Délice d'avocats aux pommes granit",
+  "url": "https://www.cuisineaz.com/recettes/delice-d-avocats-aux-pommes-granit-8506.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "avocat"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte crabe"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citron vert"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "paprika"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Enlevez la peau des avocats et coupez-les en dés.",
+    "Mixez les avocats avec le crabe. Reservez.",
+    "Enlevez le trognon des pommes et coupez-les en lamelles.",
+    "Prenez 4 coupes, mettez une couche de préparation puis une couche de pomme en formant un mille feuilles."
+  ],
+  "tags": [
+    "entrées",
+    "entrées froides",
+    "crudites",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:42Z"
+}

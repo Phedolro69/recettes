@@ -1,0 +1,55 @@
+{
+  "id": "salade-de-jambon-de-parme-et-melon",
+  "title": "Salade de jambon de parme et melon",
+  "url": "https://www.cuisineaz.com/recettes/salade-de-jambon-de-parme-et-melon-1242.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "tranche jambon de parme"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "melon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "salade romaine"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "pignon de pin"
+    }
+  ],
+  "steps": [
+    "Ouvrez le melon en 2, enlevez les graines et prélevez la chair en boules à l'aide d'une cuillére à pommes parisiennes, réservez.",
+    "Détaillez une seule tranche de jambon en laniéres.",
+    "Lavez, essorez la salade, n'utilisez que le coeur et coupez les plus grosses feuilles en morceaux.",
+    "Faites à peine blondir les pignons à sec dans une poêle.",
+    "Émulsionnez le vinaigre avec sel, le poivre et l'huile d'olive. Assaisonnez la salade et mélangez.",
+    "Répartissez la romaine sur le fond des assiettes, garnissez de boules de melon et d'une tranche de jambon, parsemez de pignons, de ciboulette ciselée et de laniéres de jambon.",
+    "Servez de suite.",
+    "Cette salade peut s'accompagner de figues à la saison."
+  ],
+  "tags": [
+    "plats",
+    "salades",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:16Z"
+}

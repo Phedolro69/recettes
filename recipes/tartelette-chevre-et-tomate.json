@@ -1,0 +1,56 @@
+{
+  "id": "tartelette-chevre-et-tomate",
+  "title": "Tartelette chèvre et tomate",
+  "url": "https://www.cuisineaz.com/recettes/tartelette-chevre-et-tomate-9357.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/800x800/2025/06/23/i205631-tartelette-chevre-et-tomate.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "tranche jambon blanc"
+    },
+    {
+      "qty": 16,
+      "unit": "",
+      "name": "tomate cerise"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bûche de chèvre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "estragon"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Beurrez des petits moules.",
+    "Faites des cercles de pâte feuilletée et disposez-les dans les moules.",
+    "Disposez au fond des moules, une tranche de jambon prenant toute la surface, ensuite un bout de chévre, coupez les tomates-cerise en 2 et placez-en 2 par dessus, mettez une pincée d'estragon puis enfournez pendant 15 min."
+  ],
+  "tags": [
+    "apéritif",
+    "tartelettes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:35Z"
+}

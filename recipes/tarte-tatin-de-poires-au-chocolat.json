@@ -1,0 +1,77 @@
+{
+  "id": "tarte-tatin-de-poires-au-chocolat",
+  "title": "Tarte tatin de poires au chocolat",
+  "url": "https://www.cuisineaz.com/recettes/tarte-tatin-de-poires-au-chocolat-9199.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/1200x1200/2013/12/20/i93212-tarte-tatin-de-poires-au-chocolat.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "chocolat à cuire"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "poire"
+    },
+    {
+      "qty": 75,
+      "unit": "",
+      "name": "morceau beurre"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "cassonade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques gouttes vanille liquide"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "noix"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée cannelle"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C). Dans une casserole, faites fondre le beurre coupé en petit morceaux. Ajoutez le sucre et faites caraméliser. Versez ce caramel dans un moule à manqué. Parsemez de noix concassées.",
+    "Pelez les poires, coupez-les en 4 et disposez les faces bombées sur le fond du moule, directement sur le caramel. Saupoudrez de cassonade, répartissez quelques gouttes de vanille et râpez le chocolat grossièrement dessus.",
+    "Recouvrez avec la pâte en prenant soin de bien l'enfoncer contre les bords pour enfermer les poires. Enfournez pour 30 min en surveillant la cuisson, la pâte doit être croustillante et dorée.",
+    "Sortez la tarte du four, retournez-la de suite d'un coup sec, avant qu'elle ne soit trop tiède sur un plat de service. Parsemez de cannelle et dégustez avec de la chantilly !"
+  ],
+  "tags": [
+    "desserts",
+    "tartes",
+    "tartes aux poires",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.4,
+    "count": 21
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:30Z"
+}

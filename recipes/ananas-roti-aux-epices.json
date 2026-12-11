@@ -1,0 +1,91 @@
+{
+  "id": "ananas-roti-aux-epices",
+  "title": "Ananas roti aux épices",
+  "url": "https://www.cuisineaz.com/recettes/ananas-roti-aux-epices-9015.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 60,
+  "totalTime": 80,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/667x667/2016/10/29/i72920-ananas-roti-aux-epices.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ananas"
+    },
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "gingembre frais"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "vanille"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "clou de girofle"
+    },
+    {
+      "qty": 1,
+      "unit": "tige",
+      "name": "citronnelle"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bâton de cannelle"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "graine de cardamome"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "zeste d'orange"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "zestes de citron"
+    },
+    {
+      "qty": 3,
+      "unit": "l",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Pelez l'ananas.",
+    "Dans une grande casserole, mettez le sucre, les épices et les zestes. Faites chauffer doucement l'ensemble en mélangeant lorsque le sucre commence à fondre. Continuez jusqu'à la caramélisation du sucre et ajoutez l'eau.",
+    "Laissez cuire le sirop jusqu'à ce qu'il réduise de moitié. Laissez refroidir et filtrez.",
+    "Préchauffez le four th.6 (180°C).",
+    "Sur une plaque à bords hauts, placez l'ananas et versez le sirop, puis enfournez pendant 1 heure.",
+    "Contrôlez régulièrement la cuisson et tournez l'ananas pour qu'il caramélise et s’imprègne des saveurs du sirop aux épices.",
+    "Après la cuisson, coupez l'ananas en tranches, à raison de 2 par personnes. Disposez-les dans des assiettes à dessert et accompagnez de sorbet, de fromage blanc ou de glace à la vanille.",
+    "Ajoutez une pluche de menthe pour décorer."
+  ],
+  "tags": [
+    "ananas roti aux épices",
+    "desserts",
+    "fruits cuisines",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:15Z"
+}

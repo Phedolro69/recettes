@@ -1,0 +1,82 @@
+{
+  "id": "biscuit-au-muscat-et-a-l-huile-d-olive",
+  "title": "Biscuit au muscat et à l'huile d'olive",
+  "url": "https://www.cuisineaz.com/recettes/biscuit-au-muscat-et-a-l-huile-d-olive-8368.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 45,
+  "totalTime": 65,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "orange"
+    },
+    {
+      "qty": 180,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "beurre ramolli"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vin de muscat"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "marmelade d'orange"
+    }
+  ],
+  "steps": [
+    "Huilez un moule à manqué de 20 cm de diamétre, puis placez-le 5 min au réfrigérateur.",
+    "En l’inclinant et en le laissant pivoter, saupoudrez le fond et les parois d’1 c. à soupe de farine mélangée à 1 c. à soupe de sucre. Faites tomber l’excédent en retournant le moule.",
+    "Préchauffez le four th.6 (180°C).",
+    "Dans un saladier, fouettez le beurre ramolli avec le sucre, le reste d’huile et le muscat, jusqu’à ce que le mélange prenne la consistance d’une créme.",
+    "Incorporez les œufs, un par un, en lissant bien la préparation à chaque fois.",
+    "Ajoutez enfin la farine et la levure tamisées ensemble.",
+    "Versez la pâte dans le moule. Faites cuire au four 45 min. Ôtez du four et démoulez sur une grille.",
+    "Chauffez un peu la marmelade d’orange pour la liquéfier.",
+    "A l’aide du pinceau à pâtisserie, badigeonnez-en le biscuit.",
+    "Rincez et séchez l’orange. Coupez-la en tranches fines et répartissez-les sur le biscuit et le plat de service. Servez tiéde ou froid."
+  ],
+  "tags": [
+    "petit déjeuner & goûter",
+    "biscuits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:32Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "mousse-de-chocolat-blanc-et-sa-sauce-chocolat",
+  "title": "Mousse de chocolat blanc et sa sauce chocolat",
+  "url": "https://www.cuisineaz.com/recettes/mousse-de-chocolat-blanc-et-sa-sauce-chocolat-9210.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": null,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i19631-photo-de-mousse-de-chocolat-blanc-et-sa-sauce.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "chocolat blanc"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "crème fleurette"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "brin menthe"
+    }
+  ],
+  "steps": [
+    "Râpez le chocolat blanc au couteau. Mettez-le dans un bol en inox, placez celui-ci dans un bain-marie et remuez avec une spatule. Contrôlez la température : elle doit atteindre 45°C.",
+    "A ce moment, retirez le bol du bain-marie.",
+    "Montez la créme fleurette au fouet jusqu’à ce qu’elle soit semi-crémeuse.",
+    "Incorporez cette créme au chocolat fondu en mélangeant délicatement avec une spatule.",
+    "Couvrez le bol avec du papier film et mettez-le au réfrigérateur pendant 6 heures.",
+    "Pour servir, trempez une cuillére à soupe dans de l’eau puis moulez des quenelles de mousse.",
+    "Disposez-en 3 par assiette et entre chaque, versez 1 c. à soupe de Sauce Chocolat Solo Italia.",
+    "Décorez avec un brin de menthe au milieu."
+  ],
+  "tags": [
+    "desserts",
+    "mousses",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 98
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:26Z"
+}

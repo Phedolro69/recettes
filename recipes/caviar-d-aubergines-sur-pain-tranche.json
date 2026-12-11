@@ -1,0 +1,61 @@
+{
+  "id": "caviar-d-aubergines-sur-pain-tranche",
+  "title": "Caviar d'aubergines sur pain tranché",
+  "url": "https://www.cuisineaz.com/recettes/caviar-d-aubergines-sur-pain-tranche-8595.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 45,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1.5,
+      "unit": "kg",
+      "name": "aubergine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c vinaigre"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "herbes de provence"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Pelez et coupez les aubergines en lamelles.",
+    "Faites-les revenir dans l'huile. Quand elles sont bien dorées, ajoutez le vinaigre, l'ail, le sel, le poivre et les herbes de provence.",
+    "Faites bouillir le temps que la consistance ne soit plus liquide, il faut qu'il n'y est plus de jus.",
+    "Et voilà ! Vous n'avez plus qu'à mettre dans des bocaux et les faire refroidir."
+  ],
+  "tags": [
+    "apéritif",
+    "dips",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:09Z"
+}

@@ -1,0 +1,90 @@
+{
+  "id": "kougelhopf",
+  "title": "Kougelhopf",
+  "url": "https://www.cuisineaz.com/recettes/kougelhopf-9052.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 45,
+  "totalTime": 65,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i17642-kougloff.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "farine"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "beurre ramolli"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 40,
+      "unit": "cl",
+      "name": "lait demi-écrémé"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "levure de bière"
+    },
+    {
+      "qty": 150,
+      "unit": "c. à soupe",
+      "name": "raisins secs"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "amande émondée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre kirsch"
+    },
+    {
+      "qty": 15,
+      "unit": "g",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Préparez d’abord le levain avec la levure, la moitié du lait tiède et la farine nécessaire pour faire une pâte de consistance souple. Laissez-la reposer dans un endroit tiède.",
+    "Dans un saladier, mélangez énergiquement la farine, le sel, les œufs et le reste du lait tiède. Pétrissez pendant 10 min environ, en soulevant la pâte avec la main.",
+    "Ajoutez le beurre ramolli dans les mains et le levain dont le volume a normalement doublé.",
+    "Battez encore quelques minutes. Couvrez d’un linge et laissez reposer dans un endroit tiède environ 1 heure.",
+    "Tapotez à nouveau la pâte pour la casser.",
+    "Ajoutez le sucre et les raisins trempés dans le kirsch, puis ajoutez le kirsch.",
+    "Préchauffez votre four à 210 °C (th. 7).",
+    "Mettez la pâte dans un moule à kougelhopf beurré. Garnissez les cannelures d’amandes.",
+    "Laissez la pâte lever une seconde fois jusqu’au bord du moule.",
+    "Faites cuire au four environ 45 minutes."
+  ],
+  "tags": [
+    "kougelhopf",
+    "desserts",
+    "gâteaux",
+    "moelleux",
+    "recette kougelhopf",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 78
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:59Z"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "succes-a-la-pistache",
+  "title": "Succès à la pistache",
+  "url": "https://www.cuisineaz.com/recettes/succes-a-la-pistache-8583.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 60,
+  "totalTime": 85,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "amande en poudre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "blanc d'œuf"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "pistache"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sucre glace"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.3-4 (100°C).",
+    "Battez les blancs d'oeufs avec une pincée de sel.",
+    "Mélangez les amandes en poudre, le sucre semoule et le sucre glace. Ajoutez aux blancs d'oeufs.",
+    "Beurrez 2 disques de papier aluminium. Mettez le mélange dans une poche à douille et formez 2 spirales.",
+    "Enfournez les 2 meringues pendant 1 heure.",
+    "Mélangez les jaunes d'oeufs et le sucre et faites chauffer au bain-marie. Travaillez doucement le mélange jusqu'à ce que le sucre soit dissous.Laissez refroidir et incorporez le beurre ramolli.",
+    "Ajoutez les pistaches en fin de cuisson.",
+    "Une fois les meringues cuites, tartinez-les de cette créme. Posez la deuxiéme par-dessus et recouvrez entiérement de créme.",
+    "Décorez les bords d'amandes effilées grillées et saupoudrez de sucre glace."
+  ],
+  "tags": [
+    "succès à la pistache",
+    "desserts",
+    "gâteaux",
+    "moelleux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:14Z"
+}

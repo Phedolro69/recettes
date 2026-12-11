@@ -1,0 +1,70 @@
+{
+  "id": "merlans-aux-poireaux",
+  "title": "Merlans aux poireaux",
+  "url": "https://www.cuisineaz.com/recettes/merlans-aux-poireaux-6312.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 40,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i72499-photo-de-merlans-aux-poireaux.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "filet merlan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poireau"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 50,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "aneth"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel de guérande"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre du moulin"
+    }
+  ],
+  "steps": [
+    "Lavez et émincez les poireaux.",
+    "Faites chauffer l’huile dans une cocotte et mettez-y les poireaux à revenir 5 min à feu vif en remuant.",
+    "Puis baissez le feu et laissez cuire doucement pendant 20 min. Salez et poivrez.",
+    "Mettez les filets de merlan dans le panier d’un cuit-vapeur. Salez, poivrez et parsemez-les de morceaux de beurre.",
+    "Couvrez et faites cuire 12 à 15 min en fonction de leur grosseur.",
+    "Mettez les poireaux dans le fond d’un plat, posez les filets par dessus, parsemez-les d’aneth ciselée et servez immédiatement."
+  ],
+  "tags": [
+    "merlans aux poireaux",
+    "plats",
+    "poissons",
+    "merlan",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.2,
+    "count": 25
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:52Z"
+}

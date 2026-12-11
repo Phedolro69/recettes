@@ -1,0 +1,86 @@
+{
+  "id": "tiramisu-aux-framboises-et-marsala",
+  "title": "Tiramisu aux framboises et marsala",
+  "url": "https://www.cuisineaz.com/recettes/tiramisu-aux-framboises-et-marsala-8845.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1003x1003/2023/05/26/i194053-tiramisu-aux-framboises-et-marsal.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "mascarpone"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "barquette framboise"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "biscuit"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "cacao en poudre"
+    },
+    {
+      "qty": 15,
+      "unit": "cl",
+      "name": "marsala"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "café soluble"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Faites bouillir 20 cl d'eau avec 10 cl de marsala et le café soluble.",
+    "Faites refroidir puis filtrez.",
+    "Fouettez le mascarpone dans un saladier avec la créme fraîche, le sucre glace et le reste de marsala.",
+    "Trempez les biscuits à la cuiller dans ce mélange pour qu'ils s'imbibent.",
+    "Disposez dans chaque coupelle des biscuits imbibés.",
+    "Recouvrez de créme au mascarpone.",
+    "Parsemez de framboises.",
+    "Saupoudrez de cacao en poudre.",
+    "Recommencez avec une couche de biscuits puis de la créme au mascarpone et du cacao en poudre.",
+    "Finissez avec une couche de framboises.",
+    "Saupoudrez de cacao en poudre.",
+    "Mettez le tiramisu au frais 12 heures.",
+    "Servez bien frais."
+  ],
+  "tags": [
+    "desserts",
+    "tiramisu",
+    "tiramisu fruits rouges",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:28Z"
+}

@@ -1,0 +1,114 @@
+{
+  "id": "agneau-a-l-algerienne",
+  "title": "Agneau à l'algérienne",
+  "url": "https://www.cuisineaz.com/recettes/agneau-a-l-algerienne-9061.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 60,
+  "totalTime": 80,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 750,
+      "unit": "g",
+      "name": "agneau"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "prune"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "abricots secs"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poignée amande grillée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pistache"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "graines de sésame"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "smen"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bâton de cannelle"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "safran"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée poivre noir"
+    }
+  ],
+  "steps": [
+    "Dans une marmite, mettez la viande, l'huile et le smen sur feu dou, laissez mijoter.",
+    "Ajoutez le sel et les autres ingrédients, mouillez avec trés peu d'eau et ajoutez l'oignon complet.",
+    "Baissez le feu.",
+    "Passez les fruits secs à la vapeur 15 min, renversez dans un plat creux en verre, couvrez de sucre et fermez par un couvercle.",
+    "Une fois la viande cuite et la sauce réduite, déposez les morceaux de viande dans un plat de service.",
+    "Prenez la moitié des prunes et décorez autour de la viande.",
+    "Versez le sirop des fruits secs dans la sauce et faites bouillir 1 min puis versez sur le plat.",
+    "Saupoudrez des graines de sésames et du reste des prunes.",
+    "Répartissez sur le plat et enfin décorez d'amandes et de pistache grillées."
+  ],
+  "tags": [
+    "agneau à l'algérienne",
+    "plats",
+    "viandes",
+    "viande rouge",
+    "agneau",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.2,
+    "count": 19
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:57Z"
+}

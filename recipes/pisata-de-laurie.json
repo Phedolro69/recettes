@@ -1,0 +1,58 @@
+{
+  "id": "pisata-de-laurie",
+  "title": "Pisata de Laurie",
+  "url": "https://www.cuisineaz.com/recettes/pisata-de-laurie-8323.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": 25,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron vert"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "tranche chorizo"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet ciboulette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "margarine"
+    }
+  ],
+  "steps": [
+    "Battez les oeufs.",
+    "Lavez et coupez le poivron en rondelles, enlever les pépins.",
+    "Faites cuire les rondelles de pouivron dans un peu de magarine, sans les faire revenir.",
+    "En fin de cuisson, rajoutez les oeufs battus, ajoutez de la ciboullette (gardez 2 c. de ciboulette pour la décoration), faites cuire les oeufs comme des oeufs brouillés, et en milieu de cuisson, rajoutez 4 tranches de chorizo .",
+    "Retournez cette préparation sur une assiette et rajoutez-y le reste de la ciboulette et du chorizo.",
+    "Servez de suite avec une petite salade verte."
+  ],
+  "tags": [
+    "pisata de laurie",
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:48Z"
+}

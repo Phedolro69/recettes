@@ -1,0 +1,71 @@
+{
+  "id": "verre-tricolore-de-lorelei",
+  "title": "Verre tricolore de Loreleï",
+  "url": "https://www.cuisineaz.com/recettes/verre-tricolore-de-lorelei-8503.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "petite tomate"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "avocat"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet gousse d'ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot ricotta"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "chèvre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "zestes de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    }
+  ],
+  "steps": [
+    "Ecrasez les avocats, ajoutez les sachets de guaccamol, un peu d'huile d'olive et un zeste de citron.",
+    "Mélangez à part les 3/5 du pot de ricotta avec la pyramide de chévre.",
+    "Découpez les tomates en petits morceaux et saupoudrez-les de sucre glace.",
+    "Dans des verres à tapas, disposez une couche de guaccamol, une couche de fromage et terminez par des tomates en morceaux. Mettez au frais 1 heure. Servez."
+  ],
+  "tags": [
+    "apéritif",
+    "verrines salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:44Z"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "poulet-a-l-aioli-de-david",
+  "title": "Poulet a l'aïoli de David",
+  "url": "https://www.cuisineaz.com/recettes/poulet-a-l-aioli-de-david-8788.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 30,
+  "totalTime": 60,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "escalope de poulet"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "poireau"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot sauce aïoli"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez le blanc des poireaux en rondelles, épluchez les carottes et émincez-les à l'économe pour obtenir des laniéres.",
+    "Détaillez le poulet en morceaux et réservez-le. Ecrasez l'ail.",
+    "Dans une marmite, faites chauffer l'huile et faites dorer les morceaux de poulet. Une fois que les morceaux de poulet commencent à dorer, ajoutez l'ail et laissez à cuire 5 petites minutes.",
+    "Retirez le poulet de la marmite et réservez.",
+    "Faites fondre les poireaux dans la même marmite environ 5 min, ne cessez pas de remuer.",
+    "Ajoutez ensuite les laniéres de carottes, mélangez et poursuivez la cuisson à couvert pendant 10 min en remuant de temps en temps.",
+    "Une fois les légumes fondus, ajoutez le poulet, remuez et laissez mijoter pendant 5 min.",
+    "Ajoutez ensuite l'aïoli, laissez mijoter de nouveau à couvert, pendant 10 min."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:58Z"
+}

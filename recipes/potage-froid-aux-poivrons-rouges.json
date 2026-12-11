@@ -1,0 +1,71 @@
+{
+  "id": "potage-froid-aux-poivrons-rouges",
+  "title": "Potage froid aux poivrons rouges",
+  "url": "https://www.cuisineaz.com/recettes/potage-froid-aux-poivrons-rouges-573.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": 55,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/667x667/2013/12/20/i110371-photo-de-soupe-froide-aux-poivrons-rouges.jpeg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivron rouge"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "dl",
+      "name": "sauce tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "basilic"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "poule"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le gril du four et faites griller les poivrons jusqu'à ce que la peau cloque. Mettez-les dans un sac plastique et laissez refroidir.",
+    "Enlevez la peau et les graines et hachez la chair.",
+    "Dans l'huile chauffée dans une grande casserole, faites revenir l'oignon et l'ail, ajoutez les poivrons, la sauce tomates, le bouillon de volaille, salez, poivrez et amenez à ébullition, puis laissez cuire, à petit feu 30 min.",
+    "Passez au mixeur, ajoutez la créme, le basilic, servez froid avec des croûtons."
+  ],
+  "tags": [
+    "entrées",
+    "soupes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:40Z"
+}

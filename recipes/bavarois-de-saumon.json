@@ -1,0 +1,85 @@
+{
+  "id": "bavarois-de-saumon",
+  "title": "Bavarois de saumon",
+  "url": "https://www.cuisineaz.com/recettes/bavarois-de-saumon-8308.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": null,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "",
+      "name": "tranche saumon fumé"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "citron vert"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "oeufs de saumon"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "œuf"
+    },
+    {
+      "qty": 5,
+      "unit": "feuille",
+      "name": "gélatine"
+    },
+    {
+      "qty": 40,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "brin aneth"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Placez la gélatine dans un bol d'eau froide pour la ramollir.",
+    "Ciselez 4 brins d'aneth, gardez le reste pour la décoration.",
+    "Tapissez 4 coupelles avec les tranches de saumon, pour cela etalez-les sur le plan de travail.",
+    "Utilisez la coupelle pour mesurer, coupez 3 cm plus large que le tour de la coupelle.",
+    "Récupérez les chutes et émincez-les finement.",
+    "Essorez la gélatine en la pressant entre vos mains puis faites la fondre à feu trés doux dans une petite casserole, laissez-la refroidir.",
+    "Fouettez 15 cl de créme fraîche jusqu'à ce qu'elle forme de petits pics qui ne retombent pas.",
+    "Incorporez délicatement la gélatine à la créme fouettée, le saumon émincé et l'aneth ciselé.",
+    "Salez et poivrez.",
+    "Remplissez chaque coupelle à moitié avec la créme au saumon, repartissez au centre les oeufs de saumon.",
+    "Rentrez vers l'interieur les morceaux de tranches de saumon qui depassent des bords afin que cela fasse joli au démoulage, placez les coupelles 12 heures au frigo.",
+    "Préparez une sauce légére en melangeant le reste de créme liquide et le jus d'un citron vert.",
+    "Prélevez le zeste en fines lamelles du second citron.",
+    "Démoulez les coupelles, une par assiette, decorez d'1 c. à café d'oeufs de lump noirs.",
+    "Versez de la créme au citron autour de chaque bavarois.",
+    "Parsemez de quelques grains de lump, alternez avec des lamelles de zeste de citron.",
+    "Servez tres frais."
+  ],
+  "tags": [
+    "bavarois de saumon",
+    "entrées",
+    "entrées froides",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:54Z"
+}

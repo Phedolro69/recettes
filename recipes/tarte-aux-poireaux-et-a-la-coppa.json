@@ -1,0 +1,101 @@
+{
+  "id": "tarte-aux-poireaux-et-a-la-coppa",
+  "title": "Tarte aux poireaux et à la coppa",
+  "url": "https://www.cuisineaz.com/recettes/tarte-aux-poireaux-et-a-la-coppa-8765.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 45,
+  "totalTime": 70,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1125x1125/2016/04/28/i65784-tarte-aux-poireaux-et-a-la-coppa.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "tranche coppa"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "blanc de poireau"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte brisée"
+    },
+    {
+      "qty": 12,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "gruyère râpé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre lait"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "verre vin blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noix de muscade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four à th.7 (200°C).",
+    "Emincez finement les poireaux, l'oignon et l'échalote.",
+    "Dans une sauteuse, faites fondre un bon morceau de beurre et y ajouter le poireau, l'oignon et l'échalote. Salez et poivrez. Faites revenir 5 min.",
+    "Lorsque les légumes commencent à ramolir, ajoutez le vin blanc. Laisser mijoter à feu moyen jusqu'à absoption du vin (environ 10 min).",
+    "Incorporez la créme et la noix de muscade. Laissez mijoter 5 min.",
+    "Etalez la pâte dans un plat beurré, piquez-la avec une fourchette et la précuire 10 min.",
+    "Battez les oeufs avec le lait et le fromage.",
+    "Préparez la tarte : étalez la préparation de poireaux, versez les oeufs battus dessus puis disposez les tranches de coppa.",
+    "Faites cuire la tarte pendant 45 min."
+  ],
+  "tags": [
+    "entrées",
+    "tartes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:10Z"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "halwat-el-tabaa",
+  "title": "Halwat el tabaa",
+  "url": "https://www.cuisineaz.com/recettes/halwat-el-tabaa-8402.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "farine"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "zeste citron"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "levure"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Dans une terrine, mélangez les oeufs, le sucre, la farine, la levure, les zestes de citron et le beurre.",
+    "Mélangez le tout et laissez reposer pendant 20 min.",
+    "Etalez la pâte et coupez des morceaux à l'aide de petits moules à dessin différents.",
+    "Enfournez pendant 20 min."
+  ],
+  "tags": [
+    "halwat el tabaa",
+    "plats",
+    "recette halwat el tabaa",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:19Z"
+}

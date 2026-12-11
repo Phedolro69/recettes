@@ -1,0 +1,61 @@
+{
+  "id": "creme-brulee-au-gingembre",
+  "title": "Crème brûlée au gingembre",
+  "url": "https://www.cuisineaz.com/recettes/creme-brulee-au-gingembre-9181.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 60,
+  "totalTime": 70,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i104118-photo-de-creme-brulee-au-gingembre.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 45,
+      "unit": "g",
+      "name": "sucre roux"
+    },
+    {
+      "qty": 60,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 15,
+      "unit": "g",
+      "name": "gingembre frais râpé"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.4 (120°C).",
+    "Fouettez les jaunes avec le sucre en poudre et le gingembre râpé.",
+    "Ajoutez la créme liquide en filet, en fouettant sans arrêt.",
+    "Répartir la créme dans 2 petits plats allant au four. La créme ne doit pas avoir plus de 2 cm d’épaisseur.",
+    "Enfournez et faites cuire 1 heure.",
+    "Sortez les crémes du four et laisse-les entiérement refroidir avant de les placer au frais pendant au moins 1 heure.",
+    "Au moment de servir, saupoudrez de sucre roux et passez les crémes sous le grill afin de faire caraméliser.",
+    "Servez aussitôt."
+  ],
+  "tags": [
+    "desserts",
+    "cremes desserts",
+    "creme brulee",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 25
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:34Z"
+}

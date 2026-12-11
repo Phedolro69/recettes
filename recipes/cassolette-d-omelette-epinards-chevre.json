@@ -1,0 +1,77 @@
+{
+  "id": "cassolette-d-omelette-epinards-chevre",
+  "title": "Cassolette d'omelette épinards-chèvre",
+  "url": "https://www.cuisineaz.com/recettes/cassolette-d-omelette-epinards-chevre-9082.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": 25,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i30649-photo-de-cassolette-d-omelette-epinard-et-chevre.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "rocamadour"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "fleur de thym"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pousse pousse d'épinard"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "graine de carvi"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "café"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre du moulin"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à 200° (th.6/7)",
+    "Coupez le fromage en petits morceaux.",
+    "Lavez les pousses d’épinard, égouttez-les puis séchez-les dans un linge. Hachez-les grossièrement.",
+    "Cassez les oeufs dans un saladier, salez, poivrez. Ajoutez la crème fraîche et 1 cuillerée d’huile. Fouettez légèrement à la fourchette mais ne faites pas mousser le mélange.",
+    "Huilez au pinceau 6 ramequins allant au four.",
+    "Versez la préparation d’omelette dans chacun des ramequins.",
+    "Ajoutez quelques morceaux de fromages dans chaque ramequin, les graines de carvi et la fleur de thym sur le dessus, donnez un tour de moulin à poivre et posez les ramequins dans un plat à gratin rempli d’eau bouillante dont le niveau ne dépassera pas le quart de la hauteur des ramequins.",
+    "Enfournez ainsi ce bain-marie posé sur une grille dans la partie inférieure du four et faites cuire 15 min.",
+    "Servez dès la sortie du four avec une salade de pousses d’épinards relevée d’une sauce aux échalotes."
+  ],
+  "tags": [
+    "entrées",
+    "soupes froides",
+    "gaspachos",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:46Z"
+}

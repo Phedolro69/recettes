@@ -1,0 +1,57 @@
+{
+  "id": "fiadone-simple",
+  "title": "Fiadone simple",
+  "url": "https://www.cuisineaz.com/recettes/fiadone-simple-9247.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 45,
+  "totalTime": 60,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "brousse"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau de vie"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Dans un plat allant au four, écrasez la brousse, ajoutez le reste des indrédients et mélangez.",
+    "Enfournez pendant 45 min. Laissez refroidir et placez au frigo.",
+    "Servez trés frais."
+  ],
+  "tags": [
+    "fiadone simple",
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:00Z"
+}

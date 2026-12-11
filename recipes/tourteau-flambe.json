@@ -1,0 +1,65 @@
+{
+  "id": "tourteau-flambe",
+  "title": "Tourteau flambé",
+  "url": "https://www.cuisineaz.com/recettes/tourteau-flambe-1447.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 10,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/665x665/2015/10/20/i88794-langoustines-flambees.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "saké"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "miso"
+    },
+    {
+      "qty": 40,
+      "unit": "",
+      "name": "c blanc de poulet"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "racine gingembre"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "brin ciboulette"
+    }
+  ],
+  "steps": [
+    "Nettoyez le tourteau, détachez les pattes et les pinces, cassez-les aux niveaux des articulations.",
+    "Posez le tourteau sur le dos, coupez-le en 2 en introduisant une lame de couteau entre ses 2 yeux. Coupez chaque moitié en 2 dans l'épaisseur.",
+    "Otez les branchies. Coupez encore chaque morceau en 2.",
+    "Dans une sauteuse, saisissez-le à vif pour qu'il dégorge. Arrosez de saké et faites flamber.",
+    "Ajoutez l'eau et portez à ébullition. Laissez cuire 5 min.",
+    "Ajoutez le miso. Dans 4 bols, répartissez les morceaux de tourteau, ajoutez quelques gouttes de gingembre râpé. Décorez de ciboulette ciselée."
+  ],
+  "tags": [
+    "tourteau flambé",
+    "plats",
+    "fruits de mer",
+    "recette tourteau flambé",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:58Z"
+}

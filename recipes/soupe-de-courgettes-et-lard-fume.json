@@ -1,0 +1,61 @@
+{
+  "id": "soupe-de-courgettes-et-lard-fume",
+  "title": "Soupe de courgettes et lard fumé",
+  "url": "https://www.cuisineaz.com/recettes/soupe-de-courgettes-et-lard-fume-8730.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 40,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1023x1023/2024/10/27/i201330-soupe-de-courgettes-et-lard-fume.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "courgette"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "tranche lardons fumés"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pincée piment"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    }
+  ],
+  "steps": [
+    "Faites dorer les oignons et les courgettes. Ajoutez les pommes de terre et recouvrez d'eau.",
+    "Ajoutez le lard fumée et le piment. Laissez cuire pendant 40 min.",
+    "A la fin de cuisson, retirez le lard fumé et mixez le tout.",
+    "Au moment de servir, mettez une tranche de lard fumé dans chaque assiette."
+  ],
+  "tags": [
+    "entrées",
+    "soupes aux légumes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:19Z"
+}

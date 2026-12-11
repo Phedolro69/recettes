@@ -1,0 +1,88 @@
+{
+  "id": "maquereaux-rotis-au-bacon",
+  "title": "Maquereaux rôtis au bacon",
+  "url": "https://www.cuisineaz.com/recettes/maquereaux-rotis-au-bacon-869.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "maquereau"
+    },
+    {
+      "qty": 16,
+      "unit": "",
+      "name": "tranche poitrine fumée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "pois gourmand"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "moutarde"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tranche pain de campagne"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "branchettes romarin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poignée salicorne"
+    },
+    {
+      "qty": 1,
+      "unit": "dl",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites vider les maquereaux par le poissonnier.",
+    "Détaillez les carottes en laniéres à l'aide d'un épluche-légumes, pochez-les 3 min à l'eau bouillante salée, ajoutez les pois gourmands et les salicornes, laissez cuire pendant 10 min, réservez.",
+    "Garnissez le ventre de chaque maquereau d'un morceau de romarin et entourez-les de 2 tranches de poitrine fumée.",
+    "Préchauffez le four th.7 (210°C).",
+    "Déposez les maquereaux dans un plat allant au four, arrosez-les d'huile d'olive.",
+    "Glissez au four pendant 8 min.",
+    "Retournez les poissons, badigeonnez-les de moutarde, saupoudrez de mie de pain écrasée. Remettez au four pour 8 min.",
+    "Réchauffez les légumes à la vapeur, salez, poivrez.",
+    "Pour servir, disposez les poissons, entourez-les de pois gourmands, de carottes et de salicornes.",
+    "Vous pouvez aussi accompagner d'une sauce tomates au romarin."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "maquereau",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:04Z"
+}

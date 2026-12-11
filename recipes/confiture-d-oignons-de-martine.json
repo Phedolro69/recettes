@@ -1,0 +1,67 @@
+{
+  "id": "confiture-d-oignons-de-martine",
+  "title": "Confiture d'oignons de martine",
+  "url": "https://www.cuisineaz.com/recettes/confiture-d-oignons-de-martine-9298.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 45,
+  "cookTime": 45,
+  "totalTime": 90,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i21601-confiture-d-oignons.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "oignon émincé"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "c. à thé vin de muscat"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "abricots secs"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "fleur"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre balsamique"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites fondre doucement les oignons dans l'huile d'olive, recouvrez avec le vin doux et laissez évaporer.",
+    "Ajoutez le vinaigre, laissez évaporer.",
+    "Mettez les abricots réhydratés et laissez compoter le tout. Salez légèrement. Poivrez.",
+    "Mixez légèrement pour réduire les abricots et les morceaux d'oignons.",
+    "Ajoutez le miel et portez le tout à légère ébulition."
+  ],
+  "tags": [
+    "petit déjeuner & goûter",
+    "confiture",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.4,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:36Z"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "sauce-tomates-cesar",
+  "title": "Sauce tomates César",
+  "url": "https://www.cuisineaz.com/recettes/sauce-tomates-cesar-643.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 60,
+  "totalTime": 70,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte tomate concassée"
+    },
+    {
+      "qty": 2,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "vin rouge 10°"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piment"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Dans une grande casserole, faites revenir l'oignon, les carottes et l'ail dans l'huile 2 min en mélangeant.",
+    "Incorporez le reste des ingrédients et portez à ébullition, mélangez de temps en temps.",
+    "Couvrez et laissez mijoter 1 heure à feu doux en remuant de temps à autre.",
+    "Rectifiez l'assaisonnement si besoin, retirez la feuille de laurier et réduisez en purée."
+  ],
+  "tags": [
+    "sauce tomates césar",
+    "bases",
+    "sauces",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:04Z"
+}

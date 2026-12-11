@@ -1,0 +1,68 @@
+{
+  "id": "quiche-a-la-tomate-au-chevre-et-basilic",
+  "title": "Quiche à la tomate, au chèvre et basilic.",
+  "url": "https://www.cuisineaz.com/recettes/quiche-a-la-tomate-au-chevre-et-basilic-9309.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 35,
+  "totalTime": 65,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte brisée"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sauce tomate"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "basilic"
+    },
+    {
+      "qty": 150,
+      "unit": "",
+      "name": "c fromage de chèvre demi-sec"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche liquide 30% de matière grasse"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Rapez le fromage de chévre.",
+    "Déroulez la pâte et garnissez sur un moule à tarte beurré.",
+    "Dans un saladier, mélangez les oeufs avec la créme, 100 g de fromage et le basilic.",
+    "Salez, poivrez et versez sur la pâte.",
+    "Saupoudrez le reste du fromage sur le dessus.",
+    "Enfournez pendant 35 min.",
+    "Une fois sorti, ajoutez la sauce tomates chaude, tiéde ou froide selon votre goût."
+  ],
+  "tags": [
+    "quiche à la tomate",
+    "au chèvre et basilic.",
+    "entrées",
+    "entrées chaudes",
+    "quiches",
+    "au chèvre et basilic."
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:27Z"
+}

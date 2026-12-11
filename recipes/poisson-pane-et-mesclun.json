@@ -1,0 +1,89 @@
+{
+  "id": "poisson-pane-et-mesclun",
+  "title": "Poisson pané et mesclun",
+  "url": "https://www.cuisineaz.com/recettes/poisson-pane-et-mesclun-406.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1024x1024/2025/06/19/i205595-poisson-pane-et-mesclun.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "morceau filet de cabillaud"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "",
+      "name": "chapelure"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tomate cerise"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "mesclun"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "salade feuille de chêne"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivron"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "aneth"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Taillez les morceaux de cabillaud en rectangle.",
+    "Battez l’œuf dans une assiette creuse. Mettez la chapelure dans une autre assiette et passez chaque rectangle de poisson dans l’œuf battu puis dans la chapelure.",
+    "Faites chauffer l’huile dans une sauteuse et quand elle est bien chaude, faites cuire les filets panés 2 min sur chaque côté.",
+    "Lavez et essorez la salade. Taillez le poivron épépiné en fines lanières. Découpez le citron en fins quartiers.",
+    "Disposez la salade, les tomates, les brins d’aneth, les morceaux de poivron, les quartiers de citron sur les assiettes avec les filets panés.",
+    "Salez et poivrez, versez un trait d’huile d’olive sur la salade et servez aussitôt."
+  ],
+  "tags": [
+    "poisson pané et mesclun",
+    "plats",
+    "poissons",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:54Z"
+}

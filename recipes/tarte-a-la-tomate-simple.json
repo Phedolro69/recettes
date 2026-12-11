@@ -1,0 +1,61 @@
+{
+  "id": "tarte-a-la-tomate-simple",
+  "title": "Tarte à la tomate simple",
+  "url": "https://www.cuisineaz.com/recettes/tarte-a-la-tomate-simple-9156.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": 35,
+  "servings": 3,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte brisée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "moutarde"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 2,
+      "unit": "l",
+      "name": "fromage"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "herbes de provence"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Etalez la pâte brisée dans un moule à tarte et piquez le fond.",
+    "Coupez les tomates et le cantal en tranches (pendant ce temps là, vous pouvez faire précuire la pâte au four).",
+    "Etalez une couche de moutarde sur la pâte puis par dessus disposez les tomates de façon à recouvrir tout le plat. Recouvrez les tomates avec les tranches de fromages, versez un filet d'huile d'olive et saupoudrez avec les herbes de provences. Passez la tarte au four pendant 25 min environ."
+  ],
+  "tags": [
+    "entrées",
+    "tartes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:45Z"
+}

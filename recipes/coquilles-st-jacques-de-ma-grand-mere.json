@@ -1,0 +1,79 @@
+{
+  "id": "coquilles-st-jacques-de-ma-grand-mere",
+  "title": "Coquilles St Jacques de ma grand-mère",
+  "url": "https://www.cuisineaz.com/recettes/coquilles-st-jacques-de-ma-grand-mere-9260.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 30,
+  "totalTime": 60,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/1125x1125/2016/04/28/i7951-coquilles-st-jacques-de-ma-grand-mere.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "paquet coquilles saint-jacques"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "paquet coquilles"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "talon de jambon"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot béchamel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "noix muscade râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "chapelure"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Hachez le jambon et faites-le revenir dans le beurre, ajoutez la béchamel, la noix muscade rapée, poivrez, salez un peu (attention l'eau de décongélation des coquilles est salée), ajoutez les coquilles décongelées et déliez la béchamel avec le mélange liquide de décongélation (eau + lait).",
+    "Laissez mijoter à feu doux durant 10 min.",
+    "Préchauffez le four th.7 (210°C).",
+    "Goûtez pour l'assaisonnement. Il faut que la noix de muscade domine.",
+    "Remplissez les coquilles, couvrez de chapelure.",
+    "Enfournez pendant 10 min."
+  ],
+  "tags": [
+    "plats",
+    "fruits de mer",
+    "saint jacques",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.4,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:50Z"
+}

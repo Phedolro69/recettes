@@ -1,0 +1,60 @@
+{
+  "id": "petites-boules-fromages-celeri",
+  "title": "Petites boules fromages céleri",
+  "url": "https://www.cuisineaz.com/recettes/petites-boules-fromages-celeri-1236.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 70,
+  "totalTime": 85,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/910x910/2022/11/22/i190146-.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pain rond"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "barquette saint môret"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "céleri"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "parmesan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Râpez le parmesan en utilisant une râpe à gros trous.",
+    "Lavez le céleri, coupez-le en fines rondelles.",
+    "Écrasez le saint moret à la fourchette, ajoutez le parmesan, le céleri, l'huile et le poivre, mélangez.",
+    "Coupez les pains en 2, tartinez du mélange fromage - céleri, la partie inférieure de chaque pain, posez le chapeau, servez."
+  ],
+  "tags": [
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:19Z"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "courgettes-au-oeufs-a-l-orientale",
+  "title": "Courgettes au oeufs à l'orientale",
+  "url": "https://www.cuisineaz.com/recettes/courgettes-au-oeufs-a-l-orientale-9241.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 40,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "courgette"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "viande de boeuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'arachide"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "verre eau"
+    }
+  ],
+  "steps": [
+    "Coupez les courgettes en petits dés.",
+    "Faites chauffer l'huile, ajoutez l'oignon et faites-le dorer.",
+    "Ajoutez ensuite la viande hachée, puis les courgettes.",
+    "Laissez cuire en remuant à feu doux.",
+    "Ajoutez l'eau et laissez cuire 20 min.",
+    "Cassez les oeufs et remuez pour que les oeufs s'incorporent bien à la préparation.",
+    "Salez et poivrez."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "oeufs",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:02Z"
+}

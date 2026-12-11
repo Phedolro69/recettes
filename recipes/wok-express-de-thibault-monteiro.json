@@ -1,0 +1,77 @@
+{
+  "id": "wok-express-de-thibault-monteiro",
+  "title": "Wok express de Thibault Monteiro",
+  "url": "https://www.cuisineaz.com/recettes/wok-express-de-thibault-8462.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/660x660/2024/08/12/i199443-thibault-monteiro-wok-express.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "verre riz thaï"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "boîte maïs en boîte"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "champignon noir"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "filets filet de poulet"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huître"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    }
+  ],
+  "steps": [
+    "Faites chauffer de l'eau pour le riz et plongez-le dès que l'eau est en ébulition.",
+    "Coupez les filets de poulet en carré, enlevez le gras et déposez-les dans une assiette creuse.",
+    "Arrosez les filets de 4 c. de sauce soja et 2 c. de sauce huitre.",
+    "Faites tremper les champignons dans l'eau pour les laver et les faire gonfler.",
+    "Rincez les 2 ou 3 fois, pendant la préparation.",
+    "Coupez en morceau les épis de maïs et mettez-les de côté.",
+    "Mettez le wok sur le feu et faites chauffer le filet d'huile.",
+    "Quand le wok est chaud, faites revenir les filets de poulet macérés.",
+    "Faites cuire les filets de poulet à feu moyen, puis finissez en couvrant à feu doux.",
+    "Rajoutez de la sauce soja et huitre si nécessaire et laissez cuire le poulet.",
+    "Une fois la viande cuite, retirez-la du wok et versez les champignons essorés et les épis de maïs.",
+    "Laissez chauffer les petits légumes en remuant.",
+    "Une fois les légumes chauds, ajoutez la viande en laissant mijoter le tout couvert pendant quelques minutes.",
+    "Egouttez le riz et laissez-le nature.",
+    "Servez la viande et le riz ensemble dès que c'est chaud."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "wok",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 19
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:00Z"
+}

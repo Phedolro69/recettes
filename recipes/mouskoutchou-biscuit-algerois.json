@@ -1,0 +1,84 @@
+{
+  "id": "mouskoutchou-biscuit-algerois",
+  "title": "Mouskoutchou (biscuit Algérois)",
+  "url": "https://www.cuisineaz.com/recettes/mouskoutchou-biscuit-algerois-8724.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 35,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "œuf entier"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "beurre fondu"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "verre lait"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "levure"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "zestes de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sucre glace"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cerises confites"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four à th.3 (90°C).",
+    "Dans un grand saladier, battez les oeufs et le sucre cristalisé jusqu'à l'obtention d'une mousse blanchâtre.",
+    "Ajoutez le beurre fondu et le lait. Battez pendant 2 min.",
+    "Mélangez la farine, le sucre vanillé, le zeste de citron et la levure et ajoutez le mélange. Mélangez bien le tout.",
+    "Mettez-le dans un moule préalablement beurré et enfariné.",
+    "Enfournez et laissez cuire pendant 35 min, en surveillant la cuisson jusqu'à ce que le gâteau soit légérement doré.",
+    "Introduisez la pointe d'un couteau au milieu du gâteau pour vérifier la cuisson (la pointe du couteau doit ressortir séche). Sortez le gâteau du four et démoulez-le rapidement. Saupoudrez de sucre glace, garnissez de cerises-confites. Laissez refroidir."
+  ],
+  "tags": [
+    "petit déjeuner & goûter",
+    "biscuits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.1,
+    "count": 17
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:21Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "grenadin-de-veau-gratine-au-roquefort",
+  "title": "Grenadin de veau gratiné au roquefort",
+  "url": "https://www.cuisineaz.com/recettes/grenadin-de-veau-gratine-au-roquefort-8827.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i12381-photo-de-grenadin-de-veau-aveyron-igp.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 700,
+      "unit": "",
+      "name": "filet filet de veau"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "chapelure"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "roquefort"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre eau"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6/7 (180/210°C).",
+    "Taillez le filet mignon de veau en 12 morceaux un peu épais.",
+    "Mélangez la chapelure avec le roquefort dans un bol, à la cuillère pour obtenir une pâte friable.",
+    "Saisissez le veau à la poêle dans l’huile d’olive, salez et poivrez.",
+    "Mettez les grenadins de veau dans un plat. Répartissez la pâte au roquefort sur chaque. Enfournez pendant 8 à 10 min pour les faire gratiner.",
+    "Dégraissez la poêle, ajoutez l'eau et le beurre. Faites réduire pour obtenir un jus limpide.",
+    "Servez-les avec leur jus, accompagnés de champignons ou de pommes de terre sautées avec leur peau."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "veau",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:37Z"
+}

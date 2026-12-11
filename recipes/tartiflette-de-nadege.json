@@ -1,0 +1,67 @@
+{
+  "id": "tartiflette-de-nadege",
+  "title": "Tartiflette de Nadège",
+  "url": "https://www.cuisineaz.com/recettes/tartiflette-de-nadege-8572.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 60,
+  "totalTime": 85,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 750,
+      "unit": "g",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "reblochon"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "lardons"
+    },
+    {
+      "qty": 50,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    }
+  ],
+  "steps": [
+    "Faire cuire les pommes de terre à l'eau salée.",
+    "Quand les pommes de terre sont cuites, épluchez-les et coupez-les en rondelles.",
+    "Préchauffez votre four th.7 (210°C).",
+    "Faites revenir les oignons et les lardons avec un peu d'huile d'olive.",
+    "Tapissez le fond d'un plat allant au four avec les pommes de terre, une couche d'oignons, de lardons puis à nouveau une couche de pommes de terre, une couche d'oignons et de lardons et une couche de pommes de terre.",
+    "Coupez le reblochon en 2 (dans le sens de l'épaisseur).",
+    "Posez les 2 morceaux de reblochon, côté croûte au dessus.",
+    "Arrosez de créme fraîche (pas trop).",
+    "Faites chauffer le tout au four pendant 15 min ."
+  ],
+  "tags": [
+    "tartiflette de nadège",
+    "plats traditionnels",
+    "tartiflette",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:16Z"
+}

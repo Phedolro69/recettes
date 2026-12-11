@@ -1,0 +1,105 @@
+{
+  "id": "soupe-au-canard",
+  "title": "Soupe au canard",
+  "url": "https://www.cuisineaz.com/recettes/soupe-au-canard-8977.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 120,
+  "totalTime": 150,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "canard"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "chou rouge"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "betteraves"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 0.5,
+      "unit": "l",
+      "name": "vin rouge"
+    },
+    {
+      "qty": 1.5,
+      "unit": "l",
+      "name": "eau"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "paprika"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "brin persil hâché"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Otez les premiéres feuilles du chou. Découpez-le en laniéres.",
+    "Pelez les bettraves et broyez-les au mixer avec la créme fraîche.",
+    "Videz et bridez la canard et placez-le dans un faitout.",
+    "Epluchez l'ail et les oignons. Hachez-les grossiérement.",
+    "Dans le faitout, avec le canard, mettez l'ail et les oignons, le chou rouge, ainsi que le bouquet garni.",
+    "Ajoutez le persil haché, le sel, le poivre et le paprika selon votre goût.",
+    "Versez le vin et l'eau.",
+    "Portez à ébullition, laissez cuire à couvert pendant 2 heures en écumant souvent.",
+    "Enlevez la graisse de la surface avec du papier absorbant.",
+    "1/4 d'heure avant la fin de la cuisson, incorporez la créme de bettraves et le jus de citron.",
+    "Rectifiez l'assaisonnement. Retirez le bouquet garni."
+  ],
+  "tags": [
+    "soupe au canard",
+    "entrées",
+    "soupes",
+    "recette soupe au canard",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:27Z"
+}

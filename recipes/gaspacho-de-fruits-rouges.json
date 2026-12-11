@@ -1,0 +1,77 @@
+{
+  "id": "gaspacho-de-fruits-rouges",
+  "title": "Gaspacho de fruits rouges",
+  "url": "https://www.cuisineaz.com/recettes/gaspacho-de-fruits-rouges-9258.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2013/12/20/i9288-gaspacho-de-fruits-rouges.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "fraise"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "framboise"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre roux"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "tomate"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "poivron jaune"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "poivron rouge"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "extrait de vanille"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poudre"
+    }
+  ],
+  "steps": [
+    "Equeutez les fraises et les framboises, nettoyez-les, épépinez la tomates, nettoyez les poivrons et placez le tout au mixeur avec le sucre roux. Emulsionnez et réservez au frais pendant 2 heures.",
+    "Mélangez l'huile d'olive avec la vanille et laissez à temperature ambiante également 2 heures.",
+    "Servez dans des verrines, ajoutez un filet d'huile d'olive vanillée et soupoudrez d'anis.",
+    "Servez avec des tuiles ou des cigarettes russes de bonne qualité."
+  ],
+  "tags": [
+    "entrées",
+    "soupes froides",
+    "gaspachos",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:51Z"
+}

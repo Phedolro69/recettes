@@ -1,0 +1,64 @@
+{
+  "id": "palets-de-mozarella",
+  "title": "Palets de mozarella",
+  "url": "https://www.cuisineaz.com/recettes/palets-de-mozarella-784.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "mozzarella"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "",
+      "name": "chapelure"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Battez les oeufs.",
+    "Coupez chaque boule de mozarella en tranches de 1 cm d'épaisseur.",
+    "Salez et poivrez-les. Roulez-les dans la farine puis dans l'oeuf battu et enfin dans la chapelure. Toutes les faces doivent être bien enrobées.",
+    "Dans une poêle, faites chauffer 2 c. à soupe d'huile d'olive et faites cuire les premiers palets à feu vif pendant 3 min de chaque côté. Baissez le feu et terminez la cuisson 1 min.",
+    "Posez les palets cuits sur du papier absorbant et couvrez avec une assiette pour les garder chauds.",
+    "Continuez la cuisson des autres palets avec 2 c. à soupe d'huile pour chaque tournée.",
+    "Servez accompagné d'une salade verte aux herbes."
+  ],
+  "tags": [
+    "palets de mozarella",
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:25Z"
+}

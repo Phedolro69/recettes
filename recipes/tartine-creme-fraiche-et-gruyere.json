@@ -1,0 +1,47 @@
+{
+  "id": "tartine-creme-fraiche-et-gruyere",
+  "title": "Tartine crème fraîche et gruyère",
+  "url": "https://www.cuisineaz.com/recettes/tartine-creme-fraiche-et-gruyere-8594.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 2,
+  "cookTime": 4,
+  "totalTime": 6,
+  "servings": 1,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/06/22/i129983-tartine-creme-fraiche-et-gruyere.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pain de campagne"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poignée gruyère râpé"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four sur position gril.",
+    "Etalez la créme fraîche sur la tartine sans trop la faire pénétrer.",
+    "Recouvrez la tartine de gruyére râpé.",
+    "Enfournez la tartine 4 min ou plus pour que ça croustille.",
+    "Dégustez avec une salade en accompagnement."
+  ],
+  "tags": [
+    "entrées",
+    "tartines",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:10Z"
+}

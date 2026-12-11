@@ -1,0 +1,46 @@
+{
+  "id": "chou-fleur-a-la-soupe-de-champignons",
+  "title": "Chou fleur à la soupe de champignons",
+  "url": "https://www.cuisineaz.com/recettes/chou-fleur-a-la-soupe-de-champignons-8961.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "chou-fleur"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "champignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gruyère râpé"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Coupez le chou fleur et faites-le cuire un peu et égouttez-le.",
+    "Ajoutez 1 canne de soupe aux champignons. Mélangez.",
+    "Mettez le tout dans un plat allant au four, recouvrez de gruyére rapé et enfournez pendant 15 min en surveillant la cuisson jusqu'à ce que le fromage soit doré."
+  ],
+  "tags": [
+    "entrées",
+    "soupes aux légumes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:34Z"
+}

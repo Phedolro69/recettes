@@ -1,0 +1,109 @@
+{
+  "id": "mille-feuilles-de-cabillaud",
+  "title": "Mille-feuilles de cabillaud",
+  "url": "https://www.cuisineaz.com/recettes/mille-feuilles-de-cabillaud-826.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 35,
+  "totalTime": 60,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "filet de cabillaud"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "moule"
+    },
+    {
+      "qty": 4,
+      "unit": "feuille",
+      "name": "brick"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "poivron"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "oignon émincé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "gousse ail émincé"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "julienne de légumes"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "c vin blanc"
+    },
+    {
+      "qty": 3,
+      "unit": "l",
+      "name": "fenouil"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre fondu"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sucre"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Parez le fenouil, lavez-le et émincez-le.",
+    "Faites revenir les poivrons 5 min dans une sauteuse contenant 2 c. à soupe d'huile d'olive. Ajoutez les oignons, l'ail et les fenouils. Assaisonnez de sel et de poivre et d'une pincée de sucre. Versez le jus de citron, mélangez, couvrez et laissez cuire 15 min à feu moyen.",
+    "Ajoutez la julienne et prolongez la cuisson de 5 min.",
+    "Préchauffez le four th.7 (210°C).",
+    "Partagez chaque feuille de brick en 3. Badigeonnez-les de beurre fondu à l'aide d'un pinceau, passez-les au four 2 min.",
+    "Dans une casserole, faites ouvrir les moules avec le vin blanc à couvert 5 min. Retirez le coquilles et réservez le jus de cuisson. Ajoutez les moules aux légumes.",
+    "Faites sauter les filets de poisson dans le reste de l'huile d'olive. Assaisonnez et laissez cuire 5 min à feu doux, retournez et prolongez la cuisson de 3 min.",
+    "Filtrez le jus de cuisson des moules et faites-le chauffer, ajoutez-lui le basilic.",
+    "Au centre de chaque assiette, déposez en alternant, 1/3 de feuille de brick, un peu de préparation aux moules, 1/3 de brick, le cabillaud, terminez par le dernier tiers de brick.",
+    "Entourez d'un peu de sauce et saupoudrez de quelques tours de moulin à poivre.",
+    "Servez sans attendre."
+  ],
+  "tags": [
+    "desserts",
+    "patisseries",
+    "mille feuille",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:06Z"
+}

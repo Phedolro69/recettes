@@ -1,0 +1,102 @@
+{
+  "id": "blancs-de-poulet-de-ma-grand-mere",
+  "title": "Blancs de poulet de ma grand-mère",
+  "url": "https://www.cuisineaz.com/recettes/blancs-de-poulet-de-ma-grand-mere-8466.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 25,
+  "totalTime": 55,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "blanc de poulet"
+    },
+    {
+      "qty": 140,
+      "unit": "g",
+      "name": "gruyère râpé"
+    },
+    {
+      "qty": 70,
+      "unit": "ml",
+      "name": "cognac"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "paprika"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre vin blanc"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "chapelure"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "moutarde"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pincée sucre en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Farinez, salez et poivrez les blancs de poulet.",
+    "Mettez les blancs dans l'huile d'olive et faites-les dorer des 2 côtés.",
+    "Enlevez le plat du feu, jettez l'huile et remettez les morceaux sur le feu.",
+    "Ajoutez le cognac et faites flamber.",
+    "Ajoutez le paprika, le vin blanc, le sucre et laissez réduire pendant 5 min.",
+    "Mettez hors du feu, mélangez la créme fraîche et 105 g de gruyére rapé et poivrez.",
+    "Remettez à feu doux, à petit bouillon et raclez souvent le fond.",
+    "Laissez cuire pendant 12 min.",
+    "Dans un bol, ajoutez la chapelure et le reste de gruyére rapé, mélangez.",
+    "Disposez dans un plat allant au four, les morceaux de poulet.",
+    "Dans la sauce hors du feu, ajoutez la moutarde puis versez la sauce sur les morceaux, soupoudrez avec le mélange chapelure et gruyére.",
+    "Mettez au four quelques minutes, le temps que le gruyére et la chapelure prennent une couleur dorée.",
+    "Servez chaud et bon appétit"
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 17
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:57Z"
+}

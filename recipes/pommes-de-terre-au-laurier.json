@@ -1,0 +1,49 @@
+{
+  "id": "pommes-de-terre-au-laurier",
+  "title": "Pommes de terre au laurier",
+  "url": "https://www.cuisineaz.com/recettes/pommes-de-terre-au-laurier-8327.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 8,
+  "totalTime": 18,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "huile d'arachide"
+    },
+    {
+      "qty": 5,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Pelez et lavez les pommes de terre, coupez-les en rondelles trés fines.",
+    "Faites chauffer l'huile dans une casserole et ajoutez les pommes de terre, recouvrez-les d'eau en mettant les feuilles de laurier. Laissez cuire à feu doux 8 min."
+  ],
+  "tags": [
+    "plats",
+    "pommes de terre",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:47Z"
+}

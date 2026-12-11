@@ -1,0 +1,70 @@
+{
+  "id": "flan-au-thon-de-stephanie",
+  "title": "Flan au thon de Stéphanie",
+  "url": "https://www.cuisineaz.com/recettes/flan-au-thon-de-stephanie-8635.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 45,
+  "totalTime": 55,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1125x1125/2016/04/28/i43544-flan-au-thon-de-stephanie.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "boîte thon"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "gruyère"
+    },
+    {
+      "qty": 12,
+      "unit": "cl",
+      "name": "crème chantilly"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l ciboulette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Pour le flan au thon de Stéphanie, commencez par préchauffer votre four th.7 (210°C).",
+    "Munissez-vous d’un saladier et cassez les 4 œufs.",
+    "Mélangez-les puis rajoutez ensuite les deux boîtes de thon progressivement.",
+    "Lorsque que le mélange commence à se faire, ajoutez les 100 grammes de gruyère, l’oignon (ou l’échalote) et les 12 cl de crème.",
+    "Terminez par le persil ou la ciboulette et assaisonnez avec du poivre et du sel. Votre préparation est terminée !",
+    "Prenez votre plat à four et beurrez-le avant d’ajouter votre préparation. Autre possibilité : versez votre préparation dans un moule Flexipan. Ce sera plus simple pour démouler et votre flan au thon sera moins gras.",
+    "Enfournez votre flan au thon de Stéphanie pendant 45 min et le tour est joué. Et merci à Stéphanie pour son flan au thon !"
+  ],
+  "tags": [
+    "entrées",
+    "entrées froides",
+    "flans sales",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:54Z"
+}

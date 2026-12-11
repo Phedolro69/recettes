@@ -1,0 +1,109 @@
+{
+  "id": "lamrouzia-de-zahra",
+  "title": "Lamrouzia de Zahra",
+  "url": "https://www.cuisineaz.com/recettes/lamrouzia-de-zahra-8716.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 20,
+  "totalTime": 50,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "kg",
+      "name": "agneau"
+    },
+    {
+      "qty": 500,
+      "unit": "c. à soupe",
+      "name": "raisins secs"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "safran"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "poivre blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "gingembre en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "ras-al-hanout"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre verre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "cannelle"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "amande"
+    },
+    {
+      "qty": 0.5,
+      "unit": "l",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l sel"
+    }
+  ],
+  "steps": [
+    "Coupez la viande en morceaux. Dans un grand bol, mélangez un petit verre d'eau, le râs al-hânout, le poivre blanc, le gingembre, les 2 safrans, la cannelle, le sucre et une pincée de sel.",
+    "Enduisez les morceaux de viande avec le mélange et mettez-les dans une cocotte.",
+    "Lavez les raisins secs et émincez les oignons.",
+    "Ajoutez le smeun, 1/2 l d'eau, les raisins secs, les oignons, une pincée de sel et l'huile et laissez cuire à feu doux.",
+    "Quand la viande est cuite et l'eau s'est évaporée, ajoutez le miel et laissez mijoter à feu trés doux pendant 10 min.",
+    "Faites frire les amandes avant de servir.",
+    "Ce plat peut se conserver plusieurs jours au réfrigérateur."
+  ],
+  "tags": [
+    "lamrouzia de zahra",
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 78
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:48Z"
+}

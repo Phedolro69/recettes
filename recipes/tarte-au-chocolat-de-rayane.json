@@ -1,0 +1,61 @@
+{
+  "id": "tarte-au-chocolat-de-rayane",
+  "title": "Tarte au chocolat de Rayane",
+  "url": "https://www.cuisineaz.com/recettes/tarte-au-chocolat-de-rayane-9273.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 45,
+  "totalTime": 60,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat fondu"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "poudre d'amandes"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte sablée"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Piquez le fond de la pâte avec une fourchette.",
+    "Mélangez le reste des ingredients et versez la préparation dans le moule.",
+    "Enfournez pendant 45 min."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:46Z"
+}

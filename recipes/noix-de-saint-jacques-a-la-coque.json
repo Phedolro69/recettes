@@ -1,0 +1,64 @@
+{
+  "id": "noix-de-saint-jacques-a-la-coque",
+  "title": "Noix de saint jacques à la coque",
+  "url": "https://www.cuisineaz.com/recettes/noix-de-saint-jacques-a-la-coque-1244.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/667x667/2013/12/20/i85755-photo-de-noix-de-saint-jacques-au-mascarpone-et-au-safran.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noix de saint jacques"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 20,
+      "unit": "",
+      "name": "beurre fondu"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "ciboulette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "vinaigre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Rincez et épongez les noix de saint jacques. Coupez-les en 3 horizontalement, sans les séparer complétement en fins bâtonnets. Réservez, au réfrigérateur dans un bol, couvert d'un film alimentaire.",
+    "A l'aide d'un coupe-oeuf, retirez une petite calotte de coquille au bout le plus pointu de chaque oeuf.",
+    "Versez au fur et à mesure le contenu de chaque oeuf dans une casserole à fond épais, réservez les coquilles vides.",
+    "Ajoutez du sel, du poivre et le beurre fondu dans la casserole. Fouettez les oeufs à feu doux, sans arrêter et vivement jusqu'à la consistance de créme.",
+    "Ajoutez le vinaigre, la ciboulette et les bâtonnets de saint-jacques, mélangez délicatement, et répartissez les oeufs brouillés dans les coquilles vides.",
+    "Posez sur des coquetiers et servez de suite."
+  ],
+  "tags": [
+    "plats",
+    "fruits de mer",
+    "saint jacques",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:15Z"
+}

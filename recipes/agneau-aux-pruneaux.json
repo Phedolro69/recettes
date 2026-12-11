@@ -1,0 +1,99 @@
+{
+  "id": "agneau-aux-pruneaux",
+  "title": "Agneau aux pruneaux",
+  "url": "https://www.cuisineaz.com/recettes/agneau-aux-pruneaux-8110.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 60,
+  "totalTime": 80,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "épaule d'agneau"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "pruneaux dénoyautés"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "verre vermouth blanc"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "verre eau"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre de cayenne"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Aplatissez la viande (prélablement désossée) avec un attendrisseur.",
+    "Pelez et hachez finement les oignons.",
+    "Faites-les revenir dans une poêle avec 10 g de beurre pendant 5 min sans laisser dorer.",
+    "Retirez du feu et laissez refroidir.",
+    "Disposez les oignons, les pommes en tranches et les pruneaux sur la viande.",
+    "Roulez la viande, ficelez et enduisez d'huile d'olive.",
+    "Mettez-la dans un plat à four avec les gousses d'ail non épluchées et faites cuire 50 min à th.8 (240°C).",
+    "Aprés 15 min de cuisson, assaisonnez la viande et mettez le thermostat à 7 (210°C).",
+    "Une fois cuite, retirez la viande du four et gardez-la au chaud.",
+    "Dégraissez le plat de cuisson, remettez-le sur le feu.",
+    "Ajoutez le Vermouth et 1/2 verre d'eau.",
+    "Faites bouillir 5 min en grattant bien les sucs de la viande.",
+    "Hors du feu, ajoutez en fouettant, 30 g de beurre en petits morceaux.",
+    "Servez en sauciére."
+  ],
+  "tags": [
+    "agneau aux pruneaux",
+    "plats",
+    "viandes",
+    "viande rouge",
+    "agneau",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:07Z"
+}

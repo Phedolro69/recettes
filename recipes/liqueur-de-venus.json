@@ -1,0 +1,70 @@
+{
+  "id": "liqueur-de-venus",
+  "title": "Liqueur de venus",
+  "url": "https://www.cuisineaz.com/recettes/liqueur-de-venus-3528.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "alcool à 90°"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "carotte"
+    },
+    {
+      "qty": 15,
+      "unit": "",
+      "name": "cumin"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "cannelle"
+    },
+    {
+      "qty": 3,
+      "unit": "g",
+      "name": "macis"
+    },
+    {
+      "qty": 1,
+      "unit": "g",
+      "name": "safran"
+    },
+    {
+      "qty": 800,
+      "unit": "",
+      "name": "sucre"
+    },
+    {
+      "qty": 800,
+      "unit": "g",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Laissez macérer les ingrédients dans l'alcool pendant 1 semaine.",
+    "Décantez et ajoutez le sirop."
+  ],
+  "tags": [
+    "liqueur de venus",
+    "boissons",
+    "cocktails alcoolises",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:38Z"
+}

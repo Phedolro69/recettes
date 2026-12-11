@@ -1,0 +1,72 @@
+{
+  "id": "cake-nature-de-maxime",
+  "title": "Cake nature de Maxime",
+  "url": "https://www.cuisineaz.com/recettes/cake-nature-de-maxime-8465.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": 35,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "yaourt nature"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pot sucre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "pot farine"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "pot huile"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "levure"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "rhum"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Dans un saladier, mélangez tous les ingrédients et versez la préparation dans un moule à cake.",
+    "Enfournez pendant 35 min.",
+    "Avant de le démouler, pour éviter qu'il ne se casse, laissez-le reposer 5 min."
+  ],
+  "tags": [
+    "cake nature de maxime",
+    "desserts",
+    "cakes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 81
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:58Z"
+}

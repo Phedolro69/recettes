@@ -1,0 +1,68 @@
+{
+  "id": "fondant-au-chocolat-de-jordan",
+  "title": "Fondant au chocolat de Jordan",
+  "url": "https://www.cuisineaz.com/recettes/fondant-au-chocolat-de-jordan-9170.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 35,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "chocolat dessert"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "paquet levure"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Cassez le chocolat en morceaux et faites-les fondre avec le beurre.",
+    "Préchauffez le four th.8 (240°C).",
+    "Dans un saladier, mélangez les oeufs, la farine, le sucre, la levure et le sel.",
+    "Ajoutez le beurre et le chocolat fondus. Mélangez",
+    "Beurrez un moule, versez la préparation et enfournez 30 min."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "fondants",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:38Z"
+}

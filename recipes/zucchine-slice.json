@@ -1,0 +1,86 @@
+{
+  "id": "zucchine-slice",
+  "title": "Zucchine Slice",
+  "url": "https://www.cuisineaz.com/recettes/zucchine-slice-8476.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": 55,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche lardons fumés"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 375,
+      "unit": "g",
+      "name": "courgette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "gruyère râpé"
+    },
+    {
+      "qty": 130,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "huile"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.5 (150°C).",
+    "Lavez les courgettes et la carotte et épluchez la carotte.",
+    "Râpez la carotte et les courgettes avec la peau.",
+    "Coupez finement le lard et l'oignon. Mélangez le tout.",
+    "Battez les oeufs.",
+    "Ajoutez-les avec l'huile. Mélangez bien.",
+    "Incorporez la farine. Salez et poivrez.",
+    "Versez la préparation dans un plat allant au four.",
+    "Parsemez de gruyére.",
+    "Enfournez pendant 30 à 40 min.",
+    "Ce plat se déguste chaud ou froid, avec de la salade."
+  ],
+  "tags": [
+    "zucchine slice",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recette zucchine slice"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:53Z"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "rouleaux-de-saumon-express",
+  "title": "Rouleaux de saumon express",
+  "url": "https://www.cuisineaz.com/recettes/rouleaux-de-saumon-express-9250.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": 5,
+  "servings": 1,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "saumon frais"
+    },
+    {
+      "qty": 1,
+      "unit": "g",
+      "name": "riz"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "coriandre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c échalote"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "baie"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Hachez au couteau le dos du saumon.",
+    "Hachez finement la coriandre et l'échalote, ajoutez le saumon, salez et poivrez au moulin, mélangez à la fourchette.",
+    "Trempez la galette de riz dans une assiette d'eau chaude 30 secondes.",
+    "Roulez la préparation dans la galette, servez avec une salade de mesclun au vinaigre balsamique et régalez-vous !"
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "saumon",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:53Z"
+}

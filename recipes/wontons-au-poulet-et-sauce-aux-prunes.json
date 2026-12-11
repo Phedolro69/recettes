@@ -1,0 +1,110 @@
+{
+  "id": "wontons-au-poulet-et-sauce-aux-prunes",
+  "title": "Wontons au poulet et sauce aux prunes",
+  "url": "https://www.cuisineaz.com/recettes/wontons-au-poulet-et-sauce-aux-prunes-8668.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 15,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "poulet"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "tasse carotte râpée"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "pâté"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "coriandre fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "gingembre râpé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "huile de sésame"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sucre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "boîte prune"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Découpez votre poulet en petits morceaux. Mettez-les dans le bol d'un mixeur et mixez pendant vingt secondes. La chair du poulet doit être onctueuse .",
+    "Dans une jatte, mettez le hachis de poulet, la carotte, les oignons, la coriandre, le gingembre, l'ail, 1 c. à soupe de sauce soja, le sucre, le sel et l'huile de sésame et mélangez bien.",
+    "Mettez 1 c. à café de préparation au centre de chaque disque de pâte wonton, et badigeonnez le pourtour avec un peu d'eau.",
+    "Formez une aumôniére en pressant doucement au sommet pour sceller.",
+    "Faites chauffer l'huile à friture dans une sauteuse à fond épais, plongez-les aumoniéres dans l'huile chaude.",
+    "Faites frire par petites quantités à feu moyen. La friture doit être dorée et croustillante, et cuite à l'intérieur.",
+    "Retirez avec une écumoire et égoutez sur du papier absorbant. Gardez au chaud, servez avec la sauce aux prunes.",
+    "Pour la sauce aux prunes :",
+    "Faites réchauffer ensemble la sauce aux prunes et la sauce soja dans une petite casserole, à feu moyen.",
+    "Les aumoniéres de poulet peuvent etre préparées la veille et etre conservées jusqu'au moment de les frire.",
+    "Couvrez-les alors d'un film plastique pour éviter qu'elles ne se désséchent."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:44Z"
+}

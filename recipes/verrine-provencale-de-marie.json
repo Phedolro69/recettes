@@ -1,0 +1,51 @@
+{
+  "id": "verrine-provencale-de-marie",
+  "title": "Verrine provençale de Marie",
+  "url": "https://www.cuisineaz.com/recettes/verrine-provencale-de-marie-8777.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": null,
+  "totalTime": 30,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot tapenade"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot purée de tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c chèvre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "c huile d'olive"
+    }
+  ],
+  "steps": [
+    "Emiettez le chévre et mélangez-le au crumble doré et parfumé, réservez.",
+    "Mettez une couche de tapenade au fond du verre.",
+    "Continuez par une couche de purée de tomates séchées, bien essuyer les coulures éventuelles entre 2 couches.",
+    "Terminez par le chévre émietté et décorez d'une demi tomate-cerise."
+  ],
+  "tags": [
+    "apéritif",
+    "verrines salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:02Z"
+}

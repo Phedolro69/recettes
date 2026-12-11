@@ -1,0 +1,74 @@
+{
+  "id": "beignets-de-bananes",
+  "title": "Beignets de bananes",
+  "url": "https://www.cuisineaz.com/recettes/beignets-de-bananes-8339.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 45,
+  "cookTime": 10,
+  "totalTime": 55,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "banane"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "sucre"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "rhum"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d'arachide"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "zeste orange"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Préparez la pâte à beignets :",
+    "Dans un saladier, versezr la farine et le sucre. Ajoutez l'eau puis le rhum. Mélangez bien puis ajoutez l'huile, les oeufs, le zeste d'orange, mélangez le tout et laissez reposer 1 heure à température ambiante.",
+    "Chauffez une friteuse sans le panier à 180°C.",
+    "Epluchez les bananes et coupez-les en grosses rondelles biseautées.",
+    "Plongez les morceaux de banane dans la pâte et mettez à cuire jusqu'à ce que les beignets soient bien dorés.",
+    "Egouttez-les sur du papier absorbant."
+  ],
+  "tags": [
+    "beignets de bananes",
+    "desserts",
+    "beignets",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:43Z"
+}

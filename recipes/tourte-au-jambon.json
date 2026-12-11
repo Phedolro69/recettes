@@ -1,0 +1,86 @@
+{
+  "id": "tourte-au-jambon",
+  "title": "Tourte au jambon",
+  "url": "https://www.cuisineaz.com/recettes/tourte-au-jambon-1772.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 40,
+  "totalTime": 60,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/06/22/i130158-tourte-au-jambon-facile.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "tranche jambon"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 50,
+      "unit": "",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sauce madère"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée noix de muscade"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th7/8 (220°C) et faites chauffer le lait.",
+    "Dans un bol, délayez la farine avec l'eau froide. Vérifiez qu'il n'y ait pas de grumeaux.",
+    "Lorsque le lait est prêt à bouillir, prélevez-en une petite louche et versez la doucement, en remuant bien à l'aide d'un petit fouet à sauce, sur la préparation.",
+    "Versez-la ensuite dans la casserole avec le reste de lait et mélangez jusqu'à l'obtention d'une sauce épaisse.",
+    "Salez, poivrez et ajoutez la pincée de noix de muscade. Réservez hors du feu.",
+    "Coupez les tranches de jambon en dés puis incorporez-les à la sauce, ajoutez le madére et mélangez doucement quelques instants.",
+    "A l'aide d'un moule à manqué, découpez un cercle du même diamétre, dans la pâte du premier rouleau, il servira de couvercle. Réservez.",
+    "Beurrez le moule, garnissez-le à l'aide du second rouleau en laissant déborder l'excédent sur les côtés.",
+    "Versez-y la préparation au jambon, recouvrez du disque de pâte et rabattez les bordures vers l'intérieur en appuyant fortement.",
+    "Creusez une petite cheminée au centre de la tourte et glissez-y un petit cylindre de papier blanc.",
+    "Badigeonnez la surface de la pâte d'oeuf battu pour la faire dorer.",
+    "Enfournez et laissez cuire 40 min."
+  ],
+  "tags": [
+    "tourte au jambon",
+    "entrées",
+    "entrées chaudes",
+    "tourtes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:07Z"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "poulet-basquaise-d-elise",
+  "title": "Poulet basquaise d'Elise",
+  "url": "https://www.cuisineaz.com/recettes/poulet-basquaise-d-elise-9060.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "cuisses de poulet"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "poivron rouge"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "bouillon de volaille"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    }
+  ],
+  "steps": [
+    "Pelez, épépinez et coupez les tomates en morceaux.",
+    "Détaillez les poivrons en laniéres et hachez finement les oignons et l'ail.",
+    "Faites chauffer l'huile d'olive dans une poêle profonde type \"wok\" et faites-y dorer le poulet.",
+    "Ajoutez les oignons, l'ail et laissez mijoter pendant quelques minutes.",
+    "Ajoutez les tomates et les poivrons au poulet.",
+    "Salez, poivrez puis arrosez avec le bouillon.",
+    "Couvrez et laissez mijoter environ 30 min à feu doux."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:57Z"
+}

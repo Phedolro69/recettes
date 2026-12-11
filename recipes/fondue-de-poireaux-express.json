@@ -1,0 +1,78 @@
+{
+  "id": "fondue-de-poireaux-express",
+  "title": "Fondue de poireaux express",
+  "url": "https://www.cuisineaz.com/recettes/fondue-de-poireaux-express-9161.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/03/23/i123647-fondue-de-poireaux-express.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "blanc de poireau"
+    },
+    {
+      "qty": 1,
+      "unit": "g",
+      "name": "talon de jambon"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "matière grasse"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "crème fleurette"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "fromage râpé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée noix de muscade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (200°C).",
+    "Epluchez et coupez les poireaux en petites rondelles et faites-les cuire en cocote 10 min avec de l'eau salée.",
+    "Débitez le talon de jambon en petit cubes.",
+    "Quand les poireaux sont cuits, égouttez-les en conservant l'eau de cuisson.",
+    "Faites un roux avec le beurre et la farine et mouillez avec l'eau de cuisson.",
+    "Ajoutez la créme et la muscade. salez, poivrez.",
+    "Ajoutez les morceaux de poireaux et les dés de jambon.",
+    "Remuez l'ensemble.",
+    "Versez la préparation dans un plat creux et saupoudrez de fromage rapé.",
+    "Enfournez pendant 25 min."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "fondue",
+    "recettes",
+    "hiver"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:43Z"
+}

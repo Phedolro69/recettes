@@ -1,0 +1,67 @@
+{
+  "id": "betteraves-rouges-au-vinaigre-sur-lit-de-mache",
+  "title": "Betteraves rouges au vinaigre sur lit de mâche",
+  "url": "https://www.cuisineaz.com/recettes/betteraves-rouges-au-vinaigre-sur-lit-de-mache-8357.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 8,
+  "totalTime": 18,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 700,
+      "unit": "g",
+      "name": "betterave rouge cuite"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "salade"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "vinaigre de cidre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "maïzena"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée girofle en poudre"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l sel poivre"
+    }
+  ],
+  "steps": [
+    "Dans une casserole à fond épais, mélangez le vinaigre de cidre avec la maïzena. Ajoutez l'eau, la pincée de girofle, du poivre et un peu de sel, laissez cuire jusqu'à l'épaississement du liquide.",
+    "Epluchez et rapez en gros dés les betteraves et incorporez-les. Remuez avec une cuillére en bois.",
+    "Laissez-les réchauffer à feu doux 5 à 7 min.",
+    "Servez avec une salade de mâche légérement assaisonnée et aillée."
+  ],
+  "tags": [
+    "entrées",
+    "entrées froides",
+    "crudites",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:37Z"
+}

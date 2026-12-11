@@ -1,0 +1,60 @@
+{
+  "id": "gratin-de-saumon-fume",
+  "title": "Gratin de saumon fumé",
+  "url": "https://www.cuisineaz.com/recettes/gratin-de-saumon-fume-8577.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 45,
+  "totalTime": 65,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petite barquette saumon fumé"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "lait"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.7 (210°C).",
+    "Epluchez, lavez et émincez les pommes de terre en fines rondelles.",
+    "Faites un premier lit de pommes de terre dans un grand plat, préalablement beurré, allant au four.",
+    "Alternez ensuite les tranches de saumon et les pommes de terre.",
+    "Faites bouillir le lait, la créme, salez, poivrez et versez le tout dans le plat.",
+    "Mettez au choix un peu de gruyére rapé.",
+    "Enfournez pendant 45 min."
+  ],
+  "tags": [
+    "gratin de saumon fumé",
+    "plats",
+    "gratins",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:15Z"
+}

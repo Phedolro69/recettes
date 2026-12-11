@@ -1,0 +1,72 @@
+{
+  "id": "gratin-de-priscilla",
+  "title": "Gratin de Priscilla",
+  "url": "https://www.cuisineaz.com/recettes/gratin-de-priscilla-9232.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 45,
+  "totalTime": 75,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "bœuf haché"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "riz"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "citron"
+    },
+    {
+      "qty": 30,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "fromage râpé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    }
+  ],
+  "steps": [
+    "Portez à ébullition une grande casserole d'eau salée et faites cuire le riz.",
+    "Préchauffez le four th.6 (180°C).",
+    "Pendant ce temps, émincez l'oignon et faites-le revenir dans une poêle avec un peu d'huile d'olive.",
+    "Rajoutez la viande hachée, quand elle est cuite, ajoutez-y les courgettes, faites revenir le tout à feu doux jusqu'à ce que les courgettes ne rendent plus d'eau. Rajoutez ensuite la créme fraîche, le citron, la moitié du fromage râpé et le riz cuit et égoutté. Laissez sur le feu quelques seconde puis mettez le tout dans un plat à gratin et recouvrez du reste de fromage râpé. Enfournez pendant 30 min."
+  ],
+  "tags": [
+    "gratin de priscilla",
+    "plats",
+    "gratins",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:12Z"
+}

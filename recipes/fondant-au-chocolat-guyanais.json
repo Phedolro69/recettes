@@ -1,0 +1,64 @@
+{
+  "id": "fondant-au-chocolat-guyanais",
+  "title": "Fondant au chocolat guyanais",
+  "url": "https://www.cuisineaz.com/recettes/fondant-au-chocolat-guyanais-9102.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "blanc monté en neige"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat à cuire"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "beurre fondu"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "cannes de sucre d'orge"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet noisette"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (200°C).",
+    "Cassez le chocolat en morceaux et faites-les fondre au bain marie.",
+    "Mélangez le beurre, le chocolat fondu, les jaunes d'oeufs, ajoutez les noisettes pilées et mélangez bien.",
+    "Ajoutez délicatement les blancs montés en neige.",
+    "Versez la préparation dans un plat allant au four.",
+    "Enfournez pendant 25 min, sortez le gâteau dés la fin de cuisson sinon il va continuer de cuire et vous n'aurez plus le fondant recherché."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "fondants",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:37Z"
+}

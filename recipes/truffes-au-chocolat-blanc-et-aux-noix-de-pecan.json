@@ -1,0 +1,57 @@
+{
+  "id": "truffes-au-chocolat-blanc-et-aux-noix-de-pecan",
+  "title": "Truffes au chocolat blanc et aux noix de pecan",
+  "url": "https://www.cuisineaz.com/recettes/truffes-au-chocolat-blanc-et-aux-noix-de-pecan-8901.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "chocolat blanc"
+    },
+    {
+      "qty": 80,
+      "unit": "ml",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "beurre mou"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "extrait de vanille"
+    },
+    {
+      "qty": 15,
+      "unit": "",
+      "name": "noix de pécan"
+    }
+  ],
+  "steps": [
+    "Cassez le chocolat en morceaux.",
+    "Portez la créme à ébullition. Versez sans attendre sur le chocolat et mélangez.",
+    "Laissez tiédir la ganache. Incorporez le beurre mou et mélangez.",
+    "Ajoutez l'extrait de vanille et mélangez.",
+    "A l'aide d'une cuillére, confectionnez les truffes et recouvrez chacune d'1 noix de pecan.",
+    "Placez 12 heures au réfrigérateur."
+  ],
+  "tags": [
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:07Z"
+}

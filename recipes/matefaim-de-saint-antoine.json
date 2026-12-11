@@ -1,0 +1,120 @@
+{
+  "id": "matefaim-de-saint-antoine",
+  "title": "Matefaim de Saint Antoine",
+  "url": "https://www.cuisineaz.com/recettes/matefaim-de-saint-antoine-1365.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 140,
+  "totalTime": 170,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/1126x1126/2016/04/28/i97664-jarret-de-boeuf-a-la-marocaine.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "jambonneau"
+    },
+    {
+      "qty": 750,
+      "unit": "",
+      "name": "c travers de porc"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "lard de poitrine fumée"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "lard gras"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "salade"
+    },
+    {
+      "qty": 750,
+      "unit": "",
+      "name": "c fromage blanc"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": 300,
+      "unit": "",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 15,
+      "unit": "",
+      "name": "lait"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre de vin"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ciboulette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote ciselée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "clou de girofle"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Mettez dans une marmite d'eau froide, non salée, le jambonneau, le travers de porc et les deux lards de poitrine. Réservez 50 g de lard gras. Amenez à ébullition et laissez frémir 10 min puis égouttez.",
+    "Remettez les viandes dans la marmite avec l'oignon piqué de clou de girofle, le bouquet garni et quelques grains de poivre. Couvrez d'eau, amenez à ébullition et faites cuire doucement 2 heures.",
+    "Pendant ce temps, préparez la pâte à matefaim : mélangez la farine et les oeufs, une pincée de sel et 10 à 15 cl de lait, la pâte doit être un peu plus épaisse qu'une pâte à crêpes. Laissez reposer pendant la cuisson des viandes.",
+    "Lavez, essorez la salade frisée, préparez une vinaigrette en émulsionnant le sel, le poivre, le vinaigre et l'huile, ajoutez l'échalote ciselée.",
+    "Quand les viandes sont presque cuites, faites fondre doucement les 50 g de lard gras dans une poêle de 25 cm de diamétre environ, versez la pâte dans le lard fondu, faites cuire à feu assez vif en soulevant de temps en temps avec les dents d'une fourchette. Retournez le matefaim, au bout de 10 min, laissez cuire l'autre face 5 à 10 min. Glissez-le sur un plat rond.",
+    "Égouttez et découpez les viandes, servez avec le matefaim, la salade dans sa vinaigrette, le fromage blanc et la ciboulette ciselée."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:10Z"
+}

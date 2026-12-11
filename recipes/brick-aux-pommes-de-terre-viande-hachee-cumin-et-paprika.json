@@ -1,0 +1,81 @@
+{
+  "id": "brick-aux-pommes-de-terre-viande-hachee-cumin-et-paprika",
+  "title": "Brick aux pommes de terre, viande hachée, cumin et paprika",
+  "url": "https://www.cuisineaz.com/recettes/brick-aux-pommes-de-terre-viande-hachee-cumin-et-paprika-8666.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 15,
+  "totalTime": 45,
+  "servings": 5,
+  "image": "https://img.cuisineaz.com/1200x1200/2014/03/12/i50462-brick-aux-pommes-de-terre-viande-hachee-cumin-et-paprika.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 450,
+      "unit": "g",
+      "name": "steak haché"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "feuille de brick"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cumin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "paprika"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez les pommes de terre en dés puis faites-les revenir à l'huile.",
+    "Hachez l'ail et mettez-le dans une casserole avec un peu d'huile, ajoutez la viande hachée, salez et poivrez. Ajoutez du paprika et cumin selon votre goût.",
+    "Faites bien cuire et retirez du feu.",
+    "Mélangez les pommes de terre et la viande et ajoutez les oeufs dans un saladier.",
+    "Mettez une cuillère de la préparation sur une feuille de brick et repliez en forme de rectangle ou de triangle. Répétez l'opération.",
+    "Faites frire les brick dans une poêle avec un fond d'huile."
+  ],
+  "tags": [
+    "viande hachée",
+    "cumin et paprika",
+    "entrées",
+    "entrées chaudes",
+    "bricks",
+    "viande hachée"
+  ],
+  "rating": {
+    "value": 4.4,
+    "count": 22
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:45Z"
+}

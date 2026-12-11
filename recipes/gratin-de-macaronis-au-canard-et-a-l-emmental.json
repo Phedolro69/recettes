@@ -1,0 +1,85 @@
+{
+  "id": "gratin-de-macaronis-au-canard-et-a-l-emmental",
+  "title": "Gratin de macaronis au canard et à l'emmental",
+  "url": "https://www.cuisineaz.com/recettes/gratin-de-macaronis-au-canard-et-a-l-emmental-9345.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 35,
+  "totalTime": 60,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/768x768/2013/12/20/i106393-gratin-de-macaronis-canard-et-emmental.jpeg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "cuisses de canard confites"
+    },
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "macaroni"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "emmental"
+    },
+    {
+      "qty": 75,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 35,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "eau salée"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "persil"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.8 (240°C).",
+    "Faites cuire les macaronis dans l’eau et le lait, avec un peu de sel, jusqu’à ce qu’ils soient « al dente » (se référer au mode d’emploi). Egouttez-les puis ajoutez 100 g d’emmental râpé et 20 cl de crème liquide. Mélangez et réservez au chaud.",
+    "Pendant ce temps, passez les cuisses de canard à la poêle pour en enlever la graisse. Retirez-les du feu et égouttez-les. Otez la peau et le gras du canard et réservez-les. Effilochez la viande.",
+    "Hachez les échalotes et l'ail. Faites-les revenir dans un peu de graisse de canard.",
+    "Hors du feu, ajoutez le persil ciselé et le canard effiloché.",
+    "Beurrez un plat allant au four.",
+    "Répartissez la moitié des macaronis dans le fond du plat puis disposez la préparation de canard et terminez par une couche de macaronis.",
+    "Mélangez le reste de crème liquide et d'emmental et nappez-en le plat. Parsemez de noisettes de beurre, poivrez et enfournez. Laissez gratiner 20 min."
+  ],
+  "tags": [
+    "plats",
+    "gratins",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 18
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:47Z"
+}

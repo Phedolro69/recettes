@@ -1,0 +1,57 @@
+{
+  "id": "tartare-de-viande-au-citron",
+  "title": "Tartare de viande au citron",
+  "url": "https://www.cuisineaz.com/recettes/tartare-de-viande-au-citron-9044.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 1,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "viande hachée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet persil"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Etalez la viande le plus finement possible dans une assiette a l'aide d'une fourchette.",
+    "Hachez l'ail et le persil, pressez le citron.",
+    "Etalez l'ail et le persil sur la viande uniformément, arrosez avec le jus du citron, salez et poivrez.",
+    "Laissez reposez 2 heures dans le bas du frigo jusqu'à ce que la viande prenne un aspect grisonant."
+  ],
+  "tags": [
+    "entrées",
+    "entrées froides",
+    "tartares",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:00Z"
+}

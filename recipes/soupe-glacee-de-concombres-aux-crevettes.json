@@ -1,0 +1,92 @@
+{
+  "id": "soupe-glacee-de-concombres-aux-crevettes",
+  "title": "Soupe glacée de concombres aux crevettes",
+  "url": "https://www.cuisineaz.com/recettes/soupe-glacee-de-concombres-aux-crevettes-1261.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2018/03/19/i138911-soupe-glacee-de-concombres-aux-crevettes.jpeg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "concombre"
+    },
+    {
+      "qty": 30,
+      "unit": "",
+      "name": "crevettes roses"
+    },
+    {
+      "qty": 60,
+      "unit": "cl",
+      "name": "yaourt"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot crème fraîche à 20%"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 30,
+      "unit": "cl",
+      "name": "eau glacée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron jaune"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron vert"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques gouttes tabasco"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "feuilles coriandre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sucre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Pelez les concombres, coupez-les en 2 dans la longueur, enlevez les graines à la petite cuillére, râpez la pulpe avec une râpe à gros trous.",
+    "Battez le yaourt avec la créme et l'eau glacée, ajoutez le jus de citron jaune, le vinaigre, le sucre, le sel et le poivre, la gousse d'ail hachée puis le concombre, réservez au frais.",
+    "30 min avant de servir, faites mariner les crevettes dans le jus des citrons verts avec le tabasco.",
+    "Répartissez la préparation au concombre dans 4 coupes, disposez, en rosace, les crevettes égouttées.",
+    "Parsemez de graines et de feuilles de coriandre, servez glacé."
+  ],
+  "tags": [
+    "entrées",
+    "soupes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:57Z"
+}

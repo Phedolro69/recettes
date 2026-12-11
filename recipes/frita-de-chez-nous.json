@@ -1,0 +1,90 @@
+{
+  "id": "frita-de-chez-nous",
+  "title": "Frita de chez nous",
+  "url": "https://www.cuisineaz.com/recettes/frita-de-chez-nous-8427.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 40,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "morceau poulet"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "morceau lapin"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c porc"
+    },
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "tomate fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "poivron vert"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "oignon jaune"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "persil"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites revenir dans un peu d'huile (pas de l'huile d'olive), les morceaux de viande, catégorie par catégorie, puis réservez.",
+    "Emincez les oignons, coupez les poivrons en laniéres, dépiautez, égouttez les tomates et coupez-les grossiérement.",
+    "Dans ce \"suc\", faites revenir dans l'ordre : les oignons, réservez-les, puis les poivrons, réservez-les, et enfin, les tomates. Ecrasez l'ail.",
+    "Donnez un tour de cuillére en bois dans les tomates qui roussissent gentiment, ajoutez l'ail.",
+    "Lorsque la tomate prend une jolie couleur ambrée, mettez-y dans l'ordre, les oignons, les poivrons. Mélangez délicatement (pour ne pas abîmer les poivrons), et enfin, déposez les viandes.",
+    "Salez et poivrez selon le goût.",
+    "Faites cuire à feu doux et à 1/2 couvert pendant 30 min environ, en prenant soin de surveiller la cuisson de la viande et que le fond n'attache pas.",
+    "5 min avant la fin, ajoutez quelques feuilles de persil hâché et découvrez la cocotte pour permettre l'évaporation.",
+    "Les légumes doivent être confits.",
+    "Servez aussitôt."
+  ],
+  "tags": [
+    "frita de chez nous",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:12Z"
+}

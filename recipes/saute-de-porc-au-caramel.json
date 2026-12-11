@@ -1,0 +1,61 @@
+{
+  "id": "saute-de-porc-au-caramel",
+  "title": "Sauté de porc au caramel",
+  "url": "https://www.cuisineaz.com/recettes/saute-de-porc-au-caramel-8980.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1125x1125/2016/04/28/i49423-saute-de-porc-au-caramel.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 600,
+      "unit": "",
+      "name": "filet filet de porc"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "cacahuète"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "vinaigre balsamique"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    }
+  ],
+  "steps": [
+    "Coupez la viande de porc en petits dés.",
+    "Faites chauffer une poêle avec de l'huile. Saupoudrez de sucre. Laissez caraméliser en remuant la poêle pour que la cuisson soit uniforme. Attention toutefois à ne pas trop mélanger car cela risquerait de rompre le processus de caramélisation.",
+    "Quand le caramel a une belle couleur ambrée, ôtez la poêle du feu et ajoutez le vinaigre dedans. Mélangez avec une cuillère en bois. Remettez sur le feu.",
+    "Ajoutez les morceaux de viande et laissez cuire 10 min à feu moyen en remuant régulièrement.",
+    "Versez les cacahuètes. Mélangez.",
+    "Servez votre sauté de porc au caramel aussitôt, pendant qu'il est chaud.",
+    "Vous pouvez accompagner ce plat d'un bol de riz et de pois gourmands, par exemple."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 79
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:26Z"
+}

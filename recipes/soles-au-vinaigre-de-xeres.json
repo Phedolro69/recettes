@@ -1,0 +1,105 @@
+{
+  "id": "soles-au-vinaigre-de-xeres",
+  "title": "Soles au vinaigre de xérès",
+  "url": "https://www.cuisineaz.com/recettes/soles-au-vinaigre-de-xeres-904.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "filet de sole"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "fumet de poisson"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "vinaigre de xérès"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "cognac"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "rondelles orange"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tranche ananas"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "blanc de poireau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fenouil"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "clou de girofle"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Dans un sauteuse suffisament grande, faites doucement chauffer le fumet de poisson avec le vinaigre de xérés et le cognac.",
+    "Emincez les légumes, écrasez l'ail et ajoutez-les.",
+    "Ajoutez les rondelles d'orange et les tranches d'ananas, piquez l'oignon avec le clou de girofle et ajoutez-le ainsi que le bouquet garni.",
+    "Laissez cuire 10 min.",
+    "Dans un plat, disposez les filets de sole et recouvrez les à hauteur avec le bouillon, salez et poivrez. Laissez cuire 4 min à feu doux.",
+    "Prélevez les légumes et les fruits du bouillon, disposez-les autour des soles. En les protégeant avec une feuille d'aluminium, passez les sous le gril pendant 4 min.",
+    "Faites réduire de moitié le reste du bouillon avec la garniture aromatique, filtrez et arrosez-en les soles sorties du four."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "sole",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:58Z"
+}

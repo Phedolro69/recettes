@@ -1,0 +1,96 @@
+{
+  "id": "chaussons-madrilenes",
+  "title": "Chaussons madrilènes",
+  "url": "https://www.cuisineaz.com/recettes/chaussons-madrilenes-848.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 30,
+  "totalTime": 55,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "lait"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "farine"
+    },
+    {
+      "qty": 250,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet sucre vanillé"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "eau"
+    },
+    {
+      "qty": 10,
+      "unit": "g",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "miel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cannelle"
+    }
+  ],
+  "steps": [
+    "Dans une grande casserole, versez le lait et le sucre vanillé. Faites bouillir. Réservez hors du feu.",
+    "Dans une jatte, mélangez au fouet les jaunes d'oeufs et le sucre en poudre. Quand le mélange blanchit, ajoutez la farine (les 40 g).",
+    "Lorsque ces 3 ingrédients sont bien mêlés, versez peu à peu le lait tiéde en mélangeant toujours au fouet.",
+    "Reversez le tout dans la casserole et faites cuire à feu doux en mélangeant avec une cuillére en bois et en raclant bien le fond de la casserole.",
+    "Lorsque la créme pâtissiére est épaisse, retirez du feu et réservez.",
+    "Dans un saladier, pétrissez ensemble la farine (1 kg), le beurre, l'eau et le sel jusqu'à l'obtention d'une pâte souple.",
+    "Etalez la pâte sur un plan de travail fariné. Découpez 6 cercles de pâte égaux.",
+    "Pour chaque chausson, déposez 1 grosse c. à soupe de créme pâtissiére sur la moitié d'un cercle. Saupoudrez de cannelle.",
+    "Refermez le chausson en soudant bien les bords avec un peu d'eau.",
+    "Procédez de même avec les 5 autres chaussons.",
+    "Faites chauffer une poêle avec de l'huile d'olive. Dorez les chaussons sur leurs 2 côtés.",
+    "Servez les chaussons tiédes avec du miel."
+  ],
+  "tags": [
+    "chaussons madrilènes",
+    "entrées",
+    "entrées chaudes",
+    "feuilletes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:15Z"
+}

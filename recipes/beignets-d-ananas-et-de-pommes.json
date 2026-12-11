@@ -1,0 +1,105 @@
+{
+  "id": "beignets-d-ananas-et-de-pommes",
+  "title": "Beignets d'ananas et de pommes",
+  "url": "https://www.cuisineaz.com/recettes/beignets-d-ananas-et-de-pommes-8338.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "boîte ananas"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "cannelle"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "grand marnier"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 160,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "blanc d'œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre bière blonde"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "1 h 30 à l'avance, dans un grand saladier, battez l'oeuf entier, ajoutez la biére, l'huile, le sel et le sucre.",
+    "Mélangez la farine à la levure et incorporez le tout dans le saladier. Battez vivement avec une fourchette.",
+    "Couvrez le saladier et laissez reposer à temperature ambiante 1 heure.",
+    "Coupez les pommes en fines tranches.",
+    "Versez le jus de citron sur les tranches de pommes et ajoutez la cannelle, le rhum ou le grand marnier et le sucre vanillé.",
+    "Battez les blancs d'oeufs en neige et incorporez-les à la pâte à beignets.",
+    "Trempez chaque rondelle de pommes ou d'ananas dans la pâte à beignets puis faites cuire dans la friteuse 3 min de chaque côté.",
+    "Epongez bien sur du papier absorbant et servez avec de la gelée de groseilles ou de mûres."
+  ],
+  "tags": [
+    "desserts",
+    "beignets",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:43Z"
+}

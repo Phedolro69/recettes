@@ -1,0 +1,88 @@
+{
+  "id": "pizza-au-fromage-de-samia",
+  "title": "Pizza au fromage de Samia",
+  "url": "https://www.cuisineaz.com/recettes/pizza-au-fromage-de-samia-8994.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 15,
+  "totalTime": 35,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "verre huile"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "levure de boulangerie"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu eau"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "tomate"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fromage râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "olives noires"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "herbes de provence"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel, poivre noir"
+    }
+  ],
+  "steps": [
+    "Mélangez la farine avec l'huile, ajoutez le sel, la levure et l'eau jusqu'à l'obtention d'une pâte molle.",
+    "Pétrissez la pâte avec de l'eau pendant 10 min.",
+    "Laissez reposer 20 min jusquà ce que la pâte double de volume.",
+    "Préchauffez votre four th.6 (180°C).",
+    "Rapez les tomates, ajoutez les ingrédients de la sauce et faites cuire cette derniére pendant 15 min.",
+    "Etalez la pâte sur une toile métallique huilée, étalez sur sa surface la sauce tomates, saupoudrez de fromage rapé et garnissez des olives noires. Enfournez pendant 15 min."
+  ],
+  "tags": [
+    "plats",
+    "pizzas",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.4,
+    "count": 23
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:23Z"
+}

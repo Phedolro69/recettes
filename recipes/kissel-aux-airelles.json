@@ -1,0 +1,62 @@
+{
+  "id": "kissel-aux-airelles",
+  "title": "Kissel aux airelles",
+  "url": "https://www.cuisineaz.com/recettes/kissel-aux-airelles-747.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 10,
+  "totalTime": 35,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/651x651/2013/12/20/i1926-photo-de-kissel-aux-airelles-couronne-aux-airelles.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "airelle"
+    },
+    {
+      "qty": 200,
+      "unit": "",
+      "name": "sucre"
+    },
+    {
+      "qty": 6,
+      "unit": "feuille",
+      "name": "gélatine"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "jus de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "feuille de menthe"
+    }
+  ],
+  "steps": [
+    "Mettez les feuilles de gélatine à ramollir dans un bol d'eau froide.",
+    "Réduisez la moitié des airelles en purée avec une fourchette.",
+    "Allongez avec 25 cl d'eau et pressez dans une passoire fine pour en recueillir le jus.",
+    "Faites-le bouillir dans une casserole avec le jus de citron et le sucre.",
+    "Essorez les feuilles de gélatine entre vos doigts et incorporez-les hors du feu, au sirop d'airelles en fouettant.",
+    "Dans un moule à savarin mouillé, non essuyé, versez une couche de gelée aux airelles en inclinant le moule pour que toutes les parois en soient tapissées. Disposez des feuilles de menthe en biais, espacées les unes des autres. Faites prendre au réfrigérateur 10 min.",
+    "Sortez le moule du froid, recouvrez le fond d'une couche de baies d'airelles et recouvrez de gelée. Replacez au froid.",
+    "Montez ainsi la couronne en intercalant, airelles et gelée puis en plaçant le moule au froid entre chaque couche.",
+    "Dés que le bord est atteint, placez le moule au réfrigérateur 2 heures.",
+    "Démoulez en trempant le fond du moule dans l'eau chaude quelques instants. Retournez sur le plat de service, décorez d'un bouquet de menthe au centre de la couronne et servez au dernier moment."
+  ],
+  "tags": [
+    "kissel aux airelles",
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:15Z"
+}

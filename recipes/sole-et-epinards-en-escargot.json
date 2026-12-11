@@ -1,0 +1,78 @@
+{
+  "id": "sole-et-epinards-en-escargot",
+  "title": "Sole et épinards en \"escargot\"",
+  "url": "https://www.cuisineaz.com/recettes/sole-et-epinards-en-escargot-8626.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 20,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "filets filet de sole"
+    },
+    {
+      "qty": 250,
+      "unit": "",
+      "name": "pousse jeune pousse d'épinard"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot crème fraîche"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "crevettes roses décortiquées"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "gousse ail haché"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "gingembre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "safran"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "goutte huile de table"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.5 (150°C).",
+    "Dans une poêle, faites sauter les crevettes et l'ail haché dans l'huile, retirez et laissez refroidir.",
+    "Assaisonnez avec le sel, le poivre et le gingembre.",
+    "Coupez les feuilles d'épinards aux dimensions de la sole.",
+    "Déposez un filet de sole sur le plan de travail, déposez par-dessus une feuille d'épinard, mettez 1 c. à soupe de crevettes sautées.",
+    "Roulez la sole autour de la farce et maintenez-la avec une pique en bois. Répétez l'opération avec le reste des soles et des ingrédients. Déposez les esargots de soles dans un plat à four huilé et enfournez pendant 6 à 8 min.",
+    "Sortez les escargots de soles du four. Récupérez le jus de cuisson, versez-le dans une casserole, ajoutez la créme fraîche, assaisonnez avec du sel, du poivre, du gingembre et les filaments de safran entiers, laissez réduire la sauce, qui doit napper la cuillére en bois. Mettez les escargots de sole dans le plat de service, nappez avec la sauce à la créme safranée. Servez aussitôt avec du riz basmati cuit à la vapeur ou des petits légumes sautés dans du beurre."
+  ],
+  "tags": [
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:59Z"
+}

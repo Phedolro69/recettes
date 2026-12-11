@@ -1,0 +1,59 @@
+{
+  "id": "mousse-au-chocolat-de-cupidon",
+  "title": "Mousse au chocolat de cupidon.",
+  "url": "https://www.cuisineaz.com/recettes/mousse-au-chocolat-de-cupidon-9201.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 5,
+  "totalTime": 35,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 65,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 60,
+      "unit": "cl",
+      "name": "eau"
+    },
+    {
+      "qty": 500,
+      "unit": "ml",
+      "name": "crème fraîche à fouetter"
+    }
+  ],
+  "steps": [
+    "Dans un plat, cassez le chocolat en morceaux et faites-le fondre au micro-ondes.",
+    "Dans un autre plat, mettez les jaunes d’oeufs avec le sucre et l’eau, battez le tout avec un batteur électrique jusqu'à l'obtention d'une belle mousse, puis faites-le chauffer au micro-ondes 10 secondes.",
+    "Battez la créme fraîche jusqu'à ce qu’elle soit presque dure.",
+    "Quand le chocolat est fondu, mélangez-le avec les œufs puis, petit à petit, incorporez la créme fraîche et mélangez doucement avec une cuillére en bois.",
+    "Mettez la mousse dans des ramequins et laissez reposer 4 heures au réfrigérateur.",
+    "Bon appétit !"
+  ],
+  "tags": [
+    "desserts",
+    "mousses",
+    "mousse au chocolat",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:29Z"
+}

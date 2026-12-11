@@ -1,0 +1,92 @@
+{
+  "id": "soles-farcies",
+  "title": "Soles farcies",
+  "url": "https://www.cuisineaz.com/recettes/soles-farcies-1420.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 15,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/06/22/i130330-soles-farcies.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sole"
+    },
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "crevettes roses"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "coques"
+    },
+    {
+      "qty": 50,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "crème liquide 3%"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "noilly-prat"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "queue persil"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Emincez la carotte et l'échalote, écrasez l'ail et ciselez le persil.",
+    "Lavez et égouttez les coques. Faites-les ouvrir dans une casserole à feu vif. Décoquillez-les et filtrez le jus de cuisson. Rincez les coques dans leur jus et filtrez à nouveau. Réservez.",
+    "Epluchez les crevettes. Faites poêler les têtes et les carapaces avec le beurre, l'ail, le persil, la carotte et l'échalote. Ajoutez le Noilly-Prat, la créme et le jus des coques. Salez et poivrez.",
+    "Dés que la préparation boue, retirez-la du feu, passez au mixer et filtrez.",
+    "Prélevez 2 c. à soupe de sauce et mélangez-les aux crevettes et aux coques.",
+    "Incisez le dos des soles de la tête à la queue, décollez les filets de l'arrête sans les détacher, salez et poivrez.",
+    "A l'aide de petits piques en bois, maintenez les ouvertes et passez les sous le gril du four pendant 5 min. Retirez ensuite délicatement l'arête, remplissez de farce aux coques et crevettes et refermez avec d'autres piques en bois. Passez sous le gril pendant 3 à 4 min.",
+    "Faites réduire la sauce de moitié et nappez-en les soles juste avant de servir."
+  ],
+  "tags": [
+    "soles farcies",
+    "plats traditionnels",
+    "légumes farcis",
+    "recette soles farcies",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:59Z"
+}

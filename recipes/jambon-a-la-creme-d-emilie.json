@@ -1,0 +1,59 @@
+{
+  "id": "jambon-a-la-creme-d-emilie",
+  "title": "Jambon à la crème d'Emilie",
+  "url": "https://www.cuisineaz.com/recettes/jambon-a-la-creme-d-emilie-8866.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche jambon"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "vinaigre de xérès"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Découpez les échalotes en petits morceaux. Dans une casserole, à feu doux, mettez le vinaigre et ajoutez-y les échalotes.",
+    "Ajoutez la créme fraîche (3/4 du pot environ).",
+    "Salez et poivrez.",
+    "Puis roulez dans un plat, les tranches de jambon, ajoutez-y la sauce avec les échalotes et mettez au four pendant 5 à 6 min."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:19Z"
+}

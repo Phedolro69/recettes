@@ -1,0 +1,73 @@
+{
+  "id": "roules-de-cabillaud-au-vert",
+  "title": "Roulés de cabillaud au vert",
+  "url": "https://www.cuisineaz.com/recettes/roules-de-cabillaud-au-vert-825.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 16,
+  "totalTime": 31,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "filet filet de cabillaud"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "asperge verte"
+    },
+    {
+      "qty": 25,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vin blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Décongelez les asperges à pleine puissance au micro-ondes 2 min.",
+    "Faites de même avec le poisson, 8 min en mode décongélation, ou prévoyez la décongélation la veille dans le réfrigérateur.",
+    "Rassemblez 3 ou 4 asperges sur la pointe fine d'un filet de poisson. Roulez-le sur lui-même et déposez-le dans un plat de cuisson de façon à ce qu'il ne s'ouvre pas. Recommencez l'opération pour les 3 autres filets.",
+    "Placez une noisette de beurre sur chacun des filets et faites cuire à couvert 4 à 6 min à pleine puissance.",
+    "Déposez les poissons dans un plat de service chaud.",
+    "Ajoutez la créme dans le plat de cuisson avec le vin et la farine. Assaisonnez et mélangez. Faites cuire en remuant souvent. Versez la sauce sur les roulés, ajoutez de rondelles de citron en décoration et servez chaud."
+  ],
+  "tags": [
+    "apéritif",
+    "roulés",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:07Z"
+}

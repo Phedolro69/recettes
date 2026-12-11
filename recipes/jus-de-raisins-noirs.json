@@ -1,0 +1,45 @@
+{
+  "id": "jus-de-raisins-noirs",
+  "title": "Jus de raisins noirs",
+  "url": "https://www.cuisineaz.com/recettes/jus-de-raisins-noirs-529.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/06/22/i130294-jus-de-raisins-noirs.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "raisins noirs"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "cannes de sucre d'orge"
+    },
+    {
+      "qty": 0,
+      "unit": "",
+      "name": "orange"
+    }
+  ],
+  "steps": [
+    "Mixez les raisins. Ajoutez le jus d'orange et la canne à sucre.",
+    "Filtrez et servez avec des glaçons."
+  ],
+  "tags": [
+    "jus de raisins noirs",
+    "boissons",
+    "jus",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:42Z"
+}

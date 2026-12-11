@@ -1,0 +1,69 @@
+{
+  "id": "gateau-a-la-banane-de-tourya",
+  "title": "Gâteau à la banane de Tourya",
+  "url": "https://www.cuisineaz.com/recettes/gateau-a-la-banane-de-tourya-8709.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 45,
+  "totalTime": 65,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2018/03/19/i137823-gateau-a-la-banane-de-mon-enfance.jpeg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "banane"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 450,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 85,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Epluchez les bananes puis écrasez-les soigneusement en purée à l'aide d'une fourchette.",
+    "Faites chauffer l'huile dans une poêle et mettez-y les bananes écrasées.",
+    "Remuez sur feu doux pendant 10 min pour dessécher la purée.",
+    "Préchauffez le four à th.3 (90°C).",
+    "Faites fondre le beurre dans une petite casserole, à feu trés doux.",
+    "Dans un saladier, mélangez au fouet les jaunes d'oeufs avec 250 g de sucre versé en pluie.",
+    "Ajoutez-y le beurre fondu trés chaud puis mélangez vigoureusement jusqu'à l'obtention d'une préparation lisse.",
+    "Beurrez un moule rond à bord haut et étalez-y la purée de bananes. Recouvrez de la préparation beurre / sucre / oeufs.",
+    "Préparez la meringue : battez en neige 5 blancs d'oeufs avec 2 pincées de sel. Ajoutez-y petit à petit le sucre restant tout en fouettant et recouvrez-en le gâteau.",
+    "Enfournez-le pendant 45 min, tout en surveillant la couleur.",
+    "Lorsque le gâteau est cuit, laissez-le 15 min dans le four éteint. Il est préférable de ne pas le démouler.",
+    "Laissez complétement refroidir avant de servir."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:26Z"
+}

@@ -1,0 +1,110 @@
+{
+  "id": "boeuf-aux-oignons-de-michele",
+  "title": "Boeuf aux oignons de Michèle",
+  "url": "https://www.cuisineaz.com/recettes/boeuf-aux-oignons-de-michele-8514.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 120,
+  "totalTime": 150,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "macreuse"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "petit oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "bouteille vin blanc sec"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "cognac"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "brin de ciboulette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "feuille de laurier"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "brin thym"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée paprika"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez la viande en lamelles d'environ 2,5 cm de long. Pelez et émincez les oignons.",
+    "Coupez la carotte en rondelles. Hachez les échalotes.",
+    "Mettez le tout dans un plat creux avec le thym et le laurier. Arrosez du vin à hauteur, couvrez et laissez mariner 12 heures.",
+    "Sortez la viande de la marinade et épongez-la. Réservez la marinade.",
+    "Faites fondre 40 g de beurre à feu vif, dans une cocotte et saisissez les morceaux de viande pendant 4 à 5 min en mélangeant. Salez et poivrez.",
+    "Ajoutez une pincée de paprika. Hors du feu, arrosez de cognac et faites flamber.",
+    "Ajoutez la marinade et laissez cuire 1 h 30.",
+    "Retirez la viande, filtrez la marinade et remettez-y la viande puis laissez refroidir.",
+    "Epluchez les petits oignons. Faites-les revenir dans une sauteuse avec 30 g de beurre pendant 5 min à feu doux en remuant.",
+    "Remettez les petits oignons dans la cocotte avec la marinade, filtrez et laissez au frigo jusqu'au lendemain.",
+    "Le jour même, faites réchauffer le tout sur feu vif et ajoutez la créme.",
+    "Parsemez de ciboulette ciselée et servez aussitôt. Accompagnez de pommes de terre sautées."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande rouge",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:39Z"
+}

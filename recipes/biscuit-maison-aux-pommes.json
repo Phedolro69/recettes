@@ -1,0 +1,74 @@
+{
+  "id": "biscuit-maison-aux-pommes",
+  "title": "Biscuit maison aux pommes",
+  "url": "https://www.cuisineaz.com/recettes/biscuit-maison-aux-pommes-8373.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche brioche rassie"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tasse sucre fin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "vanille en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cannelle en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Coupez les pommes en tranches fines.",
+    "Battez les oeufs en omelette et ajoutez-y la créme fraîche.",
+    "Aprés avoir bien graissé un plat allant au four, déposez-y les tranches de pommes. Saupoudrez du sucre.",
+    "Emiettez grossiérement les tranches de brioche dessus, recommencez avec les pommes et le sucre et recommencez avec la brioche. Recouvrez le tout du mélange créme-omelette.",
+    "Enfournez pendant 30 min.",
+    "Servez chaud."
+  ],
+  "tags": [
+    "petit déjeuner & goûter",
+    "biscuits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:29Z"
+}

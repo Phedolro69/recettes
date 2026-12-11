@@ -1,0 +1,87 @@
+{
+  "id": "rougets-au-caviar-d-aubergines",
+  "title": "Rougets au caviar d'aubergines",
+  "url": "https://www.cuisineaz.com/recettes/rougets-au-caviar-d-aubergines-946.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 35,
+  "cookTime": 50,
+  "totalTime": 85,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/06/22/i130315-rougets-au-caviar-d-aubergines.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "filet de rouget"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "aubergine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote hachée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 1,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "brindille thym"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "persil hâché"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Lavez les filets, retirez les arêtes et gardez-les au frais.",
+    "Coupez les aubergines dans le sens de la longueur et disposez-les dans un plat à cuisson.",
+    "Salez, poivrez, saupoudrez d'échalote hachée et de thym et ajoutez le laurier.",
+    "Arrosez de 2 c. d'huile, mettez au four pendant 40 min. Prélevez la pulpe avec une cuillére et gardez-la au chaud.",
+    "Ebouillantez, pelez, épépinez et taillez la tomate en dés. Salez. Faites tiédir 3 min, et ajoutez le jus de citron, l'huile d'olive et le persil.",
+    "Placez les filets de rouget dans un plat huilé, salez, poivrez et laissez sous le gril 2 min.",
+    "Nappez de sauce.",
+    "Servez chaud avec le caviar d'aubergines."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "rouget",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:25Z"
+}

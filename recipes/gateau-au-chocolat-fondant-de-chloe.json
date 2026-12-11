@@ -1,0 +1,59 @@
+{
+  "id": "gateau-au-chocolat-fondant-de-chloe",
+  "title": "Gâteau au chocolat fondant de Chloé",
+  "url": "https://www.cuisineaz.com/recettes/gateau-au-chocolat-fondant-de-chloe-9147.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 45,
+  "totalTime": 65,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 200,
+      "unit": "",
+      "name": "tablette chocolat noir"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre en poudre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Cassez le chocolat dans un saladier puis faites-le fondre au bain-marie.",
+    "Coupez le beurre en petits en morceaux, ajoutez-le au chocolat, laissez-le fondre et mélangez.",
+    "Ajoutez les oeufs entiers dans le saladier",
+    "Ajoutz le sucre et la farine doucement en mélangeant",
+    "Beurrez le moule ou mettez du papier sulfurisé et versez le mélange.",
+    "Enfournez pendant 45 min."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:49Z"
+}

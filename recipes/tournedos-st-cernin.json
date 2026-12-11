@@ -1,0 +1,61 @@
+{
+  "id": "tournedos-st-cernin",
+  "title": "Tournedos St Cernin",
+  "url": "https://www.cuisineaz.com/recettes/tournedos-st-cernin-8584.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2022/12/16/i190626-.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tournedos"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "rondelle de baguette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gruyère râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "foie gras"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    }
+  ],
+  "steps": [
+    "Coupez le foie gras en tranches",
+    "Faites dorer les rondelles de baguette dans une poêle avec du beurre. Réservez.",
+    "Lorsque les tranches de baguette sont froides, déposez-y les tranches de foie gras et soupoudrez de gruyére.",
+    "Quelques minutes avant de servir, faites poeler les tournedos. Pendant ce temps, mettez les morceaux de baguettes sous le gril du four et sortez-les dés que le gruyére est fondu.",
+    "Disposez sur le tournedos et servez.",
+    "Accompagnez de champigons et de pommes de terres."
+  ],
+  "tags": [
+    "tournedos st cernin",
+    "plats",
+    "viandes",
+    "viande rouge",
+    "boeuf",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:13Z"
+}

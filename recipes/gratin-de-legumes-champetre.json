@@ -1,0 +1,89 @@
+{
+  "id": "gratin-de-legumes-champetre",
+  "title": "Gratin de légumes champêtre",
+  "url": "https://www.cuisineaz.com/recettes/gratin-de-legumes-champetre-9325.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 80,
+  "totalTime": 100,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/667x667/2016/06/19/i73720-gratin-de-legumes-champetre.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "verre lait"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gruyère râpé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "noix noix de muscade râpée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Épluchez et coupez les pommes de terre et les carottes en morceaux. Faites cuire les légumes dans l'eau bouillante, pendant 30 min environ.",
+    "Émincez et faites revenir l'oignon dans une poêle avec de l'huile d'olive.",
+    "Coupez les courgettes en cubes, ajoutez-les à l'oignon et faites revenir le tout pendant 20 min environ.",
+    "Une fois les légumes cuits, répartissez-les dans un plat à four.",
+    "Dans un saladier, mélangez les œufs et la farine. Ajoutez le lait, le sel, le poivre, la noix de muscade râpée et mélangez bien.",
+    "Versez sur les légumes et parsemez de gruyère râpé.",
+    "Enfournez pendant 45 min à four préchauffé à th.6 (180°C)."
+  ],
+  "tags": [
+    "plats",
+    "gratins",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:17Z"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "saint-jacques-au-veloute-de-celeri-et-aux-truffes",
+  "title": "Saint Jacques au velouté de céleri et aux truffes",
+  "url": "https://www.cuisineaz.com/recettes/saint-jacques-au-veloute-de-celeri-et-aux-truffes-881.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 5,
+  "totalTime": 15,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i8089-photo-de-saint-jacques-au-veloute-de-celeri-et-aux-truffes.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noix de saint jacques"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "truffe"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "purée de cèleri surgelé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "persil plat"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "noisette beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Dans une petite casserole, faites dégeler tout doucement la purée de céleri. Ajoutez la créme, assaisonnez de sel et de poivre.",
+    "Emincez la truffe en fines rondelles.",
+    "Escalopez les noix de Saint-Jacques en 2. Faites-les dorer 30 secondes dans une poêle antiadhésive, avec le beurre sur une seule face, salez, poivrez.",
+    "Faites réchauffer la créme de céleri, versez-la dans les assiettes creuses chaudes, formez une rosace avec les escalopes de Saint-Jacques, décorez de rondelles de truffes et de pluches de persil plat."
+  ],
+  "tags": [
+    "plats",
+    "fruits de mer",
+    "saint jacques",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:34Z"
+}

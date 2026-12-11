@@ -1,0 +1,55 @@
+{
+  "id": "pommes-dauphines-express",
+  "title": "Pommes dauphines express",
+  "url": "https://www.cuisineaz.com/recettes/pommes-dauphines-express-9295.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": 15,
+  "totalTime": 20,
+  "servings": 3,
+  "image": "https://img.cuisineaz.com/1023x1023/2024/11/10/i202135-pommes-dauphines-express.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tasse lait"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tasse farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile de friture"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Mélangez bien tous les ingrédients (sauf l'huile). Faites prendre légérement la pâte au four.",
+    "Découpez-y des carrés et jetez-les dans l'huile de friture, régalez-vous !"
+  ],
+  "tags": [
+    "plats",
+    "pommes de terre",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:38Z"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "crumble-pommes-cannelle",
+  "title": "Crumble pommes, cannelle",
+  "url": "https://www.cuisineaz.com/recettes/crumble-pommes-cannelle-9171.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 45,
+  "totalTime": 75,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "cannes de sucre d'orge"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cannelle"
+    }
+  ],
+  "steps": [
+    "Epluchez les pommes, ajoutez la cannelle, un peu d'eau puis faites-les passer au micro-ondes 15 min jusqu'à l'obtention d'une compote avec des morceaux.",
+    "Faites préchauffer votre four th.6 (180°C).",
+    "Faites fondre le beurre.",
+    "Dans un saladier, mélangez la farine et le sucre puis rajoutez le beurre fondu.",
+    "Avec le bout des doigts, mélangez le tout juqu'à l'obtention d'une pâte sablée avec de gros grains.",
+    "Etalez la pâte sur les pommes.",
+    "Enfournez pendant 30 min."
+  ],
+  "tags": [
+    "crumble pommes",
+    "cannelle",
+    "desserts",
+    "crumbles",
+    "crumbles aux pommes",
+    "recette crumble pommes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 21
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:38Z"
+}

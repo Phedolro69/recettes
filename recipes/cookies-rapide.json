@@ -1,0 +1,74 @@
+{
+  "id": "cookies-rapide",
+  "title": "Cookies rapide",
+  "url": "https://www.cuisineaz.com/recettes/cookies-rapide-9211.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 12,
+  "totalTime": 27,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i28621-photo-de-cookies-au-chocolat.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 510,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 170,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 170,
+      "unit": "g",
+      "name": "sucre roux"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf entier"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "bicarbonate de soude"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "extrait de vanille"
+    },
+    {
+      "qty": 340,
+      "unit": "",
+      "name": "morceau chocolat"
+    },
+    {
+      "qty": 200,
+      "unit": "",
+      "name": "plaque beurre mou"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à th.6 (180°C).",
+    "Mélangez à la cuillére en bois, le sucre blanc, le sucre roux et le beurre mou jusqu'à obtenir un aspect crémeux.",
+    "Ajoutez les oeufs, l'extrait de vanille, le bicarbonate de soude et une pincée de sel. Mélangez le tout et ajoutez la farine au fur et à mesure.",
+    "Une fois la farine bien incorporée et ajoutez les morceaux de chocolats. Prenez une plaque beurrée et faites des tas d'environ 1 c. à soupe, espacez bien.",
+    "Enfournez pendant 12 min."
+  ],
+  "tags": [
+    "cookies rapide",
+    "petit déjeuner & goûter",
+    "cookies",
+    "recette cookies rapide",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 98
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:25Z"
+}

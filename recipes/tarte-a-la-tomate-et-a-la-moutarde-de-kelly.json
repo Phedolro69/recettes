@@ -1,0 +1,69 @@
+{
+  "id": "tarte-a-la-tomate-et-a-la-moutarde-de-kelly",
+  "title": "Tarte à la tomate et à la moutarde de Kelly",
+  "url": "https://www.cuisineaz.com/recettes/tarte-a-la-tomate-et-a-la-moutarde-de-kelly-9360.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2013/12/20/i9983-tarte-a-la-tomate-et-a-la-moutarde-de-kelly.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte brisée"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "fromage râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "moutarde"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "herbes de provence"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Mettez les tomates dans une casserole d'eau bouillante jusqu'à ce qu'elles soient craquelées.",
+    "Pelez-les et coupez-les en rondelles uniformes.",
+    "Étalez la pâte brisée dans un plat à tarte et piquez le fond à l'aide d'une fourchette.",
+    "Badigeonnez le fond de moutarde (quantité selon le goût désiré), parsemez le râpé sur le fond.",
+    "Ajoutez les rondelles de tomates, assaisonnez, versez un filet d'huile d'olive et parsemez les herbes de Provence sur toute la tarte.",
+    "Enfournez pendant 30 min."
+  ],
+  "tags": [
+    "entrées",
+    "tartes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 92
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:34Z"
+}

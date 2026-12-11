@@ -1,0 +1,68 @@
+{
+  "id": "biscuits-antoinette",
+  "title": "Biscuits Antoinette",
+  "url": "https://www.cuisineaz.com/recettes/biscuits-antoinette-9099.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 60,
+  "totalTime": 70,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "poudre d'amandes"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "poudre de noisette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre jus de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "zestes de citron"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sucre de canne"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.5 (150°C).",
+    "Mélangez le sucre semoule, la poudre d'amandes, la poudre de noisettes, le jus de citron et le zeste puis ajoutez les oeufs. Malaxez le mélange avec vos mains de maniére à former une grosse boule de pâte.",
+    "Séparez la pâte en 3 boules et formez avec chaque boule, un serpentin (la forme d'une saucisse) mais faites-les assez longs. Etalez le sucre de canne sur la table et roulez les serpentins.",
+    "Coupez chaque serpentin en biais, de formez des petits losanges et faites 2 fentes sur le dessus de chaque petit losange.",
+    "Enfournez pendant 1 heure. Ils vont durcir et prendre une couleur caramel, cela vous donnera des biscuits croustillants."
+  ],
+  "tags": [
+    "biscuits antoinette",
+    "petit déjeuner & goûter",
+    "biscuits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:39Z"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "galette-des-rois-de-margaux",
+  "title": "Galette des rois de Margaux",
+  "url": "https://www.cuisineaz.com/recettes/galette-des-rois-de-margaux-9379.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2015/12/16/i82045-galette-des-rois-de-margaux.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "poudre d'amandes"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "beurre mou"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf entier"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à 180°C.",
+    "Battez les œufs entiers avec le sucre en poudre dans un saladier. Ajoutez la poudre d'amandes et le beurre mou puis mélangez bien jusqu'à obtenir une crème homogène.",
+    "Déroulez une première pâte feuilletée dans un moule à tarte recouvert de papier cuisson. Étalez la frangipane sur le fond de pâte en laissant 1,5 cm au bord. Glissez une fève dans la frangipane en l'enfonçant légèrement.",
+    "Déroulez la seconde pâte feuilletée sur la garniture et faites-la adhérer à la première pâte en appuyant avec vos doigts sur le bord. A l'aide d'un pinceau, badigeonnez la galette avec le jaune d’œuf. Faites un trou au milieu de la galette puis dessinez des rayures sur le dessus avec la pointe d'un couteau, sans percer la pâte.",
+    "Enfournez pendant 30 minutes. Dégustez tiède."
+  ],
+  "tags": [
+    "desserts",
+    "patisseries",
+    "galettes des rois",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:28Z"
+}

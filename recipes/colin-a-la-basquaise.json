@@ -1,0 +1,58 @@
+{
+  "id": "colin-a-la-basquaise",
+  "title": "Colin à la basquaise",
+  "url": "https://www.cuisineaz.com/recettes/colin-a-la-basquaise-847.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "colin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "huile"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "persil ciselé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Prélevez les arêtes des joues de colin et salez-les.",
+    "Faites dorer l'ail dans une cassolette en terre.",
+    "Ajoutez les colins et le persil.",
+    "Ne faites pas frire les colins, sortez-les du feu.",
+    "Tournez la cassolette pour finir la cuisson et faites épaissir la sauce.",
+    "Faites réchauffer la cassolette avant de servir."
+  ],
+  "tags": [
+    "colin à la basquaise",
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:04Z"
+}

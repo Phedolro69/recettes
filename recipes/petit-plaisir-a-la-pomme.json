@@ -1,0 +1,45 @@
+{
+  "id": "petit-plaisir-a-la-pomme",
+  "title": "Petit plaisir à la pomme",
+  "url": "https://www.cuisineaz.com/recettes/petit-plaisir-a-la-pomme-8568.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/671x671/2023/05/16/i193683-clafoutis-aux-pommes-en-petits-morceau.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "rouleau pâte à tarte"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "compote"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "pomme"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.7 (210°C).",
+    "Etalez délicatement la compote sur la pâte.",
+    "Découpez les pommes en rondelles et posez-les en forme de rosace sur la pâte.",
+    "Enfournez pendant 25 min."
+  ],
+  "tags": [
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:19Z"
+}

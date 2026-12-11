@@ -1,0 +1,105 @@
+{
+  "id": "jambalaya-de-josette",
+  "title": "Jambalaya de Josette",
+  "url": "https://www.cuisineaz.com/recettes/jambalaya-de-josette-8749.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 40,
+  "totalTime": 60,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "",
+      "name": "cube jambon cuit"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "crevette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte ananas"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "lamelles tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon haché"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "cube bouillon de volaille"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu safran"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tasse riz"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tasse eau"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "chapelure"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "huile"
+    }
+  ],
+  "steps": [
+    "Egouttez les tranches d'ananas, réservez le jus, chauffez l'huile dans une cocotte, faites-y sauter le jambon quelques min, jetez-y ensuite l'oignon et l'ail et faites colorer.",
+    "Ajoutez la tomate, le bouillon en cube, le safran, le riz, l'eau, le jus d'ananas, salez et poivrez, faites cuire à feu doux 25 min, le riz doit être cuit, ajoutez les crevettes.",
+    "Séchez les tranches d'ananas, trempez-les dans l'oeuf battu, passez-les dans la chapelure.",
+    "Faites chauffer le beurre dans une poêle, faites-y rissoler les tranches d'ananas jusqu'à cune oloration dorée.",
+    "Versez le riz dans un plat de service chauffé, garnissez avec l'ananas et servez bien chaud."
+  ],
+  "tags": [
+    "jambalaya de josette",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:15Z"
+}

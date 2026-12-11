@@ -1,0 +1,67 @@
+{
+  "id": "tarte-aux-reines-claudes",
+  "title": "Tarte aux reines-claudes",
+  "url": "https://www.cuisineaz.com/recettes/tarte-aux-reines-claudes-8835.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 25,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1083x1083/2016/04/28/i47321-tarte-aux-reines-claudes.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "dés"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "confiture de framboise"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 10,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "haricots secs"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Beurrez un moule à tarte. Etalez la pâte sur le plan de travail fariné et garnissez-en le moule.",
+    "Piquez le fond avec une fourchette. Recouvrez la pâte de papier sulfurisé et remplissez de haricots secs.",
+    "Enfournez et faites cuire 10 à 12 min.",
+    "Lavez les reines-claudes. Coupez-les en 2 et dénoyautez-les.",
+    "Sortez le fond de tarte du four.Retirez le papier sulfurisé et les haricots secs. Laissez-la tiédir.",
+    "Baissez le four th.6 (180°C).",
+    "Etalez la confiture ou la gelée sur le fond de tarte. Répartissez les prunes. Saupoudrez de sucre.",
+    "Remettez la tarte au four. Poursuivez la cuisson 10 à 12 min.",
+    "Sortez la tarte du four. Démoulez-la et laissez-la refroidir sur une grille avant de servir."
+  ],
+  "tags": [
+    "entrées",
+    "tartes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:33Z"
+}

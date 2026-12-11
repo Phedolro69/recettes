@@ -1,0 +1,77 @@
+{
+  "id": "tarte-au-fromage-de-chevre-de-julie",
+  "title": "Tarte au fromage de chèvre de Julie",
+  "url": "https://www.cuisineaz.com/recettes/tarte-au-fromage-de-chevre-de-julie-9164.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "fromage de chèvre"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 0.25,
+      "unit": "l",
+      "name": "lait"
+    },
+    {
+      "qty": 55,
+      "unit": "g",
+      "name": "jambon cuit"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "parmesan"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "jaune d'œuf"
+    }
+  ],
+  "steps": [
+    "Prechauffez votre four th.7 (210°C)",
+    "Déroulez la pâte dansun moule avec du papier cuisson.",
+    "Coupez le jambon en petits dés et émiettez le fromage de chévre en morceaux grossiers, réservez.",
+    "Dans une casserole à fond épais, faites fondre le beurre à feu trés doux et incorporez la farine petit à petit en mélangeant constamment.",
+    "Laissez cuire 2 à 3 min. sans que ce mélange n'attache.",
+    "Ajoutez le lait en continuant de remuer de façon à réaliser une béchamel, puis ajoutez le parmesan.",
+    "Hors du feu, ajoutez les morceaux de jambon, les jaunes d'oeufs et le fromage de chévre émiéttés.",
+    "Recouvrez la pâte à tarte de cette préparation.",
+    "Enfournez pendant 25 min.",
+    "Bon appétit !"
+  ],
+  "tags": [
+    "entrées",
+    "tartes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:41Z"
+}

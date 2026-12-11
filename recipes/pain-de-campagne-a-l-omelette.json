@@ -1,0 +1,64 @@
+{
+  "id": "pain-de-campagne-a-l-omelette",
+  "title": "Pain de campagne à l'omelette",
+  "url": "https://www.cuisineaz.com/recettes/pain-de-campagne-a-l-omelette-1228.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "tranche pain de campagne"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "tranche coppa"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "courgette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "herbes de provence"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    }
+  ],
+  "steps": [
+    "Faites revenir les courgettes.",
+    "Battez les œufs, ajoutez les herbes, les courgettes et faites cuire en omelette.",
+    "Toastez le pain de campagne.",
+    "Badigeonnez-le d'huile d'olive.",
+    "Garnissez 1 tranche sur 2 avec l'omelette, la coppa, la salade et recouvrez de l'autre tranche.",
+    "Servez tiéde."
+  ],
+  "tags": [
+    "bases",
+    "bases de pâtes",
+    "pâte à pain",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:32Z"
+}

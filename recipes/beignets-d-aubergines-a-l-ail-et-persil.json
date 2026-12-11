@@ -1,0 +1,56 @@
+{
+  "id": "beignets-d-aubergines-a-l-ail-et-persil",
+  "title": "Beignets d'aubergines à l'ail et persil",
+  "url": "https://www.cuisineaz.com/recettes/beignets-d-aubergines-a-l-ail-et-persil-8400.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": 15,
+  "totalTime": 20,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "aubergine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l persil"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Pelez les aubergines et découpez-les en tranches fines.",
+    "Faites chauffer assez d'huile dans une poêle (l'aubergine en absorbe beaucoup).",
+    "Mélangez les tranches d'aubergines dans l'oeuf et dans la farine et plongez-les dans l'huile brûlante, laissez-les blondir et retournez-les.",
+    "Lorsqu'elles sont bien cuites, mettez-les sur un sopalin pour absorber la graisse, saupoudrez-les du hachis d'ail et de persil et salez.",
+    "Servez (vous pouvez aussi les faire avant et les rechauffer au micro ondes)."
+  ],
+  "tags": [
+    "apéritif",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:20Z"
+}

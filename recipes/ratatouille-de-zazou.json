@@ -1,0 +1,76 @@
+{
+  "id": "ratatouille-de-zazou",
+  "title": "Ratatouille de zazou",
+  "url": "https://www.cuisineaz.com/recettes/ratatouille-de-zazou-9149.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 40,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "viande hachée"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte tomate fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée epices"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites revenir l'oignon avec la viande hachée dans de l'huile, écrasez bien à la fourchette.",
+    "Coupez les courgettes en cubes et les tomates et le poivron en petits morceaux et ajoutez-les.",
+    "Salez, poivrez, ajoutez les 4 épices et laissez mijoter pendant 30 min."
+  ],
+  "tags": [
+    "ratatouille de zazou",
+    "plats traditionnels",
+    "ratatouille",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:48Z"
+}

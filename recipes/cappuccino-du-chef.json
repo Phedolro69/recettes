@@ -1,0 +1,59 @@
+{
+  "id": "cappuccino-du-chef",
+  "title": "Cappuccino du chef",
+  "url": "https://www.cuisineaz.com/recettes/cappuccino-du-chef-9316.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/1200x1200/2014/01/16/i91584-cappuccino-du-chef.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tasse café"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "chicorée"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "lait"
+    }
+  ],
+  "steps": [
+    "Faites chauffer les 10 cl de crème liquide et faites-y infuser la chicorée.",
+    "Réservez dans un saladier.",
+    "Montez en crème fouettée la crème liquide bien froide puis incorporez la crème à la chicorée.",
+    "Nappez chaque café de la crème parfumée.",
+    "Faites chauffer le lait et émulsionnez-le à l’aide d’un mixeur plongeant.",
+    "Prélevez délicatement la mousse de lait et en recouvrir chaque cappuccino."
+  ],
+  "tags": [
+    "cappuccino du chef",
+    "boissons",
+    "boissons chaudes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:20Z"
+}

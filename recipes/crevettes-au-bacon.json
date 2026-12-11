@@ -1,0 +1,49 @@
+{
+  "id": "crevettes-au-bacon",
+  "title": "Crevettes au bacon",
+  "url": "https://www.cuisineaz.com/recettes/crevettes-au-bacon-8612.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/1200x1200/2014/05/20/i9140-crevettes-au-bacon.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "crevettes roses"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "feuille de basilic"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche tranche de bacon"
+    }
+  ],
+  "steps": [
+    "Décortiquez les crevettes.",
+    "Préchauffez le four sur position grill.",
+    "Enrobez-les de feuilles de basilic et d'une petite tranche de bacon.Piquez-les avec des brochettes en bois.",
+    "Placez-les sur une plaque et passez-les au four sur position gril jusqu'à ce que le bacon soit croustillant.",
+    "Servez aussitôt."
+  ],
+  "tags": [
+    "crevettes au bacon",
+    "plats",
+    "fruits de mer",
+    "crevettes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:03Z"
+}

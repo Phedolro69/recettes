@@ -1,0 +1,73 @@
+{
+  "id": "tiramisu-de-philippe",
+  "title": "Tiramisu de Philippe",
+  "url": "https://www.cuisineaz.com/recettes/tiramisu-de-philippe-9014.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 35,
+  "cookTime": null,
+  "totalTime": 35,
+  "servings": 12,
+  "image": "https://img.cuisineaz.com/1200x1200/2018/03/19/i138931-tiramisu-de-philippe.jpeg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "amaretto"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "mascarpone"
+    },
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "biscuit"
+    },
+    {
+      "qty": 35,
+      "unit": "cl",
+      "name": "café"
+    }
+  ],
+  "steps": [
+    "Dans le bol du batteur, mélangez les oeufs, les jaunes d'oeufs et le sucre jusqu'à l'obtention d'un sabayon onctueux qui doit former le \"ruban\" comme la génoise.",
+    "Dans un bol, mélangez le mascarpone et l'amaretto. Lorsque le sabayon est prêt, versez-le sur le mascarpone et mélangez.",
+    "Montez la créme fraîche en chantilly et ajoutez-la au mélange.",
+    "Trempez sans excés, les biscuits dans le café et disposez-les au fond de vos verres, ramequins ou autres coupes puis versez-y le mélange. Mettez au réfrigérateur.",
+    "Laissez reposer au moins 3 heures."
+  ],
+  "tags": [
+    "tiramisu de philippe",
+    "desserts",
+    "tiramisu",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:16Z"
+}

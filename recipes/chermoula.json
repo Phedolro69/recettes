@@ -1,0 +1,85 @@
+{
+  "id": "chermoula",
+  "title": "Chermoula",
+  "url": "https://www.cuisineaz.com/recettes/chermoula-8885.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/669x669/2018/04/12/i139301-chermoula.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron rouge"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron vert"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "piment"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "olives vertes"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "cornichon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "botte coriandre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "citron confits"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "paprika"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cumin"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    }
+  ],
+  "steps": [
+    "Lavez, épépinez et hachez les poivrons et les piments piquants. Coupez finement l'écorce de citron confit, l'ail et la coriandre. Versez le tout dans un récipient. Mélangez.",
+    "Ajoutez les épices, puis l'huile d'olive. Mélangez. Hachez finement les cornichons et ajoutez-les dans le récipient. Ajoutez également les olives. Mélangez bien le tout. Laissez reposer la chermoula 15 min. au réfrigérateur. Versez sur des grillades, du poisson ou des légumes."
+  ],
+  "tags": [
+    "chermoula",
+    "plats traditionnels",
+    "recette chermoula",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:13Z"
+}

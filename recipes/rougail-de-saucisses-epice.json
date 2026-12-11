@@ -1,0 +1,75 @@
+{
+  "id": "rougail-de-saucisses-epice",
+  "title": "Rougail de saucisses épicé",
+  "url": "https://www.cuisineaz.com/recettes/rougail-de-saucisses-epice-8712.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 5,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "saucisse fumée"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée safran"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Faites bouillir les saucisses pendant 15 min.",
+    "Coupez les tomates et les oignons en petits dés. Ecrasez l'ail. Epluchez et hachez les échalotes.",
+    "Quand les saucisses sont bouillies, jetez l'eau et coupez les saucisses en 2 ou 3.",
+    "Dans une sauteuse, mettez l'huile à chauffer et ajoutez les saucisses.",
+    "Faites-les frire et ajoutez au fur et à mesure les oignons et l'ail.",
+    "Dés qu'ils sont blondis, ajoutez les tomates, le safran et une pincée de sel.",
+    "Laissez cuire.",
+    "Arrêtez la cuisson dés que l'eau s'est évaporée presque complétement."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "plats mijotés",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.0,
+    "count": 33
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:49Z"
+}

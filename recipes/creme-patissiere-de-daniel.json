@@ -1,0 +1,58 @@
+{
+  "id": "creme-patissiere-de-daniel",
+  "title": "Crème pâtissière de Daniel",
+  "url": "https://www.cuisineaz.com/recettes/creme-patissiere-de-daniel-9172.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 15,
+  "totalTime": 35,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 0.5,
+      "unit": "l",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bâton vanille"
+    }
+  ],
+  "steps": [
+    "Travaillez ensemble les jaunes d'oeufs et le sucre jusqu'au blanchissement. Ajoutez-y la farine.",
+    "Faites infuser la vanille fendue dans le lait, délayez la préparation avec le lait bouillant.",
+    "Faites cuire la crême en la tournant au fouet jusqu'à ce qu'elle ait jeté quelques bouillons.",
+    "Laissez-la refroidir en remuant de temps en temps pour eviter qu'une petite peau ne se forme.",
+    "J'utilise cette créme pour farcir mes petits choux."
+  ],
+  "tags": [
+    "desserts",
+    "cremes desserts",
+    "creme patissiere",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:37Z"
+}

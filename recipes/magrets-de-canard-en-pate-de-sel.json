@@ -1,0 +1,59 @@
+{
+  "id": "magrets-de-canard-en-pate-de-sel",
+  "title": "Magrets de canard en pâte de sel",
+  "url": "https://www.cuisineaz.com/recettes/magrets-de-canard-en-pate-de-sel-8496.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "magret de canard"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "gros sel"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "brin romarin"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "poivre concassé"
+    }
+  ],
+  "steps": [
+    "Mélangez le sel, la farine, le poivre concassé et le romarin effeuillé jusqu'à l'obtention d'une pâte homogéne.",
+    "Préchauffez le four th. 6/7 (200°C).",
+    "Incisez profondément en croisillons le gras des magrets afin que la graisse s'écoule plus facilement, faites-les dorer 5 min du coté gras, à feu vif dans une poêle aniti-adhésive. Réservez.",
+    "Disposez la moitié de la pâte dans un plat pouvant aller au four. Déposez les magrets dessus et recouvrez de la seconde moitié de la pâte en fermant hémétiquement les bords. Enfournez 25 min.",
+    "Laissez reposer 15 min hors du four avant de casser la croûte de sel, à table juste au moment de servir."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "canard",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:46Z"
+}

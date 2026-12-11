@@ -1,0 +1,61 @@
+{
+  "id": "truffes-geantes-a-la-creme-glacee",
+  "title": "Truffes géantes à la crème glacée",
+  "url": "https://www.cuisineaz.com/recettes/truffes-geantes-a-la-creme-glacee-8480.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "boule crème glacée à la vanille"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 60,
+      "unit": "ml",
+      "name": "beurre"
+    },
+    {
+      "qty": 60,
+      "unit": "ml",
+      "name": "crème à 15%"
+    },
+    {
+      "qty": 125,
+      "unit": "ml",
+      "name": "crème à 35%"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fruit frais"
+    }
+  ],
+  "steps": [
+    "Placez les boules de créme glacée sur un papier ciré et déposez le tout sur une plaque à biscuit. Congelez 2 à 3 heures.",
+    "Cassez le chocolat en morceaux.",
+    "Dans un bain-marie, faites fondre le chocolat et le beurre à feu doux en brassant constamment. Retirez du feu, ajoutez la créme 15% et mélangez. Laissez refroidir à la température de la piéce.",
+    "En procédant rapidement, ramassez une boule de créme glacée avec une cuillére. Placez-la au-dessus de la casserole contenant le mélange de chocolat fondu et, à l'aide d'une autre cuillére, nappez-la de chocolat, puis déposez-la de nouveau sur le papier ciré. Répétez avec chaque boule de créme glacée. Congelez 2 à 3 heures.",
+    "Fouettez la créme 35% jusqu'à ce qu'elle soit épaisse. Au moment de servir, décorez le contour de chaque boule d'une bande de créme fouettée et de vos fruits frais préférés."
+  ],
+  "tags": [
+    "confiseries",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:52Z"
+}

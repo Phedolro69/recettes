@@ -1,0 +1,85 @@
+{
+  "id": "etrilles-farcies-aux-bulots",
+  "title": "Etrilles farcies aux bulots",
+  "url": "https://www.cuisineaz.com/recettes/etrilles-farcies-aux-bulots-3910.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 50,
+  "totalTime": 75,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i103191-photo-de-praires-farcies-aux-pignons-et-aux-noix.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "bulot"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "branche céleri branche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche à 20%"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "dosette safran"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pointe poivre de cayenne"
+    },
+    {
+      "qty": 0,
+      "unit": "",
+      "name": "botte ciboulette"
+    },
+    {
+      "qty": 0,
+      "unit": "",
+      "name": "botte cerfeuil"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "poignée gros sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Lavez et brossez les étrilles, plongez-les dans l'eau froide salée additionnée du gros sel et dés l'ébullition, laissez cuire 5 min.",
+    "Faites cuire les bulots 30 min à partir d'une eau froide, bien salée et parfumée de poivre de Cayenne.",
+    "Décoquillez-les et coupez-les en morceaux.",
+    "Plongez les tomates 30 secondes dans l'eau bouillante afin de pouvoir retirer la peau, enlevez les graines, concassez la chair. Enlevez les fils du céleri et coupez-le en bâtonnets.",
+    "Séparez la coque de chaque étrille du corps avec ses pinces, enlevez les branchies et les oeufs mais conservez l'intérieur des coques. Réservez les pinces, concassez les corps avec un petit marteau, enlevez le plus possible de carapace, pilez au mortier si possible.",
+    "Dans une sauteuse, versez la créme avec le safran, ajoutez les morceaux d'étrilles et faites cuire à feu moyen 5 à 8 min. Passez le tout au chinois en pressant bien pour recueillir le maximum de matiéres.",
+    "Dans le jus obtenu, ajoutez les tomates et céleri, laissez cuire 5 min et faites réduire si besoin, rectifiez l'assaisonnement, ajoutez les bulots.",
+    "Remplissez quelques coques d'étrilles de cette préparation, parsemez de ciboulette et de cerfeuil ciselés et décorez avec les pinces, légérement brisées."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "légumes farcis",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:54Z"
+}

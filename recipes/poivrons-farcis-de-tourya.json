@@ -1,0 +1,88 @@
+{
+  "id": "poivrons-farcis-de-tourya",
+  "title": "Poivrons farcis de Tourya",
+  "url": "https://www.cuisineaz.com/recettes/poivrons-farcis-de-tourya-8721.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 55,
+  "totalTime": 75,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "poivron rouge"
+    },
+    {
+      "qty": 110,
+      "unit": "g",
+      "name": "riz rond"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon haché"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "cheddar"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "parmesan râpé"
+    },
+    {
+      "qty": 15,
+      "unit": "g",
+      "name": "persil ciselé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "basilic"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à th.6 (180° C).",
+    "Coupez les poivrons en deux dans le sens de la longueur.",
+    "Jetez le riz dans une casserole d'eau bouillante et faites cuire 12 min.",
+    "Egouttez et versez dans un bol.",
+    "Faites chauffer l'huile dans une poêle et faites revenir l'oignon 5 à 8 min, jusqu'à ce qui'il soit bien doré. Ajoutez l'ail et laissez cuire 1 min. Ajoutez le riz avec la tomate, les fromages, le basilic et le persil. Salez et poivrez.",
+    "Farcissez les poivrons et déposez-les sur la plaque du four. Enfournez 30 min, jusqu'à ce qui'ils soient cuits et que la farce soit bien dorée."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "légumes farcis",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:23Z"
+}

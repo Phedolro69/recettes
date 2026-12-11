@@ -1,0 +1,89 @@
+{
+  "id": "agneau-a-la-creme-d-amandes",
+  "title": "Agneau à la crème d'amandes",
+  "url": "https://www.cuisineaz.com/recettes/agneau-a-la-creme-d-amandes-8115.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 70,
+  "totalTime": 90,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 750,
+      "unit": "g",
+      "name": "agneau"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "fromage"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "amandes en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "cannelle"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "cumin"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "muscade"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "eau"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Dans une cocotte, faites chauffer et revenir les oignons coupés en rondelles. Ajoutez la cannelle, le cumin et le poivre.",
+    "Quand ce mélange est sec, versez 3 c. à soupe d'eau et laissez cuire 5 min en remuant puis incorporez le fromage blanc.",
+    "Ajoutez la viande, la tomate et la poudre d'amandes.",
+    "Salez et portez à ébullition, couvrez et laissez cuire 1 heure à feu doux jusqu'à ce que la viande soit tendre.",
+    "Saupoudrez de noix de muscade avant de servir."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande rouge",
+    "agneau",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:06Z"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "creme-caramel-a-la-vanille",
+  "title": "Crème caramel à la vanille",
+  "url": "https://www.cuisineaz.com/recettes/creme-caramel-a-la-vanille-9042.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2015/02/25/i10941-creme-caramel-a-la-vanille.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 20,
+      "unit": "",
+      "name": "morceau sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "vanille"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "caramel"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Ouvrez la gousse de vanille en 2.",
+    "Faites bouillir le lait avec la gousse de vanille.",
+    "Battez les oeufs entiers, les jaunes d'oeufs et le sucre jusqu'à l'obtention d'un mélange mousseux.",
+    "Versez le lait dedans, fouettez et enlevez la mousse.",
+    "Caramel : mettez les sucres et l'eau dans une casserole et laissez bouillir jusqu'à ce que le mélange devienne marron (couleur caramel).",
+    "Versez immédiatement dans les ramequins et enfournez pendant 20 min au bain marie."
+  ],
+  "tags": [
+    "desserts",
+    "cremes desserts",
+    "crème caramel",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.4,
+    "count": 16
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:05Z"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "tulipe-de-tiramisu-aux-poires-de-remi",
+  "title": "Tulipe de tiramisu aux poires de Rémi",
+  "url": "https://www.cuisineaz.com/recettes/tulipe-de-tiramisu-aux-poires-de-remi-8482.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 60,
+  "cookTime": 10,
+  "totalTime": 70,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/667x667/2016/03/07/i85415-tulipe-tiramisu.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "mascarpone"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 30,
+      "unit": "",
+      "name": "boudoirs"
+    },
+    {
+      "qty": 15,
+      "unit": "cl",
+      "name": "kirsch"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "poire william"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "feuille de brick"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tablette chocolat noir"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cannelle"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Pour la créme de tiramisu : (à préparer la veille) :",
+    "Séparez les jaunes des blancs des oeufs.",
+    "Battez les blancs en neige.",
+    "Incorporez les jaunes d'oeufs et le sucre jusqu'à ce que le mélange blanchisse. Incorporez le mascarpone puis les blancs et laissez au frigidaire 24 heures.",
+    "Pour les boudoirs : (à préparer la veille) :",
+    "Faites cuire à feu doux le reste de sucre, de l'eau et le kirsch. Trempez les boudoirs dans ce sirop.",
+    "Pour les feuilles de brick : (à préparer au dernier moment) :",
+    "Préchauffez votre four th.7 (200°C).",
+    "Badigonnez les feuilles de brick à l'aide d'un pinceau, de beurre et de canelle avant de les mettre dans un grand bol pour qu'elles prennent la forme de tulipe. Enfournez-les pendant 10 min.",
+    "Cassez le chocolat en morceaux.",
+    "Faites-les fondre dans un peu d'eau à feu doux.",
+    "Coupez les poires au sirop en dés. Réservez-en quelques unes.",
+    "En dernier lieu, placez la tulipe dan une assiette, insérez dans la tulipe successivement, les boudoirs, les poires au sirop et la créme de tiramisu, décorez avec quelques poires sur le dessus.",
+    "Enfin, mettez un touche de chocolat chaud autour de la tulipe."
+  ],
+  "tags": [
+    "desserts",
+    "tiramisu",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 16
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:51Z"
+}

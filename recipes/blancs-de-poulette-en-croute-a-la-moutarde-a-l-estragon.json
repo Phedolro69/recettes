@@ -1,0 +1,71 @@
+{
+  "id": "blancs-de-poulette-en-croute-a-la-moutarde-a-l-estragon",
+  "title": "Blancs de poulette en croûte à la moutarde à l'estragon",
+  "url": "https://www.cuisineaz.com/recettes/blancs-de-poulette-en-croute-a-la-moutarde-a-l-estragon-8467.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 10,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "blanc de poulet"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "chapelure"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "moutarde"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "botte estragon"
+    },
+    {
+      "qty": 3,
+      "unit": "cl",
+      "name": "huile d'arachide"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile de friture"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Pelez les pommes de terre. Taillez-les en allumettes avec une mandoline. Lavez-les et séchez-les, puis plongez-les dans le bain de friture bien chaud.",
+    "Quand elles sont croustillantes, retournez-les puis égouttez-les et réservez au chaud.",
+    "Faites chauffer l'huile d'arachide dans une poêle. Mettez-y à colorer les blancs de volaille, salez et poivrez des deux côtés. Badigeonnez le dessus de moutarde. Parsemez l'estragon ciselé et poudrez de chapelure. Passez 3 min",
+    "Sous le gril du four.",
+    "Servez avec les pommes pailles."
+  ],
+  "tags": [
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:57Z"
+}

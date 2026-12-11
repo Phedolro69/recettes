@@ -1,0 +1,78 @@
+{
+  "id": "creme-de-chou-fleur",
+  "title": "Crème de chou - fleur",
+  "url": "https://www.cuisineaz.com/recettes/creme-de-chou-fleur-505.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/667x667/2016/07/13/i82475-creme-chou-fleur.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "chou-fleur"
+    },
+    {
+      "qty": 40,
+      "unit": "",
+      "name": "lait"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 100,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "gouda"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "paprika"
+    },
+    {
+      "qty": 0,
+      "unit": "",
+      "name": "bouquet cerfeuil"
+    },
+    {
+      "qty": 0,
+      "unit": "c. à café",
+      "name": "graine de cumin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites bouillir le lait et la créme avec les graines de cumin.",
+    "Lavez le chou fleur, séparez-le en petits bouquets et ajoutez-les. Laissez cuire 20 min.",
+    "Coupez le beurre en petits morceaux et le gouda en copeaux.",
+    "Passez au moulin les légumes, remettez sur feu doux, salez , poivrez, ajoutez le beurre et le gouda.",
+    "Servez saupoudré de paprika et de pluches de cerfeuil."
+  ],
+  "tags": [
+    "crème de chou fleur",
+    "entrées",
+    "veloutés",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:43Z"
+}

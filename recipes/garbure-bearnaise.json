@@ -1,0 +1,81 @@
+{
+  "id": "garbure-bearnaise",
+  "title": "Garbure béarnaise",
+  "url": "https://www.cuisineaz.com/recettes/garbure-bearnaise-963.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 195,
+  "totalTime": 220,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "quartier confit de canard"
+    },
+    {
+      "qty": 250,
+      "unit": "c. à soupe",
+      "name": "haricots secs"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "poitrine fumée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "chou vert"
+    },
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "morceau pain de campagne"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites tremper les haricots dans une casserole d'eau froide.",
+    "Effeuillez le chou, enlevez les plus grosses côtes, coupez les feuilles en fines laniéres et plongez-les 10 min à l'eau bouillante, égouttez.",
+    "Faites blanchir 5 min à l'eau bouillante la poitrine fumée, égouttez-la et coupez-la en 6 morceaux.",
+    "Épluchez les pommes de terre et l'ail, coupez les pommes de terre en morceaux.",
+    "Enduisez le fond d'un grand faitout avec 1 c. de graisse de confit. Déposez le chou, les pommes de terre, l'ail, le lard de poitrine, le bouquet garni, quelques grains de poivre. Versez 3 l d'eau et amenez à ébullition. Laissez cuire doucement 2 heures.",
+    "Quand la soupe a cuit 30 min, mettez les haricots dans une casserole d'eau froide et faites cuire 1 h 30, salez en fin de cuisson.",
+    "Égouttez les haricots et ajoutez-les dans le faitout ainsi que le confit, salez peu et laissez cuire 1 heure.",
+    "Coupez le pain en tranches minces et mettez-le dans une soupiére, arrosez avec le bouillon, présentez ensuite la viande et légumes."
+  ],
+  "tags": [
+    "garbure béarnaise",
+    "plats traditionnels",
+    "pot au feu",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 16
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:13Z"
+}

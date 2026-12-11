@@ -1,0 +1,71 @@
+{
+  "id": "zuppa-del-pavese",
+  "title": "Zuppa del pavese",
+  "url": "https://www.cuisineaz.com/recettes/zuppa-del-pavese-8475.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 16,
+      "unit": "",
+      "name": "tranche pain"
+    },
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "parmesan râpé"
+    },
+    {
+      "qty": 1,
+      "unit": "dl",
+      "name": "bouillon de viande"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "muscade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cannelle"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Faites chauffer le bouillon de viande.",
+    "Dans un poêle, faites fondre le beurre et mettez-y les tranches de pain, faites-les dorer (le pain doit rester moelleux à l'intérieur).",
+    "Dans chaque assiette creuse, mettez quelques tranches de pain, cassez dessus deux oeufs (en essayant de les garder entiers), mettez une bonne cuillérée de parmesan et enfin versez le bouillon bien chaud.",
+    "On peut poivrez, ajoutez de la noix muscade ou même de la cannelle."
+  ],
+  "tags": [
+    "zuppa del pavese",
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:53Z"
+}

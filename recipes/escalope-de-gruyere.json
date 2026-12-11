@@ -1,0 +1,56 @@
+{
+  "id": "escalope-de-gruyere",
+  "title": "Escalope de gruyère",
+  "url": "https://www.cuisineaz.com/recettes/escalope-de-gruyere-9158.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 4,
+  "totalTime": 14,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1003x1003/2023/05/31/i194134-escalope-de-gruyere.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche gruyère"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "chapelure"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pot sauce tomate"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    }
+  ],
+  "steps": [
+    "Battez les oeufs.",
+    "Passez les tranches de gruyére dans l'oeuf battu puis dans la chapelure.",
+    "Faites dorer 2 min de chaque côté dans une poêle avec du beurre.",
+    "Versez la sauce tomates sur les escalopes, (par ex. sauce tomates au basilic) et servez immédiatement avec une salade verte."
+  ],
+  "tags": [
+    "escalope de gruyère",
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:44Z"
+}

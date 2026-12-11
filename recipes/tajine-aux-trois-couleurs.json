@@ -1,0 +1,85 @@
+{
+  "id": "tajine-aux-trois-couleurs",
+  "title": "Tajine aux trois couleurs",
+  "url": "https://www.cuisineaz.com/recettes/tajine-aux-trois-couleurs-9018.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 25,
+  "totalTime": 55,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "botte épinard"
+    },
+    {
+      "qty": 150,
+      "unit": "",
+      "name": "c fromage blanc"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet persil"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "viande hachée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Hachez l'oignon, l'ail et le persil.",
+    "Préparez la farce : faites revenir la viande hachée dans l'huile, avec l'oignon, l'ail, du sel et du poivre.",
+    "Laissez refroidir.",
+    "Faites blanchir les épinards dans de l'eau bouillante pendant 3 min. Egouttez-les et hachez-les. Partagez la farce en 3 parties : pour la premiére partie, ajoutez 3 oeufs et les épinards.",
+    "Pour la deuxiéme partie, ajoutez 3 oeufs et le fromage blanc.",
+    "Pour la troisiéme partie, ajoutez 3 oeufs et le persil haché.",
+    "Huilez un plat à gratin. Etalez la couche aux épinards (premiére couche). Faites cuire 5 min au four, puis étalez la deuxiéme couche au fromage. Faites cuire également 5 min. En dernier, couvrez avec la couche au persil et faites encore cuire 5 min. Laissez tiédir et démoulez."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "tajines",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.0,
+    "count": 28
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:13Z"
+}

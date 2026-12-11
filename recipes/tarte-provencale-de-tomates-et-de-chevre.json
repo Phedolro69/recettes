@@ -1,0 +1,70 @@
+{
+  "id": "tarte-provencale-de-tomates-et-de-chevre",
+  "title": "Tarte provençale de tomates et de chèvre",
+  "url": "https://www.cuisineaz.com/recettes/tarte-provencale-de-tomates-et-de-chevre-8975.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte brisée"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "brique chèvre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "moutarde"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "basilic"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "herbes de provence"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Mettez la pâte dans un plat à tarte et piquez-la.",
+    "Badigeonnez de moutarde.",
+    "Coupez les tomates en rondelles de 1cm d'épaisseur environ et disposez-les sur la moutarde.",
+    "Coupez le chévre en rondelles et intercalez-les avec les tomates.",
+    "Saupoudrez de basilic, d'herbes de provences et versez un filet d'huile d'olives.",
+    "Enfournez pendant 30 min."
+  ],
+  "tags": [
+    "entrées",
+    "tartes salées",
+    "tartes à la tomate",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:28Z"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "charlotte-au-chocolat-glacee-a-la-mandarine",
+  "title": "Charlotte au chocolat glacée à la mandarine",
+  "url": "https://www.cuisineaz.com/recettes/charlotte-au-chocolat-glacee-a-la-mandarine-8993.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 10,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 20,
+      "unit": "",
+      "name": "biscuit à la cuillère"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "mandarine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tasse café expresso"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "rhum"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "cacao"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 30,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Pour la créme :",
+    "Cassez le chocolat en morceaux. Faites-les fondre avec l'eau.",
+    "Hors du feu, ajoutez le beurre et le cacao.",
+    "Fouettez les oeufs avec le sucre au dessus d'un bain marie.",
+    "Fouettez la créme liquide en chantilly.",
+    "Incorporez le chocolat fondu, le rhum et la créme liquide fouettée en chantilly.",
+    "Imbibez de café expresso les biscuits à la cuillére, côté plat, à l'aide d'un pinceau.",
+    "Tapissez un moule à fond amovible de biscuits à la cuillére.",
+    "Versez la créme au chocolat et mettez au frais 24 heures.",
+    "Pressez 3 mandarines.",
+    "Faites réduire le jus dans une casserole à feu moyen jusqu'à l'épaississement.",
+    "Laissez refroidir.",
+    "Démoulez la charlotte.",
+    "Glacez le dessus avec le nappage à la mandarine."
+  ],
+  "tags": [
+    "desserts",
+    "patisseries",
+    "charlotte",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:23Z"
+}

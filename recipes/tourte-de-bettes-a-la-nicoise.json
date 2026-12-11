@@ -1,0 +1,107 @@
+{
+  "id": "tourte-de-bettes-a-la-nicoise",
+  "title": "Tourte de bettes à la niçoise",
+  "url": "https://www.cuisineaz.com/recettes/tourte-de-bettes-a-la-nicoise-8570.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 40,
+  "totalTime": 70,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "feuille",
+      "name": "bette"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "figues sèches"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "macaron"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "pignon de pin"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "raisin de corinthe"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs de pâques en sucre"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "gelée de groseille"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "eau de vie"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sucre glace"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Faites macérer les raisins dans l'eau-de-vie.",
+    "Rinçez bien les feuilles de bettes",
+    "Faites-les cuire 3 min à l'eau bouillante salée. Rafraichissez, égouttez-les en les pressant bien dans vos mains.",
+    "Epongez-les avec du papier absorbant, hachez-les grossiérement.",
+    "Rapez le zeste de citron, épluchez les pommes et coupez-les en fines rondelles",
+    "Arrosez-les de jus de citron.",
+    "Coupez les figues en morceaux, emiettez le macaron et mélangez tous les éléments avec les 2 oeufs entiers.",
+    "Préchauffez le four th.6/7 (180 à 210°C).",
+    "Huilez un moule de 27 cm, étalez la moitié de la pâte, garnissez-en le moule et étalez la garniture de bettes.",
+    "Nappez de gelée de groseilles, étalez le reste de la pâte, recouvrez-en la surface et soudez les bords en les pinçant entre vos doigts mouillés.",
+    "Pratiquez une cheminée au centre de la tourte afin que la vapeur puisse s'échapper, badigeonnez de jaune d'oeuf battu avec un peu d'eau.",
+    "Enfournez et laissez cuire pendant environ 40 min.",
+    "Saupoudrez de sucre glace à la sortie du four.",
+    "Démoulez et servez tiéde ou froid."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "tourtes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:17Z"
+}

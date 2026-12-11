@@ -1,0 +1,59 @@
+{
+  "id": "gateau-au-chocolat-de-myriam",
+  "title": "Gâteau au chocolat de Myriam",
+  "url": "https://www.cuisineaz.com/recettes/gateau-au-chocolat-de-myriam-8376.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": 30,
+  "servings": 10,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "chocolat"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Cassez le chocolat en morceaux et faites-les fondre avec le beurre 3 min au micro ondes, remuez.",
+    "Incorporezr les oeufs un à un.",
+    "Ensuite, ajoutezr le sucre, remuez de facon à obtenir une pâte bien lisse.",
+    "Pour finir, incorporez la farine.",
+    "Mettez le tout dans un moule à cake et enfournez pendant 20 min."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "gateaux au chocolat",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:29Z"
+}

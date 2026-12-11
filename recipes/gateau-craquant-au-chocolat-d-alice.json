@@ -1,0 +1,65 @@
+{
+  "id": "gateau-craquant-au-chocolat-d-alice",
+  "title": "Gâteau craquant au chocolat d'Alice",
+  "url": "https://www.cuisineaz.com/recettes/gateau-craquant-au-chocolat-d-alice-8789.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 175,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 60,
+      "unit": "",
+      "name": "ration chocolat"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.5 (150°C).",
+    "Beurrez un moule à bord amovible.",
+    "Cassez le chocolat en morceaux.",
+    "Faites fondre le chocolat et le beurre à feu doux. Montez les blancs des oeufs en neige ferme, ajoutez 60 g de sucre, tout en battant.",
+    "Dans un autre bol, battez en créme, les jaunes des oeufs et le reste du sucre, ajoutez la préparation au chocolat fondu et la farine. Incorporez les blancs.",
+    "Remplissez le moule et laissez cuire 30 min. La lame du couteau doit sortir humide.",
+    "A l'aide d'un économe, râpez le chocolat restant en copeaux et décorez le gâteau."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "gateaux au chocolat",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:58Z"
+}

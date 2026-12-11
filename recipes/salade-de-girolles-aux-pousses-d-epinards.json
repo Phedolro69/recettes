@@ -1,0 +1,88 @@
+{
+  "id": "salade-de-girolles-aux-pousses-d-epinards",
+  "title": "Salade de girolles aux pousses d'épinards",
+  "url": "https://www.cuisineaz.com/recettes/salade-de-girolles-aux-pousses-d-epinards-8495.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i9849-photo-de-salade-de-girolles-epinards.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "girolle"
+    },
+    {
+      "qty": 200,
+      "unit": "",
+      "name": "pousse pousse d'épinard"
+    },
+    {
+      "qty": 18,
+      "unit": "",
+      "name": "tranche coppa"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile de noix"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre balsamique"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "curry"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Nettoyez les girolles en les passant rapidement sous l’eau froide. Séchez-les délicatement, coupez les plus grosses en deux.",
+    "Pelez et hachez les échalotes. Faites chauffer l’huile dans une poêle et faites-y revenir les échalotes en remuant pendant une minute. Ajoutez les girolles, salez et poivrez. Faites cuire à feu vif jusqu’à compléte évaporation du jus de cuisson. Réservez.",
+    "Lavez, essorez et séchez les pousses d’épinard. Mettez-les dans un saladier.",
+    "Préparez la sauce en fouettant à la fourchette les deux huiles, le vinaigre, le curry, le sel et poivre. Réservez.",
+    "Faites chauffer une poêle à blanc. Saisissez-y les tranches de coppa quelques secondes.",
+    "Dans le saladier, ajoutez les champignons aux pousses d’épinards, arrosez de vinaigrette et mélangez bien. Répartissez dans des assiettes, ajoutez les tranches de coppa et servez aussitôt."
+  ],
+  "tags": [
+    "plats",
+    "salades",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.1,
+    "count": 23
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:41Z"
+}

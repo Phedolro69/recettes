@@ -1,0 +1,118 @@
+{
+  "id": "bar-roti-sauce-vierge-et-gnocchis-a-la-brousse-de-brebis",
+  "title": "Bar rôti sauce vierge et gnocchis à la brousse de brebis",
+  "url": "https://www.cuisineaz.com/recettes/bar-roti-sauce-vierge-et-gnocchis-a-la-brousse-de-brebis-9315.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pavé pavé"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "mesclun"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l sel poivre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sauce"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "olives noires dénoyautée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "basilic"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet vinaigre balsamique"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "huile d'olive extra vierge"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "gnocchi"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "brousse de brebis"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "estragon ciselé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Mondez et coupez les tomates en dés, détaillez la courgette en cubes, hachez finement l'échalote, coupez les olives en 2 et mélangez le tout. Arrosez de vinaigre balsamique et d’huile d’olive. Mélangez bien et réservez au frais.",
+    "Faites cuire les gnocchis à l’eau bouillante avec un filet d’huile d’olive. Egouttez-les puis hors du feu, ajoutez la brousse de brebis et l’estragon ciselé. Assaisonnez et réservez.",
+    "Salez et poivrez les pavés de bar. Faites-les cuire à la poêle dans un filet d’huile d’olive.",
+    "Présentez la sauce vierge surmontée du pavé de bar et garnissez joliment des gnocchis et du mesclun.",
+    "Décorez du reste de sauce."
+  ],
+  "tags": [
+    "plats",
+    "pommes de terre",
+    "gnocchis",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:20Z"
+}

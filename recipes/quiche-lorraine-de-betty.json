@@ -1,0 +1,60 @@
+{
+  "id": "quiche-lorraine-de-betty",
+  "title": "Quiche lorraine de Betty",
+  "url": "https://www.cuisineaz.com/recettes/quiche-lorraine-de-betty-9134.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte lardons fumés"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "sachet gruyère râpé"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Etalez la pâte feuilletée dans un moule à tarte.",
+    "Dans un saladier, mettez les oeufs entiers, la créme fraîche et mélangez le tout.",
+    "Ensuite, introduisez soit les dés de jambon, soit les lardons et mélangez à nouveau.",
+    "Versez la préparation sur la pâte feuilletée et parsemenez de gruyére.",
+    "Enfournez pendant 20 min."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "quiches",
+    "quiches lorraines",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:54Z"
+}

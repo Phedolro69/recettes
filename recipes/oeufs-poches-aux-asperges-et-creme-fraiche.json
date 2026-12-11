@@ -1,0 +1,53 @@
+{
+  "id": "oeufs-poches-aux-asperges-et-creme-fraiche",
+  "title": "Oeufs pochés aux asperges et crème fraîche",
+  "url": "https://www.cuisineaz.com/recettes/oeufs-poches-aux-asperges-et-creme-fraiche-8705.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "œuf entier"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "bocal / bocaux asperge"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à th.6 (180°C).",
+    "Coupez les asperges en dés et disposez-les dans 6 ramequins allant au four, ajoutez un filet d'huile d'olive par dessus.",
+    "Cassez 1 oeuf par ramequin et enfournez plus ou moin 10 min.",
+    "Avant de servir, versez un peu de créme fraîche non chauffée sur chaque ramequin.",
+    "Bon appétit !"
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "oeufs",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:29Z"
+}

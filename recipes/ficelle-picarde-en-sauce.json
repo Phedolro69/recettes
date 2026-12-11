@@ -1,0 +1,82 @@
+{
+  "id": "ficelle-picarde-en-sauce",
+  "title": "Ficelle picarde en sauce",
+  "url": "https://www.cuisineaz.com/recettes/ficelle-picarde-en-sauce-8880.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche jambon découenné"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "champignon de paris"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "morceau beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petite brique de crème fraîche"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "fécule"
+    }
+  ],
+  "steps": [
+    "Coupez finement les champignons et les échalotes et mettez-les dans une poêle avec une noix de beurre.",
+    "Remuez bien jusqu'à ce que cela forme une pâte homogéne et réservez.",
+    "Préchauffez le four th.7/8 (220°C).",
+    "Préparez la sauce :",
+    "Dans une casserole, mettez du beurre et de la fécule, incorporez doucement le lait et laissez épaissir, ajoutez ensuite la créme fraîche, remuez bien le tout.",
+    "Préparez la pâte à crêpes :",
+    "Mélangez la farine, l'oeuf et incorporez le lait doucement. Faites les crêpes.",
+    "Prenez 4 crêpes et mettez au milieu une tranche de jambon ainsi que la purée de champignons et roulez le tout. Disposez-les dans un plat allant au four et arrosez de la sauce créme.",
+    "Enfournez pendant 10 min jusqu'à ce que les crêpes soient bien dorées.",
+    "Vous pouvez ajoutez du gruyére rapé sur le dessus."
+  ],
+  "tags": [
+    "plats",
+    "galette",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:14Z"
+}

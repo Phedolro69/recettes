@@ -1,0 +1,71 @@
+{
+  "id": "riz-saute-de-constance",
+  "title": "Riz sauté de Constance",
+  "url": "https://www.cuisineaz.com/recettes/riz-saute-de-constance-9062.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 15,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "verre riz"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c reste de viande"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu soja"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "nuoc mâm"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sauce de soja"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu huile"
+    }
+  ],
+  "steps": [
+    "Faites cuire doucement le riz : même quantité d'eau que de riz : il est cuit quand l'eau est entiérement absorbée.",
+    "Coupez l'oignon en fines lamelles et faites-les blondir dans l'huile.",
+    "Coupez les viandes en lamelles, quand l'oignon blondit, ajoutez les lamelles de viandes et faites revenir doucement.",
+    "Au dernier moment, jetez-y les germes de soja (si ils sont cuits, laissez-les 1 à 2 min, si ils sont crus, faites-les revenir jusqu'à la transparence).",
+    "Stoppez la cuisson et ajoutez le nuoc mam et la sauce soja, mélangez.",
+    "Ajoutez le riz cuit, mélangez.",
+    "Goûtez et modifiez l'assaisonnement si besoin.",
+    "Nota : le nuoc mam remplace le sel."
+  ],
+  "tags": [
+    "riz sauté de constance",
+    "plats",
+    "riz",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:56Z"
+}

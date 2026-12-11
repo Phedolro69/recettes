@@ -1,0 +1,75 @@
+{
+  "id": "truites-a-l-ardennaise",
+  "title": "Truites à l'ardennaise",
+  "url": "https://www.cuisineaz.com/recettes/truites-a-l-ardennaise-8660.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "g",
+      "name": "truite"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tranche jambon d'ardennes"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tranche pain de mie"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "persil hâché"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Emiettez grossiérement le pain de mie, détaillez les tranches de jambon en petits dés. Faites dorer le tout dans une poêle avec 20 g de beurre bien chaud. Réservez.",
+    "Lavez et essuyez les truites, salez et poivrez l'intérieur. Passez-les dans la farine. Dans une ou deux grandes poêles faites dorer les truites dans le reste du beurre bien mousseux 4 à 5 min sur les deux faces selon épaisseur.",
+    "Il faut cuire toutes les truites en même temps.",
+    "Réservez les truites au chaud et déglacez leur poêle avec la créme, grattez bien les sucs de cuisson, salez et poivrez. Ajoutez 1 c. à soupe de persil haché. Portez à ébullition et laissez réduire 1 à 2 min.",
+    "Disposez les truites sur les assiettes, répartissez la garniture, nappez de sauce et poudrez de persil haché. Accompagnez de pommes de terre dorées bien chaudes."
+  ],
+  "tags": [
+    "truites à l'ardennaise",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:48Z"
+}

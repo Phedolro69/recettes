@@ -1,0 +1,58 @@
+{
+  "id": "la-soupe-kiri",
+  "title": "La soupe Kiri",
+  "url": "https://www.cuisineaz.com/recettes/la-soupe-kiri-8639.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": 40,
+  "servings": 1,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "triangle de vache qui rit"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu lait"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Otez le papier de la vache qui rit.",
+    "Epluchez et lavez la courgette et la pomme de terre.",
+    "Jetez le tout dans une marmite et faites cuire 30 min.",
+    "Ajoutez du lait selon votre envie, salez, poivrez et dégustez !"
+  ],
+  "tags": [
+    "la soupe kiri",
+    "entrées",
+    "soupes",
+    "recette la soupe kiri",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:53Z"
+}

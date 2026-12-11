@@ -1,0 +1,84 @@
+{
+  "id": "tartines-mediterraneennes-au-thon",
+  "title": "Tartines méditerranéennes au thon",
+  "url": "https://www.cuisineaz.com/recettes/tartines-mediterraneennes-au-thon-581.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche pain de campagne"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "poivron"
+    },
+    {
+      "qty": 50,
+      "unit": "",
+      "name": "câpre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "thon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oeufs durs"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "harissa"
+    },
+    {
+      "qty": 1,
+      "unit": "dl",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Pelez, épépinez et concassez les tomates et les poivrons.",
+    "Ajoutez les câpres, mélangez et réservez.",
+    "Faites une vinaigrette avec l'harissa, le sel et l'eau.",
+    "Coupez le pain en tranches et faites-les tremper dans la sauce quelques secondes.",
+    "Retirez le pain et disposez sur chaque tranche la préparation de tomates.",
+    "Servez les tranches de pain garnies de thon émietté et de rondelles d'œufs durs."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "thon",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:17Z"
+}

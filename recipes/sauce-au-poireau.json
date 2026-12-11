@@ -1,0 +1,45 @@
+{
+  "id": "sauce-au-poireau",
+  "title": "Sauce au poireau",
+  "url": "https://www.cuisineaz.com/recettes/sauce-au-poireau-9249.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": 5,
+  "servings": 10,
+  "image": "https://img.cuisineaz.com/1126x1126/2016/04/28/i97445-sauce-aux-poireaux.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poireau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gruyère"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot mayonnaise"
+    }
+  ],
+  "steps": [
+    "Coupez le poireau en petit morceaux, mélangez à la mayonnaise puis ajoutez du gruyére et placez au frigo pendant 12 heures.",
+    "Faites griller des toasts, accompagnez de la sauce et bonne dégustation !"
+  ],
+  "tags": [
+    "sauce au poireau",
+    "bases",
+    "sauces",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:59Z"
+}

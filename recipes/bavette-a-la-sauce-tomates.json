@@ -1,0 +1,67 @@
+{
+  "id": "bavette-a-la-sauce-tomates",
+  "title": "Bavette à la sauce tomates",
+  "url": "https://www.cuisineaz.com/recettes/bavette-a-la-sauce-tomates-8310.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/616x616/2023/06/29/i195137-bavette-a-la-sauce-tomate-jpg.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "bavette"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "vinaigre de xérès"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Salez et poivrez la bavette.",
+    "Dans une casserole d'eau bouillante, émondez les tomates et coupez-les en cubes.",
+    "Mettez l'huile dans une poêle et montez-la en température.",
+    "Faites saisir la bavette des 2 côtés puis déglacez au vinaigre.",
+    "Retirez la viande en concervant le jus.",
+    "Incorporez les cubes de tomates dans le jus de viande encore chaud, faites réduire 5 min à feu doux.",
+    "Incorporez la créme et laissez mijoter 1 min.",
+    "Remettez la viande 1 min à réchauffer dans la sauce puis servez."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande rouge",
+    "boeuf",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:52Z"
+}

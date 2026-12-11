@@ -1,0 +1,87 @@
+{
+  "id": "chou-fleur-a-la-creme-d-arlette",
+  "title": "Chou fleur à la crème d'Arlette",
+  "url": "https://www.cuisineaz.com/recettes/chou-fleur-a-la-creme-d-arlette-8395.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 35,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2015/03/05/i94521-chou-fleur-a-la-creme.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "chou-fleur"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "cumin"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "sachet parmesan râpé"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "persil hâché"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet gruyère râpé"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pot crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piment"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Coupez le chou fleur en petits bouquets, épluchez les pommes de terre, coupez-les en 4.",
+    "Faites bouillir une casserole d'eau, mettez votre chou fleur ainsi que les pommes de terre à cuire 15 à 20 min environ. Pendant ce temps, mettez la créme fraîche dans un plat à gratin.",
+    "Ecrasez les gousses d'ail et ajoutez-les, soupoudrez de parmesan, de cumin, de sel, de poivre et de piment d'espelette.",
+    "Passez le chou fleur et les pommes de terre dans une passoire et ajoutez-les au mélange, parsemez de gruyére râpé et enfournez pendant 15 min jusqu'à ce que le gratin soit doré. Parsemez de persil haché et dégustez."
+  ],
+  "tags": [
+    "plats",
+    "pommes de terre",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:22Z"
+}

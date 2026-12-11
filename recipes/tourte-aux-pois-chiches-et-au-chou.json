@@ -1,0 +1,90 @@
+{
+  "id": "tourte-aux-pois-chiches-et-au-chou",
+  "title": "Tourte aux pois chiches et au chou",
+  "url": "https://www.cuisineaz.com/recettes/tourte-aux-pois-chiches-et-au-chou-1777.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 55,
+  "totalTime": 85,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "",
+      "name": "pousse pois chiches"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "chou frisé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "cumin"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "curcuma"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "lait"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7/8 (220°C).",
+    "Otez les feuilles abîmées du chou, coupez-le en 4 et retirez la grosse côte.",
+    "Faites-le blanchir 5 min dans une casserole d'eau bouillante puis égouttez-le.",
+    "Coupez-le en laniéres. Emincez l'ail et l'oignon.",
+    "Faites chauffer l'huile dans une sauteuse, ajoutez le chou,l'ail et l'oignon et les pousses de pois chiches.",
+    "Faites-les revenir 10 min à feu vif.",
+    "Salez, poivrez, ajoutez le curcuma et le cumin.",
+    "Etalez la pâte pour former 2 cercles.",
+    "Garnissez le moule avec le 1er cercle, ajoutez les légumes puis recouvrez avec le 2éme cercle.",
+    "Pincez les bords avec un peu d'eau pour les souder.",
+    "Mélangez le jaune avec le lait et badigeonnez le dessus de la tourte avec ce mélange.",
+    "Enfournez pendant 45 min."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "tourtes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:06Z"
+}

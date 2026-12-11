@@ -1,0 +1,78 @@
+{
+  "id": "brownies-de-florent",
+  "title": "Brownies de Florent",
+  "url": "https://www.cuisineaz.com/recettes/brownies-de-florent-8525.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat amer"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "cerneaux de noix"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "beurre demi-sel ramolli"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée cannelle"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "levure"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Cassez le chocolat en morceaux.",
+    "Hachez les cerneaux de noix (réservez-en quelques uns pour la décoration).",
+    "Faites fondre le chocolat au bain-marie.",
+    "Travaillez le beurre ramolli avec le sucre, la cannelle et une pincée de sel, au batteur jusqu’à ce que le mélange blanchisse.",
+    "Incorporez les oeufs les uns aprés les autres et continuez de battre pendant 3 min à grande vitesse pour que le mélange mousse.",
+    "A l’aide de la spatule, mélangez-y la farine et la levure puis ajoutez le chocolat fondu et les noix hachées.",
+    "Versez la pâte dans un moule beurré et fariné. Enfournez pendant 20 min.",
+    "Démoulez, laissez refroidir puis coupez en parts et décorez avec des cerneaux de noix."
+  ],
+  "tags": [
+    "brownies de florent",
+    "desserts",
+    "gâteaux",
+    "brownies",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:35Z"
+}

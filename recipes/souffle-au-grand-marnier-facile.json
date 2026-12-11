@@ -1,0 +1,65 @@
+{
+  "id": "souffle-au-grand-marnier-facile",
+  "title": "Soufflé au grand marnier facile",
+  "url": "https://www.cuisineaz.com/recettes/souffle-au-grand-marnier-facile-9271.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 10,
+  "totalTime": 35,
+  "servings": 3,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "blanc d'œuf"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "orange"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "grand marnier"
+    },
+    {
+      "qty": 1,
+      "unit": "cl",
+      "name": "sirop de grenadine"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (220°C).",
+    "Beurrez et sucrez des moules individuels.",
+    "Brossez l'orange sous l'eau tiéde et rapez finement 1 zeste.",
+    "Faites blanchir les jaunes d'oeufs avec 2 c. à soupe de sucre.",
+    "Montez les blancs en neige avec le reste de sucre. Incorporez le zeste et les blancs avec les jaunes en faisant attention de ne pas faire retomber les blancs.",
+    "Ajoutez le grand marnier et le sirop de grenadine. Moulez l'appareil dans les moules préparés.",
+    "Enfournez pendant 10 min."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "souffles sales",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:46Z"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "quiche-lorraine-de-thierry",
+  "title": "Quiche lorraine de Thierry",
+  "url": "https://www.cuisineaz.com/recettes/quiche-lorraine-de-thierry-9086.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 40,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "emmental"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "lardons"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "muscade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Beurrez un moule rond de 24 cm.",
+    "Déroulez la pâte et piquez-la avec une fourchette plusieurs fois.",
+    "Battez les oeufs, salez, poivrez et ajoutez de la muscade",
+    "Versez dans le moule et répartissez le fromage râpé et les lardons.",
+    "Enfournez pendant 40 min."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "quiches",
+    "quiches lorraines",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:44Z"
+}

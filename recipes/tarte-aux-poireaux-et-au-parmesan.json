@@ -1,0 +1,68 @@
+{
+  "id": "tarte-aux-poireaux-et-au-parmesan",
+  "title": "Tarte aux poireaux et au parmesan",
+  "url": "https://www.cuisineaz.com/recettes/tarte-aux-poireaux-et-au-parmesan-8648.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 15,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/667x667/2013/12/20/i107448-tarte-aux-poireaux-a-la-creme-fraiche.jpeg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "poireau"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "lardons"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "parmesan"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "verre lait"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    }
+  ],
+  "steps": [
+    "Lavez et coupez les poireaux en rondelles (1 cm de largeur environ).",
+    "Dans une poêle, faites chauffer l'huile et faites revenir les poireaux à couvert pendant 15 min environ. Salez légérement.",
+    "Pendant ce temps, battez les oeufs puis ajoutez 1 c. à soupe de créme fraîche et le lait.",
+    "Salez et poivrez. Faites revenir les lardons légérement, sans matiére grasse.",
+    "Sur une pâte brisée, déposez les poireaux puis les lardons et enfin le mélange oeufs /créme fraîche.",
+    "Saupoudrez de parmesan et passez au four th.6 (180°C) pendant 15 min."
+  ],
+  "tags": [
+    "entrées",
+    "tartes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:36Z"
+}

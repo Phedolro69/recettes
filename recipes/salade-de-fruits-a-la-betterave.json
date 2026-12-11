@@ -1,0 +1,56 @@
+{
+  "id": "salade-de-fruits-a-la-betterave",
+  "title": "Salade de fruits à la betterave",
+  "url": "https://www.cuisineaz.com/recettes/salade-de-fruits-a-la-betterave-9027.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/667x667/2016/04/17/i79658-salade-de-fruits-a-la-betterave.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "betterave cuite"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "banane"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "grenade"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "orange"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sucre"
+    }
+  ],
+  "steps": [
+    "Râpez les betteraves et coupez-les, ainsi que les bananes, en petits dés.",
+    "Dans un saladier, versez les dés de betteraves, les dés de bananes, ajoutez les grains de grenade, sucrez et ajoutez le jus des oranges.",
+    "Mélangez et réservez au frais pendant 30 min.",
+    "Servez dans des ramequins."
+  ],
+  "tags": [
+    "plats",
+    "salades",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:10Z"
+}

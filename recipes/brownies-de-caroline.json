@@ -1,0 +1,77 @@
+{
+  "id": "brownies-de-caroline",
+  "title": "Brownies de Caroline",
+  "url": "https://www.cuisineaz.com/recettes/brownies-de-caroline-8526.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "chocolat"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "noix"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "maïzena"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Cassez le chocolat en morceaux.",
+    "Faites fondre le chocolat et le beurre au bain-marie.",
+    "Mélangez la maïzena, la farine et la levure chimique.",
+    "Mélangez les oeufs entiers avec le sucre jusqu'à ce que la préparation blanchisse.",
+    "Mélangez la préparation beurre/chocolat avec la farine, la levure chimique et la maïzena puis rajoutez le mélange oeufs/sucre.",
+    "Hachez grossiérement les noix. Lorsque le mélange est bien homogéne, rajoutez les noix",
+    "Mettez le tout dans un plat beurré et enfournez pendant 12 à 15 min."
+  ],
+  "tags": [
+    "brownies de caroline",
+    "desserts",
+    "gâteaux",
+    "brownies",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:34Z"
+}

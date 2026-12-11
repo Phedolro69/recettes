@@ -1,0 +1,68 @@
+{
+  "id": "oeufs-au-bacon",
+  "title": "Oeufs au bacon",
+  "url": "https://www.cuisineaz.com/recettes/oeufs-au-bacon-8597.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 5,
+  "totalTime": 15,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/1200x1200/2013/12/20/i1375-oeufs-au-bacon.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "tranche bacon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "chorizo"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "morceau comté"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "champignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "salade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    }
+  ],
+  "steps": [
+    "Lavez la salade et disposez-la dans les assiettes. Arrosez-la d'huile d'olive ou de vinaigrette. En parallèle, faites cuire les oeufs mollets dans une casserole d'eau bouillante, 6 min à la reprise de l'ébullition.",
+    "Dans une poêle, faites revenir les tranches de bacon et des morceaux de chorizo. Ajoutez les champignons émincés et laissez cuire. Ajoutez en dernier de petits morceaux de comté.",
+    "Dès que le fromage a légèrement fondu, disposez le tout sur la salade. Ajoutez deux oeufs mollets écalés et coupés en tranches par assiette. Servez."
+  ],
+  "tags": [
+    "oeufs au bacon",
+    "entrées",
+    "entrées chaudes",
+    "oeufs",
+    "recette oeufs au bacon",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 17
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:09Z"
+}

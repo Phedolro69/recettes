@@ -1,0 +1,74 @@
+{
+  "id": "soupe-de-melons",
+  "title": "Soupe de melons",
+  "url": "https://www.cuisineaz.com/recettes/soupe-de-melons-619.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": null,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i12577-photo-de-soupe-de-melon.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tranche jambon de parme"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "melon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tranche pastèque"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "olive noire"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "cognac"
+    },
+    {
+      "qty": 0,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Réservez 4 assiettes creuses au congélateur pour qu'elles soient bien froides.",
+    "Pendant ce temps, coupez les melons en deux, épépinez-les et évidez-les en petites boules à l'aide d'une cuillére parisienne.",
+    "Dans une jatte, mettez les boules de pulpe avec le cognac et 3 ou 4 tours de moulin à poivre.",
+    "Couvrez la jatte et gardez au frais.",
+    "Epépinez la tranche de pastéque, coupez-la en petits morceaux.",
+    "Mettez la chair dans un grand bol avec le jus de citron et placez au réfrigérateur.",
+    "Dans la jatte, mélangez les boules de melons, les petits morceaux de pastéques, les olives noires et les jus de macération.",
+    "Coupez le jambon de parme en laniéres.",
+    "Sortez les assiettes du congélateur, versez-y la préparation et décorez avec les laniéres de jambon.",
+    "Servez bien frais."
+  ],
+  "tags": [
+    "soupe de melons",
+    "entrées",
+    "soupes",
+    "recette soupe de melons",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:38Z"
+}

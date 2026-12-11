@@ -1,0 +1,60 @@
+{
+  "id": "brownies-au-chocolat-de-caroline",
+  "title": "Brownies au chocolat de Caroline",
+  "url": "https://www.cuisineaz.com/recettes/brownies-au-chocolat-de-caroline-8530.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/566x566/2013/12/20/i15568-brownies-au-chocolat-de-caroline.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine tamisée"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre roux"
+    },
+    {
+      "qty": 230,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    }
+  ],
+  "steps": [
+    "Avec un grand couteau, et en prenant appui sur une planche, hachez grossièrement le chocolat.",
+    "Mettez-le dans une petite casserole que vous déposerez sur un bain-marie non bouillant, pour le faire fondre doucement.",
+    "Découpez le beurre en dés. Quand le chocolat est fondu, retirez la casserole du feu, puis ajoutez le beurre et le sucre roux.",
+    "Remuez bien pour obtenir une préparation très lisse. Mettez-y les oeufs entiers un à un en fouettant énergiquement la préparation. Additionnez la farine à la préparation en mélangeant toujours très énergiquement.",
+    "Préchauffez le four th.5 (150°). Beurrez un moule rectangulaire de 30 x 25 cm.",
+    "Versez la pâte et enfournez pendant 25 min.",
+    "Laissez refroidir, puis découpez les brownies en carrés. Présentez-les dans des caissettes en papier plissé."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "brownies",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 19
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:32Z"
+}

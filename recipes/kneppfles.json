@@ -1,0 +1,48 @@
+{
+  "id": "kneppfles",
+  "title": "Kneppfles",
+  "url": "https://www.cuisineaz.com/recettes/kneppfles-8416.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 5,
+  "totalTime": 20,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 200,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Portez à ébullition l'eau et salez.",
+    "Cassez les oeufs dans un bol, battez-les avec un fouet ou une fourchette. Rajoutez la farine puis mélangez à nouveau.",
+    "Rajoutez de l'eau (environ 1/2 verre) et mélangez.",
+    "Vous devez obtenir une pâte plus ferme que la pâte à crêpes. Si le résultat obtenu est trop liquide, rajoutez de la farine.",
+    "Placez la pâte obtenue dans un moulin à Kneppfles (sorte de passoire avec des trous ronds) puis moulinez au-dessus de l'eau bouillante, les Kneppfles se formeront dans l'eau. Laissez-les gonfler et laissez-les remonter à la surface (5 min environ), ils sont prêts à être dégustés."
+  ],
+  "tags": [
+    "kneppfles",
+    "plats",
+    "recette kneppfles",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:15Z"
+}

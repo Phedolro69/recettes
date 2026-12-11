@@ -1,0 +1,99 @@
+{
+  "id": "poelee-de-boeuf-aux-legumes",
+  "title": "Poêlée de boeuf aux légumes",
+  "url": "https://www.cuisineaz.com/recettes/poelee-de-boeuf-aux-legumes-1163.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 60,
+  "totalTime": 90,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i14556-photo-de-poelee-de-boeuf-aux-legumes.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "steak"
+    },
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "poivron rouge"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "poireau"
+    },
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "potiron"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "coriandre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "cardamome"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "lait concentré sucré"
+    },
+    {
+      "qty": 30,
+      "unit": "cl",
+      "name": "bouillon de bœuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet ciboulette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Épépinez les poivrons, enlevez les membranes blanches, coupez en laniéres. Faites-les fondre à la poêle avec un filet d'huile. Coupez le potiron en petits cubes.",
+    "Coupez les poireaux en tronçons, faites-les blanchir 5 min à l'eau bouillante salée. Égouttez, réservez.",
+    "Écrasez au mortier les graines de coriandre et de cardamome, ajoutez 2 c. à soupe d'huile et le jus de citron.",
+    "Coupez la viande en laniéres et laissez-la macérer 15 min dans le mélange aux épices. Égouttez, poêlez dans 2 c. à soupe d'huile chaude",
+    "Saupoudrez de farine, laissez cuire quelques minutes en remuant, ajoutez le sucre, le bouillon de boeuf, les poivrons, les poireaux, le potiron, le sel et le poivre.",
+    "Laissez mijoter 30 min. Parsemez de ciboulette ciselée pour servir."
+  ],
+  "tags": [
+    "plats",
+    "légumes",
+    "legumes poeles",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:02Z"
+}

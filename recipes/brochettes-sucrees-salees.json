@@ -1,0 +1,65 @@
+{
+  "id": "brochettes-sucrees-salees",
+  "title": "Brochettes sucrées salées",
+  "url": "https://www.cuisineaz.com/recettes/brochettes-sucrees-salees-9185.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 1,
+  "totalTime": 21,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i49894-photo-de-brochettes-sucre-sale.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "framboise fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "melon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bûche de chèvre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sucre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre du moulin"
+    }
+  ],
+  "steps": [
+    "Versez le sucre en poudre dans une casserole.",
+    "Ajoutez 10 cl d’eau et portez à ébullition. Laissez bouillir 5 min.",
+    "Plongez les framboises dans le sirop quelques secondes puis retirez-les avec une écumoire et mettez-les dans une assiette. Saupoudrez-les de sucre cristal et placez au frais.",
+    "Ouvrez le melon en deux et épépinez-les. Epluchez-le et coupez-le en petites lamelles.",
+    "Coupez le fromage en petites rondelles.",
+    "Piquez les lamelles de melon et les rondelles de fromage sur des brochettes en bois, mettez-les dans un plat et poivrez légérement.",
+    "Pisez ensuite les framboises deux par deux sur des brochettes. Mettez-les dans le plat. Servez les brochettes sucrées et salées en même temps."
+  ],
+  "tags": [
+    "plats",
+    "barbecue",
+    "brochettes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 19
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:33Z"
+}

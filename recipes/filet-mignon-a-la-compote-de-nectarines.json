@@ -1,0 +1,86 @@
+{
+  "id": "filet-mignon-a-la-compote-de-nectarines",
+  "title": "Filet mignon à la compote de nectarines",
+  "url": "https://www.cuisineaz.com/recettes/filet-mignon-a-la-compote-de-nectarines-1784.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 45,
+  "totalTime": 60,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 800,
+      "unit": "",
+      "name": "filet gousse d'ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "nectarine"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "miel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "clou de girofle"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bâton cannelle"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "anis"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée curcuma"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre brun"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Ebouillantez quelques minutes et pelez les nectarines. Dénoyautez-les et coupez la chair en morceaux pour faire une compote. Rassemblez dans une casserole à fond épais, les nectarines, le jus de citron, l'anis étoilé, le curcuma, la cannelle, les clous de girofle, 10 cl d'eau et le sucre. Faites bouillir puis baissez le feu et faites cuire à couvert 30 min, en surveillant pour ne pas laisser attacher.",
+    "Détaillez le filet mignon de porc en tranches et faites-les revenir sur chaque face dans l'huile bien chaude. Assaisonnez de sel et de poivre puis badigeonnez-les de miel. Laissez cuire 6 min à feu moyen de chaque côté.",
+    "Dressez la viande sur le plat de service chaud, entourée des nectarines en compote et servez immédiatement."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "filet mignon",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:04Z"
+}

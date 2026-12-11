@@ -1,0 +1,116 @@
+{
+  "id": "les-canapes-de-pommes-de-terre",
+  "title": "Les canapés de pommes de terre",
+  "url": "https://www.cuisineaz.com/recettes/les-canapes-de-pommes-de-terre-674.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/06/22/i130319-salade-de-pommes-de-terre-rattes-et-oeufs-de-saumon.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot foie gras"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tranche saumon fumé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tranche haddock"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot oeufs de saumon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot rillettes de maquereaux"
+    },
+    {
+      "qty": 0,
+      "unit": "",
+      "name": "fromage de chèvre frais"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "ciboulette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cornichon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cerneaux de noix"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fleur de sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre concassé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "aneth"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cerfeuil"
+    }
+  ],
+  "steps": [
+    "Choisissez des pommes de terre de belle taille et bien réguliéres, lavez-les et faites-les cuire en robe des champs.",
+    "Vérifiez la cuisson car il ne faut pas que les pommes de terre ne se cassent.",
+    "Épluchez-les et coupez-les en rondelles.",
+    "Prévoyez un ou deux canapés de chaque sorte par personne.",
+    "Tartinez des tranches de pommes de terre avec le foie gras, parsemez de quelques grains de fleur de sel et de poivre concassé.",
+    "Coupez le saumon fumé et le haddock en petits carrés garnissez d'1/4 de rondelle de citron et d'un brin d'aneth.",
+    "Tartinez les tranches de pommes de terre d'oeufs de lumps ou de saumon et parsemez de ciboulette ou de cerfeuil.",
+    "Procédez de même avec des rillettes de maquereaux, décorez de rondelles de cornichons.",
+    "Coupez le fromage de chévre en rondelles, garnissez de cerneaux de noix."
+  ],
+  "tags": [
+    "apéritif",
+    "toasts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:32Z"
+}

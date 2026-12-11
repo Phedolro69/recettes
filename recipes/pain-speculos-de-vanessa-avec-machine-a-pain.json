@@ -1,0 +1,73 @@
+{
+  "id": "pain-speculos-de-vanessa-avec-machine-a-pain",
+  "title": "Pain spéculos de Vanessa (avec machine à pain)",
+  "url": "https://www.cuisineaz.com/recettes/pain-speculos-de-vanessa-avec-machine-a-pain-8704.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 650,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "spéculoos"
+    },
+    {
+      "qty": 200,
+      "unit": "ml",
+      "name": "lait tiède"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "beurre mou"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf entier"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c. à thé cannelle"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sucre cristal"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c. à thé sel"
+    }
+  ],
+  "steps": [
+    "Dans votre machine à pain, mettez la farine, le sel et le sucre.",
+    "Dans le lait tiéde, mettez les speculos et la cannelle le temps que les biscuits ramollissent puis versez le tout sur la farine.",
+    "Ajoutez-y les oeufs battus et la matiére grasse.",
+    "Réglez votre machine pour un pain traditionnel et laissez faire !!",
+    "A déguster en famille et entre amis avec du pâté de campagne, un délice !!"
+  ],
+  "tags": [
+    "bases",
+    "bases de pâtes",
+    "pâte à pain",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:29Z"
+}

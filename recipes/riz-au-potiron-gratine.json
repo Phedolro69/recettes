@@ -1,0 +1,64 @@
+{
+  "id": "riz-au-potiron-gratine",
+  "title": "Riz au potiron gratiné",
+  "url": "https://www.cuisineaz.com/recettes/riz-au-potiron-gratine-9010.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 450,
+      "unit": "g",
+      "name": "potiron"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf entier"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "emmental râpé"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Rapez la chair du potiron à l'aide d'1 robot ou d'1 rape à main.",
+    "Dans 1 saladier, mélangez les oeufs, la créme fraîche, la chair du potiron et la moitié du fromage rapé, salez et poivrez.",
+    "Huilez 1 plat puis ajoutez-y la préparation.",
+    "Recouvrez du restant de fromage rapé.",
+    "Enfournez pendant 20 à 25 min.",
+    "Servez avec du riz."
+  ],
+  "tags": [
+    "riz au potiron gratiné",
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:18Z"
+}

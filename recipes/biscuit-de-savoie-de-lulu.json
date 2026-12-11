@@ -1,0 +1,69 @@
+{
+  "id": "biscuit-de-savoie-de-lulu",
+  "title": "Biscuit de Savoie de Lulu",
+  "url": "https://www.cuisineaz.com/recettes/biscuit-de-savoie-de-lulu-8370.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 40,
+  "totalTime": 65,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "sucre cristal"
+    }
+  ],
+  "steps": [
+    "Séparez les blancs des jaunes et disposez-les dans 2 terrines différentes.",
+    "Ajoutez aux jaunes, le sucre et le sucre vanillé, fouettez au batteur électrique, jusqu'à ce que la préparation devienne blanche, lisse et crémeuse.",
+    "Incorporez la farine en pluie puis la fécule en battant avec une cuillére en bois.",
+    "Battez les blancs en neige ferme et incorporez-les au reste.",
+    "Préchauffez le four th.6 (180°C). Beurrez un moule à brioche, parsemez-le de sucre cristallisé.",
+    "Versez la pâte dans le moule, enfournez pendant 40 min environ.",
+    "Au bout de ce temps, vérifiezr la cuisson avec un couteau et prolongez si nécessaire de 5 en 5 min."
+  ],
+  "tags": [
+    "petit déjeuner & goûter",
+    "biscuits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:31Z"
+}

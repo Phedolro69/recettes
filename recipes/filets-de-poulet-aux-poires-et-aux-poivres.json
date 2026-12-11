@@ -1,0 +1,54 @@
+{
+  "id": "filets-de-poulet-aux-poires-et-aux-poivres",
+  "title": "Filets de poulet aux poires et aux poivres",
+  "url": "https://www.cuisineaz.com/recettes/filets-de-poulet-aux-poires-et-aux-poivres-8623.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/03/23/i123626-filets-de-poulet-aux-poires-et-aux-poivres.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 800,
+      "unit": "",
+      "name": "filets filet de poulet"
+    },
+    {
+      "qty": 800,
+      "unit": "",
+      "name": "boîte poire"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "boursin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez grossiérement les filets de poulet en morceaux et faites-les revenir dans une casserole avec le beurre ou l'huile, selon le goût. Dés qu'ils sont bien saisis, rajoutez le boursin ainsi que le pot de boursin cuisine et mélangez. Ajoutez les demi-poires ainsi que le jus de la boîte et mélangez.",
+    "Laissez mijoter pendant 5 min et servez avec du riz."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:59Z"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "meli-melo-de-la-mer",
+  "title": "Méli-mélo de la mer",
+  "url": "https://www.cuisineaz.com/recettes/meli-melo-de-la-mer-741.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 90,
+  "cookTime": 90,
+  "totalTime": 180,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i1924-photo-de-meli-melo-de-la-mer.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "",
+      "name": "calamar"
+    },
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "langoustine"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "moule"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "lotte"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tête poisson"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tranche jambon serrano"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "tranche pain rassis"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "cognac"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Nettoyez les calamars : coupez les tentacules, retirez l'œil et le bec qui se trouvent à l'intérieur, ôtez la fine pellicule qui recouvre les poches ainsi que le cartillage de l'intérieur. Lavez soigneusement les tentacules et le blanc.",
+    "Grattez et lavez les moules. Coupez la lotte en tranches. Décortiquez la moitié des langoustines.",
+    "Pelez et émincez l'oignon.",
+    "Dans une marmite avec l'eau, mettez les carcasses de langoustines, les têtes et arêtes de poissons, l'oignon, le bouquet garni et du sel. Portez à ébullition, au premier bouillon, baissez le feu et laissez cuire 1 heure.",
+    "Dans une casserole à feu vif, faites ouvrir les moules. Récupérez leur jus. Ajoutez-le dans la marmite puis filtrez ce fumet.",
+    "Pelez et émincez le reste des oignons. Pelez et écrasez l'ail. Pelez, épépinez et concassez les tomates. Dans une cocotte, avec la moitié dhuile d'olive, faites revenir les oignons. Ajoutezr l'ail et les tomates, laissez mijoter à feu doux 15 min.",
+    "Coupez le jambon en laniéres et les calamars en rondelles. Poêlez, à feu vif avec l'huile restante et le jambon.",
+    "A l'aide d'une écumoire, retirez le jambon et mettez-le dans la cocotte.",
+    "Faites revenir de la même maniére les langoustines, les calamars et les tranches de lotte.",
+    "Salez et poivrez, versezr le fumet et le cognac dans la marmitte. Couvrez et laissez mijoter 20 min, ajoutez les moules en fin de cuisson.",
+    "Grillez les tranches de pain. Dans 6 assiettes à service, disposez les tranches de pain, répartissez les fruits de mer et arrosez d'un peu de bouillon.",
+    "Servezr aussitôt avec le reste du bouillon en soupiére."
+  ],
+  "tags": [
+    "méli mélo de la mer",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:28Z"
+}

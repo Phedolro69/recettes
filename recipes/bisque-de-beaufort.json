@@ -1,0 +1,108 @@
+{
+  "id": "bisque-de-beaufort",
+  "title": "Bisque de beaufort",
+  "url": "https://www.cuisineaz.com/recettes/bisque-de-beaufort-8449.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 25,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "pétoncle frais lavé"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "crevette"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "branche branche de céleri"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tasse bouillon de volaille"
+    },
+    {
+      "qty": 0.25,
+      "unit": "c. à café",
+      "name": "fenouil"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit oignon"
+    },
+    {
+      "qty": 250,
+      "unit": "ml",
+      "name": "confiture de lait"
+    },
+    {
+      "qty": 60,
+      "unit": "ml",
+      "name": "vin de xérès"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "persil hâché"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "paprika"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Mettez les pétoncles et crevettes dans une grande sauteuse. Arrosez de jus de citron et recouvrez d'eau. Placez une feuille de papier sulfurisé sur les fruits de mer et portez à ébullition.",
+    "Dés que le liquide commence à bouillir, retirez la sauteuse du feu. Laissez reposer les fruits de mer 1 min dans le liquide. Retirez-les de la sauteuse avec une écumoire et mettez-les de côté. Réservez le liquide de cuisson.",
+    "Faites chauffer le beurre dans une casserole à feu moyen. Ajoutez l'oignon et le céleri et faites cuire 4 min à feu doux.",
+    "Saupoudrez de farine, mélangez et laissez cuire 1 min.",
+    "Incorporez au fouet, le fumet de poisson ou le bouillon de volailles ainsi que le liquide de cuisson des fruits de mer.",
+    "Laissez cuire 8 min à feu doux.",
+    "Incorporez le lait chaud ou la créme légére chaude et laissez mijoter.",
+    "Remettez les fruits de mer dans la sauce et laissez mijoter encore 2 min à feu doux.",
+    "Ajoutez le vin et laissez mijoter 2 min, parsemez de persil et saupoudrez de paprika, servez."
+  ],
+  "tags": [
+    "bisque de beaufort",
+    "entrées",
+    "soupes",
+    "soupe de poisson",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:04Z"
+}

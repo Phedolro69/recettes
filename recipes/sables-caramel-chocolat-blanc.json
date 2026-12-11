@@ -1,0 +1,64 @@
+{
+  "id": "sables-caramel-chocolat-blanc",
+  "title": "Sablés caramel chocolat blanc",
+  "url": "https://www.cuisineaz.com/recettes/sables-caramel-chocolat-blanc-8764.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 25,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2013/12/20/i47318-sables-caramel-chocolat-blanc.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "chocolat blanc"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "caramel liquide"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "jaune d'œuf"
+    }
+  ],
+  "steps": [
+    "Préchauffez th.6 (180°C).",
+    "Mélangez la farine, le sucre, les jaunes d'oeufs et le beurre ramoli.",
+    "Ajoutez le caramel, mélangez bien pour obtenir une boule de pâte bien compacte.",
+    "Façonnez des petits sablés ronds et disposez les morceaux de chocolat blanc dessus.",
+    "Enfournez pendant 20 min en surveillant la cuisson de temps en temps : dès qu'ils commencent à dorer, vous pouvez les sortir. Laissez-les refroidir avant de déguster."
+  ],
+  "tags": [
+    "petit déjeuner & goûter",
+    "biscuits",
+    "sablés",
+    "bredele",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 30
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:10Z"
+}

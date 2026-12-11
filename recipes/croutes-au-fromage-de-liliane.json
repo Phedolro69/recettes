@@ -1,0 +1,58 @@
+{
+  "id": "croutes-au-fromage-de-liliane",
+  "title": "Croûtes au fromage de Liliane",
+  "url": "https://www.cuisineaz.com/recettes/croutes-au-fromage-de-liliane-8785.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche pain rassis"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche jambon blanc"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "lamelles gruyère"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "c vin blanc sec"
+    }
+  ],
+  "steps": [
+    "Recouvrez le fond d'une assiette de vin blanc et y ajouter l'ail pressé.",
+    "Préchauffez votre fout th.7 (210°C).",
+    "Faites tourner le pain dans le vin en y trempant la croûte, puis posez les tranches sur un plat allant au four et répartissez l'ail pressé sur la mie.",
+    "Recouvrez le pain de jambon.",
+    "Mettez les lamelles de fromage (on peut aussi y poser en plus des rondelles d'oignon).",
+    "Enfournez 10 à 15 minutes."
+  ],
+  "tags": [
+    "plats",
+    "gratins",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:59Z"
+}

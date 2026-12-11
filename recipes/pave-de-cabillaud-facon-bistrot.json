@@ -1,0 +1,101 @@
+{
+  "id": "pave-de-cabillaud-facon-bistrot",
+  "title": "Pavé de cabillaud façon bistrot",
+  "url": "https://www.cuisineaz.com/recettes/pave-de-cabillaud-facon-bistrot-956.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 50,
+  "totalTime": 65,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pavé cabillaud"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "lentille"
+    },
+    {
+      "qty": 80,
+      "unit": "",
+      "name": "tranche poitrine fumée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "clou de girofle"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 50,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "brin persil plat"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "moutarde de meaux"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Lavez les lentilles et mettez-les dans une casserole avec l'oignon piqué des clous de girofle.",
+    "Pelez et coupez les carottes en rondelles, écrasez 1 gousse d'ail avec le plat d'un couteau, ajoutez le tout aux lentilles ainsi que le bouquet garni. Salez, poivrez. Ajoutez de l'eau froide jusqu'à 5 cm au dessus du niveau des lentilles. Portez à ébullition, baissez le feu et laissez cuire 35 à 40 min à petits bouillons.",
+    "Faites fondre 30 g de beurre dans une sauteuse et faites-y frire les tranches de poitrine. Egouttez-les et réservez-les au chaud.",
+    "Assaisonnez les pavés de cabillaud puis badigeonnez-les de moutarde de Meaux. Faites-les cuire 6 min dans la sauteuse, avec la créme, à feu doux. Réservez-les au chaud.",
+    "Otez l'oignon et le bouquet garni des lentilles et égouttez-les.",
+    "Mettez-les dans la sauteuse et mélangez intimement.",
+    "Versez-les dans le plat de service tenu chaud et dressez dessus les pavés de cabillaud et la poitrine fumée.",
+    "Décorez des pluches de persil."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "cabillaud",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:58Z"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "1001-cookies",
+  "title": "1001 cookies",
+  "url": "https://www.cuisineaz.com/recettes/1001-cookies-8100.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "chocolat"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "noisette"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "levure"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Hachez le chocolat et les noisettes.",
+    "Travaillez le beurre en pommade et ajoutez le sucre.",
+    "Battez jusqu'à l'obtention d'un mélange crémeux.",
+    "Ajoutez l'oeuf et battez le tout.",
+    "Mélangez la farine, le sel et la levure.",
+    "Puis mélangez le chocolat et les noisettes.",
+    "Faites des petits dômes puis applatissez-les pour obtenir des biscuits bien ronds.",
+    "Disposez-les sur une plaque et laissez dorer au four pendant 20 min th.5 (150°C).",
+    "Laissez vos biscuits refroidir avant de les déguster."
+  ],
+  "tags": [
+    "1001 cookies",
+    "petit déjeuner & goûter",
+    "cookies",
+    "recette 1001 cookies",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 37
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:08Z"
+}

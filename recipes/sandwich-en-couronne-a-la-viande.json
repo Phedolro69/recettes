@@ -1,0 +1,82 @@
+{
+  "id": "sandwich-en-couronne-a-la-viande",
+  "title": "Sandwich en couronne à la viande",
+  "url": "https://www.cuisineaz.com/recettes/sandwich-en-couronne-a-la-viande-594.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 5,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i1559-photo-de-sandwich-en-couronne-a-la-viande.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pain rond"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche rosbif"
+    },
+    {
+      "qty": 8,
+      "unit": "feuille",
+      "name": "laitue"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sauce worcestershire"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "moutarde"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "mayonnaise"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "ketchup"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "gouttes tabasco"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "oignon blanc"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Dans un bol, mélangez la mayonnaise, le ketchup et la sauce Worcestershire, pimentez avec quelques gouttes de tabasco selon votre goût.",
+    "Préchauffez le four position gril.",
+    "Déchirez la laitue en petits morceaux, égouttez et hachez les petits oignons.",
+    "Coupez en 2 les petits pains dans le sens de l'épaisseur, faites griller sous le gril du four les faces avec la mie.",
+    "Sur 4 assiettes de service, disposez les parties inférieures des pains, tartinez la partie grillée d'un peu de moutarde. Garnissez de laitue, salez et poivrez. Assaisonnezr avec 1 c. à café de sauce puis déposez 1 tranche de viande. Ajoutez une seconde cuillére de sauce avant de répartir les oignons. Tartinez la partie grillée des chapeaux avant de les replacer."
+  ],
+  "tags": [
+    "plats",
+    "sandwich",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:34Z"
+}

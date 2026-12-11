@@ -1,0 +1,92 @@
+{
+  "id": "palette-de-porc-en-marinade",
+  "title": "Palette de porc en marinade",
+  "url": "https://www.cuisineaz.com/recettes/palette-de-porc-en-marinade-443.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 90,
+  "totalTime": 110,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i14543-photo-de-palette-de-porc-en-marinade.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c palette de porc"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "céleri"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "verre vin blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "poivre vert"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "morceau lait concentré sucré"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piment de cayenne"
+    }
+  ],
+  "steps": [
+    "Émincez la carotte, le céleri et l’oignon en rondelles, ajoutez l’ail haché, le bouquet garni, le sucre, le piment et le poivre. Mettez ces ingrédients dans un saladier et recouvrez avec le vin.",
+    "Disposez la viande dans le saladier et laissez mariner pendant 12 heures.",
+    "Sortez et égouttez la viande. Filtrez la marinade et réservez-la. Faites chauffer 2 c. à soupe d’huile dans une poêle et faites-y dorer la viande. Versez la marinade filtrée sur la viande et remuez. Laissez mijoter pendant 1 h 15. Sortez la viande. Faites réduire le jus de cuisson et servez la palette nappée de cette sauce."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 16
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:45Z"
+}

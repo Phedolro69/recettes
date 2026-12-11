@@ -1,0 +1,81 @@
+{
+  "id": "lapin-saute-a-la-creme",
+  "title": "Lapin sauté à la crème",
+  "url": "https://www.cuisineaz.com/recettes/lapin-saute-a-la-creme-9036.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 40,
+  "cookTime": 90,
+  "totalTime": 130,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2018/03/19/i138827-lapin-saute-a-la-creme.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "lapin"
+    },
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "échalote hachée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tasse crème fraîche"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "verre vin blanc sec"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "branche thym"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "feuille de laurier"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez le lapin en morceaux (jetez la tête).",
+    "Faites chauffer l'huile et le beurre dans la cocotte et faites dorer la viande sur feu vif.",
+    "Egouttez et réservez les morceaux dans un plat, au chaud.",
+    "Mettez à leur place les échalotes hachées, faites-les blondir, mouillez avec le vin blanc, salez, poivrez et remettez les morceaux de lapin avec le thym et le laurier dans la cocotte, couvrez et laissez cuire 1h15 à feu doux.",
+    "Disposez les morceaux de lapin sur un plat chaud.",
+    "Versez la créme dans le fond de cuisson, laissez cuire 3 min et arrosez-en les morceaux de lapin."
+  ],
+  "tags": [
+    "lapin sauté à la crème",
+    "plats",
+    "viandes",
+    "gibiers",
+    "lapin",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:07Z"
+}

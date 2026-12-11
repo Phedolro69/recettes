@@ -1,0 +1,64 @@
+{
+  "id": "peposo",
+  "title": "Peposo",
+  "url": "https://www.cuisineaz.com/recettes/peposo-3540.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 150,
+  "totalTime": 165,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1125x1125/2016/04/28/i31317-daube-de-joues-de-boeuf-aux-olives-vertes.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "jarret de bœuf"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "poivre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "concentré de tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre vin rouge"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.5 (150°C).",
+    "Ecrasez l'ail et mélangez tous les ingrédients dans une cocotte si possible en terre cuite.",
+    "Enfournez pendant 2 h 30.",
+    "Servez avec des pommes de terre en robe des champs."
+  ],
+  "tags": [
+    "peposo",
+    "plats",
+    "viandes",
+    "viande rouge",
+    "recette peposo",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:37Z"
+}

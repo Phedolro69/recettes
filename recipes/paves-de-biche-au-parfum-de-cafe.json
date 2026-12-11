@@ -1,0 +1,67 @@
+{
+  "id": "paves-de-biche-au-parfum-de-cafe",
+  "title": "Pavés de biche au parfum de café",
+  "url": "https://www.cuisineaz.com/recettes/paves-de-biche-au-parfum-de-cafe-9005.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": 8,
+  "totalTime": 13,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/664x664/2016/11/02/i91086-paves-de-biche-au-parfum-de-cafe.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pavé de biche"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "purée de céleri"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "espresso"
+    },
+    {
+      "qty": 0.25,
+      "unit": "c. à café",
+      "name": "café"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "poivre"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "huile de pépin de raisin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre du moulin"
+    }
+  ],
+  "steps": [
+    "Faites mariner les pavés de biche encore surgelés dans l'espresso et l'huile de pépins de raisin pendant au moins 1 heure à température ambiante.",
+    "Egouttez-les puis enrobez-les de grains de café ou de poivre mignonnette. Saisissez dans une une poêle, les pavés de biche avec l'huile de marinade. Faites cuire 6 à 8 min selon la taille et la cuisson désirée. Laissez la viande reposer sur une grille 5 min. Pendant ce temps, déglacez la poêle avec le jus de la marinade et faites réduire. Ajoutez l'ail, hors du feu, puis passez au chinoi-étamine.",
+    "Saucez chaque pavé et servez avec la purée de céleri réchauffée."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "gibiers",
+    "biche",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:19Z"
+}

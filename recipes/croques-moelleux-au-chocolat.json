@@ -1,0 +1,74 @@
+{
+  "id": "croques-moelleux-au-chocolat",
+  "title": "Croques moelleux au chocolat",
+  "url": "https://www.cuisineaz.com/recettes/croques-moelleux-au-chocolat-8920.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "tranche pain brioché"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 80,
+      "unit": "",
+      "name": "noix cerneaux de noix concassé"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "marmelade d'orange"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "orange"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Prelevez le zeste de l'orange puis coupez-le en laniéres .",
+    "Mettez-les dans une casserole avec le sucre et un verre d'eau.",
+    "Laissez confire doucement pendant 10 min puis egouttez.",
+    "Faites griller les tranches de pain brioche, tartinez-les de beurre et de marmelade d'orange.",
+    "Ajoutez les noix puis rapez le chocolat au dessus des tartines.",
+    "Décorez avec les zestes confits et servez tiéde."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "gateaux au chocolat",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:55Z"
+}

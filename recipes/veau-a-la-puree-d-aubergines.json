@@ -1,0 +1,95 @@
+{
+  "id": "veau-a-la-puree-d-aubergines",
+  "title": "Veau à la purée d'aubergines",
+  "url": "https://www.cuisineaz.com/recettes/veau-a-la-puree-d-aubergines-1437.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 140,
+  "totalTime": 155,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/06/22/i130346-veau-a-la-puree-d-aubergines.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 800,
+      "unit": "g",
+      "name": "veau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "aubergine"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "tomate"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 100,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 8,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "c vin blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "lait concentré sucré"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "basilic"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Découpez la viande en morceaux.",
+    "Émincez les échalotes et faites-les dorer. Ajoutez la viande et faites la rissoler.",
+    "Arrosez de vin et laissez mijoter 6 min.",
+    "Pelez, épépinez et concassez les tomates et incorporez-les. Saupoudrez de sucre, salez, poivrez.",
+    "Mouillez avec un peu d'eau. Laissez mijoter 2 heures.",
+    "Préchauffez le four th.6 (180°C).",
+    "Préparez la purée d'aubergines.",
+    "Faites rôtir les aubergines au four en les retournant souvent.",
+    "Quand elles sont cuites, plongez-les dans l'eau froide et pelez-les.",
+    "Faites fondre le beurre dans une petite casserole. Écrasez la pulpe d'aubergines et incorporez-la au beurre fondu.",
+    "Remuez en versant peu à peu le lait. Tapissez la purée dans un plat à four et placez la viande au milieu nappée de sa sauce. Enfournez pendant 20 min."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "veau",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:52Z"
+}

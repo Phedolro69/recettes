@@ -1,0 +1,80 @@
+{
+  "id": "foie-gras-de-canard-grille-chutney-d-abricot",
+  "title": "Foie gras de canard grillé, chutney d'abricot",
+  "url": "https://www.cuisineaz.com/recettes/foie-gras-de-canard-grille-chutney-d-abricot-8906.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 25,
+  "totalTime": 55,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/320x320/2013/12/20/i10003-photo-de-foie-gras-et-chutney-abricot.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "foie gras de canard"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "abricot"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "clou de girofle"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bâton de cannelle"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "c vinaigre blanc"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "fleur de sel"
+    },
+    {
+      "qty": 4,
+      "unit": "g",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Préparez le foie gras",
+    "Coupez le foie gras en tranches épaisses de 2,5 cm. Dénervez-le. Salez et poivrez.",
+    "Faites griller les tranches 2 à 5 min sur chaque côté puis moulez-les dans une terrine. Le temps de cuisson dépendra de la qualité du foie gras acheté. Un foie gras de très bonne qualité peut supporter un temps de cuisson assez long.",
+    "Laissez reposer 24 heures au réfrigérateur.",
+    "Préparez le chutney d’abricot",
+    "Portez à ébullition le vinaigre et le sucre pour obtenir un caramel.",
+    "Dénoyautez les abricots, coupez-les en 2 et ajoutez-les, ainsi que la cannelle et les clous de girofle.",
+    "Faites cuire à feu doux pendant 20 min.",
+    "Laissez refroidir.",
+    "Dressez",
+    "Coupez des tranches fines de terrine, servez avec le chutney."
+  ],
+  "tags": [
+    "chutney d'abricot",
+    "entrées",
+    "foie gras",
+    "chutney d'abricot",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.1,
+    "count": 28
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:01Z"
+}

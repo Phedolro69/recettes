@@ -1,0 +1,58 @@
+{
+  "id": "pralin",
+  "title": "Pralin",
+  "url": "https://www.cuisineaz.com/recettes/pralin-9089.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 15,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/357x357/2016/09/19/i20542-les-chocolats-pralines.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "sucre brun non raffiné"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "amande"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Dans une poêle à fond épais, mettez le sucre et les amandes et faites chauffer à feu moyen jusqu'à ce que le sucre se transforme en caramel.",
+    "Faites attention à ne pas le laisser brûler ! Remuez souvent pour bien enrober les amandes.",
+    "Versez ensuite sur une plaque recouverte d'une feuille de silicone. Laissez refroidir, décollez et transposez sur une planche de bois.",
+    "Avec la pointe d'un couteau, cassez en petits morceaux et déposez-les petits dans un mixeur.",
+    "Pensez à arrêter le mixeur de temps à autre, car c'est assez dur et long. L'appareil risque de chauffer et la pâte a tendance à coller aux parois. Vous obtenez une poudre fine au bout de quelques tours de robot.",
+    "Ouvrez réguliérement l'appareil pour faire retomber la pâte qui est sur les bords.",
+    "Faites également attention au couteau qui a parfois tendance à remonter car le caramel colle sur le fond et forme une couche. Mettez la pâte au frais 12 heures pour qu'elle durcisse.",
+    "Prenez des petites portions de pâte et roulez-les dans la paume de la main pour obtenir la valeur d'une bonne noisette.",
+    "Cassez le chocolat en morceaux et faites-les fondre au bain marie.",
+    "Trempez les boules de pâte dans le chocolat."
+  ],
+  "tags": [
+    "pralin",
+    "desserts",
+    "recette pralin",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:42Z"
+}

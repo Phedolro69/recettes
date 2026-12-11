@@ -1,0 +1,83 @@
+{
+  "id": "oeufs-poches-aux-poivrons",
+  "title": "Oeufs pochés aux poivrons",
+  "url": "https://www.cuisineaz.com/recettes/oeufs-poches-aux-poivrons-9100.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "poivron rouge"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "lardons"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "vinaigre"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée piment d'espelette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Découpez les oignons, les poivrons et les lardons en fines lamelles et écrasez l'ail.",
+    "Dans l'huile d'olive, faites revenir le tout.",
+    "Laissez cuire à feu doux pendant 25 min et ajoutez la créme fraîche lorque les poivrons sont cuits.",
+    "Pochez les oeufs 3 min dans l'eau bouillante additionée de vinaigre.",
+    "Servez à l'assiette : placez les oeufs et recouvrez-les de la préparation au poivrons. N'oubliez pas de saupoudrer un peu de piment d'espelette !"
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "oeufs",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:39Z"
+}

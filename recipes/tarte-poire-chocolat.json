@@ -1,0 +1,67 @@
+{
+  "id": "tarte-poire-chocolat",
+  "title": "Tarte poire-chocolat",
+  "url": "https://www.cuisineaz.com/recettes/tarte-poire-chocolat-9215.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 35,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1024x1024/2025/05/16/i204933-tarte-poire-chocolat.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "boîte poire au sirop"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Etalez la pâte sablée dans un moule.",
+    "Versez la Sauce Chocolat Solo Italia sur la pâte puis répartissez les demi-poires au-dessus.",
+    "Mélangez dans un bol, l’oeuf, le sucre, la farine et la créme fraîche.",
+    "Si la préparation paraît trop épaisse, ajoutez un peu du jus des poires.",
+    "Versez cette préparation sur les poires.",
+    "Enfournez pendant 35 min.",
+    "Servez froid ou tiéde."
+  ],
+  "tags": [
+    "tarte poire chocolat",
+    "desserts",
+    "tartes",
+    "tartes aux poires",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 16
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:23Z"
+}

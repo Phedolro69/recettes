@@ -1,0 +1,66 @@
+{
+  "id": "sables-de-saint-pee",
+  "title": "Sablés de Saint-Pée",
+  "url": "https://www.cuisineaz.com/recettes/sables-de-saint-pee-8632.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2018/03/19/i136726-sables-de-saint-pee.jpeg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "un peu extrait de vanille"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6/7 (200°C).",
+    "Dans une terrine, travaillez l'oeuf entier avec le sucre et le sel.",
+    "Ajoutez la farine, mélangez bien, puis versez le tout sur une planche à pâtisserie.",
+    "Incorporez le beurre en travaillant rapidement avec les doigts. Parfumez d'une goutte d'extrait de vanille ou de quelques pincées de zeste de citron finement râpé.",
+    "Aplatissez la pâte au rouleau sur 3 ou 4 mm d'épaisseur et coupez-la en forme de navette en vous servant d'un emporte-piéce ou d'une roulette à pâtisserie. Répartissez des tas de pâte sur une plaque à peine beurrée et farinée ou garnie d'une feuille de papier sulfurisé.",
+    "Enfournez pendant 20 min."
+  ],
+  "tags": [
+    "sablés de saint pée",
+    "petit déjeuner & goûter",
+    "biscuits",
+    "sablés",
+    "bredele",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:56Z"
+}

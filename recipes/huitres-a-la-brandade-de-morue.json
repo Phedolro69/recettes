@@ -1,0 +1,48 @@
+{
+  "id": "huitres-a-la-brandade-de-morue",
+  "title": "Huitres à la brandade de morue",
+  "url": "https://www.cuisineaz.com/recettes/huitres-a-la-brandade-de-morue-9289.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 3,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "huîtres"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot morue"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "paquet gruyère râpé"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Faites ouvrir les huitres à la vapeur au bain marie, sortez-les de leur coquille et réservez.",
+    "Remplissez les coquilles de brandade.",
+    "Déposez les huitres cuites sur la brandade, saupoudrez de gruyére.",
+    "Faites gratiner au four 15 min."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "brandade",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:39Z"
+}

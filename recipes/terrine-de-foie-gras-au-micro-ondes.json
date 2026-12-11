@@ -1,0 +1,53 @@
+{
+  "id": "terrine-de-foie-gras-au-micro-ondes",
+  "title": "Terrine de foie gras au micro-ondes",
+  "url": "https://www.cuisineaz.com/recettes/terrine-de-foie-gras-au-micro-ondes-8710.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 2,
+  "totalTime": 27,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i35723-terrine-de-foie-gras-au-micro-ondes.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "g",
+      "name": "foie gras de canard"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c. à thé sauternes"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites dégorger le foie 12 heures dans de l'eau salée,",
+    "Égouttez et laissez-le ramollir pendant 20 min environ.",
+    "Séparez les lobes, et avec un couteau pointu, enlevez les traces de fiel et les petits vaisseaux sanguins, salez et poivrez.",
+    "Tassez le foie dans la terrine.Arrosez de sauternes.",
+    "Faites cuire sans couvercle au micro-ondes 2 min 10 à puissance maximale puis laissez refroidir, mettez le couvercle et entourez la terrine d'un film plastique. Laissez reposer 3 jours au réfrigérateur avant de servir."
+  ],
+  "tags": [
+    "entrées",
+    "entrées froides",
+    "terrines",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 22
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:25Z"
+}

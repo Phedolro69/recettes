@@ -1,0 +1,58 @@
+{
+  "id": "fondue-de-potiron",
+  "title": "Fondue de potiron",
+  "url": "https://www.cuisineaz.com/recettes/fondue-de-potiron-8436.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 120,
+  "totalTime": 130,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/647x647/2015/11/23/i113566-fondue-potiron.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "potiron"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "vin blanc"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "emmental"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "abondance"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "beaufort"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Ouvrez le potiron, videz-le de ses graines et de ses fibres.",
+    "Coupez le fromage en petits dés et déposez-les dans le potiron avec le vin blanc. Enveloppez-le de plusieurs couches de papier aluminium et enfournez pendant 2 heures.",
+    "Degustez-le comme une fondue en trempant avec une fourchette, de la mie de pain."
+  ],
+  "tags": [
+    "fondue de potiron",
+    "plats traditionnels",
+    "fondue",
+    "recettes",
+    "hiver"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:09Z"
+}

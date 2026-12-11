@@ -1,0 +1,60 @@
+{
+  "id": "tarte-au-riz",
+  "title": "Tarte au riz",
+  "url": "https://www.cuisineaz.com/recettes/tarte-au-riz-9038.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 40,
+  "totalTime": 50,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/06/22/i129779-tarte-au-riz.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "sucre fin"
+    },
+    {
+      "qty": 7,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "boîte crème de riz"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot sucre vanillé"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Mélangez les oeufs entiers au fouet électrique, ajoutez le sucre vanillé, le sucre fin, la farine.",
+    "Battez bien, ensuite ajoutez le riz, mélangez au fouet.",
+    "Videz la préparation à la main, dans un moule multifex 24 cm.",
+    "Déposez la préparation sur la grille du four. Enfournez pendant 40 min.",
+    "Laissez refroidir avant de démouler."
+  ],
+  "tags": [
+    "tarte au riz",
+    "desserts",
+    "gâteaux",
+    "recette tarte au riz",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:06Z"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "couscous-aux-fruits",
+  "title": "Couscous aux fruits",
+  "url": "https://www.cuisineaz.com/recettes/couscous-aux-fruits-682.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 40,
+  "totalTime": 70,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2024/07/23/i199071-couscous-aux-fruits-secs.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "semoule"
+    },
+    {
+      "qty": 150,
+      "unit": "c. à soupe",
+      "name": "fruit sec"
+    },
+    {
+      "qty": 150,
+      "unit": "",
+      "name": "sucre"
+    },
+    {
+      "qty": 20,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "cannelle"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à café",
+      "name": "fleur d'oranger"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Versez de l'huile sur la semoule et mélangez avec les doigts de façon à huiler tous les grains.",
+    "Faites chauffer l'eau dans la partie basse du couscoussier.",
+    "Attendez que la vapeur s'échappe pour mettre les grains dans la partie haute.",
+    "Luttez les deux récipients et laissez cuire 20 min.",
+    "Enlevez la partie supérieure et placez-la sur un grand plat creux.",
+    "Arrosez la semoule avec la moitié de l'eau bouillante. Laissez égoutter.",
+    "Jetez l'eau et roulez les grains entre vos mains pour bien les séparer.",
+    "Rajoutez de l'eau dans la partie basse et remettez la semoule dans la partie supérieure.",
+    "Laissez cuire encore 20 min.",
+    "Mettez la semoule dans un plat, ajoutez le beurre et vérifiez encore une fois que les grains de semoule ne sont pas collés. Servez le couscous saupoudré de sucre et accompagné de fruits secs."
+  ],
+  "tags": [
+    "couscous aux fruits",
+    "plats traditionnels",
+    "couscous",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:30Z"
+}

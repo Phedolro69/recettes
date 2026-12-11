@@ -1,0 +1,61 @@
+{
+  "id": "tortiglioni-ai-brocoli",
+  "title": "Tortiglioni ai brocoli",
+  "url": "https://www.cuisineaz.com/recettes/tortiglioni-ai-brocoli-8767.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": 20,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2015/01/07/i29554-tortiglioni-ai-brocoli.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "pennes"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tête tête de brocoli"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piment"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Lavez, coupez les brocolis et séparez-les en petites têtes. Mettez-les dans l'eau froide puis portez-les à ébullition. Quand l'eau des brocolis est à ébullition, salez, puis ajoutez-y les pâtes (les pâtes cuisent en même temps que les brocolis).",
+    "Pendant la cuisson, préparez la sauce : huile d'olive (à volonté), ail (quantité selon les goûts) et piment (quantité selon les goûts).",
+    "Quand les pâtes sont al dente : égouttez puis mélangez avec la sauce. Servez."
+  ],
+  "tags": [
+    "tortiglioni ai brocoli",
+    "plats",
+    "légumes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:04Z"
+}

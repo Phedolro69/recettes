@@ -1,0 +1,141 @@
+{
+  "id": "panettone",
+  "title": "Panettone",
+  "url": "https://www.cuisineaz.com/recettes/panettone-9137.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 45,
+  "totalTime": 75,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/730x730/2016/04/05/i92680-panettone.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "levain"
+    },
+    {
+      "qty": 21,
+      "unit": "g",
+      "name": "levure"
+    },
+    {
+      "qty": 250,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "huile"
+    },
+    {
+      "qty": 380,
+      "unit": "g",
+      "name": "farine blanche"
+    },
+    {
+      "qty": 100,
+      "unit": "",
+      "name": "noix noix"
+    },
+    {
+      "qty": 100,
+      "unit": "",
+      "name": "morceau chocolat"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tasse sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "glucose"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "café"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée cannelle en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée muscade en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "lait en poudre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "tasse cognac"
+    },
+    {
+      "qty": 380,
+      "unit": "g",
+      "name": "farine blanche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "zeste zestes de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "farce"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "fruit confit"
+    },
+    {
+      "qty": 100,
+      "unit": "c. à soupe",
+      "name": "raisins secs"
+    }
+  ],
+  "steps": [
+    "Préparez le levain en mélangeant la farine, l'huile, l'eau et la levure.",
+    "Laissez reposer 1 heure ou plus.",
+    "Préparez la pâte en mélangeant le beurre, le sucre, le glucose, le sel, le malt, la cannelle, la muscade, le lait en poudre, l'extrait de panettone ou zeste d'orange et zeste de citron et le cognac avec le levain.",
+    "Battez le tout en mousse, et ajoutez l'oeuf entier et les jaunes, battez encore et laissez reposer à nouveau (environ 30 min), puis incorporez les fruits confits et les raisins secs ou noix et chocolat en morceaux.",
+    "Répartissez la pâte dans un moule à bord haut ou un moule à kouglof beurré et laissez lever 6 à 8 heures.",
+    "Préchauffez le four th.7 (200°C).",
+    "Enfournez pendant 10 min puis baissez la température th.5 (150°C) et poursuivez la cuisson pendant 35 min."
+  ],
+  "tags": [
+    "panettone",
+    "petit déjeuner & goûter",
+    "brioche",
+    "recette panettone",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:53Z"
+}

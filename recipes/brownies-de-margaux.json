@@ -1,0 +1,73 @@
+{
+  "id": "brownies-de-margaux",
+  "title": "Brownies de Margaux",
+  "url": "https://www.cuisineaz.com/recettes/brownies-de-margaux-8618.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 35,
+  "totalTime": 45,
+  "servings": 10,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 225,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 50,
+      "unit": "",
+      "name": "noix noix de macadamia"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "noisette"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180 °C).",
+    "Beurrez un moule d'environ 20 cm de côté ou un plat à gratin rectangulaire.",
+    "Cassez le chocolat en morceaux.",
+    "Faites fondre le chocolat et le beurre au micro-ondes ou au bain -marie et laissez refroidir légérement.",
+    "Battez les oeufs et ajoutez-les ainsi que le sucre et la farine.",
+    "Mélangez rapidement mais avec délicatesse, puis incorporez les noisettes.",
+    "Versez dans le moule et faites cuire pendant 30 min.",
+    "Le dessus doit être croustillant et l'intérieur, moelleux.",
+    "Laissez refroidir un peu avant de le demouler."
+  ],
+  "tags": [
+    "brownies de margaux",
+    "desserts",
+    "gâteaux",
+    "brownies",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:01Z"
+}

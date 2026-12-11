@@ -1,0 +1,89 @@
+{
+  "id": "feuillete-d-agneau",
+  "title": "Feuilleté d'agneau",
+  "url": "https://www.cuisineaz.com/recettes/feuillete-d-agneau-793.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 45,
+  "totalTime": 60,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i4317-photo-de-feuillete-d-agneau.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "agneau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 150,
+      "unit": "c. à soupe",
+      "name": "haricots blancs"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon haché"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "feuille de brick"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "gruyère râpé"
+    },
+    {
+      "qty": 0,
+      "unit": "c. à café",
+      "name": "safran"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "verre verre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Assaisonnez la viande de sel, de poivre et de safran.",
+    "Faites cuire dans une cocotte les haricots (préalablement trempés), le laurier, l'ail pressé, les oignons hachés et l'eau pendant 20 min.",
+    "Sortez la viande de la cocotte et réservez le jus.",
+    "Faites cuire 2 oeufs durs.",
+    "Découpez la viande et les œufs durs en cubes.",
+    "Mélangez. Ajoutez le gruyére râpé et les autres œufs crus.",
+    "Beurrez un moule rond et superposez dedans 10 feuilles de brick. Arrosée chacune de jus de cuisson.",
+    "Garnissez avec la préparation et recouvrez des feuilles de brick restantes et le reste de jus.",
+    "Enfournez pendant 25 min."
+  ],
+  "tags": [
+    "feuilleté d'agneau",
+    "entrées",
+    "entrées chaudes",
+    "feuilletes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:24Z"
+}

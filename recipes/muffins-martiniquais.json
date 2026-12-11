@@ -1,0 +1,82 @@
+{
+  "id": "muffins-martiniquais",
+  "title": "Muffins martiniquais",
+  "url": "https://www.cuisineaz.com/recettes/muffins-martiniquais-8715.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 25,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i57189-photo-de-muffins-martiniquais.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "tranche ananas au sirop"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre roux"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "rhum blanc"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Coupez les tranches d’ananas en petits morceaux. Mélangez 5 cl du sirop des ananas avec le rhum.",
+    "Dans un saladier, tamisez la farine, la levure, le sel et le sucre roux.",
+    "Faites fondre le beurre et laissez-le tiédir.",
+    "Battez l’oeuf entier avec le lait puis ajoutez le beurre fondu tiédi, en battant toujours.",
+    "Versez cette préparation dans la farine, doucement, en fouettant sans arrêt.",
+    "Ajoutez ensuite les morceaux d’ananas et le sirop au rhum, en fouettant toujours.",
+    "A l’aide d’un pinceau, beurrez des moules à muffins en papier sulfurisé et remplissez-les aux 2/3 de pâte. Enfournez et faites cuire pendant 25 min.",
+    "Sortez les muffins du four. Laissez-les tiédir avant de servir."
+  ],
+  "tags": [
+    "muffins martiniquais",
+    "petit déjeuner & goûter",
+    "muffins",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 62
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:24Z"
+}

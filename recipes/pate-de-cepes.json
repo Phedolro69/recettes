@@ -1,0 +1,94 @@
+{
+  "id": "pate-de-cepes",
+  "title": "Pâté de cèpes",
+  "url": "https://www.cuisineaz.com/recettes/pate-de-cepes-3526.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 75,
+  "totalTime": 95,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "cèpe"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "jambon cru"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon haché"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote hachée"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche à 20%"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noix de muscade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": 20,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre du moulin"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Nettoyez soigneusement les champignons, séparez les pieds qui doivent être bien sains, coupez-en le bout terreux, pelez-les et hachez-les grossiérement. Essuyez les chapeaux avec un linge humide.",
+    "Versez 2 à 3 c. à soupe d'huile dans une sauteuse, faites-y sauter vivement les têtes pendant quelques minutes, pour leur faire rendre leur eau. Laissez cuire jusqu'à l'évaporation compléte. Salez et poivrez modérément. Réservez.",
+    "Remettez 2 à 3 c. à soupe d'huile dans la sauteuse et faites-y rissoler les pieds de champignons avec le jambon haché pendant environ 10 min puis, quand tout est fondu, ajoutez l'oignon et l'échalote hachés, mélangez bien et faites encore rissoler quelques minutes. Salez et poivrez, saupoudrez avec la farine et mélangez bien.",
+    "Arrosez alors avec la créme fraîche, râpez un soupçon de noix de muscade, mélangez encore et laissez mijoter 4 à 5 min à feu doux pour faire épaissir. Laissez tiédir.",
+    "Divisez la pâte en deux parts inégales : deux tiers et un tiers. Abaissez les deux parts en disques, sur 3 mm d'épaisseur.",
+    "Foncez une tourtiére à bord haut, préalablement beurrée, avec la plus grande pâte, en la faisant dépasser sur tout le pourtour.",
+    "Étalez la moitié du hachis directement sur la pâte crue, faites une couche intermédiaire avec les chapeaux de cépes et recouvrez avec le reste de hachis. Rabattez le pourtour, posez la petite abaisse en couvercle et soudez la pâte du dessous et la pâte du dessus en pinçant avec les doigts mouillés.",
+    "Badigeonnez la surface de la tourte au jaune d'oeuf. Pratiquez un petit trou au centre, glissez-y un petit bristol roulé pour former une cheminée par où s'évacuera la vapeur.",
+    "Enfournez à mi-hauteur et laissez cuire 40 min.",
+    "Démoulez sur un plat rond juste au sortir du four. Attendez encore 5 min avant de couper en parts."
+  ],
+  "tags": [
+    "pâté de cèpes",
+    "plats",
+    "recette pâté de cèpes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:39Z"
+}

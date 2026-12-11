@@ -1,0 +1,83 @@
+{
+  "id": "charlotte-au-kirsch",
+  "title": "Charlotte au kirsch",
+  "url": "https://www.cuisineaz.com/recettes/charlotte-au-kirsch-8877.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 180,
+  "totalTime": 205,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte biscuit"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "cerise"
+    },
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "ricotta"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 5,
+      "unit": "feuille",
+      "name": "gélatine"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "confiture de cerise"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "kirsch"
+    }
+  ],
+  "steps": [
+    "Faites ramollir la gélatine dans de l'eau froide.",
+    "Rincez et séchez les cerises. Réservez-en 12 pour le décor.",
+    "Dénoyautez les autres. Mixez-en la moitié en coulis.",
+    "Faites macérer le reste avec le kirsch.",
+    "Versez le coulis de cerises dans une petite casserole. Portez à ébullition.",
+    "Hors du feu, ajoutez la gélatine bien égouttée. Laissez-la se dissoudre.",
+    "Tapissez le fond et les parois d'un moule à charlotte de biscuits à la cuiller.",
+    "Coupez-les s'ils dépassent.",
+    "Dans un saladier, mélangez la ricotta, le sucre, le coulis à la gélatine et aux cerises dénoyautées.",
+    "Fouettez la créme liquide en chantilly et incorporez-la délicatement.",
+    "Versez la préparation dans le moule et lissez la surface.",
+    "Réservez au réfrigérateur 3 heures.",
+    "Pour servir, démoulez la charlotte et nappez le dessus avec la confiture.",
+    "Décorez avec les cerises réservées, équeutées ou non."
+  ],
+  "tags": [
+    "charlotte au kirsch",
+    "desserts",
+    "patisseries",
+    "charlotte",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:15Z"
+}

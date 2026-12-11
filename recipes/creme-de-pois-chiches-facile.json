@@ -1,0 +1,89 @@
+{
+  "id": "creme-de-pois-chiches-facile",
+  "title": "Crème de pois chiches facile",
+  "url": "https://www.cuisineaz.com/recettes/creme-de-pois-chiches-facile-576.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 135,
+  "totalTime": 155,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "pois chiches"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "céleri"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "brin persil"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "romarin"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche pain rassis"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "La veille, faites tremper les pois chiches dans l'eau froide.",
+    "Le lendemain, rincez-les et faites-les cuire 2 heures à l'eau bouillante salée avec les tomates, la carotte, l'oignon et le persil.",
+    "En fin de cuisson, passez le tout au presse-purée, grille fine pour obtenir une créme.",
+    "Hachez l'ail et le romarin.",
+    "Faites chauffer 3 cuillerées d'huile dans une casserole, ajoutez le hachis d'ail et de romarin, laissez revenir quelques minutes, versez la créme de pois chiches, laissez mijoter 15 min.",
+    "Faites dorer les croûtons légérement enduits d'huile d'olive.",
+    "Présentez la soupe en soupiére, incorporez un filet d'huile d'olive."
+  ],
+  "tags": [
+    "plats",
+    "légumes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:39Z"
+}

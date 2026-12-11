@@ -1,0 +1,65 @@
+{
+  "id": "filet-de-boeuf-au-bleu",
+  "title": "Filet de boeuf au bleu",
+  "url": "https://www.cuisineaz.com/recettes/filet-de-boeuf-au-bleu-854.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2025/04/15/i204584-filet-de-boeuf-au-bleu.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "bleu d'auvergne"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche filet de boeuf"
+    },
+    {
+      "qty": 100,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "cognac"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 2,
+      "unit": "cl",
+      "name": "crème fraîche à 20%"
+    }
+  ],
+  "steps": [
+    "Faites cuire à la poêle les tranches de filets de bœuf.",
+    "Réservez-les au chaud aprés les avoir arrosées de cognac.",
+    "Laissez-les reposer à couvert.",
+    "Dans la même poêle, faites dorer l'échalote 3 min.",
+    "Ajoutez la créme fraîche et le fromage émietté.",
+    "Laissez réduire de moitié et incorporez le beurre.",
+    "Disposez les tranches de filet sur les assiettes et nappez de sauce."
+  ],
+  "tags": [
+    "filet de boeuf au bleu",
+    "plats",
+    "viandes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:14Z"
+}

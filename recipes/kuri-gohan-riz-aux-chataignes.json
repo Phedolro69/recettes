@@ -1,0 +1,57 @@
+{
+  "id": "kuri-gohan-riz-aux-chataignes",
+  "title": "Kuri Gohan (riz aux châtaignes)",
+  "url": "https://www.cuisineaz.com/recettes/kuri-gohan-riz-aux-chataignes-5566.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tasse riz"
+    },
+    {
+      "qty": 15,
+      "unit": "",
+      "name": "marron"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "saké"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sésame"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Pelez les marrons, retirez la peau intérieure amère et laissez-les tremper 1h dans de l'eau.",
+    "Lavez le riz, égouttez-le et laissez-le reposer 1h dans la passoire.",
+    "Dans une casserole, mettez tous les ingrédients avec de l'eau et portez à ébullition pendant 5 min.",
+    "Baiisez le feu et continuez à cuire 10 min à feu moyen puis 5 min à feu doux.",
+    "Laissez encore cuire le riz 10 min dans la vapeur, hors du feu, sans le découvrir puis servez."
+  ],
+  "tags": [
+    "plats",
+    "riz",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:53Z"
+}

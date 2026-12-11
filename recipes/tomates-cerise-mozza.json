@@ -1,0 +1,59 @@
+{
+  "id": "tomates-cerise-mozza",
+  "title": "Tomates-cerise \"mozza\"",
+  "url": "https://www.cuisineaz.com/recettes/tomates-cerise-mozza-8868.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": 5,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "paquet tomate cerise"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet mozzarella"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre balsamique"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "c herbes de provence"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Découpez les tomates-cerise en 2 et la mozarella en petits dés.",
+    "Mélangez l'huile, le vinaigre, le sel, le poivre et les herbes de provence et ajoutez le tout aux tomates."
+  ],
+  "tags": [
+    "tomates cerise \"mozza\"",
+    "entrées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:18Z"
+}

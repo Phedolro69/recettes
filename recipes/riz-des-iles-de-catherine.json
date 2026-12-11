@@ -1,0 +1,71 @@
+{
+  "id": "riz-des-iles-de-catherine",
+  "title": "Riz des îles de Catherine",
+  "url": "https://www.cuisineaz.com/recettes/riz-des-iles-de-catherine-8560.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 20,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "riz basmati"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "concombre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte râpée"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche saumon"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "lait de coco"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    }
+  ],
+  "steps": [
+    "Faites cuire le riz.",
+    "Dans un saladier, mettez le concombre râpé, la carotte râpée, le saumon en lamelles et les tomates coupées en dés. Couvrez du jus des citrons, de la sauce soja, poivrez et salez un peu (la sauce soja est déjà salée) et pour finir, ajoutez le lait de coco.",
+    "Ajoutez le riz froid et mettez au réfrigérateur au minimum 1 heure avant de servir."
+  ],
+  "tags": [
+    "plats",
+    "salades",
+    "salade de riz",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:23Z"
+}

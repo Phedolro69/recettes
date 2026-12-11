@@ -1,0 +1,74 @@
+{
+  "id": "meringues-vanillees-aux-amandes",
+  "title": "Meringues vanillées aux amandes",
+  "url": "https://www.cuisineaz.com/recettes/meringues-vanillees-aux-amandes-8685.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 60,
+  "totalTime": 75,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2014/12/08/i22653-meringues-aux-amandes-a-ma-facon.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "blanc d'œuf"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu sucre glace"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "noix beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "extrait de vanille"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "amande effilée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "compote de pomme"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.3 (90 à 100°C).",
+    "Battez les blancs en neige trés ferme.",
+    "Ajoutez le sucre semoule et l'extrait de vanille, mélangez délicatement à l'aide d'une spatule (soulevez les blancs avec la spatule sans tourner, ni chercher à faire un mélange complet et homogéne).",
+    "Sur une grande plaque allant au four, déposez la préparation en petit tas.",
+    "Enfournez pendant 1 heure.",
+    "Accompagnez de compote de pomme."
+  ],
+  "tags": [
+    "desserts",
+    "patisseries",
+    "meringue",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:36Z"
+}

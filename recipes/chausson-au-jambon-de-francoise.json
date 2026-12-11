@@ -1,0 +1,71 @@
+{
+  "id": "chausson-au-jambon-de-francoise",
+  "title": "Chausson au jambon de Françoise",
+  "url": "https://www.cuisineaz.com/recettes/chausson-au-jambon-de-francoise-8910.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "lardons fumés"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "petit suisse"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "ail en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "herbes de provence"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Faites préchauffer le four th.7 (210°C).",
+    "Faites revenir les lardons dans une poêle. Une fois bien dorés, mélangez-les avec les petits suisses, les herbes de provence, le poivre et l'ail.",
+    "Etalez la pâte feuilletée dans un plat à tarte.",
+    "Versez la préparation lardons-petits suisses sur la moitié de la pâte.",
+    "Rabattez la deuxiéme moitié de la pâte sur la préparation et scellez les bords.",
+    "Enduisez de jaune d'oeuf.",
+    "Enfournez pendant 20 min.",
+    "Servez chaud."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "feuilletes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:59Z"
+}

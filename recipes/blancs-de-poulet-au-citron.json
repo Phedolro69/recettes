@@ -1,0 +1,74 @@
+{
+  "id": "blancs-de-poulet-au-citron",
+  "title": "Blancs de poulet au citron",
+  "url": "https://www.cuisineaz.com/recettes/blancs-de-poulet-au-citron-9208.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 40,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 600,
+      "unit": "c. à soupe",
+      "name": "haut de cuisse"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "citrons confits"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "herbes de provence"
+    },
+    {
+      "qty": 300,
+      "unit": "ml",
+      "name": "eau tiède"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites revenir le poulet dans un peu d'huile à feu pendant 10 min.",
+    "Quand le poulet est coloré, recouvrez d'eau et ajoutez le beurre.",
+    "Dés la reprise de l'ébullition, ajoutez les citrons, les herbes, et laissez cuire 30 min environ à feu doux.",
+    "Ajoutezr la créme qui ne doit pas bouillir, ajustez l'assaisonnement, laissez reposer 5 min.",
+    "Ce plat est idéal avec du riz."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:27Z"
+}

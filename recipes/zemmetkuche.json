@@ -1,0 +1,62 @@
+{
+  "id": "zemmetkuche",
+  "title": "Zemmetkuche",
+  "url": "https://www.cuisineaz.com/recettes/zemmetkuche-8656.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "beurre pommade"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "verre liqueur"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cannelle"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6/7 (200°C).",
+    "Mélangez tous les ingrédients en malaxant bien pour obtenir une pâte lisse mais épaisse.",
+    "Etalez cette pâte sur une tôle plate, saupoudrez d'un mélange sucre/cannelle et enfournez pendant 30 min.",
+    "Dés la sortie du four, découpez en carrés, puis une fois refroidis, mettez les gâteaux dans une boîte en fer blanc."
+  ],
+  "tags": [
+    "zemmetkuche",
+    "desserts",
+    "recette zemmetkuche",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:49Z"
+}

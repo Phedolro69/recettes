@@ -1,0 +1,77 @@
+{
+  "id": "nage-de-mangue-et-de-fraises",
+  "title": "Nage de mangue et de fraises",
+  "url": "https://www.cuisineaz.com/recettes/nage-de-mangue-et-de-fraises-3423.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 20,
+  "totalTime": 50,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "fraise"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "mangue"
+    },
+    {
+      "qty": 500,
+      "unit": "",
+      "name": "sucre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "zestes de citron"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "botte citronnelle"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 30,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jus de pamplemousse"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "sucre glace"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Portez à ébullition 1 litre d'eau avec le sucre, les zestes de citron et les tois quarts de la botte de bâtons de citronnelle soigneusement fendus en 2. Transvasez dans une jatte ou un saladier, laissez refroidir 20 min et",
+    "Réservez au frigo jusqu'au lendemain.",
+    "Pour les tuiles : dans un saladier, mélangez le sucre glace, la farine, le jus de pamplemousse et le beurre fondu. Déposez 1 feuille de papier sulfurisé sur la plaque à pâtisserie et étalez-y soigneusement le mélange obtenu. Enfournez jusqu'à la coloration blonde environ 10 à 15 min. Dés la sortie du four, découpez-le en tuiles et enroulez-le sur le manche de cuilléres de bois.",
+    "Lavez les fraises, équeutez-les et coupez-en la moitié en 2. Laissez l'autre moitié entiére. Epluchez la mangue et coupez-la en quartiers. Dans les assiettes de service, disposez péle-méle les fruits et arrosez du sirop réservé. Disposez des tuiles et les bâtons de citronnelle restants."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:58Z"
+}

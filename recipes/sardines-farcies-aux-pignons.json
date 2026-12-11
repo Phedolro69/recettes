@@ -1,0 +1,85 @@
+{
+  "id": "sardines-farcies-aux-pignons",
+  "title": "Sardines farcies aux pignons",
+  "url": "https://www.cuisineaz.com/recettes/sardines-farcies-aux-pignons-812.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sardine"
+    },
+    {
+      "qty": 6,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "pignon de pin"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "raisin de corinthe"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "mie de pain"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre de vin blanc"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "piment d'espelette"
+    }
+  ],
+  "steps": [
+    "Salez et poivrez les filets de sardines sur les 2 faces.",
+    "Au robot, réduisez la mie en semoule.",
+    "Émincez les oignons puis faites-les revenir à la poêle 2 min.",
+    "Ajoutez-y les pignons et laissez encore 2 min, sans cesser de remuer.",
+    "Ajoutez le pain, le piment, le sel, le poivre et laissez cuire 1 min.",
+    "Versez cette préparation dans une terrine.",
+    "Ajoutez les raisins et remuez.",
+    "Préchauffez le four th.8 (240°C).",
+    "Sur une planche, disposez les filets de sardines côté peau sur la planche.",
+    "Déposez 1/12 de la farce sur un filet et recouvrez-le d'un autre filet.",
+    "Au fur et à mesure, installez-les dans un plat.",
+    "Entre chaque sardine reconstituée, placez un brin de romarin.",
+    "Enfournez le plat pour 25 min."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "légumes farcis",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:16Z"
+}

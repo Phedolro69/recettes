@@ -1,0 +1,111 @@
+{
+  "id": "nage-du-pecheur-de-marie-christine",
+  "title": "Nage du pécheur de Marie-Christine",
+  "url": "https://www.cuisineaz.com/recettes/nage-du-pecheur-de-marie-christine-3481.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche lotte"
+    },
+    {
+      "qty": 400,
+      "unit": "",
+      "name": "filet filet de cabillaud"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "langoustine"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "coques"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "moule"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noix de saint jacques"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poireau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "brin cerfeuil"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet ciboulette"
+    },
+    {
+      "qty": 20,
+      "unit": "",
+      "name": "c vin blanc"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à café",
+      "name": "fumet de poisson"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites tremper les coques dans une casserole d'eau salée. Égouttez-les, lavez-les dans plusieurs eaux ainsi que les moules. Pelez les carottes et coupez-les en bâtonnets.",
+    "Raccourcissez le poireau, rincez-le et émincez-le ainsi que l'oignon.",
+    "Dans une sauteuse, faites ouvrir les coques et les moules à feu vif. Retirez et réservez. Filtrez le liquide de cuisson.",
+    "Diluez le fumet de poisson avec 20 cl d'eau chaude dans une cocotte et versez le vin et l'eau sur les coquillages.",
+    "Ajoutez les bâtonnets de carottes, le poireau, l'oignon, la feuille de laurier ainsi que des brins de cerfeuil.",
+    "Salez légérement, poivrez et laissez cuire 10 min, plongez les langoustines dans le liquide, disposez les poissons.",
+    "Salez et poivrez, couvrez et laissez pocher 5 min.",
+    "Hors du feu, ajoutez les noix de Saint Jacques et les coquillages, parsemez de ciboulette.",
+    "Servez trés chaud."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:24Z"
+}

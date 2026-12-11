@@ -1,0 +1,150 @@
+{
+  "id": "assortiment-de-bouchees",
+  "title": "Assortiment de bouchées",
+  "url": "https://www.cuisineaz.com/recettes/assortiment-de-bouchees-9200.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 60,
+  "cookTime": 35,
+  "totalTime": 95,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i10690-photo-d-assortiment-de-bouchees.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "blini"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "filet de dorade"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "tomate séchée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ciboulette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citron vert"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "huile"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "aneth"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    },
+    {
+      "qty": 250,
+      "unit": "",
+      "name": "filet filet de cabillaud"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "blanc d'œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "fécule de pomme de terre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "amandes effilées"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    },
+    {
+      "qty": 30,
+      "unit": "",
+      "name": "gambas"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre cognac"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préparez le tartare de dorade :",
+    "Pelez et hachez finement la ciboule. Pressez le jus du citron. Ciselez l’aneth.",
+    "Posez les filets de poisson sur une planche et hachez-les finement avec un couteau à grande lame. Mettez-les dans un saladier.",
+    "Mélangez le hachis de ciboule, l’huile, le jus de citron et l’aneth. Versez cette préparation sur le tartare de poisson. Salez et poivrez. Mélangez bien.",
+    "Couvrez de film alimentaire et réservez au réfrigérateur.",
+    "Coupez les tomates séchées en deux et réservez.",
+    "Préparez les mousses de cabillaud :",
+    "Préchauffez le four th.6 (180°C).",
+    "Coupez les filets de cabillaud en petits morceaux.",
+    "Mettez-les dans le bol d’un mixeur. Salez et poivrez et mixez finement puis incorporez les blancs d’oeufs un par un, l’oeuf entier, la fécule et enfin la créme fraîche en mixant entre chaque ingrédient.",
+    "Beurrez des minis ramequins et placez-les dans un grand plat à four.",
+    "Remplissez les ramequins de préparation au cabillaud. Remplissez ensuite le plat d’eau chaude à mi-hauteur des ramequins. Enfournez et faites cuire 30 min.",
+    "Sortez les mousselines du four, retirez les ramequins du bain marie et laissez tiédir.",
+    "Faites dorer les amandes dans une poêle chauffée à blanc. Réservez.",
+    "Préparez les gambas :",
+    "Décortiquez les gambas. Epluchez les échalotes, émincez-les.",
+    "Faites chauffer l’huile dans une sauteuse. Quand elle est chaude, faites-y dorer, à feu doux, les échalotes jusqu’à ce qu’elles soient bien colorées. Retirez-les de sauteuse et remplacez-les par les gambas. Faites-les sauter 3 min à feu vif, en les retournant réguliérement. Salez et poivrez. Remettez les échalotes, baissez le feu, versez le cognac et faites flamber.",
+    "Mettez les bouchées en assiettes :",
+    "Faites chauffer les blinis et répartissez-les dans les assiettes.",
+    "Recouvrez-les de tartare de dorade, ajoutez les tomates séchées.",
+    "Démoulez les mousselines de cabillaud, parsemez-les d’amandes effilées.",
+    "Ajoutez les gambas dans les assiettes.",
+    "Servez aussitôt."
+  ],
+  "tags": [
+    "assortiment de bouchées",
+    "entrées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 93
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:29Z"
+}

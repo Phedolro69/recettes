@@ -1,0 +1,85 @@
+{
+  "id": "couscous-d-elise",
+  "title": "Couscous d'Elise",
+  "url": "https://www.cuisineaz.com/recettes/couscous-d-elise-9078.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 90,
+  "totalTime": 110,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "cuisses de poulet"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "merguez"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "navarin d'agneau"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte pois chiches"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "aubergine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "ras el-hanout"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Coupez les légumes en petits morceaux.",
+    "Dans une cocotte allant au four, disposez 1 couche de légumes puis le poulet et l'agneau et recouvrez d'une deuxiéme couche de légumes.",
+    "Arrosez avec le mélange eau / ras el hanout.",
+    "Enfournez pendant 1 h 30.",
+    "En fin de cuisson, passez les merguez sous le gril de votre four.",
+    "Servez avec de la semoule que vous aurez préparé selon les conseils sur le paquet."
+  ],
+  "tags": [
+    "couscous d'elise",
+    "plats traditionnels",
+    "couscous",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:49Z"
+}

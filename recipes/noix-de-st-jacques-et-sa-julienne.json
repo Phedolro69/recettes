@@ -1,0 +1,75 @@
+{
+  "id": "noix-de-st-jacques-et-sa-julienne",
+  "title": "Noix de St Jacques et sa julienne",
+  "url": "https://www.cuisineaz.com/recettes/noix-de-st-jacques-et-sa-julienne-8643.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 20,
+  "totalTime": 50,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/1123x1123/2016/04/28/i14330-noix-de-st-jacques-et-sa-julienne.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "noix st jacques"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "blanc de poireau"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "poisson"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Emincez les échalotes.",
+    "Faites chauffer une noisette de beurre dans une poêle et faites-y revenir les échalotes.",
+    "Lorsqu'elles sont légérement dorées, retirez-les et réservez.",
+    "Faitez revenir les noix de St Jacques des 2 côtés. Ajoutez-y les échalotes, 2 à 3 grosses c. à soupe de créme fraîche, laissez réduire et ajoutez le fond de poisson. Réservez.",
+    "Epluchez les carottes, émincez-les ainsi que les poireaux en fines lamelles pour avoir une belle julienne de légumes. Faites étuver le tout dans une poêle pendant 10 min puis ajoutez 1 bonne c.à soupe de créme fraîche en fin de cuisson, salez et poivrez.",
+    "Dans une plat en forme de coquille, remplissez le fond de julienne, déposez les noix de St Jacques et passez au four pendant quelques minutes."
+  ],
+  "tags": [
+    "plats",
+    "fruits de mer",
+    "saint jacques",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:52Z"
+}

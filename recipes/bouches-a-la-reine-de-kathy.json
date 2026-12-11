@@ -1,0 +1,62 @@
+{
+  "id": "bouches-a-la-reine-de-kathy",
+  "title": "Bouches à la reine de Kathy",
+  "url": "https://www.cuisineaz.com/recettes/bouches-a-la-reine-de-kathy-9068.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 60,
+  "totalTime": 80,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poulet"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte quenelle nature"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "sachet champignon"
+    },
+    {
+      "qty": 3,
+      "unit": "l",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouillon de poule"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée muscade"
+    }
+  ],
+  "steps": [
+    "Faites cuire le poulet avec le bouillon de poule.",
+    "Faites cuire le lait dans une casserole, ajoutez 3 louches de bouillon de poule de la cuisson du poulet et mettez les 10 sachets de sauces champignons, ajoutez les quenelles, les 2 boites de champignons.",
+    "Décortiquez le poulet et ajoutez-le ainsi que la muscade."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:54Z"
+}

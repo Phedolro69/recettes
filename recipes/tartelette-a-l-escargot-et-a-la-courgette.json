@@ -1,0 +1,91 @@
+{
+  "id": "tartelette-a-l-escargot-et-a-la-courgette",
+  "title": "Tartelette à l'escargot et à la courgette",
+  "url": "https://www.cuisineaz.com/recettes/tartelette-a-l-escargot-et-a-la-courgette-8856.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 50,
+  "totalTime": 80,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "escargot"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "courgette"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 125,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 10,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "chapelure"
+    },
+    {
+      "qty": 10,
+      "unit": "g",
+      "name": "persil hâché"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "haricots secs"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.8 (240°C).",
+    "Détaillez 6 ronds de pâte feuilletée d'environ 12 cm de diamétre.",
+    "Faites-les cuire à blanc en disposant dessus du papier de cuisson garni de haricots secs (sinon du riz fera trés bien l'affaire), ce qui aura pour effet de garder plat, le milieu de la pâte.",
+    "Réalisez la créme d'ail : séparez les gousses d'ail (conserver en 2 pour le crumble) et lavez-les sans les éplucher, dans la créme, ajoutez un peu d'eau dans la créme, assaisonnez et laissez cuire jusqu'à ce que l'ail soit mou (au moins 20 min). Passez à travers un tamis ou une passoire et pressez pour récupérer la pulpe d'ail.",
+    "Emincez la courgette en rondelles et faites-la suer rapidement.",
+    "Réalisez un crumble à l'ail : réduisez le beurre en pommade avec une palette en bois, incorporez l'ail (qu'il vous reste) et le persil haché, assaisonnez et mélangez avec la chapelure.",
+    "Egouttez les escargots.",
+    "Procédez au montage des tartes : 1 fond de pâte, une couche de courgettes, une couche de créme d'ail, parsemez d'escargots, quelques noisettes de beurre, des rondelles de courgettes à nouveau et enfin, dispersez le crumble à l'ail.",
+    "Enfournez pendant 10 min, le temps que le crumble croustille."
+  ],
+  "tags": [
+    "apéritif",
+    "tartelettes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:25Z"
+}

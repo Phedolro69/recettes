@@ -1,0 +1,80 @@
+{
+  "id": "chop-suey",
+  "title": "Chop suey",
+  "url": "https://www.cuisineaz.com/recettes/chop-suey-8699.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 10,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2015/02/12/i30089-chop-suey.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "escalope de poulet"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "crevette décortiquée"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "chou vert"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "germes de soja"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d'arachide"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot sauce"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez l'escalope de poulet, les carotte et les cougettes en lamelles et décortiquez les crevettes.",
+    "Faites chauffer de l'huile dans une sauteuse et versez-y les lamelles de poulets et les crevettes. Salez, poivrez et ajoutez la sauce soja.",
+    "Refermez le couvercle de la sauteuse et laissez cuire à feu doux.",
+    "Aprés quelques minutes, ajoutez-y les légumes un à un, la pousse de bambou,le soja et la courgette en dernier. Les légumes doivent rester croquants.",
+    "Servez chaud avec du riz blanc."
+  ],
+  "tags": [
+    "chop suey",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recette chop suey"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 77
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:31Z"
+}

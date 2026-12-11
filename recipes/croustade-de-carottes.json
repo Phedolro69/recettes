@@ -1,0 +1,84 @@
+{
+  "id": "croustade-de-carottes",
+  "title": "Croustade de carottes",
+  "url": "https://www.cuisineaz.com/recettes/croustade-de-carottes-1684.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 50,
+  "totalTime": 70,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/699x699/2023/05/10/i193364-croustade-de-carottes.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "carotte"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "crème fraîche à 20%"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "gruyère râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 50,
+      "unit": "",
+      "name": "amandes effilées"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pincée noix de muscade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "farine"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Pelez les carottes, lavez-les, coupez-les en rondelles et faites-les cuire 20 min à l'eau bouillante salée.",
+    "Lorsqu'elles sont cuites, égouttez-les et réduisez-les en purée.",
+    "Ajoutez alors la créme fraîche, le gruyére et la noix de muscade.",
+    "Abaissez la pâte sur une épaisseur de 1/2 cm.",
+    "Beurrez et farinez légérement un moule à tarte, garnissez-le avec la pâte puis ajoutez la purée de carottes.",
+    "Décorez la surface de la croustade avec le reste de pâte et les amandes effilées.",
+    "Badigeonnez la pâte avec le jaune d'oeuf dilué avec un peu d'eau.",
+    "Enfournez pendant 30 min.",
+    "Servez chaud avec une salade verte."
+  ],
+  "tags": [
+    "croustade de carottes",
+    "entrées",
+    "entrées chaudes",
+    "feuilletes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:08Z"
+}

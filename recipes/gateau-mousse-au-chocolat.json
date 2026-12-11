@@ -1,0 +1,90 @@
+{
+  "id": "gateau-mousse-au-chocolat",
+  "title": "Gâteau mousse au chocolat",
+  "url": "https://www.cuisineaz.com/recettes/gateau-mousse-au-chocolat-9079.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 90,
+  "cookTime": 15,
+  "totalTime": 105,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 9,
+      "unit": "",
+      "name": "blanc d'œuf"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "amande en poudre"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 50,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 320,
+      "unit": "g",
+      "name": "chocolat"
+    }
+  ],
+  "steps": [
+    "Préparez la mousse :",
+    "Placez la crème liquide 30 min au congélateur.",
+    "Battez les jaunes d’œufs jusqu'à ce qu'ils blanchissent.",
+    "Dans une casserole, faîtes chauffer le sucre avec 3 c. à soupe d'eau puis retirez du feu au premier bouillon.",
+    "Ajoutez le sucre en filet aux jaunes d’œufs et battez généreusement.",
+    "Cassez le chocolat en morceaux et faîtes-les fondre au bain marie.",
+    "Ajoutez le chocolat fondu aux jaunes d’œufs.",
+    "Battez ensuite la crème liquide bien ferme et ajoutez-la à la préparation à l'aide d'une spatule en plastique, en tournant délicatement. Réservez au réfrigérateur.",
+    "Préparez le biscuit aux amandes :",
+    "Préchauffez le four th.6 (180°C).",
+    "Battez les blancs d’œufs en neige. Dès qu'ils montent, ajoutez le sucre en poudre petit à petit, vous obtiendrez une meringue.",
+    "Dans un saladier, mélangez le reste des ingrédients, ajoutez délicatement le mélange à la meringue en tournant de nouveau avec une spatule en plastique.",
+    "Tracez 3 cercles d'un diamètre de moule à gateau : posez le moule sur du papier sulfurisé et tracez les cercles, disposez le papier sulfurisé sur les plaques de four, versez la préparation dans les cercles, étalez la crème afin de les recouvrir.",
+    "Enfournez pendant 15 min, surveillez, les biscuits doivent être mous.",
+    "Retirez le papier sulfurisé et disposez le premier biscuit sur le moule, recouvrez de mousse au chocolat.",
+    "Ajoutez de nouveau un biscuit puis la mousse et le dernier biscuit.",
+    "Démoulez puis recouvrez de la mousse restante, réservez au réfrigérateur 6 heures minimum."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "gateaux au chocolat",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:48Z"
+}

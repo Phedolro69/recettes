@@ -1,0 +1,69 @@
+{
+  "id": "mini-pot-au-feu-facon-valerie",
+  "title": "Mini pot au feu façon Valérie",
+  "url": "https://www.cuisineaz.com/recettes/mini-pot-au-feu-facon-valerie-8589.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": 40,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "navet long"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poireau"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot bouillon de volaille"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "morceau eau"
+    }
+  ],
+  "steps": [
+    "Coupez les légumes en dés, mettez-les dans une grosse casserole, rajoutez de l'eau pour couvrir les légumes, ajoutez le cube, couvrez et laissez cuire à feu doux pendant 20 min.",
+    "Coupez ensuite le morceau de paleron en morceaux grossiers et rajoutez-le à la préparation, laissez 5 min et c'est prêt !"
+  ],
+  "tags": [
+    "plats traditionnels",
+    "pot au feu",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.2,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:12Z"
+}

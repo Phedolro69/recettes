@@ -1,0 +1,80 @@
+{
+  "id": "omelette-gourmande-de-fatiha",
+  "title": "Omelette gourmande de Fatiha",
+  "url": "https://www.cuisineaz.com/recettes/omelette-gourmande-de-fatiha-8992.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 5,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/06/22/i130303-omelette-paysanne.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "blanc de poulet"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "feuilles persil frisé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez les escalopes en petits dés, salez, poivrez et laissez mariner un peu.",
+    "Epluchez les pommes de terre, coupez-les en petits dés.",
+    "Dans un bain d'huile, faites-les frire. Pendant ce temps, épluchez les échalotes, coupez-les en fines rondelles. Dés que les pommes sont dorées, retirez de l'huile et laissez égouter.",
+    "Mettez le beurre dans une poêle et faites bien roussir les dés d'éscalope. Ajoutez l'échalote, le thym, le persil haché, un peu d'eau et de suite couvrez pour cuire à \"l'étouffé\". Remuez et laissez un peu dorer les échalotes.",
+    "Ajoutez les dés de pommes de terre, remuez encore et otez du feu.",
+    "Cassez les oeufs, salez, poivrez et battez-les en omelette. Mettez une noix de beurre dans la poêle, laissez fondre, baissez votre feu et versez-y la moitié des oeufs, le mélange viande pommes de terre et l'autre moitié des oeufs par dessus, poivrez. Laissez cuire cette premiére face comme pour une omelette. Prenez un couvercle de la taille de votre poêle, ou plus grand, que vous plaquerez fermement sur le dessus de la poêle et retournez aussi sec pour faire cuire l'autre face de l'omelette.",
+    "Attention ! Ne retounez pas l'omelette sur le couvercle si les oeufs sont encore liquides. Arrêtez le feu 10 à 20 secondes aprés avoir retourné.",
+    "Recommencez l'opération du couvercle pour retrouvez la face du départ.",
+    "A servir avec une bonne salade de mâche."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:24Z"
+}

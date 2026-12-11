@@ -1,0 +1,72 @@
+{
+  "id": "gateau-au-yaourt-nature-de-myriam",
+  "title": "Gâteau au yaourt nature de Myriam",
+  "url": "https://www.cuisineaz.com/recettes/gateau-au-yaourt-nature-de-myriam-8762.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": 50,
+  "totalTime": 55,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "yaourt nature"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "pot sucre"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "pot farine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pot huile"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "levure"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Mélangez tous les ingrédients dans un saladier.",
+    "Versez la pâte dans un moule préalablement beurré et fariné.",
+    "Enfournez pendant 50 min."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "gateaux au yaourt",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:12Z"
+}

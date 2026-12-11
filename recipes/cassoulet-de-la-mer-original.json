@@ -1,0 +1,67 @@
+{
+  "id": "cassoulet-de-la-mer-original",
+  "title": "Cassoulet de la mer original",
+  "url": "https://www.cuisineaz.com/recettes/cassoulet-de-la-mer-original-8744.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "haricots blancs"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "lamelles seiche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "moule"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "persil"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l sel"
+    }
+  ],
+  "steps": [
+    "Mettez les les lamelles de seiche dans une poêle à feu vif afin d'éliminer le plus d'eau possible.",
+    "Mettez les moules à feu vif afin de les ouvrir et réservez l'eau des moules.",
+    "Faites revenir dans de l'huile d'olive, les lamelles coupées en dés et les moules décortiquées.",
+    "Puis réservez. Faites revenir dans la même huile, l'ail, le persil et l'oignon.",
+    "Mettez tous les ingrédients et les haricots blancs, poivrez l'eau des moules et laissez mijoter un moment puis servez."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "cassoulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:56Z"
+}

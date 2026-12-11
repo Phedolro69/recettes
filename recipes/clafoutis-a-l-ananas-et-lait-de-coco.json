@@ -1,0 +1,81 @@
+{
+  "id": "clafoutis-a-l-ananas-et-lait-de-coco",
+  "title": "Clafoutis à l'ananas et lait de coco",
+  "url": "https://www.cuisineaz.com/recettes/clafoutis-a-l-ananas-et-lait-de-coco-8976.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 25,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2015/02/26/i92451-clafoutis-a-l-ananas-et-lait-de-coco.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ananas"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pincée cannelle"
+    },
+    {
+      "qty": 140,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "farine tamisée"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "lait de coco"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6/7 (200°C).",
+    "Coupez l'ananas en morceaux. Mettez les morceaux dans un saladier avec la cannelle et 100 g de sucre. Faites mariner pendant 20 min environ.",
+    "Batteze les oeufs avec les 40 g de sucre restant. Fouettez le tout jusqu'à blanchissement puis ajoutez la farine et le sel.",
+    "Incorporez peu à peu le lait de coco et le lait en fouettant pour éviter les grumeaux.",
+    "Egouttez les fruits et ajoutez le jus des fruits à la pâte.",
+    "Beurrez le moule et chemisez avec 40 g de sucre roux.",
+    "Répartissez les fruits et versez la pâte par dessus. Parsemez le dessus de copeaux de beurre.",
+    "Enfournez 25 min environ."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "clafoutis",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.2,
+    "count": 17
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:28Z"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "petits-fours-biscuites-au-caramel-rapides",
+  "title": "Petits fours biscuités au caramel rapides",
+  "url": "https://www.cuisineaz.com/recettes/petits-fours-biscuites-au-caramel-rapides-8601.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2015/05/19/i13076-petits-fours-biscuites-au-caramel-rapides.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "biscuit sablé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l sauce caramel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu sucre glace"
+    }
+  ],
+  "steps": [
+    "Etalez un peu de sauce caramel sur 6 biscuits sablés.",
+    "Recouvrez avec les 6 biscuits restants.",
+    "Saupoudrez de sucre glace.",
+    "Entreposez au frais pendant 2h.",
+    "Dégustez."
+  ],
+  "tags": [
+    "petit déjeuner & goûter",
+    "biscuits",
+    "sablés",
+    "bredele",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:07Z"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "curry-de-poulet-a-la-banane-et-aux-oignons",
+  "title": "Curry de poulet à la banane et aux oignons",
+  "url": "https://www.cuisineaz.com/recettes/curry-de-poulet-a-la-banane-et-aux-oignons-8352.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 45,
+  "totalTime": 65,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i69500-photo-de-curry-de-poulet-oignons-banane.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "blanc de poulet"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "oignon blanc"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "banane"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "yaourt"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "curry en poudre"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "verre verre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez le poulet en laniéres. Epluchez les oignons.",
+    "Faites chauffer l’huile dans une sauteuse. Faites-y revenir les oignons et le poulet pendant 5 min, tout en remuant. Saupoudrez de curry.",
+    "Hors du feu, mélangez et ajoutez deux grands verres d’eau et les yaourts. Mélangez et remettez sur feu doux. Couvrez et faites cuire pendant 30 min.",
+    "Pendant ce temps, épluchez et coupez les bananes en rondelles épaisses. Citronnez-les pour qu’elles ne noircissent pas.",
+    "A la fin du temps de cuisson, ajoutez les rondelles de bananes dans la sauteuse et prolongez la cuisson 15 min en remuant de temps en temps.",
+    "Versez le tout dans un plat et servez avec du riz basmati."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.0,
+    "count": 101
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:40Z"
+}

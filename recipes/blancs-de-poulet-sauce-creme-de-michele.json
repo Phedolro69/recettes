@@ -1,0 +1,62 @@
+{
+  "id": "blancs-de-poulet-sauce-creme-de-michele",
+  "title": "Blancs de poulet sauce crème de Michèle",
+  "url": "https://www.cuisineaz.com/recettes/blancs-de-poulet-sauce-creme-de-michele-8544.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "blanc de poulet"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "brocoli"
+    },
+    {
+      "qty": 4,
+      "unit": "tige",
+      "name": "fenouil"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche liquide 30% de matière grasse"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Salez et poivrez les blancs de poulet. Posez chacun d'eux sur une feuille d'alu, aspergez-les dans un peu d'huile et disposez dessus une tige de fenouil. Enfermez dans la papillote.",
+    "Faites cuire dans le panier d'un cuit vapeur pendant 15 à 20 min selon leur taille.",
+    "Pendant ce temps, cuisez les bouquets de brocolis dans de l'eau bouillante salée pendant 7 à 8 min, puis égouttez-les dans une passoire et maintenez-les au chaud.",
+    "Coupez les brocolis en dés. Sur feu doux, mélangez la créme avec du sel et du poivre puis ajoutez le plumet de fenouil ciselé et 1 ou 2 tiges de brocolis coupés en dés.",
+    "Déballez les escalopes et disposez les blancs de poulet sur 4 assiettes.",
+    "Nappez généreusement de sauce créme. Servez les brocolis réchauffés dans du beurre fondu."
+  ],
+  "tags": [
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:28Z"
+}

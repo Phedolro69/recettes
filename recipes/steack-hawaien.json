@@ -1,0 +1,65 @@
+{
+  "id": "steack-hawaien",
+  "title": "Steack hawaïen",
+  "url": "https://www.cuisineaz.com/recettes/steack-hawaien-9146.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 1,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tranche pain de mie"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tranche jambon blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte ananas"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "persillade"
+    }
+  ],
+  "steps": [
+    "Faites légérement dorer le pain de mie au toaster.",
+    "Faites dorer le jambon ou le roti à la poêle, faites dorer l'ananas au beurre.",
+    "Faites cuite l'oeuf au plat.",
+    "Placez le jambon sur le pain de mie, puis la tranche d'ananas, puis l'oeuf au plat à cheval, saupoudrez de persillade et servez.",
+    "Multipliez les doses selon le nombre de personnes."
+  ],
+  "tags": [
+    "steack hawaïen",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recette steack hawaïen"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:50Z"
+}

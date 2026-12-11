@@ -1,0 +1,79 @@
+{
+  "id": "tarte-aux-pommes-et-aux-raisins-blonds",
+  "title": "Tarte aux pommes et aux raisins blonds",
+  "url": "https://www.cuisineaz.com/recettes/tarte-aux-pommes-et-aux-raisins-blonds-8440.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 35,
+  "totalTime": 55,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte sablée"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pomme golden"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "raisin"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "rhum"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf entier"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "poudre d'amandes"
+    }
+  ],
+  "steps": [
+    "Mettez les raisins secs à tremper dans le rhum pour les faire gonfler.",
+    "Préchauffez votre four th.6 (180°C).",
+    "Etalez la pâte dans un moule à tarte en conservant le papier.",
+    "Pelez les pommes, coupez-les en lamelles fines et répartissez-les sur la pâte.",
+    "Dans un saladier, fouettez les oeufs, la créme, le sucre et la poudre d'amandes, ajoutez les raisins avec le rhum.",
+    "Mélangez et versez le tout sur les pommes.",
+    "Mettez au four pendant 35 min."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:08Z"
+}

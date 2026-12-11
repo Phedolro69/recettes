@@ -1,0 +1,80 @@
+{
+  "id": "blancs-de-poulet-au-coulis-de-poireaux-et-aux-truffes",
+  "title": "Blancs de poulet au coulis de poireaux et aux truffes",
+  "url": "https://www.cuisineaz.com/recettes/blancs-de-poulet-au-coulis-de-poireaux-et-aux-truffes-8472.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "blanc de poulet"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "poireau"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "truffe"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "jus de truffe"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote hachée"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "bouillon de volaille"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Epluchez et lavez les poireaux, coupez-les en fines lamelles, brossez les truffes juste passées sous un filet d'eau, coupez la moitié en petits dés et l'autre moitié en rondelles.",
+    "Dans une sauteuse, mettez une noix de beurre et l'échalote hachée, les poireaux, les truffes coupées en dés, laissez suer 3 à 4 min et laissez cuire 10 min à feu doux.",
+    "Fendez les blancs de poulet en deux, farcissez-les avec les truffes coupées en rondelles, salez, poivrez, refermez avec un bâtonnet de bois.",
+    "Dans un couscoussier, mettez le bouillon (réservez-en 1 verre), portez à ébullition, mettez les blancs de volaille dans la partie supérieure, couvrez et laissez cuire 10 min.",
+    "Pendant ce temps, faites réduire de moitié le mélange verre de bouillon de volaille et jus de truffe, puis à feu doux, incorporez 5 à 6 belles noix de beurre en 6 fois, en mélangeant vigoureusement au fouet pour faire monter la sauce, rectifiez l'assaisonnement.",
+    "Dressez les blancs sur le plat de service, nappez avec la sauce, entourez du coulis de poireaux."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:55Z"
+}

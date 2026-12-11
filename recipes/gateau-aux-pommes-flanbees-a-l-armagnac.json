@@ -1,0 +1,70 @@
+{
+  "id": "gateau-aux-pommes-flanbees-a-l-armagnac",
+  "title": "Gâteau aux pommes flanbées à l'armagnac",
+  "url": "https://www.cuisineaz.com/recettes/gateau-aux-pommes-flanbees-a-l-armagnac-8485.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 50,
+  "totalTime": 80,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/1003x1003/2023/06/02/i194281-gateau-aux-pommes-a-l-amaretto.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "paquet levure"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "armagnac"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Séparez les blancs des jaunes des oeufs.",
+    "Dans un récipient, mettez le sucre et les jaunes d'oeufs, mélangez pour obtenir un mélange lisse et mousseux. Ajoutez la levure et la farine. Quand le mélange commence à durcir, ajoutez 125 g de beurre fondu.",
+    "Epluchez les pommes. Faites chauffer le reste de beurre dans une poêle et ajoutez les pommes. Quand elles sont bien chaudes, ajoutez l'armagnac et faites flamber. Laissez les pommes refroidir.",
+    "Montez les blancs des oeufs en neige et ajoutez-les à la pâte. Mélangez les pommes avec le tout puis mettez dans un moule. Enfournez pendant 40 min.",
+    "A déguster tiéde.",
+    "Bon appétit !"
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "gateaux aux fruits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:49Z"
+}

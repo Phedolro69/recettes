@@ -1,0 +1,55 @@
+{
+  "id": "trempes-de-martine",
+  "title": "Trempes de Martine",
+  "url": "https://www.cuisineaz.com/recettes/trempes-de-martine-8713.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tranche pain de campagne"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tranche jambon blanc"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "vinaigre"
+    }
+  ],
+  "steps": [
+    "Faites revenir vos tranches de pain de campagne à la poêle avec une tranche de jambon blanc dessus.",
+    "Pendant ce temps, faites cuire 2 oeufs au plat.",
+    "Glissez-les sur les tranches de pain au jambon et arrosez-les avec du vinaigre.",
+    "Vous pouvez accompagner cette recette d'une salade.",
+    "Bon appétit !"
+  ],
+  "tags": [
+    "trempes de martine",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:49Z"
+}

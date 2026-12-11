@@ -1,0 +1,72 @@
+{
+  "id": "oreillettes-de-yannick",
+  "title": "Oreillettes de Yannick",
+  "url": "https://www.cuisineaz.com/recettes/oreillettes-de-yannick-8398.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "fleur d'oranger"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vanille liquide"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "huile"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Dans un saladier, mélangez tous les ingrédients pour obtenir une boule et placez-la au frigo dans du film plastique au moins 1 heure.",
+    "Etalez votre pâte le plus fin possible et découpez des galettes de 10 cm de diamétre environ ou de larges bandes.",
+    "Plongez dans l'huile bien chaude, les galettes doivent gonfler.",
+    "Retournez dés que la premiére face est colorée puis égouttez-les sur une grille. Saupoudrez ensuite de sucre glace."
+  ],
+  "tags": [
+    "oreillettes de yannick",
+    "desserts",
+    "beignets",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:21Z"
+}

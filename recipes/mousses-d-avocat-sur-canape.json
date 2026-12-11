@@ -1,0 +1,52 @@
+{
+  "id": "mousses-d-avocat-sur-canape",
+  "title": "Mousses d'avocat sur canapé",
+  "url": "https://www.cuisineaz.com/recettes/mousses-d-avocat-sur-canape-9372.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/357x357/2014/11/12/i103250-mousses-d-avocat-sur-canape.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte thon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "avocat"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "c ciboulette"
+    }
+  ],
+  "steps": [
+    "Passez au mixeur le thon, l'avocat (citronnez-le pour ne pas qu'il noircisse), la crème fraîche, salez et poivrez.",
+    "Gardez la préparation au frais dans un ramequin.",
+    "Parsemez les herbes fraîches et servez sur des toasts."
+  ],
+  "tags": [
+    "entrées",
+    "entrées froides",
+    "crudites",
+    "rapide)",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:32Z"
+}

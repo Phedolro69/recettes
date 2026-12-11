@@ -1,0 +1,74 @@
+{
+  "id": "soupe-creole-aux-tomates-de-france-et-aux-agrumes",
+  "title": "Soupe créole aux tomates de France et aux agrumes",
+  "url": "https://www.cuisineaz.com/recettes/soupe-creole-aux-tomates-de-france-et-aux-agrumes-6144.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i75910-photo-de-soupe-creole-aux-tomates-de-france-et-aux-agrumes.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "bouquet basilic frais"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon nouveau"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sucre"
+    },
+    {
+      "qty": 0,
+      "unit": "",
+      "name": "citron vert"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "orange"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pointe piment"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Ebouillantez, pelez et épépinez les tomates.",
+    "Emincez les oignons.",
+    "Pressez les oranges et le citron vert.",
+    "Lavez et effeuillez le basilic.",
+    "Mixez tous les ingrédients. Ajoutez le sucre et la purée de piment. Salez.",
+    "Gardez au réfrigérateur jusqu'au moment de servir.",
+    "Servez avec des croûtons grillés frottés d'huile et d'ail."
+  ],
+  "tags": [
+    "entrées",
+    "soupes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.2,
+    "count": 26
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:31Z"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "beignets-de-pommes-de-beatrice",
+  "title": "Beignets de pommes de Béatrice",
+  "url": "https://www.cuisineaz.com/recettes/beignets-de-pommes-de-beatrice-8979.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2014/01/16/i48358-beignets-de-pommes-de-beatrice.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 12,
+      "unit": "cl",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile de friture"
+    }
+  ],
+  "steps": [
+    "Dans un saladier, délayez la farine avec l'eau.",
+    "Battez l'oeuf et ajoutez-le. Vous obtenez un mélange mousseux.",
+    "Laissez reposer 30 mIn.",
+    "Pelez et évidez les pommes.",
+    "Coupez-les en tranches de 3 mm d'épaisseur.",
+    "Faites chauffer l'huile de friture.",
+    "Trempez les tranches de pommes dans la pâte.",
+    "Plongez les délicatement dans la friture.",
+    "Lorsque les beignets sont bien dorés, retournez-les.",
+    "Dorez la deuxième face.",
+    "Epongez-les sur du papier absorbant.",
+    "Tenez-les au chaud.",
+    "Renouvelez l'opération jusqu'à épuisement des pommes.",
+    "Sucrez par dessus les beignets."
+  ],
+  "tags": [
+    "desserts",
+    "beignets",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 19
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:27Z"
+}

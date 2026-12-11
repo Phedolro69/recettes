@@ -1,0 +1,69 @@
+{
+  "id": "tomates-aux-crevettes",
+  "title": "Tomates aux crevettes",
+  "url": "https://www.cuisineaz.com/recettes/tomates-aux-crevettes-1213.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i36220-photo-de-tomates-aux-crevettes.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "crevettes roses décortiquées"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "mayonnaise"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée poivre de cayenne"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "persil"
+    },
+    {
+      "qty": 0.4,
+      "unit": "",
+      "name": "crevettes roses"
+    }
+  ],
+  "steps": [
+    "Faites cuire les crevettes pendant 5 min dans l'eau bouillante salée.",
+    "Coupez la calotte des tomates, ôtez la chair avec une petite cuillére, salez l’intérieur, retournez-les sur une assiette et laissez-les dégorger 15 min.",
+    "Décortiquez les petites crevettes roses, ajoutez-les à la mayonnaise avec le poivre de cayenne, mélangez bien.",
+    "Garnissez chaque tomate de cette préparation, décorez avec les grosses crevettes et des brins de persil.",
+    "Servez bien frais."
+  ],
+  "tags": [
+    "tomates aux crevettes",
+    "plats",
+    "fruits de mer",
+    "crevettes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:10Z"
+}

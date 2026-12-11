@@ -1,0 +1,52 @@
+{
+  "id": "mise-en-bouche-de-saumon",
+  "title": "Mise en bouche de saumon",
+  "url": "https://www.cuisineaz.com/recettes/mise-en-bouche-de-saumon-9108.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": 5,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "tranche saumon fumé"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "brique crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "aneth"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron"
+    }
+  ],
+  "steps": [
+    "Dans un mixer, mettez tous les ingrédiens, réservez un peu de saumon pour la déco.",
+    "Mixez quelques secondes.",
+    "Disposez dans des petits verres à liqueur et mettez un peu de saumon ou d'oeuf de saumon pour la décoration.",
+    "Voilà, c'est prêt !"
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "saumon",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:11Z"
+}

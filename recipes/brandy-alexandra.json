@@ -1,0 +1,45 @@
+{
+  "id": "brandy-alexandra",
+  "title": "Brandy alexandra",
+  "url": "https://www.cuisineaz.com/recettes/brandy-alexandra-9270.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": 5,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "crème fleurette"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c cognac"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "noix noix de muscade"
+    }
+  ],
+  "steps": [
+    "Mettez les ingrédients liquides dans un shaker et remuez bien.",
+    "Parsemez de cacao ou noix de muscade rapée."
+  ],
+  "tags": [
+    "brandy alexandra",
+    "boissons",
+    "cocktails alcoolises",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:47Z"
+}

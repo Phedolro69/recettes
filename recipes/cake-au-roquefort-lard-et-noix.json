@@ -1,0 +1,100 @@
+{
+  "id": "cake-au-roquefort-lard-et-noix",
+  "title": "Cake au roquefort, lard et noix",
+  "url": "https://www.cuisineaz.com/recettes/cake-au-roquefort-lard-et-noix-8564.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 50,
+  "totalTime": 65,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i36375-cak.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 12.5,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "levure"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "gruyère râpé"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "roquefort"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "noix"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "lardons fumés"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "huile de noix"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "huile d'arachide"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "huile de tournesol"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pincée poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Coupez le lard en lamelles, faites-les revenir avec l'huile de tournesol durant 2 min à feu vif, puis ajoutez les noix concassées, le sel et le poivre. Mélangez et laissez rissoler durant 5 min à feu doux.",
+    "Pendant ce temps, mélangez au fouet les oeufs, la farine et la levure. Incorporez petit à petit l'huile de noix, l'huile d'arachide et le lait, puis ajoutez le gruyère.",
+    "Emiettez le roquefort sur le lard, mélangez et incorporez le tout à la base.",
+    "Versez la préparation dans un moule non graissé et mettez au four pendant 45 min."
+  ],
+  "tags": [
+    "cake au roquefort",
+    "lard et noix",
+    "apéritif",
+    "cakes salés",
+    "lard et noix",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 75
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:21Z"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "poulet-au-jus-d-orange",
+  "title": "Poulet au jus d'orange",
+  "url": "https://www.cuisineaz.com/recettes/poulet-au-jus-d-orange-8445.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": 40,
+  "servings": 5,
+  "image": "https://img.cuisineaz.com/666x666/2024/04/07/i198096-poulet-au-jus-d-orange.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "blanc de poulet"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "jus d'orange"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "crème liquide"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel, poivre"
+    }
+  ],
+  "steps": [
+    "Coupez les blancs de poulet en fines lanières, épluchez et coupez les carottes en rondelles. Mettez le tout dans un saladier et recouvrez avec le jus d'orange, salez et poivrez. Laissez mariner au moins 2 h au frigo.",
+    "Egouttez les blancs de poulet et réservez la marinade.",
+    "Faites cuire les blancs de poulet avec les carottes à la poêle. Lorsqu'ils commencent à dorer, ajoutez le jus de la marinade progressivement et laissez cuire. En fin de cuisson, ajoutez 2 à 3 c. de crème fraîche. Et voilà !"
+  ],
+  "tags": [
+    "poulet au jus d'orange",
+    "boissons",
+    "jus",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:06Z"
+}

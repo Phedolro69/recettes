@@ -1,0 +1,72 @@
+{
+  "id": "bellecks",
+  "title": "Bellecks",
+  "url": "https://www.cuisineaz.com/recettes/bellecks-8385.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 5,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "bœuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.8 (240°C).",
+    "Faites revenir la viande hachée dans l'huile avec l'oignon, salez et poivrez.",
+    "Laissez refroidir.",
+    "Découpez chaque pâte feuilletée en 6 morceaux et déposez-y un petit tas de préparation de viande, rabattez la pâte comme un croissant.",
+    "Badigeonnez avec le jaune d'oeuf.",
+    "Enfournez pendant 5 min.",
+    "Faites attention à la cuisson."
+  ],
+  "tags": [
+    "bellecks",
+    "plats",
+    "viandes",
+    "viande rouge",
+    "recette bellecks",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 19
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:25Z"
+}

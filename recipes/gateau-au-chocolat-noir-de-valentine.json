@@ -1,0 +1,71 @@
+{
+  "id": "gateau-au-chocolat-noir-de-valentine",
+  "title": "Gâteau au chocolat noir de Valentine",
+  "url": "https://www.cuisineaz.com/recettes/gateau-au-chocolat-noir-de-valentine-8688.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2016/04/28/i3138-gateau-au-chocolat-noir-fondant.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat noir pâtissier"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "levure"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Cassez le chocolat en morceaux.",
+    "Faites fondre le chocolat et le beurre au bain-marie.",
+    "Séparez les blancs des jaunes d'oeufs. Mélangez le sucre et les jaunes, puis ajoutez le chocolat et le beurre fondus.",
+    "Incorporez la farine et la levure et mélangez.",
+    "Montez les blancs en neige ferme avec une pincée de sel.",
+    "Incorporez-les délicatement au reste de la préparation.",
+    "Versez la pâte dans un moule beurré et enfournez 25 min."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "gateaux au chocolat",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:34Z"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "riz-complet-de-jean-pierre",
+  "title": "Riz complet de Jean-Pierre",
+  "url": "https://www.cuisineaz.com/recettes/riz-complet-de-jean-pierre-8886.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "escalope de volaille"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "poivron"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 240,
+      "unit": "g",
+      "name": "riz"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouillon de volaille"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pointe piment d'espelette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Coupez les escalopes en laniéres d'1cm environ.",
+    "Emincez l'oignon et les poivrons. Coupez les tomates en quartiers et pilez l'ail.",
+    "Faites dorer les laniéres d'escalopes dans une sauteuse, ajoutez l'oignon, les poivrons, les tomates et l'ail.",
+    "Mesurez le riz dans un verre gradueur, mettez-le dans la sauteuse et laissez-le cuire 3 à 4 min en remuant.",
+    "Mouillez avec le bouillon, représentant deux fois le volume du riz. Salez, poivrez et ajoutez le piment.",
+    "Couvrez. Laissez cuire 20 à 25 min (jusqu'à l'absorption compléte du bouillon par le riz)."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:12Z"
+}

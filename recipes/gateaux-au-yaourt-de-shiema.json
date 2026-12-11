@@ -1,0 +1,66 @@
+{
+  "id": "gateaux-au-yaourt-de-shiema",
+  "title": "Gâteaux au yaourt de Shiema",
+  "url": "https://www.cuisineaz.com/recettes/gateaux-au-yaourt-de-shiema-8857.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": 30,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot yaourt"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre huile"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "zeste sachet de sucre vanillé"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "pot farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "levure chimique"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Dans un saladier, mélangez le sucre et les oeufs puis le sucre vanillé et battez avec un batteur électrique.",
+    "Ajoutez le yaourt, l'huile, la levure et la farine. Mélangez bien le tout.",
+    "Versez la pâte dans un moule allant au four et cuire pendant 20 min."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 20
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:24Z"
+}

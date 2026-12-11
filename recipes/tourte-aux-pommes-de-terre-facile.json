@@ -1,0 +1,84 @@
+{
+  "id": "tourte-aux-pommes-de-terre-facile",
+  "title": "Tourte aux pommes de terre facile",
+  "url": "https://www.cuisineaz.com/recettes/tourte-aux-pommes-de-terre-facile-1773.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 50,
+  "totalTime": 65,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 800,
+      "unit": "g",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 50,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée muscade râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Epluchez et faites cuire les pommes de terre 15 min à l'eau bouillante salée. Laissez-les refroidir puis coupez-les en rondelles.",
+    "Emincez finement les échalotes, ajoutez-les aux pommes de terre avec le thym, la muscade et le poivre. Mélangez bien le tout.",
+    "Sur un plan de travail fariné, étalez la moitié de la pâte, garnissez-en une tourtiére en la laissant légérement déborder pour faire le joint.",
+    "Garnissez avec les rondelles de pommes de terre et parsemez de noisettes de beurre.",
+    "Etalez le reste de la pâte, recouvrez-en la tourtiére et soudez les bords avec un peu d'eau.",
+    "Préchauffez le four th.7 (210°C).",
+    "Faites un trou au centre de la tourte pour former une cheminée avec un morceau de papier sulfurisé roulé.",
+    "Décorez avec le reste de pâte.",
+    "A l'aide d'un pinceau, badigeonnez la tourte avec l'oeuf battu.",
+    "Enfournez pendant 30 min.",
+    "Sortez du four et versez la créme fleurette dans la cheminée.",
+    "Remettez à cuire pendant 5 min."
+  ],
+  "tags": [
+    "plats",
+    "pommes de terre",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:07Z"
+}

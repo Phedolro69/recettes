@@ -1,0 +1,50 @@
+{
+  "id": "aubergines-tranchees-fourrees-au-fromage-ail-et-fines-herbes",
+  "title": "Aubergines tranchées fourrées au fromage ail et fines herbes",
+  "url": "https://www.cuisineaz.com/recettes/aubergines-tranchees-fourrees-au-fromage-ail-et-fines-herbes-9136.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": 10,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "aubergine"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "fines herbes"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot sauce tomate"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "parmesan"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Décongelez les tranches d'aubergines, tartinez le fromage ail et fines herbes sur chacune d'entre elles, roulez-les et déposez-les dans un plat à gratin.",
+    "Versez par dessus la sauce tomates, parsemez de parmesan et enfournez pendant 10 min."
+  ],
+  "tags": [
+    "plats",
+    "légumes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.4,
+    "count": 22
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:54Z"
+}

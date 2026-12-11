@@ -1,0 +1,59 @@
+{
+  "id": "oranges-confites",
+  "title": "Oranges confites",
+  "url": "https://www.cuisineaz.com/recettes/oranges-confites-9085.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 45,
+  "cookTime": 20,
+  "totalTime": 65,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/560x560/2013/12/20/i99341-oranges-confites.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "orange"
+    },
+    {
+      "qty": 550,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fructose"
+    }
+  ],
+  "steps": [
+    "Brossez les oranges et pelez-les en quartiers de peau.",
+    "Otez la peau intérieure blanche, ne gardez que l'extérieur.",
+    "Portez l'eau à ébullition dans une casserole et plongez-y les peaux puis laissez cuire 3 min.",
+    "Versez les peaux dans une passoire et passez-les sous l'eau froide, remettez l'eau à bouillir, plongez-y les peaux et versez l'eau fraîche, recommencez cette opération encore 1 fois. Ceci va enlever l'amertume des peaux.",
+    "Réalisez un sirop avec l'eau et le sucre. Faites-le bouillir et jetez les peaux dedans.",
+    "Arrêtez le feu et laissez refroidir les peaux dans le sirop.",
+    "Le lendemain, ajoutez 50 g de sucre, portez à ébullition et laissez refroidir.",
+    "Le 3ème jour, ajoutez 60 g de sucre,",
+    "Le 4ème jour, ajoutez 60 g de sucre,",
+    "Le 5ème jour, ajoutez 60 g de sucre ainsi qu'une noix de glucose,",
+    "Le 6ème jour, ajoutez 60 g de sucre.",
+    "(Les peaux sont confites quand le sucre stagne à la surface)."
+  ],
+  "tags": [
+    "oranges confites",
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:45Z"
+}

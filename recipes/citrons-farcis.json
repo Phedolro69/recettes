@@ -1,0 +1,89 @@
+{
+  "id": "citrons-farcis",
+  "title": "Cîtrons farçis",
+  "url": "https://www.cuisineaz.com/recettes/citrons-farcis-1516.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2013/12/20/i16828-citrons-farcis.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "aubergine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "poivre vert"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "persil hâché"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée basilic"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée origan"
+    }
+  ],
+  "steps": [
+    "Tranchez les citrons en 2 dans le sens de la largeur.",
+    "Découpez une mince tranche de pelure en dessous de chaque 1/2 afin qu'elle tienne en équilibre. Videz les citrons de leur pulpe et réservez-les.",
+    "Dans une grande poêle, faites chauffer l'huile à feu moyen. Faites-y sauter l'aubergine, l'oignon, la courgette, le poivron vert et l'ail pendant environ 10 min.",
+    "Incorporez la tomate et les herbes et faites mijoter pendant environ 15 min ou jusqu'à ce que l'aubergine soit tendre.",
+    "Remplissez chaque 1/2 citron, de ratatouille chaude ou tiéde et servez immédiatement."
+  ],
+  "tags": [
+    "cîtrons farçis",
+    "plats",
+    "légumes",
+    "recette cîtrons farçis",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:14Z"
+}

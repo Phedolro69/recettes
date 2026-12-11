@@ -1,0 +1,51 @@
+{
+  "id": "santa-fe",
+  "title": "Santa-fe",
+  "url": "https://www.cuisineaz.com/recettes/santa-fe-2666.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": 5,
+  "servings": 1,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "cl",
+      "name": "crème de marron"
+    },
+    {
+      "qty": 2,
+      "unit": "cl",
+      "name": "crème fraîche à 20%"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "cognac"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "noisette noisette"
+    }
+  ],
+  "steps": [
+    "Mettez tous les ingrédients dans un shaker. Mélangez énergiquement et servez immédiatement."
+  ],
+  "tags": [
+    "santa fe",
+    "bases",
+    "sauces",
+    "assaisonnement",
+    "recette santa fe",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:05Z"
+}

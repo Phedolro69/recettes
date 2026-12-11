@@ -1,0 +1,103 @@
+{
+  "id": "veau-de-georges",
+  "title": "Veau de Georges",
+  "url": "https://www.cuisineaz.com/recettes/veau-de-georges-9288.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 60,
+  "cookTime": 200,
+  "totalTime": 260,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "veau"
+    },
+    {
+      "qty": 700,
+      "unit": "g",
+      "name": "épinard"
+    },
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "échine de porc"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "poireau"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "oignon grelot"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "carotte"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "l",
+      "name": "bouillon de volaille"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    }
+  ],
+  "steps": [
+    "Ebouillantez les épinards et rafraîchissez-les, hachez-les et réservez.",
+    "Coupez les poireaux en petites rondelles et hachez le gros oignon.",
+    "Faites revenir l’oignon et les rondelles de poireau dans la graisse d’oie ou l’huile d’olive.",
+    "Lorsque les poireaux et l’oignon sont transparents, ajoutez les épinards et séchez-les.",
+    "Coupez l’échine de porc en morceaux et hachez-la (grille du hachoir à gros trous), faites la même chose avec la viande de veau.",
+    "Mélangez le hachis de viande aux épinards (50% pour 50% en volume), ajoutez la farine et les oeufs.",
+    "Farcissez la poche avec le mélange épinards et viandes, cousez celle-ci pour qu’elle devienne étanche.",
+    "Ces opérations peuvent être faites la veille.",
+    "Epluchez les oignons grelot, épluchez les carottes et coupez-les en rondelles ou en julienne.",
+    "Epluchez les pommes de terre, coupez-les en rondelles et faites-les tremper dans une passoire pour éliminer la fécule. Eventuellement, faites un peu revenir les petits légumes séparément, ça aide à ce qu’ils soient bien confits en fin de cuisson.",
+    "Préchauffez le four th.6 (180°C).",
+    "Dans un plat à four, disposez les légumes (oignons grelots, poireaux coupés en julienne, rondelles de carottes, rondelles de pommes de terre en couche), disposez sur cette couche la poche. Au départ, mettez les pommes de terre au fond du plat pour qu’elles cuisent.",
+    "Arrosez les légumes de bouillon de volaille ou de bouillon de bœuf et enfournez pour au moins 3 heures."
+  ],
+  "tags": [
+    "veau de georges",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "veau",
+    "recette veau de georges"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:39Z"
+}

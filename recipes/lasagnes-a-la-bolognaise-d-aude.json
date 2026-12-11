@@ -1,0 +1,83 @@
+{
+  "id": "lasagnes-a-la-bolognaise-d-aude",
+  "title": "Lasagnes à la bolognaise d'Aude",
+  "url": "https://www.cuisineaz.com/recettes/lasagnes-a-la-bolognaise-d-aude-8315.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 50,
+  "totalTime": 70,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "sachet sachet de béchamel"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "bœuf haché"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte concentré de tomates"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "boîte tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte sauce"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "moutarde"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "c basilic"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fines herbes"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Préparez la béchamel à part.",
+    "Préchauffez le four th.7 (210°C).",
+    "Faites revenir la viande avec de l'huile d’olive, mettez les épices et ajoutez le concentré de tomates ainsi que son équivalent en eau. Ajoutez les dés de tomates, la sauce à l'italienne, la moutarde, salez et poivrez.",
+    "Dans un plat allant au four, mettez 1 couche de béchamel, puis étalez les pâtes, un peu de béchamel, 1 couche de préparation, 1 peu de béchamel, les pâtes, etc.….",
+    "La derniére couche se compose de pâtes + béchamel + gruyére.",
+    "Enfournez pendant 40 min. Laissez reposer 10 min hors du four puis réchauffez 10 min."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "lasagnes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:51Z"
+}

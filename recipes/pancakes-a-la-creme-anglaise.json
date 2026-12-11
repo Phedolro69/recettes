@@ -1,0 +1,78 @@
+{
+  "id": "pancakes-a-la-creme-anglaise",
+  "title": "Pancakes à la crème anglaise",
+  "url": "https://www.cuisineaz.com/recettes/pancakes-a-la-creme-anglaise-9217.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 2,
+  "totalTime": 17,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1024x1024/2025/06/26/i205801-pancakes-a-la-creme-anglaise.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "crème anglaise"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "blanc d'œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf entier"
+    },
+    {
+      "qty": 0.5,
+      "unit": "l",
+      "name": "lait"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Dans un bol, mettez la farine et faites un puits, cassez les oeufs entiers au centre.",
+    "Ajoutez le sel et fouettez en incorporant le lait petit à petit.",
+    "Fairtes fondre le beurre dans une casserole et ajoutez-le à la pâte.",
+    "Dans un autre bol, fouettez les blancs d’oeufs en neige puis incorporez à la fin le sucre semoule.",
+    "Incorporez 1/3 des blancs à la pâte avec un fouet, puis incorporez les 2/3 restant avec une maryse (spatule souple).",
+    "Dans une poêle anti-adhérente chaude, déposez des cuillérées de pâte.",
+    "Laissez dorer 1 min, puis retournez-les 1 min sur l’autre face.",
+    "Servez-les tiédes avec de la Créme Anglaise Solo Italia.",
+    "Pour les réaliser d’avance et les conserver moelleux, déposez-les dans un torchon humide puis réchauffez-les au four",
+    "Th.5 (150°C) pendant 3 min."
+  ],
+  "tags": [
+    "desserts",
+    "cremes desserts",
+    "creme anglaise",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 17
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:21Z"
+}

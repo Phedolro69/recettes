@@ -1,0 +1,64 @@
+{
+  "id": "veloute-aux-poireaux-et-pomme-de-terre",
+  "title": "Velouté aux poireaux et pomme de terre",
+  "url": "https://www.cuisineaz.com/recettes/veloute-aux-poireaux-et-pomme-de-terre-8458.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2015/02/13/i16941-veloute-aux-poireaux-et-pomme-de-terre.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "blanc de poireau"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "margarine"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "crème chantilly"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez les poireaux en lamelles.",
+    "Faire fondre la margarine dans la cocotte minute et ajoutez-y les poireaux. Laissez-les suer 5 min.",
+    "Coupez les pommes de terre en dés.",
+    "Ajoutez-les, ainsi que l'eau.",
+    "Salez et poivrez.",
+    "Laissez cuire 10 min lorsque la soupape de la cocotte tourne.",
+    "Moulinez les légumes et ajoutez la créme."
+  ],
+  "tags": [
+    "entrées",
+    "veloutés",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:01Z"
+}

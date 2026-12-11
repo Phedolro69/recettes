@@ -1,0 +1,116 @@
+{
+  "id": "civet-de-boeuf-nivernaise",
+  "title": "Civet de boeuf nivernaise",
+  "url": "https://www.cuisineaz.com/recettes/civet-de-boeuf-nivernaise-1517.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 40,
+  "cookTime": 210,
+  "totalTime": 250,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "kg",
+      "name": "paleron de boeuf"
+    },
+    {
+      "qty": 16,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "petit oignon"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "poitrine fumée"
+    },
+    {
+      "qty": 20,
+      "unit": "",
+      "name": "c porc"
+    },
+    {
+      "qty": 100,
+      "unit": "",
+      "name": "baies cassis"
+    },
+    {
+      "qty": 0,
+      "unit": "",
+      "name": "botte ciboulette"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "bouteille vin rouge"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "poivre en grain"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile"
+    }
+  ],
+  "steps": [
+    "2 jours avant le service, préparez la marinade : émincez les oignons et l'ail, coupez les carottes en rondelles, ajoutez le reste des aromates et mouillez d'huile et de vin rouge.",
+    "Coupez le boeuf en morceaux. Ajoutez-les et laissez mariner 48 heures dans le réfrigérateur.",
+    "Au bout de ce temps, retirez la viande, mettez-la dans une grande cocotte, mouillez avec la marinade.",
+    "Réduisez les baies de cassis en purée, passez au chinois et ajoutez le tout.",
+    "Couvrez, salez, poivrez et laissez mitonner 3 heures.",
+    "Préparez la garniture : faites cuire les pommes de terre à l'eau. Faites revenir les lardons et les petits oignons dans l'huile.",
+    "Retirez la viande de la cocotte, laissez reposer le jus de cuisson, filtrez-le et rectifiez l'assaisonnement.",
+    "Si vous avez pu vous procurer du sang de porc, ajoutez-le dans le jus et portez à ébullition.",
+    "Réchauffez la viande dans la sauce, saupoudrez de ciboulette ciselée et servez avec la garniture de légumes."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:09Z"
+}

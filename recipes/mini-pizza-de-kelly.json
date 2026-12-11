@@ -1,0 +1,84 @@
+{
+  "id": "mini-pizza-de-kelly",
+  "title": "Mini pizza de Kelly",
+  "url": "https://www.cuisineaz.com/recettes/mini-pizza-de-kelly-9377.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 10,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "tranche pain de mie"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte concentré de tomates"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "coulis de tomates"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet gruyère râpé"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "tranche jambon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte thon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "viande hachée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte champignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "herbes de provence"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.8 (240°C).",
+    "Préparez la sauce : faites mijoter le concentré et le coulis de tomates dans une casserole avec les herbes de provence, salez et poivrez.",
+    "Préparez la garniture : coupez le jambon, le thon la viande hachée et les champignons en petits morceaux (pour la viande, vous pouvez la faire revenir dans une poêle avec un oignon).",
+    "Ajoutez la garniture à la sauce et mélangz.",
+    "Etalez la préparation sur les tranches de pain de mie, parsemez de rapé.",
+    "Faites gratiner légérement au four pendant 5 min et servez."
+  ],
+  "tags": [
+    "mini pizza de kelly",
+    "plats",
+    "pizzas",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:29Z"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "andouillettes-en-chausson",
+  "title": "Andouillettes en chausson",
+  "url": "https://www.cuisineaz.com/recettes/andouillettes-en-chausson-8928.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 9,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/02/28/i121519-andouillettes-en-chausson.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 9,
+      "unit": "",
+      "name": "andouillette"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "pâtes"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "moutarde"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à 180°C ou sur th. 6.",
+    "Etalez les pâtes feuilletées, puis badigeonnez-les de moutarde. Découpez chacune des pâtes en trois parties égales.",
+    "Déposez les andouillettes sur les parts de pâte feuilletée, puis repliez ces derniers en forme de chausson.",
+    "Placez les chaussons sur une plaque de four recouverte de papier sulfurisé.",
+    "Battez le jaune d'oeuf dans un bol à l'aide d'un pinceau. Badigeonnez-le sur les chaussons.",
+    "Enfournez la plaque dans le four préchauffé et laissez cuire les chaussons pendant 20 min ou jusqu'à ce qu'ils soient croustillants et dorés.",
+    "Laissez tiédir les chaussons pendant quelques instants à la sortie du four.",
+    "Servez chaud accompagné d'une salade verte assaisonnée."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "feuilletes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:51Z"
+}

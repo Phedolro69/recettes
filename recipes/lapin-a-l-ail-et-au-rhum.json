@@ -1,0 +1,63 @@
+{
+  "id": "lapin-a-l-ail-et-au-rhum",
+  "title": "Lapin à l'ail et au rhum",
+  "url": "https://www.cuisineaz.com/recettes/lapin-a-l-ail-et-au-rhum-9104.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 40,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "lapin"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tête ail"
+    },
+    {
+      "qty": 50,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre rhum brun"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez le lapin en morceaux, faites-les revenir dans un peu d'huile, dans une cocotte.",
+    "Epluchez l'ail, ajoutez-le au lapin quand il est doré, puis la créme fraîche et le rhum pour allonger la sauce, salez et poivrez.",
+    "Laissez cuire pendant 35 min et ajoutez un petit verre de rhum puis laissez cuire encore 5 min.",
+    "Servez avec des pommes de terre ou du riz blanc."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "gibiers",
+    "lapin",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 16
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:23Z"
+}

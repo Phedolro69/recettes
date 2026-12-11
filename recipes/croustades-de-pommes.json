@@ -1,0 +1,96 @@
+{
+  "id": "croustades-de-pommes",
+  "title": "Croustades de pommes",
+  "url": "https://www.cuisineaz.com/recettes/croustades-de-pommes-1685.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 60,
+  "totalTime": 90,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "zestes de citron"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "cassonade"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "cannelle"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée muscade"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée gingembre"
+    },
+    {
+      "qty": 12,
+      "unit": "cl",
+      "name": "jus de pomme"
+    },
+    {
+      "qty": 12,
+      "unit": "c. à soupe",
+      "name": "son"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "noix concassée"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "noix de coco"
+    },
+    {
+      "qty": 60,
+      "unit": "",
+      "name": "beurre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Coupez les pommes en quartiers, pelez-les et épépinez-les.",
+    "Déposez-les dans un plat à four.",
+    "Mélangez le zeste de citron, 2 c. à soupe de cassonnade, la cannelle, la muscade, le gingembre et le jus de pomme.",
+    "Dans un autre bol, mélangez le gruau, la farine, les noix, la noix de coco et le reste de cassonnade.",
+    "Coupez le beurre en morceaux et mélangez-le avec la farine jusqu’à l'obtention d'une consistance granuleuse.",
+    "Couvrez-en uniformément les pommes et passez au four pour 1 heure."
+  ],
+  "tags": [
+    "croustades de pommes",
+    "entrées",
+    "entrées chaudes",
+    "feuilletes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:23Z"
+}

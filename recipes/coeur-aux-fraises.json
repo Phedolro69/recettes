@@ -1,0 +1,67 @@
+{
+  "id": "coeur-aux-fraises",
+  "title": "Coeur aux fraises",
+  "url": "https://www.cuisineaz.com/recettes/coeur-aux-fraises-8483.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "fraise"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "ricotta"
+    },
+    {
+      "qty": 1,
+      "unit": "dl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "gélatine"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "jus d'orange"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sucre glace"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "brin menthe"
+    }
+  ],
+  "steps": [
+    "Au robot ménager ou au mixeur, réduisez les fraises, le sucre, la riccota et la créme fraîche en une créme lisse.",
+    "Faites dissoudre la gélatine dans le jus d'orange. Ajoutez-la à la créme aux fraises et remuez tout juste pour mélanger.",
+    "Versez la créme dans 4 ramequins humides en forme de cœur. Réfrigérez jusqu'à ce que la créme prenne. Démoulez sur des assiettes à dessert. Garnissez de tranches de fraises fraîches et de brins de menthe."
+  ],
+  "tags": [
+    "coeur aux fraises",
+    "desserts",
+    "gâteaux",
+    "gateaux aux fruits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:50Z"
+}

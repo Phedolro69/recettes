@@ -1,0 +1,62 @@
+{
+  "id": "chevre-frais-au-miel-de-pissenlit",
+  "title": "Chèvre frais au miel de pissenlit",
+  "url": "https://www.cuisineaz.com/recettes/chevre-frais-au-miel-de-pissenlit-8534.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 5,
+  "totalTime": 20,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fromage frais de chèvre"
+    },
+    {
+      "qty": 0.25,
+      "unit": "l",
+      "name": "cannes de sucre d'orge"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "pissenlit"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "miel"
+    },
+    {
+      "qty": 0.25,
+      "unit": "l",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Lavez les fleurs de pissenlits et ne conservez que les pétales.",
+    "Versez l'eau, recouvrez les pétales et faites bouillir pendant 5 min. Laissez macérer 12 à 24 heures avec le jus d'1/2 citron. Egouttez et jetez les pétales.",
+    "Mélangez au sucre de canne et laissez bouillir jusqu'à épaissement type coulis. Laissez refroidir.",
+    "Disposez, sur une assiette à dessert ou une coupe, un fromage frais par personne, arrosez de miel, rapez quelques filaments de citron.",
+    "Servez trés frais."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:31Z"
+}

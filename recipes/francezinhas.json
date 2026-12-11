@@ -1,0 +1,126 @@
+{
+  "id": "francezinhas",
+  "title": "Francezinhas",
+  "url": "https://www.cuisineaz.com/recettes/francezinhas-9023.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 60,
+  "cookTime": 25,
+  "totalTime": 85,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte concentré de tomates"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "lardons"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bière"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre vin rouge"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre whisky"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "kubor"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l sel, poivre"
+    },
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "tranche pain de mie complet"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "tranche jambon"
+    },
+    {
+      "qty": 6,
+      "unit": "g",
+      "name": "saucisse de strasbourg"
+    },
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "fromage"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "rumsteak"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "frite"
+    }
+  ],
+  "steps": [
+    "Pour la sauce :",
+    "Mettez les oignons et l'ail à rissoler dans l'huile d'olive.",
+    "Puis ajoutez les alcools, la tomate et le kubor.",
+    "Laissez bouillir le tout pour que l'alcool s'évapore.",
+    "Salez et poivrez.",
+    "Rajoutez de la viande pour épaissir la sauce, mixez le tout.",
+    "Pour les sandwichs :",
+    "Faites cuire les steaks.",
+    "Préchauffez le four th.6 (180°C).",
+    "Puis préparez 6 tranches de pain de mie sur la plaque du four.",
+    "Mettez le fromage, le jambon, ainsi que les steaks et les saucisses.",
+    "Mettez l'autre tranche du pain de mie et mettez le fromage par-dessus la tranche. Mettez au four 2 ou 3 min.",
+    "Sortez-les et disposez les sandwichs dans des assiettes à soupe.",
+    "A la louche, tirez de la sauce et versez-la sur les sandwichs.",
+    "Il faut les recouvrir un peu.",
+    "Faites cuire les frites et disposez-en sur les 4 côtés du sandwichs."
+  ],
+  "tags": [
+    "francezinhas",
+    "plats",
+    "viandes",
+    "viande rouge",
+    "recette francezinhas",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:11Z"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "flan-de-legumes",
+  "title": "Flan de légumes",
+  "url": "https://www.cuisineaz.com/recettes/flan-de-legumes-8636.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 45,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/667x667/2017/11/15/i134168-flan-de-legumes.jpeg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 700,
+      "unit": "g",
+      "name": "carotte"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "poireau"
+    },
+    {
+      "qty": 300,
+      "unit": "ml",
+      "name": "crème chantilly"
+    },
+    {
+      "qty": 300,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "semoule"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "gruyère"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.7 (210°C).",
+    "Râpez les carottes, émincez finement les poireaux puis mélangez tous les ingrédients dans un grand saladier.",
+    "Beurrez un plat allant au four et versez la préparation.",
+    "Enfournez pendant 30 min. Baissez la température du four au th.5 (150°C) et laissez cuire encore 15 min."
+  ],
+  "tags": [
+    "flan de légumes",
+    "entrées",
+    "entrées froides",
+    "flans sales",
+    "recette flan de légumes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:54Z"
+}

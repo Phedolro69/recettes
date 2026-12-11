@@ -1,0 +1,76 @@
+{
+  "id": "creme-doria",
+  "title": "Crème doria",
+  "url": "https://www.cuisineaz.com/recettes/creme-doria-604.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 15,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/06/22/i130275-creme-doria.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "blanc de poireau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "concombre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 14,
+      "unit": "feuille",
+      "name": "menthe"
+    },
+    {
+      "qty": 0.5,
+      "unit": "l",
+      "name": "eau salée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Épluchez, lavez les poireaux et émincez-les.",
+    "Pelez les concombres, coupez-les en deux, enlevez les graines, coupez-les en tranches et conservez quelques tranches pour le service.",
+    "Coupez la courgette en dés sans l'éplucher.",
+    "Coupez les pommes de terre en 4.",
+    "Faites chauffer l'eau salée, mettez-y les poireaux, les concombre, la courgette, et les pommes de terre coupées. Laissez cuire 15 min.",
+    "Mixez le tout et ajoutez la créme fraîche, les feuilles de menthe ciselées et laissez refroidir.",
+    "Réservez au frais pendant 1 heure, décorez des tranches de concombres restantes."
+  ],
+  "tags": [
+    "crème doria",
+    "plats",
+    "viandes",
+    "recette crème doria",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:39Z"
+}

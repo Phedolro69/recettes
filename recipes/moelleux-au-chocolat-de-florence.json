@@ -1,0 +1,57 @@
+{
+  "id": "moelleux-au-chocolat-de-florence",
+  "title": "Moelleux au chocolat de Florence",
+  "url": "https://www.cuisineaz.com/recettes/moelleux-au-chocolat-de-florence-8778.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 45,
+  "totalTime": 70,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "chocolat à cuire"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "farine tamisée"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    }
+  ],
+  "steps": [
+    "Faites fondre le chocolat. Ajoutez le beurre puis le sucre au chocolat fondu.",
+    "Séparez les blancs des jaunes d'oeufs et faites monter les blancs en neige.",
+    "Incorporez les jaunes au mélange puis la farine, ajoutez-y les blancs en neige.",
+    "Versez la préparation dans un moule à manqué puis faites cuire 45 min au four th.6 (180°C)."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "moelleux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:01Z"
+}

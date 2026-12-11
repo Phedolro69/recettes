@@ -1,0 +1,62 @@
+{
+  "id": "gratin-de-pleurottes-et-pommes-de-terre",
+  "title": "Gratin de pleurottes et pommes de terre",
+  "url": "https://www.cuisineaz.com/recettes/gratin-de-pleurottes-et-pommes-de-terre-9253.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 60,
+  "totalTime": 75,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1024x1024/2023/05/02/i193259-gratin-de-pleurottes-et-pommes-de-terre.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 450,
+      "unit": "g",
+      "name": "champignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "marron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "brin persil hâché"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Faites rendre l'eau aux champigons, puis rajoutez 1 c. à soupe de créme fraîche, un peu de persil haché, les marrons en petits morceaux (5 ou 6), salez, poivrez et faites un peu réduire.",
+    "Epluchez et coupez les pommes de terre en rondelles, disposez, dans un plat allant au four, une premiere couche, mettez le mélange aux champignons au milieu, puis une deuxiéme couche de pommes de terre.",
+    "Salez, poivrez, recouvrez du reste de créme fraîche et enfournez pendant 45 min.",
+    "Vérifiez la cuisson, jusqu'à ce que les pommes de terre soient fondantes."
+  ],
+  "tags": [
+    "plats",
+    "gratins",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:52Z"
+}

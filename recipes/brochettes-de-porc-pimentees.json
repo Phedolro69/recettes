@@ -1,0 +1,63 @@
+{
+  "id": "brochettes-de-porc-pimentees",
+  "title": "Brochettes de porc pimentées",
+  "url": "https://www.cuisineaz.com/recettes/brochettes-de-porc-pimentees-8670.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 20,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2014/04/17/i73736-brochettes-de-porc-pimentees.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "échine de porc"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron jaune"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron rouge"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "piment en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez la viande en cubes de tailles égales.",
+    "Les poivrons en tranches carrés.",
+    "Sur des brochettes, enfilez en alternant les cubes de viande, les poivrons.",
+    "Badigeonnez d'huile mélangée au piment, salez et poivrez.",
+    "Faites cuire à la plancha pendant 20 min."
+  ],
+  "tags": [
+    "plats",
+    "barbecue",
+    "brochettes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:43Z"
+}

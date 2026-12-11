@@ -1,0 +1,63 @@
+{
+  "id": "tatin-de-foie-gras",
+  "title": "Tatin de foie gras",
+  "url": "https://www.cuisineaz.com/recettes/tatin-de-foie-gras-9374.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche foie gras"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "muscat"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Découpez avec un bol 4 cercles de pâte feuilletée. Faites-les pré-cuire à blanc (avec de haricots secs par exemple), pendant 10 min.",
+    "Pendant ce temps, pelez et coupez les pommes en tranches.",
+    "Faites-les caraméliser à la poêle dans le beurre. Déglacez avec les muscat, salez et poivrez.",
+    "Disposez 1 tranche de foie sur chaque cercle, puis 3 ou 4 tranches de pomme, versez 1 c. à soupe du caramel des pommes. Passez le tout 5 min au four."
+  ],
+  "tags": [
+    "tatin de foie gras",
+    "entrées",
+    "entrées froides",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:30Z"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "pate-a-tartiner-chocolat-de-cindy",
+  "title": "Pâte à tartiner chocolat de Cindy",
+  "url": "https://www.cuisineaz.com/recettes/pate-a-tartiner-chocolat-de-cindy-8604.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "beurre non salé"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte lait concentré sucré"
+    }
+  ],
+  "steps": [
+    "Cassez le chocolat en morceaux.",
+    "Faites fondre le beurre et le chocolat au micro-ondes 1 à 2 min.",
+    "Laissez refroidir.",
+    "Ajoutez-y la boîte de lait concentré et mélangez bien à l'aide du batteur.",
+    "Remplissez 2 récipients de ce mélange et laissez durcir le chocolat dans le réfrigérateur pendant 4 heures."
+  ],
+  "tags": [
+    "petit déjeuner & goûter",
+    "pate à tartiner",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:06Z"
+}

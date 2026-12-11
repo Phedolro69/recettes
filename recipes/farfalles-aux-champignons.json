@@ -1,0 +1,83 @@
+{
+  "id": "farfalles-aux-champignons",
+  "title": "Farfalles aux champignons",
+  "url": "https://www.cuisineaz.com/recettes/farfalles-aux-champignons-1708.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 52,
+  "totalTime": 72,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farfalle"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "morille"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 20,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "gousse ail émincé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "paprika"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Lavez la courgette, ôtez les extrémités puis coupez-la en fines laniéres.",
+    "Réservez.",
+    "Coupez les pieds des morilles, lavez-les à l'eau vinaigree puis égouttez et hachez-les au couteau.",
+    "Pour des morilles séchées, faites-les tremper dans l'eau froide pendant 12 heures, en changeant l'eau fréquemment.",
+    "Dans une poêle, faites revenir les morilles avec le beurre pendant 15 min à feu doux.",
+    "Portez à ébullition une grande casserole d'eau salée, ajoutez 1 c. à soupe d'huile puis les pâtes.",
+    "Laissez cuire le temps indiqué sur le paquet.",
+    "Pendant ce temps, poursuivez la cuisson des morilles 10 min, ajoutez l'ail émincé et la créme fraîche, salez et poivrez.",
+    "Faites revenir les laniéres de courgette avec le reste de l'huile pendant 3 min, salez et poivrez.",
+    "Réservez les légumes au chaud.",
+    "Lorsque les pâtes sont cuites, égouttez-les.",
+    "Versez dans un grand saladier, ajoutez les légumes, mélangez et parsemez de paprika avant de servir."
+  ],
+  "tags": [
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:56Z"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "lieu-roti-aux-spaghettis-de-legumes",
+  "title": "Lieu rôti aux spaghettis de légumes",
+  "url": "https://www.cuisineaz.com/recettes/lieu-roti-aux-spaghettis-de-legumes-5893.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i59359-photo-de-lieu-roti-aux-spaghettis-de-legumes.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "pavé lieu"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "gousse vanille"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Lavez soigneusement les courgettes, coupez-en les extrémités et taillez-les en spaghettis à l'aide d'un économe.",
+    "Pelez et émincez les oignons.",
+    "Faites chauffer 4 c. à soupe d'huile dans une sauteuse. Salez et poivrez les pavés de lieu.",
+    "Fendez la gousse de vanille en 2 dans le sens de la longueur. Faites dorer des 2 côtés les pavés de lieu dans la sauteuse à feu vif.",
+    "Puis baissez le feu et ajoutez les oignons et la vanille.",
+    "Couvrez et faites cuire 15 min environ.",
+    "Pendant ce temps, plongez les spaghettis de courgettes dans l'eau salée bouillante. Faites-les cuire 10 min.",
+    "Egouttez-les et mettez-les dans un saladier. Salez, poivrez, arrosez d'huile d'olive et réservez au chaud.",
+    "Retirez les pavés de lieu de la sauteuse et disposez-les dans les assiettes chaudes.",
+    "Ajoutez les courgettes et parsemez d'oignons.",
+    "Servez aussitôt."
+  ],
+  "tags": [
+    "plats",
+    "pâtes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 16
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:53Z"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "gateau-d-automne-aux-pommes-et-raisins-secs",
+  "title": "Gâteau d'automne aux pommes et raisins secs",
+  "url": "https://www.cuisineaz.com/recettes/gateau-d-automne-aux-pommes-et-raisins-secs-8747.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 35,
+  "totalTime": 55,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2015/11/17/i94832-gateau-d-automne-aux-pommes-et-raisins-secs.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 60,
+      "unit": "c. à soupe",
+      "name": "raisins secs"
+    },
+    {
+      "qty": 175,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "poudre d'amandes"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "chapelure"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "crème épaisse"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "paquet levure"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "beurre mou"
+    }
+  ],
+  "steps": [
+    "Faites tremper les raisins dans l'eau chaude. Préchauffez le four th.7 (200°C).",
+    "Mélangez la farine, la levure, la poudre d'amande, la chapelure, le beurre, le sucre, les œufs et la crème. Épluchez les pommes et coupez-les en dés.",
+    "Beurrez un moule à manqué, versez la moitié de la pâte, puis les pommes et les raisins égouttés.",
+    "Ajoutez le reste de la pâte.",
+    "Faites cuire pendant 35 min."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "rapide)",
+    "recettes",
+    "automne"
+  ],
+  "rating": {
+    "value": 4.4,
+    "count": 17
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:16Z"
+}

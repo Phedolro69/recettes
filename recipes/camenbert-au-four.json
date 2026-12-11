@@ -1,0 +1,52 @@
+{
+  "id": "camenbert-au-four",
+  "title": "Camenbert au four",
+  "url": "https://www.cuisineaz.com/recettes/camenbert-au-four-8382.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": 15,
+  "totalTime": 20,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "camembert"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "chapelure"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Séparez le jaune du blanc de l'oeuf.",
+    "Mettez le jaune au frigo et réservez le blanc dans 1 assiette à soupe.",
+    "Mettez la chapelure dans 1 autre assiette à soupe.",
+    "Sortez le camenbert de son emballage et faites-le rouler dans le blanc d'oeuf de tous les côtés.",
+    "Faites-le rouler dans la chapelure et déposez-le dans un plat allant au four.",
+    "Enfournez pendant 15 min.",
+    "Pendant la cuisson, préparez de fines tranches de pain.",
+    "Servez en ouvrant la partie haute du camenbert avec 1 couteau."
+  ],
+  "tags": [
+    "camenbert au four",
+    "bases",
+    "fromage",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 79
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:26Z"
+}

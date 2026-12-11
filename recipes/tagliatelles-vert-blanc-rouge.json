@@ -1,0 +1,73 @@
+{
+  "id": "tagliatelles-vert-blanc-rouge",
+  "title": "Tagliatelles vert blanc rouge",
+  "url": "https://www.cuisineaz.com/recettes/tagliatelles-vert-blanc-rouge-9105.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": 10,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "tagliatelles fraîches"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate cerise"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poignée roquette"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "mozzarella"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "basilic"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Lavez les tomates-cerise et la roquette. Coupez les tomates-cerise en 2.",
+    "Egouttez la mozzarella et coupez-la en petits dés.",
+    "Dans une assiette creuse, déposez : une poignée de roquette, quelques tomates-cerise, quelques dés de mozzarella et quelques morceaux de feuilles de balisic frais.",
+    "Faites cuire les tagliatelles (al dente) et égouttez-les avant de les déposer dans les assiettes déjà garnies.",
+    "Versez un filet d'huile d'olives, salez et poivrez.",
+    "Mélangezr chaque assiette pour mettre en évidence les trois couleurs : vert, blanc, rouge... le drapeau italien !"
+  ],
+  "tags": [
+    "plats",
+    "pâtes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:22Z"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "gateau-aux-boudoirs-et-a-la-creme-anglaise",
+  "title": "Gâteau aux boudoirs et à la crème anglaise",
+  "url": "https://www.cuisineaz.com/recettes/gateau-aux-boudoirs-et-a-la-creme-anglaise-374.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 40,
+  "cookTime": 5,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/975x975/2023/04/11/i192616-gateau-aux-boudoirs-et-a-la-creme-anglaise.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 165,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "beurre pommade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 75,
+      "unit": "",
+      "name": "lait"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "extrait extrait de café"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet sucre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "menthe"
+    }
+  ],
+  "steps": [
+    "Alignez les boudoirs dans le fond d’un moule à cake.",
+    "Préparez la créme de café en fouettant le beurre et 60 g de sucre.",
+    "Ajoutez 1 œuf entier jusqu’à l’obtention d’une pâte homogéne.",
+    "Ajoutez 4 c. à café d’extrait de café, mélangez et répartissez cette créme sur les boudoirs dans le moule.",
+    "Recouvrez la couche de créme par une couche de boudoirs et mettez le moule au réfrigérateur pour au moins 1 heure.",
+    "Préparez la créme anglaise en mélangeant 100 g de sucre et 4 jaunes d’œufs.",
+    "Faites bouillir le lait et délayez la créme en l'incorporant.",
+    "Remettez le lait/créme au feu et faites-le cuire en remuant sans faire bouillir et jusqu’à ce que la créme enrobe la cuillére.",
+    "Servez les tranches de gâteau posées sur la sauce anglaise, saupoudrées de granulés en sucre et décorées d’un bouquet de menthe."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:07Z"
+}

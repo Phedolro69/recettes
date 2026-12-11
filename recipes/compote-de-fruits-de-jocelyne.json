@@ -1,0 +1,47 @@
+{
+  "id": "compote-de-fruits-de-jocelyne",
+  "title": "Compote de fruits de Jocelyne",
+  "url": "https://www.cuisineaz.com/recettes/compote-de-fruits-de-jocelyne-9021.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": 25,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petite"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "banane"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "orange"
+    }
+  ],
+  "steps": [
+    "Epluchez les fruits et coupez-les en petits morceaux.",
+    "Ajoutez le jus de l'orange.",
+    "Faites cuire au micro-ondes 7 min ou dans une casserole 15 min.",
+    "Laissez reposer 2 min."
+  ],
+  "tags": [
+    "desserts",
+    "fruits cuisines",
+    "compotes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:12Z"
+}

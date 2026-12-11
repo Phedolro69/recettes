@@ -1,0 +1,108 @@
+{
+  "id": "pastel-de-chocolate-gateau-mexicain",
+  "title": "Pastel de chocolate (gâteau mexicain)",
+  "url": "https://www.cuisineaz.com/recettes/pastel-de-chocolate-gateau-mexicain-6357.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 45,
+  "totalTime": 70,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "maïzena"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre roux"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "amande"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat pâtissier"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "rhum"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "pot citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "nappage"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Mélangez la maïzena, la farine, les sucres, la levure, les amandes hachées, l'huile et les œufs battus en omelette. Rajoutez le beurre fondu ainsi que le chocolat que vous aurez fait fondre au bain-marie avec le rhum. Mélangez jusqu'à obtention d'une pâte bien lisse.",
+    "Versez dans un moule beurré. Faites cuire à feu moyen pendant 45 min. Ouvrez en 2.",
+    "Fourrez d’une très mince couche de marmelade. Nappez également de marmelade.",
+    "Faites fondre le chocolat avec l’eau et le beurre. Mélangez bien et ajoutez petit à petit le sucre glace.",
+    "Nappez ensuite de cette préparation le gâteau à l'aide d'une spatule.",
+    "Mettez au frais et servez à température ambiante."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:16Z"
+}

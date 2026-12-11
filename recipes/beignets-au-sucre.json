@@ -1,0 +1,64 @@
+{
+  "id": "beignets-au-sucre",
+  "title": "Beignets au sucre",
+  "url": "https://www.cuisineaz.com/recettes/beignets-au-sucre-8676.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2018/02/13/i135687-beignets-au-sucre.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "farine"
+    },
+    {
+      "qty": 8,
+      "unit": "g",
+      "name": "levure boulangère"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre eau"
+    }
+  ],
+  "steps": [
+    "Battez les oeufs en omelette. Ajoutez la levure, le sucre en poudre, l’eau et la farine.",
+    "Pétrissez jusqu’à obtention d’une pâte homogène. Couvrez et laisser reposer pendant 1 heure 30.",
+    "Etalez la pâte sur un plan de travail fariné et découpez des cercles à l'aide d'un emporte-pièce ou d'un verre.",
+    "Laissez reposer 30 min.",
+    "Faites chauffer l’huile dans une grande casserole. Plongez-y un beignet et faites-le frire jusqu’à ce qu’il soit doré et gonflé. Egouttez-le sur du papier absorbant. Recommencez l’opération.",
+    "Saupoudrez de sucre glace avant de servir."
+  ],
+  "tags": [
+    "beignets au sucre",
+    "desserts",
+    "beignets",
+    "recettes"
+  ],
+  "rating": {
+    "value": 3.7,
+    "count": 68
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:40Z"
+}

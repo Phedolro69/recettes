@@ -1,0 +1,49 @@
+{
+  "id": "barquette-au-chou-fleur-et-caviar",
+  "title": "Barquette au chou fleur et caviar",
+  "url": "https://www.cuisineaz.com/recettes/barquette-au-chou-fleur-et-caviar-566.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 10,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/06/22/i130251-barquette-au-chou-fleur-et-caviar.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "c. à café",
+      "name": "caviar"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "brin cerfeuil"
+    },
+    {
+      "qty": 0,
+      "unit": "",
+      "name": "chou-fleur"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites cuire les bouquets de chou fleur à l'eau bouillante salée, égouttez.",
+    "Conservez quelques bouquets pour le décor et écrasez le reste à la fourchette, salez, poivrez.",
+    "Garnissez le fond des barquettes de purée de chou fleur, disposez le caviar par dessus ainsi que les bouquets de chou fleur, parsemez de pluches de cerfeuil."
+  ],
+  "tags": [
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:35Z"
+}

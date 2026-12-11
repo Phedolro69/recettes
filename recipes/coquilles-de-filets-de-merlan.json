@@ -1,0 +1,97 @@
+{
+  "id": "coquilles-de-filets-de-merlan",
+  "title": "Coquilles de filets de merlan",
+  "url": "https://www.cuisineaz.com/recettes/coquilles-de-filets-de-merlan-9326.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 45,
+  "cookTime": 25,
+  "totalTime": 70,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "filets filet de merlan"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte champignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet persil"
+    },
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "gruyère râpé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "cube bouillon de volaille"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "lait entier"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites blanchir dans le bouillon de poisson, les filets de merlan pendant 15 min. Laissez-les refroidir.",
+    "Préchauffez le four th.6 (180°C).",
+    "Pendant ce temps, faites la sauce béchamel :",
+    "Emincez l'ail.",
+    "Dans un grand faitout, faites fondre le beurre, ajoutez l'ail, laissez brunir un peu et jettez-y la farine en remuant jusqu'à l'obtention d'une consistance pas trop épaisse, ajoutez le lait petit à petit tout en remuant, salez et poivrez.",
+    "Ajoutez les champignons et le persil.",
+    "Dans un saladier, coupez les filets de merlan en morceaux (de la taille d'une noix), ajoutez les morceaux de merlan dans le faitout, mélangez bien le tout.",
+    "Répartissez le tout dans une vingtaine de coquilles, ajoutez-y le gruyére.",
+    "Enfournez pendant 15 min."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "merlan",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:16Z"
+}

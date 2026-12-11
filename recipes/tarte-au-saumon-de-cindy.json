@@ -1,0 +1,67 @@
+{
+  "id": "tarte-au-saumon-de-cindy",
+  "title": "Tarte au saumon de Cindy",
+  "url": "https://www.cuisineaz.com/recettes/tarte-au-saumon-de-cindy-8605.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 25,
+  "totalTime": 55,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2018/03/19/i138662-tarte-au-saumon.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte brisée"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "saumon"
+    },
+    {
+      "qty": 30,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gruyère"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "ciboulette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Mettez la pâte brisée dans un moule à tarte et piquez la tarte.",
+    "Coupez le saumon en morceaux et disposez-le sur la pâte brisée.",
+    "Ensuite dans un saladier, mettez la créme fraîche, les oeufs, du sel, du poivre et la ciboulette et mélangez bien.",
+    "Versez le contenu du saladier sur le saumon et rajoutez le gruyére rapé sur le desous. Enfournez pendant 25 min."
+  ],
+  "tags": [
+    "entrées",
+    "tartes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:05Z"
+}

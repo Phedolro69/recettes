@@ -1,0 +1,74 @@
+{
+  "id": "clafoutis-a-l-andouillette",
+  "title": "Clafoutis a l'andouillette",
+  "url": "https://www.cuisineaz.com/recettes/clafoutis-a-l-andouillette-8761.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": 55,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "andouillette"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre lait"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "maïzena"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "persil"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Pelez les andouillettes et découpez-les en tranches épaisses.",
+    "Dans un saladier,mélangez les oeufs, la créme, le lait, la maïzena, le persil, le sel et le poivre.",
+    "Beurrez copieusement un moule à gratin.",
+    "Déposez les rondelles d'andouillettes, puis versez le contenu du saladier .",
+    "Enfournez 40 min, si le plat colore trop vite, mettez un aluminium en cours de cuisson.",
+    "Servez dés la sortie du four."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:12Z"
+}

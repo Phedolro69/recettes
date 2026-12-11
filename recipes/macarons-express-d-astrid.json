@@ -1,0 +1,48 @@
+{
+  "id": "macarons-express-d-astrid",
+  "title": "Macarons express d'Astrid",
+  "url": "https://www.cuisineaz.com/recettes/macarons-express-d-astrid-8723.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": 10,
+  "totalTime": 15,
+  "servings": 3,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "blanc d'œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet poudre de noisette"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.7 (210°C).",
+    "Dans un saladier, mélangez tous les ingrédients.",
+    "Versez la préparation dans des moules-alvéole en silicone",
+    "Enfournez et laissez cuire pendant 10 min.",
+    "Eteignez votre four et laissez refroidir les macarons à l'intérieur du four."
+  ],
+  "tags": [
+    "desserts",
+    "patisseries",
+    "macarons",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:22Z"
+}

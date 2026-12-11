@@ -1,0 +1,58 @@
+{
+  "id": "mousse-au-chocolat-de-patricia",
+  "title": "Mousse au chocolat de Patricia",
+  "url": "https://www.cuisineaz.com/recettes/mousse-au-chocolat-de-patricia-8411.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "sachet sucre vanillé"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "amandes effilées"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Cassez le chocolat en morceaux.",
+    "Faites-les fondre avec l'eau.",
+    "Séparez les blancs des jaunes d'oeufs. Battez les blancs en neige bien ferme.",
+    "Mélangez les jaunes avec le sucre vanillé, ajoutez le chocolat fondu, remuez bien le tout et ajoutez les blancs. Ajoutez les amandes éffilées par dessus. Laissez reposer pendant 2 heures.",
+    "Bon appétit !"
+  ],
+  "tags": [
+    "desserts",
+    "mousses",
+    "mousse au chocolat",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:17Z"
+}

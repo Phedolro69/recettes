@@ -1,0 +1,61 @@
+{
+  "id": "bananes-au-jambon-de-rodolphe",
+  "title": "Bananes au jambon de Rodolphe",
+  "url": "https://www.cuisineaz.com/recettes/bananes-au-jambon-de-rodolphe-5350.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": 20,
+  "totalTime": 25,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "tranche jambon blanc"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "banane"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "crème fraîche à 20%"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "gruyère râpé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "beurre"
+    }
+  ],
+  "steps": [
+    "Faites chauffer votre four au th.7 (210°C).",
+    "Beurrez un plat à four.",
+    "Epluchez les bananes.",
+    "Roulez chacune d'elles dans une tranche de jambon découennée.",
+    "Rangez-les dans le plat.",
+    "Nappez de crème fraîche et saupoudrez de fromage râpé.",
+    "Mettez à four chaud et laissez cuire 20 min."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:36Z"
+}

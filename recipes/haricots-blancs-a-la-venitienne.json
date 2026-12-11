@@ -1,0 +1,106 @@
+{
+  "id": "haricots-blancs-a-la-venitienne",
+  "title": "Haricots blancs à la venitienne",
+  "url": "https://www.cuisineaz.com/recettes/haricots-blancs-a-la-venitienne-1232.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 35,
+  "cookTime": 60,
+  "totalTime": 95,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2023/01/18/i190846-haricots-blancs-a-la-venitienne.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1.5,
+      "unit": "kg",
+      "name": "haricots à écosser"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "salami"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "foie de volaille"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "brin persil"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre de vin"
+    },
+    {
+      "qty": 0.5,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "brin thym"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l sel poivre du moulin"
+    }
+  ],
+  "steps": [
+    "Ecossez les haricots et rincez-les.",
+    "Pelez l'oignon et la carotte. Laissez la carotte entiére.",
+    "Dans une marmite, versez l'eau, salez et ajoutez l'oignon, les haricots, le laurier et le thym, couvrez et faites cuire 40 min, à petit bouillon.",
+    "Retirez les filaments blancs des foies, hachez-les menu ainsi que le salami.",
+    "Pelez et hachez finement l'ail.",
+    "Lavez et ciselez finement le persil dans un verre.",
+    "Dans une sauteuse à fond épais, faites fondre l'huile d'olive et ajoutez les viandes, l'ail et le persil puis râpez le zeste du citron au dessus. Assaisonnez de sel et de poivre et faites revenir 10 min à feu doux en remuant.",
+    "Ajoutez alors le jus pressé du citron et le vinaigre. Mélangez et laissez cuire 2 min. Coupez le feu.",
+    "Dés la fin de cuisson des haricots, retirez le thym, le laurier, la carotte et l'oignon. Egouttez-les et versez-les dans la sauteuse avec les viandes. Mélangez, couvrez et laissez mijoter 10 min en remuant de temps en temps."
+  ],
+  "tags": [
+    "plats",
+    "légumes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:11Z"
+}

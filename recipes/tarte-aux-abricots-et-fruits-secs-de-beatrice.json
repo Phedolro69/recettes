@@ -1,0 +1,58 @@
+{
+  "id": "tarte-aux-abricots-et-fruits-secs-de-beatrice",
+  "title": "Tarte aux abricots et fruits secs de Béatrice",
+  "url": "https://www.cuisineaz.com/recettes/tarte-aux-abricots-et-fruits-secs-de-beatrice-8836.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 35,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "pâte à tarte"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "abricot"
+    },
+    {
+      "qty": 150,
+      "unit": "c. à soupe",
+      "name": "fruit sec"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "confiture d'abricots"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Lavez et dénoyautez les abricots. Récupérez les amandes se trouvant à l'intérieur",
+    "Garnissez un moule à tarte avec la pâte.",
+    "Piquez le fond avec une fourchette.",
+    "Etalez la confiture puis posez les demi-abricots, face bombée en bas.",
+    "Enfournez 20 min.",
+    "Dans une poêle anti-adhésive, à blanc, faites griller quelques secondes les fruits secs et les amandes d'abricot.",
+    "Broyez-les ensuite grossiérement au mixer.",
+    "Saupoudrez les fruits secs sur la tarte et faites cuire encore 10 min.",
+    "Laissez tiédir 5 min avant de démouler la tarte sur une grille."
+  ],
+  "tags": [
+    "desserts",
+    "tartes",
+    "tartes aux fruits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:32Z"
+}

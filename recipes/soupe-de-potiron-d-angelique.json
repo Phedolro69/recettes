@@ -1,0 +1,67 @@
+{
+  "id": "soupe-de-potiron-d-angelique",
+  "title": "Soupe de potiron d'Angélique",
+  "url": "https://www.cuisineaz.com/recettes/soupe-de-potiron-d-angelique-8389.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/667x667/2016/03/03/i92523-soupe-de-potiron-au-lait.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "morceau potiron"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "lait concentré sucré"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "lait"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noix de muscade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Epluchez, lavez et coupez les carottes et le potiron en petit dés.",
+    "Epluchez l'ail et coupez-le en 2 pour enlever le germe.",
+    "Mettez le tout dans une casserole, recouvrez de lait, salez et poivrez.",
+    "Rapez la noix de muscade et mettez-en 1 pincée.",
+    "En fin de cuisson, rajoutez le sucre et mixez le tout."
+  ],
+  "tags": [
+    "entrées",
+    "soupes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:24Z"
+}

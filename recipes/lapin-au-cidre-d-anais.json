@@ -1,0 +1,81 @@
+{
+  "id": "lapin-au-cidre-d-anais",
+  "title": "Lapin au cidre d'Anais",
+  "url": "https://www.cuisineaz.com/recettes/lapin-au-cidre-d-anais-8562.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 45,
+  "totalTime": 55,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "lapin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouteille cidre brut"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "pot gelée de groseille"
+    },
+    {
+      "qty": 15,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "maïzena"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "laurier"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Découpez l'oignon en gros morceaux.",
+    "Faites fondre le beurre dans la cocotte, ajoutez-y l'oignon et lapin prédécoupé, le thym et les feuilles de laurier. Laissez dorer l'ensemble 15 min.",
+    "Ajoutez la gelée de groseilles, mélangez afin d'obtenir une sauce lisse, puis ajoutez le cidre.",
+    "Laissez mijoter 10 min. Salez et poivrez selon vos goûts.",
+    "Diluez la maïzena avec un peu d'eau.",
+    "10 min avant la fin de cuisson, ajoutez la maïzena, afin d'épaissir la sauce."
+  ],
+  "tags": [
+    "lapin au cidre d'anais",
+    "plats",
+    "viandes",
+    "gibiers",
+    "lapin",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:22Z"
+}

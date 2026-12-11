@@ -1,0 +1,110 @@
+{
+  "id": "poissons-fumes-et-ronde-de-beurre",
+  "title": "Poissons fumés et ronde de beurre",
+  "url": "https://www.cuisineaz.com/recettes/poissons-fumes-et-ronde-de-beurre-880.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": null,
+  "totalTime": 30,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 800,
+      "unit": "g",
+      "name": "poisson"
+    },
+    {
+      "qty": 50,
+      "unit": "",
+      "name": "filets anchois à l'huile"
+    },
+    {
+      "qty": 320,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "moutarde"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "raifort"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "poivron rouge"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "brin de ciboulette"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "brin persil"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "brin estragon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée cayenne"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "paprika"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Egouttez et épépinez le poivron. Mixez sa chair, incorporez 70 g de beurre, le paprika et 1 pincée de sel.",
+    "Hachez l'estragon, la ciboulette, le cerfeuil, le persil et l'ail pelé. Incorporez 70 de beurre, salez et poivrez.",
+    "Dans un bol, mélangez 60 g de beurre, la moutarde et le jaune d'oeuf.",
+    "Passez sous l'eau froide les filets d'anchois. Séparez les filets, retirez l'arête centrale et les petites des côtés. Mixez ces filets avec 60 g de beurre. Poivrez et assaisonnez d'une pincée de Cayenne et d'1 goutte de jus du citron.",
+    "Mixez le raifort et le reste de beurre.",
+    "Versez tous ces beurres dans des ramequins individuels et recouvrez-les d'un film plastique. Laissez reposer 4 heures au réfrigérateur.",
+    "Coupez le haddock en fines tranches et les autres poissons en morceaux. Disposez ces morceaux sur un plat de service, décorez de rondelles de citron. Servez frais accompagné des beurres."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "saumon",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:14Z"
+}

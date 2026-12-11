@@ -1,0 +1,78 @@
+{
+  "id": "langoustines-aux-herbes-bouquet-de-roquette-et-pignons-de-pi",
+  "title": "Langoustines aux herbes, bouquet de roquette et pignons de pin",
+  "url": "https://www.cuisineaz.com/recettes/langoustines-aux-herbes-bouquet-de-roquette-et-pignons-de-pin-3424.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 15,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "langoustine"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "roquette"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "pignon de pin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "botte ciboulette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 50,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piment d'espelette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Demandez à votre poissonnier de décortiquer les langoustines en laissant le dernier anneau de la queue.",
+    "Hachez les herbes, roulez-y les langoustines en les tenant par la queue puis poêlez-les dans 30 g de beurre.",
+    "Lavez la roquette. Assaisonnez-la d'huile d'olive et de jus de citron, d'une pincée de piment et de sel. Assaisonnez de même les langoustines poêlées. Faites dorer les pignons de pin avec le beurre restant.",
+    "Au centre de chaque assiette de service, dressez de la roquette, surmontez de 2 langoustines, ajoutez encore un peu de roquette et 2 nouvelles langoustines en croix. Saupoudrez de piment, arrosez de jus de citron et de quelques gouttes d'huile avant de servir."
+  ],
+  "tags": [
+    "langoustines aux herbes",
+    "plats",
+    "fruits de mer",
+    "langoustine",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:58Z"
+}

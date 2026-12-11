@@ -1,0 +1,60 @@
+{
+  "id": "les-amandines",
+  "title": "Les amandines",
+  "url": "https://www.cuisineaz.com/recettes/les-amandines-8633.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "blanc d'œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "amandes effilées"
+    }
+  ],
+  "steps": [
+    "Mettez le beurre dans un endroit tiéde. Préchauffez votre four th.8 (240°C).",
+    "Réservez le tiers des amandes, hachez les autres.",
+    "Travaillez les blancs d'oeufs et le sucre jusqu'à ce qu'il soient bien fermes.",
+    "Travaillez 50 g de beurre à la fourchette et mettez-le en pommade. Beurrez des petits moules.",
+    "Incorporez aux blancs sucrés le reste de beurre et la farine. Ajoutez les amandes hachées.",
+    "Remplissez les moules aux 2/3, puis posez les amandes réservées sur chaque amandine.",
+    "Enfournez pendant 20 min."
+  ],
+  "tags": [
+    "les amandines",
+    "plats",
+    "recette les amandines",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:55Z"
+}

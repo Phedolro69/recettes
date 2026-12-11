@@ -1,0 +1,51 @@
+{
+  "id": "carottes-rapees-aux-saveurs-d-automne",
+  "title": "Carottes râpées aux saveurs d'automne",
+  "url": "https://www.cuisineaz.com/recettes/carottes-rapees-aux-saveurs-d-automne-8892.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/668x668/2018/11/02/i143810-carottes-rapees-au-thermomix.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "carotte"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "champignon de paris"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "noix noix hachée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "vinaigrette"
+    }
+  ],
+  "steps": [
+    "Râpez les carottes et émincez les champignons frais.",
+    "Ajoutez les noix (+ ou - suivant votre goût).",
+    "Mélangez les carottes, les champignons, les noix et la vinaigrette \"à votre convenance\"."
+  ],
+  "tags": [
+    "plats",
+    "légumes",
+    "recettes",
+    "automne"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 16
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:09Z"
+}

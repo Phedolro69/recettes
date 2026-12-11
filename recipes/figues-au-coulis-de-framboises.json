@@ -1,0 +1,58 @@
+{
+  "id": "figues-au-coulis-de-framboises",
+  "title": "Figues au coulis de framboises",
+  "url": "https://www.cuisineaz.com/recettes/figues-au-coulis-de-framboises-1779.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "figue"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "framboise"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre armagnac"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "menthe"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Lavez les figues et les framboises. Mixez les framboises avec le sucre pour obtenir un coulis, ajoutez l'alcool.",
+    "Disposez les figues dans un plat à four, nappez de coulis de framboises.",
+    "Couvrez le plat d'une feuille de papier d'aluminium et enfournez pendant 30 min.",
+    "Laissez refroidir et mettez au réfrigérateur 24 heures avant de consommer.",
+    "Au moment de servir, décorez avec des feuilles de menthe."
+  ],
+  "tags": [
+    "desserts",
+    "coulis",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:05Z"
+}

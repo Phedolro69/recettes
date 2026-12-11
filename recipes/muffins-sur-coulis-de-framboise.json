@@ -1,0 +1,81 @@
+{
+  "id": "muffins-sur-coulis-de-framboise",
+  "title": "Muffins sur coulis de framboise",
+  "url": "https://www.cuisineaz.com/recettes/muffins-sur-coulis-de-framboise-9212.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 25,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i15853-photo-de-muffin.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 170,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 15,
+      "unit": "g",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 320,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf entier"
+    },
+    {
+      "qty": 2,
+      "unit": "dl",
+      "name": "lait"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "blanc d'œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "framboise"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Dans une casserole, faites ramollir le beurre et le sucre. Retirez du feu et incorporez la levure chimique.",
+    "Dans un bol, disposez la farine en puits ainsi que le mélange beurre/sucre/levure et cassez les oeufs à l’intérieur.",
+    "Mélangez avec un fouet tout en incorporant le lait petit à petit.",
+    "Dans un autre bol, battez les blancs d’oeufs en neige avec du sel.",
+    "Incorporez 1/3 des blancs en neige à la pâte avec un fouet puis incorporez les 2/3 restant, délicatement avec une maryse (spatule souple).",
+    "Sur une plaque, formez des boules avec la pâte et enfournez pendant 20 min.",
+    "Vous pouvez mettre des fruits confits ou des fruits frais (myrtille, groseilles, framboises..) à l’intérieur de la pâte à muffins. Dans ce cas, saupoudrez les fruits de farine avant de les incorporer à la pâte pour ne pas qu’ils tombent au fond des muffins.",
+    "Servez avec un Coulis de Framboises Solo Italia."
+  ],
+  "tags": [
+    "desserts",
+    "coulis",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 94
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:25Z"
+}

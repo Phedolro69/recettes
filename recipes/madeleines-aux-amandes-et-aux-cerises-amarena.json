@@ -1,0 +1,79 @@
+{
+  "id": "madeleines-aux-amandes-et-aux-cerises-amarena",
+  "title": "Madeleines aux amandes et aux cerises amarena",
+  "url": "https://www.cuisineaz.com/recettes/madeleines-aux-amandes-et-aux-cerises-amarena-9305.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 9,
+  "totalTime": 24,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/1200x1200/2016/04/24/i89837-madeleines-aux-amandes.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "cerise"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "amande mondée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "extrait extrait d'amande"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre et farine pour le moule"
+    }
+  ],
+  "steps": [
+    "Faites fondre le beurre et réservez. Battez l’œuf entier et le jaune avec le sucre (blanchissez). Ajoutez l’extrait d’amande amére, la farine et la levure puis le beurre fondu. Mélangez bien et réservez la pâte obtenue.",
+    "Préchauffez le four th.7 (210°C). Ajoutez à la pâte, les cerises et les amandes grossiérement coupées.",
+    "Versez la pâte dans le moule à madeleines beurré et fariné. Enfournez 4 min environ puis baisser la température du four th.6 (180°C) et laissez cuire encore 5 min."
+  ],
+  "tags": [
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:27Z"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "jambon-de-pays-a-la-mozarella-et-a-l-aubergine",
+  "title": "Jambon de pays à la mozarella et à l'aubergine",
+  "url": "https://www.cuisineaz.com/recettes/jambon-de-pays-a-la-mozarella-et-a-l-aubergine-9074.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "aubergine"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche jambon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "paquet mozzarella"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "salade"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "olives"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "c basilic"
+    }
+  ],
+  "steps": [
+    "Faites cuire l'aubergine, une fois cuite, coupez 4 lamelles dans le sens de la longueur, laissez refroidir et disposez dans chaque assiette. Coupez les tomates et la mozarella en tranches.",
+    "Versez de l'huile d'olive sur les lamelles, disposez au dessus 1 tranche de jambon de pays, 2 tranches de tomates l'une à côté de l'autre, ajoutez sur le dessus 2 tranches de mozarrella puis 2 olives noires et terminez par le basilic ou l'origan.",
+    "Disposez en biais dans l'assiette et mettez la salade au milieu."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:51Z"
+}

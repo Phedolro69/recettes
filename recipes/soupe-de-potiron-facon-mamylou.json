@@ -1,0 +1,86 @@
+{
+  "id": "soupe-de-potiron-facon-mamylou",
+  "title": "Soupe de potiron façon \"Mamylou\"",
+  "url": "https://www.cuisineaz.com/recettes/soupe-de-potiron-facon-mamylou-8697.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "potiron"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron jaune"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte coulis de tomates"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gruyère"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "feuille de laurier"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "cube bouillon de bœuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "croûton de pain"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites blondir les oignons et le poivron.",
+    "Pilez l'ail, coupez les carottes en rondelles et le potiron en morceaux.",
+    "Ajoutez le tout aux oignons et au poivron ainsi que le laurier.",
+    "Ajoutez le bouillon de boeuf émietté, suivi du coulis de tomates. Couvrez d'eau et faites cuire 10 min à la cocotte minute. Servir avec du gruyére et des croûtons de pain."
+  ],
+  "tags": [
+    "entrées",
+    "soupes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:32Z"
+}

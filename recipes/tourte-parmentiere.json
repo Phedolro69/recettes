@@ -1,0 +1,92 @@
+{
+  "id": "tourte-parmentiere",
+  "title": "Tourte parmentière",
+  "url": "https://www.cuisineaz.com/recettes/tourte-parmentiere-1776.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 50,
+  "totalTime": 80,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "bœuf"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "moutarde"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "branchettes thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pâte brisée"
+    },
+    {
+      "qty": 400,
+      "unit": "",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sel fin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Préparez la pâte brisée : mettez la farine dans une grande terrine, déposez au centre le beurre coupé en petits dés et le sel. Pétrissez et ajoutez l'eau au fur et à mesure. Formez 2 boules, l'une légérement plus grosse que l'autre, laissez reposer 30 min.",
+    "Pendant ce temps, faites cuire les pommes de terre en robe des champs, égouttez-les, pelez-les et coupez-les en rondelles. Coupez les tomates en 8 et épépinez-les. Epluchez et émincez l'oignon.",
+    "Dans une poêle, faites fondre du beurre, faites revenir l'oignon et les tomates, ajoutez le thym émietté. Laissez les tomates rendre leur eau, éteingnez le feu.",
+    "Préchauffez le four th.5 (150°C).",
+    "Coupez le boeuf grossiérement.",
+    "Dans un mixer, hachez le bœuf et les tomates poêlées.",
+    "Sur un plan de travail fariné, étalez la boule de pâte la plus grosse et foncez-en une tourtiére beurrée. Badigeonnez de moutarde, recouvrez avec les rondelles de pommes de terre, salez et poivrez. Puis étalez le bœuf haché. Etalez l'autre boule de pâte et recouvrez la tourtiére. Soudez en humectant les bords de la pâte et en les pressant. Faites une incision au milieu de la tourte pour la cuisson.",
+    "Enfournez pendant 40 min. Servir bien chaud."
+  ],
+  "tags": [
+    "tourte parmentière",
+    "entrées",
+    "entrées chaudes",
+    "tourtes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:55Z"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "creme-au-beurre-alcoolise",
+  "title": "Crème au beurre alcoolisé",
+  "url": "https://www.cuisineaz.com/recettes/creme-au-beurre-alcoolise-9126.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 25,
+  "totalTime": 45,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/1123x1123/2016/03/17/i48499-creme-au-beurre.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "extrait de café"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "beurre"
+    }
+  ],
+  "steps": [
+    "Dans un saladier supportant la chaleur cassez les oeufs. Ajoutez le sucre en poudre et placez le saladier au bain-marie.",
+    "Battez au fouet à main ou électrique jusqu'à ce que le mélange soit lisse sans aucune granulation.",
+    "Hors du feu incorporez le beurre mou en parcelles en battant un peu.",
+    "Ajoutez enfin le parfum choisi : extrait de café, vanille, alcool, la créme doit être lisse.",
+    "Mettez au frigo jusqu'à ce que la créme soit de bonne constance pour être étalée sans peine."
+  ],
+  "tags": [
+    "desserts",
+    "cremes desserts",
+    "creme au beurre",
+    "recettes"
+  ],
+  "rating": {
+    "value": 3.8,
+    "count": 18
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:57Z"
+}

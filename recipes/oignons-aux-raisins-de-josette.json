@@ -1,0 +1,59 @@
+{
+  "id": "oignons-aux-raisins-de-josette",
+  "title": "Oignons aux raisins de Josette",
+  "url": "https://www.cuisineaz.com/recettes/oignons-aux-raisins-de-josette-3638.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 35,
+  "totalTime": 55,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "accompagnement",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "kg",
+      "name": "oignon doux"
+    },
+    {
+      "qty": 100,
+      "unit": "c. à soupe",
+      "name": "raisins secs"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "verre vin blanc sec"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "morceau lait concentré sucré"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Epluchez les oignons, coupez-les en rondelles, faites-les blondir dans une cocotte avec l'huile durant quelques min.",
+    "Arrosez de vin blanc, ajoutez le sucre, les raisins secs, le sel et le poivre, laissez cuire encore 30 min à feu doux jusqu'à l'évaporation du jus."
+  ],
+  "tags": [
+    "plats",
+    "accompagnements",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:03Z"
+}

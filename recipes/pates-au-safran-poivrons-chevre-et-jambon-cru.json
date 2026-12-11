@@ -1,0 +1,75 @@
+{
+  "id": "pates-au-safran-poivrons-chevre-et-jambon-cru",
+  "title": "Pâtes au safran, poivrons, chèvre et jambon cru",
+  "url": "https://www.cuisineaz.com/recettes/pates-au-safran-poivrons-chevre-et-jambon-cru-8884.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "épinard"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "poivron"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "chèvre frais"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "tranche jambon cru"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "dosette safran"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "basilic"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    }
+  ],
+  "steps": [
+    "Faites bouillir l'eau, ajoutez le safran et les pâtes.",
+    "Taillez les poivrons en lamelles, émincez l'ail, coupez le fromage en dés et mélangez le tout, ajoutez l'huile d'olive.",
+    "Une fois les pâtes cuites, laissez-les refroidir.",
+    "Coupez le jambon cru en lamelles.",
+    "Ajoutez, au dernier moment, la préparation et le jambon. Assaisonnez au basilic selon votre goût."
+  ],
+  "tags": [
+    "pâtes au safran",
+    "poivrons",
+    "chèvre et jambon cru",
+    "plats",
+    "viandes",
+    "viande blanche"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:13Z"
+}

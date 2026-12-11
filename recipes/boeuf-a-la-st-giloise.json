@@ -1,0 +1,63 @@
+{
+  "id": "boeuf-a-la-st-giloise",
+  "title": "Boeuf à la St Giloise",
+  "url": "https://www.cuisineaz.com/recettes/boeuf-a-la-st-giloise-8551.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "tranche bœuf"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "anchois"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "câpre"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "cornichon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Dans un mixeur, mettez les oignons, les anchois, les câpres et les cornichons. Faites une pâte pas trop mixée.",
+    "Dans une cocotte de préférence en fonte, faites dorer, sans les cuire, les tranches de viande.",
+    "Disposez une couche de viande, une couche de pâte, une couche de viande et terminez par de la pâte.",
+    "Fermez la cocotte et laissez cuire 15 min."
+  ],
+  "tags": [
+    "boeuf à la st giloise",
+    "plats",
+    "viandes",
+    "viande rouge",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:26Z"
+}

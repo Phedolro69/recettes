@@ -1,0 +1,87 @@
+{
+  "id": "legumes-et-crevettes-panes",
+  "title": "Légumes et crevettes pânés",
+  "url": "https://www.cuisineaz.com/recettes/legumes-et-crevettes-panes-752.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 40,
+  "cookTime": 20,
+  "totalTime": 60,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 16,
+      "unit": "",
+      "name": "bouquet crevette"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "bâton surimi"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "aubergine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivron vert"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "champignon de paris"
+    },
+    {
+      "qty": 400,
+      "unit": "",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sauce"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile pour friture"
+    },
+    {
+      "qty": 200,
+      "unit": "",
+      "name": "chapelure"
+    }
+  ],
+  "steps": [
+    "Décortiquez les crevettes en conservant la queue.",
+    "Pelez grossiérement l'aubergine, en laissant un peu de chair sur la peau. Découpez cette peau en carrés de 3 cm sur 3. Recoupez-les en laniéres au 3/4 de leur longueur et écartez les laniéres en éventail.",
+    "Coupez le chapeau des poivrons, enlevez les graines et coupez la chair en morceaux de même taille.",
+    "Pelez et coupez les carottes en rondelles. Nettoyez et coupez les pieds des champignons.",
+    "Dans une jatte, battez les œufs. Versez la chapelure dans une assiette creuse. Trempez-y les crevettes puis dans l'œuf. Faites-les frire dans l'huile chaude 4 à 5 min. Déposez-les sur une feuille de papier absorbant. Préparez de la maniére identique les surimi, les aubergines, les poivrons, les carottes et les champignons.",
+    "Servez aussitôt."
+  ],
+  "tags": [
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:27Z"
+}

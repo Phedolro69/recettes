@@ -1,0 +1,64 @@
+{
+  "id": "carottes-aux-graines-de-cumin",
+  "title": "Carottes aux graines de cumin",
+  "url": "https://www.cuisineaz.com/recettes/carottes-aux-graines-de-cumin-9356.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "cumin"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "moutarde"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf dur"
+    }
+  ],
+  "steps": [
+    "Pelez et rapez les carottes et mettez-les dans un saladier.",
+    "A part, faites une sauce en mélangeant l'huile olives, la moutarde, et le jus du citron.",
+    "Lorsque le tout est bien amalgamé, ajoutez-y le cumin.",
+    "Mettez au frais le tout (les carottes et la salade à part ! ).",
+    "Si vous avez décidé de la garnir avec les oeufs durs coupés en deux, placez-les tout autour du saladier. Ou au milieu !",
+    "Au moment de servir, versez la sauce sur les carottes rapées.",
+    "Quel délice !"
+  ],
+  "tags": [
+    "plats",
+    "légumes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.4,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:42Z"
+}

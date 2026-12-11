@@ -1,0 +1,52 @@
+{
+  "id": "tisane-desintoxicante",
+  "title": "Tisane désintoxicante",
+  "url": "https://www.cuisineaz.com/recettes/tisane-desintoxicante-9336.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": 5,
+  "servings": 1,
+  "image": "https://img.cuisineaz.com/320x320/2014/02/12/i365-tisane-desintoxicante.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "pissenlit"
+    },
+    {
+      "qty": 20,
+      "unit": "",
+      "name": "racine racine de salsepareille"
+    },
+    {
+      "qty": 20,
+      "unit": "",
+      "name": "racine bar"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "menthe"
+    }
+  ],
+  "steps": [
+    "Faites bouillir 200 ml d'eau dans une casserole.",
+    "Disposez la totalité des plantes dans la casserole et faites bouillir durant 3 min la préparation.",
+    "Laissez infuser quelques min puis passez la tisane à la passoire.",
+    "Servez chaud."
+  ],
+  "tags": [
+    "tisane désintoxicante",
+    "boissons",
+    "the",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.1,
+    "count": 34
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:51Z"
+}

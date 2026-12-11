@@ -1,0 +1,70 @@
+{
+  "id": "samoussas-de-volaille-au-curry",
+  "title": "Samoussas de volaille au curry",
+  "url": "https://www.cuisineaz.com/recettes/samoussas-de-volaille-au-curry-7907.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 30,
+  "totalTime": 60,
+  "servings": 3,
+  "image": "https://img.cuisineaz.com/1200x1200/2015/04/05/i113563-samoussas-de-volaille-au-curry.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "feuille de brick"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "steak haché"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "curry en poudre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "piment doux"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "cumin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon haché"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote hachée"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Préparez la farce en mélangeant les steaks hachés, l'oignon, l'échalote, le curry, le piment doux et le cumin.",
+    "Coupez chaque feuille de bricks en 2.",
+    "Pliez chaque demi-feuille en 2 de façon à former un rectangle.",
+    "Déposez une part du mélange sur un des côtés et amenez un des coins vers le côté opposé, de façon à former un triangle. Répétez l'opération dans le sens opposé, et ainsi de suite jusqu'à fermer complétement le triangle.",
+    "Déposez-les sur une plaque de cuisson et badigeonnez-les d'huile.",
+    "Enfournez et faites cuire pendant 10 à 15 min par face."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "bricks",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:09Z"
+}

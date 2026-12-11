@@ -1,0 +1,89 @@
+{
+  "id": "noisettes-de-chevreuil-et-rosti",
+  "title": "Noisettes de chevreuil et rösti",
+  "url": "https://www.cuisineaz.com/recettes/noisettes-de-chevreuil-et-rosti-975.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "l",
+      "name": "noisette"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "gousse d'ail"
+    },
+    {
+      "qty": 100,
+      "unit": "",
+      "name": "airelle"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "confiture"
+    },
+    {
+      "qty": 40,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "sauce madère"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "fond de veau"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "ciboulette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pousse d'épinard"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Mettez le fond de veau dans une casserole contenant 30 cl d'eau bouillante, remuez et réglez le feu pour que le liquide frémisse. Laissez réduire pendant la préparation des galettes de rösti.",
+    "Préchauffez le four th.5 (150°C). Placez-y les galettes au chaud.",
+    "Faites chauffer un peu de beurre dans une petite poêle anti-adhésive, ou dans une poêle à blinis. Placez-y 1/8 de la préparation pour rösti décongelée, aplatissez-la avec une spatule pour former une galette.",
+    "Faites cuire 2 min de chaque côté. Faites glisser cette galette dans un plat allant au four. Préparez 7 autres galettes de la même maniére. Réservez dans le four.",
+    "Faites chauffer l'huile dans une poêle. Saisissez les noisettes de chevreuil 2 min de chaque côté, réduisez le feu, couvrez et laissez mijoter 2 min.",
+    "Ajoutez le madére, les airelles et la confiture au fond de veau réduit. Salez et poivrez, remuez pendant 1 min à feu doux, vérifiez l'assaisonnement.",
+    "Disposez sur chaque assiette chauffée, 2 galettes de rösti surmontées de 2 noisettes de chevreuil. Entourez de sauce, décorez d'airelles et de ciboulette et d'un bouquet d'épinards (facultatif).",
+    "Servez aussitôt."
+  ],
+  "tags": [
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:12Z"
+}

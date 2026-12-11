@@ -1,0 +1,56 @@
+{
+  "id": "lapin-a-la-tapenade",
+  "title": "Lapin a la tapenade",
+  "url": "https://www.cuisineaz.com/recettes/lapin-a-la-tapenade-8391.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 50,
+  "totalTime": 65,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/664x664/2017/03/20/i122051-lapin-a-la-tapenade.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "lapin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot tapenade"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "brique crème fraîche liquide 30% de matière grasse"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fleur de sel, poivre"
+    }
+  ],
+  "steps": [
+    "Faites découper le lapin par votre boucher. A l’aide d’un pinceau alimentaire, recouvrez tous les morceaux de viande de tapenade de sorte qu’elle adhère bien à la chair.",
+    "Faites chauffer l’huile d’olive dans une sauteuse et faites-y rissoler les morceaux de lapin. Remuez fréquemment pour que le fond de la sauteuse n’accroche pas. Lorsque la viande est bien dorée de tous les côtés, baissez le feu et versez la crème fraîche liquide. Salez et poivrez selon votre goût, puis laissez mijoter à feu doux pendant 30 à 45 min selon la grosseur du lapin.",
+    "Servez bien chaud avec des pommes de terre à la vapeur."
+  ],
+  "tags": [
+    "lapin a la tapenade",
+    "apéritif",
+    "tartinables",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:22Z"
+}

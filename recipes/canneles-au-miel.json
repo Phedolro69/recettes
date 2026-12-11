@@ -1,0 +1,69 @@
+{
+  "id": "canneles-au-miel",
+  "title": "Cannelés au miel",
+  "url": "https://www.cuisineaz.com/recettes/canneles-au-miel-9176.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 60,
+  "totalTime": 80,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i880-photo-de-canneles-au-miel.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "lait"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "poudre d'amandes"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "miel"
+    }
+  ],
+  "steps": [
+    "Portez le lait à ébullition. Retirez-le du feu et ajoutez les œufs 1 à 1 en fouettant vivement. Laissez refroidir puis ajoutez le sucre. Mélangez et portez à nouveau à ébullition. Ajoutez le miel, poursuivez la cuisson 1 min, retirez du feu et laissez refroidir.",
+    "Ajoutez la farine tamisée et la poudre d’amandes. Mélangez bien et passez au tamis. Laissez reposer 24 heures.",
+    "Le lendemain, préchauffez le four th.6 (180°C).",
+    "Beurrez les moules à cannelés et remplissez-les de pâte. Enfournez et faites cuire 1 heure.",
+    "Sortez les cannelés du four et démoulez-les. Laissez refroidir sur une grille à température ambiante."
+  ],
+  "tags": [
+    "cannelés au miel",
+    "desserts",
+    "gâteaux",
+    "cannelés",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.1,
+    "count": 31
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:36Z"
+}

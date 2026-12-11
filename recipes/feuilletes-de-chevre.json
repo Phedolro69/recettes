@@ -1,0 +1,56 @@
+{
+  "id": "feuilletes-de-chevre",
+  "title": "Feuilletés de chèvre",
+  "url": "https://www.cuisineaz.com/recettes/feuilletes-de-chevre-8420.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 5,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bûche chèvre frais"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gruyère"
+    }
+  ],
+  "steps": [
+    "Etalez la pâte feuilletée et badigeonnez-la généreusement de chévre frais sur la moitié de la pâte.",
+    "Rabattez la partie non tartinée de fromage sur l'autre, appuyez bien pour faire contact.",
+    "Découpez des bandes de 2 à 3 cm de large sur 6 cm de long.",
+    "Disposez les languettes de pâte ainsi obtenues sur un papier sulfurisé.",
+    "Préchauffez le four th.6/7 (200°C).",
+    "Finissez par battre le jaune d'oeuf et badigeonnez-en les languettes de fromage, saupoudrez de gruyére sur le dessus et enfournez pendant 5 min.",
+    "Attention, surveillez la cuisson maxi 5 min, une fois que les languettes sont bien gonflées."
+  ],
+  "tags": [
+    "feuilletés de chèvre",
+    "entrées",
+    "entrées chaudes",
+    "feuilletes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:14Z"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "gateau-au-chocolat-craquelle-de-valentine",
+  "title": "Gâteau au chocolat craquellé de Valentine",
+  "url": "https://www.cuisineaz.com/recettes/gateau-au-chocolat-craquelle-de-valentine-8725.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "chocolat"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "farine"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four à th.6 (180°C).",
+    "Cassez le chocolat en morceaux.",
+    "Faites fondre le chocolat et laissez refroidir.",
+    "Mixez le beurre et le sucre. Ajoutez un à un les oeufs, en battant 1 min entre chanque oeuf, puis incorporez le chocolat fondu.",
+    "Incorporez la farine, puis mélangez.",
+    "Versez la préparation dans un moule beurré et lissez la pâte.",
+    "Enfournez environ 30 min, jusqu'à ce que le gâteau soit légérement gonflé et que le dessus soit craquellé.",
+    "Laissez refroidir avant de démouler."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "gateaux au chocolat",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:21Z"
+}

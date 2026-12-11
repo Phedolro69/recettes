@@ -1,0 +1,100 @@
+{
+  "id": "marmite-de-thon-basque",
+  "title": "Marmite de thon basque",
+  "url": "https://www.cuisineaz.com/recettes/marmite-de-thon-basque-865.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 700,
+      "unit": "g",
+      "name": "thon"
+    },
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "huile"
+    },
+    {
+      "qty": 20,
+      "unit": "",
+      "name": "pain"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre cognac"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre verre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piment d'espelette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préparez le poisson : enlevez les arêtes et la peau et coupez-le en morceaux.",
+    "Faites un court-bouillon avec la tête et la queue.",
+    "Faites suer les oignons dans une cocotte.",
+    "Pressez l'ail, épépinez les poivrons et les piments et ajoutez-les.",
+    "Faites revenir le tout et ajoutez les tomates.",
+    "Laissez mijoter avec le cognac et le vin.",
+    "Pelez et émincez les pommes de terre en rondelles.",
+    "Ajoutez-les, recouvrez de court-bouillon et laissez cuire 15 min.",
+    "Ajoutez les croûtons et les morceaux de poisson.",
+    "Couvrez et laissez reposer 10 min.",
+    "Servez bien chaud."
+  ],
+  "tags": [
+    "marmite de thon basque",
+    "plats",
+    "poissons",
+    "thon",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:13Z"
+}

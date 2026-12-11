@@ -1,0 +1,64 @@
+{
+  "id": "tourte-au-saumon-de-raphael",
+  "title": "Tourte au saumon de Raphaël",
+  "url": "https://www.cuisineaz.com/recettes/tourte-au-saumon-de-raphael-8684.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/750x750/2016/10/24/i76792-tourte-au-saumon-de-raphael.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "rouleau pâte feuilletée"
+    },
+    {
+      "qty": 500,
+      "unit": "",
+      "name": "filet saumon frais"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oeufs de pâques en sucre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Coupez le saumon en morceaux et mixez-le grossièrement.",
+    "Dans un saladier, fouettez la crème et les œufs entiers. Salez et poivrez, puis ajoutez le saumon.",
+    "Mélangez bien.",
+    "Garnissez un moule beurré avec un rouleau de pâte feuilletée en laissant légèrement dépasser les bords.",
+    "Piquez le fond avec une fourchette et versez la préparation dedans. Répartissez bien sur toute la surface.",
+    "Étalez le deuxième rouleau de pâte sur le plan de travail et piquez-le avec la fourchette. Posez-le sur la tourte et humidifiez les bords.",
+    "Repliez la pâte du dessous et soudez les bords des deux pâtes pour que la tourte soit bien fermée. Faites un petit rouleau en carton, enfoncez-le au centre de la tourte pour permettre à la vapeur de s'échapper pendant la cuisson.",
+    "Décorez avec des restes de pâte et dorez au jaune d’œuf.",
+    "Enfournez pendant 30 min.",
+    "Servez chaud ou tiède avec une salade verte."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "tourtes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:37Z"
+}

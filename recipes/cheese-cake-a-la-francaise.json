@@ -1,0 +1,71 @@
+{
+  "id": "cheese-cake-a-la-francaise",
+  "title": "Cheese cake à la française",
+  "url": "https://www.cuisineaz.com/recettes/cheese-cake-a-la-francaise-8887.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "fromage blanc"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "maïzena"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "zeste citron"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "paquet spéculoos"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "coulis de fruit rouge"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Beurrez le moule à manqué.",
+    "Ecrasez des biscuits spéculos (types Bastogne) au mixeur, pilon ou rouleau à pâtisserie et répartissez-les au fond du moule en les tassant trés fort.",
+    "Séparez les blancs des jaunes des oeufs.",
+    "Mélangez le fromage blanc battu (ça ne marche pas avec du faisselle) avec le sucre en poudre, la maïzena (ou de la farine à défaut) et les jaunes d’œufs. Ajoutez-y le zeste du citron (+ ou – selon les goûts).",
+    "Battez les blancs en neige et incorporez-les délicatement.",
+    "Versez dans le moule et enfournez environ 30 min.",
+    "Servez froid avec un coulis de fruits rouges."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "cheesecakes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 74
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:11Z"
+}

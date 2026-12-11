@@ -1,0 +1,86 @@
+{
+  "id": "salade-d-aubergines-piquantes",
+  "title": "Salade d'aubergines piquantes",
+  "url": "https://www.cuisineaz.com/recettes/salade-d-aubergines-piquantes-9024.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "aubergine"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "tomate"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thon"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "citron pressé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "piment doux"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cumin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "olives noires"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Percez le piment avec un couteau et coupez-le. Pelez les tomates, coupez-les en 2 et enlevez les pépins.",
+    "Ecrasez l'ail.",
+    "Faites bouillir les aubergines dans de l'eau salée durant 25 min ou plus jusqu'à la cuisson totale.",
+    "Egouttez-les et mettez-les à frire dans l'huile durant 3 min à feu doux.",
+    "Retirez-les et remplacez-les par le piment et les tomates.",
+    "Mettez le piment, les tomates et les aubergines dans le mixer juste pour les écraser un peu, à peine 40 secondes pas plus.",
+    "Videz le contenu dans un saladier, rajoutez le jus de citron mais faites attention à ne pas faire tomber les pépins dans le mélange, ensuite ajoutez le cumin, le sel, l'ail.",
+    "Mélangez bien les ingrédients et mettez un moment au frigo.",
+    "Pour servir, vous pouvez mettre un peu de thon et quelques olives pour garnir."
+  ],
+  "tags": [
+    "plats",
+    "salades",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:11Z"
+}

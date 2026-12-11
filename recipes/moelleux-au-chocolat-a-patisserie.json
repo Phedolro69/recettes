@@ -1,0 +1,64 @@
+{
+  "id": "moelleux-au-chocolat-a-patisserie",
+  "title": "Moelleux au chocolat à pâtisserie",
+  "url": "https://www.cuisineaz.com/recettes/moelleux-au-chocolat-a-patisserie-9143.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "chocolat"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Cassez le chocolat dans une casserole et faites-le fondre doucement au bain-marie.",
+    "Ajoutez la moitie du beurre.",
+    "Séparez les jaunes des blancs des oeufs. Mettez les jaunes d'oeufs dans une jatte avec le sucre et placez les blancs au frais pour les monter plus tard.",
+    "Travaillez les jaunes avec le sucre en un mélange mousseux. Tamisez la farine au dessus de la terrine et incorporez-la au mélange. Montez les blancs en neige ferme avec une pincée de sel. Mélangez-les délicatement en soulevant la masse et en tournant autour. Versez le chocolat fondu et mélangez de même que pour les blancs, pour ne pas les faire retomber.",
+    "Beurrez 6 moules à manqué individuels de 8 cm de diamétre avec le reste du beurre. Versez la pâte dedans et faites cuire 25 à 30 min. Laissez refroidir avant de démouler en passant la lame d'un couteau entre les parois des moules et les gâteaux."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "moelleux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:50Z"
+}

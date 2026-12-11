@@ -1,0 +1,78 @@
+{
+  "id": "epinards-a-l-ivoirienne-d-anandy",
+  "title": "Epinards à l'ivoirienne d'Anandy",
+  "url": "https://www.cuisineaz.com/recettes/epinards-a-l-ivoirienne-d-anandy-8683.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/02/06/i120763-epinards-a-l-ivoirienne-d-anandy.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "épinard"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "maquereau fumé"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "crevette"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "crabe"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "piment"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites revenir les crabes et les crevettes dans l'huile.",
+    "Coupez les tomates en dés et ajoutez-les. Mettez le piment et poivrez.",
+    "Laissez mijoter pendant 10 min.",
+    "Emiettez les épinards et le maquereau et ajoutez-les, salez.",
+    "Ajoutez l'eau. Laissez mijoter 15 min."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "maquereau",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:38Z"
+}

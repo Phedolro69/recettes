@@ -1,0 +1,94 @@
+{
+  "id": "tartelettes-aux-myrtilles-de-beatrice",
+  "title": "Tartelettes aux myrtilles de Béatrice",
+  "url": "https://www.cuisineaz.com/recettes/tartelettes-aux-myrtilles-de-beatrice-8805.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "pâte brisée"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "myrtille"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte haricots secs"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 30,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 15,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 15,
+      "unit": "g",
+      "name": "maïzena"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée vanille en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sucre glace"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à th.7 (210°C).",
+    "Etalez la pâte brisée sur un plan de travail fariné.",
+    "Découpez 4 disques à la mesure de vos moules à tartelettes.",
+    "Piquez à la fourchette.",
+    "Garnissez de pâte les moules beurrés et recouvrez la pâte de papier sulfurisé.",
+    "Remplissez les fonds de tarte de haricots secs et enfournez.",
+    "Faites cuire 10 min.",
+    "Versez le lait et la vanille dans une casserole et portez à ébullition.",
+    "Fouettez les jaunes d'oeufs avec le sucre. Ajoutez la farine et la maïzéna.",
+    "Versez dessus le lait bouillant en mince filet en fouettant sans arrêt.",
+    "Transvasez la créme dans la casserole et faites cuire en fouettant jusqu'à épaississement.",
+    "Sortez les fonds de tarte du four. Retirez les haricots secs et le papier sulfurisé. Laissez tiédir.",
+    "Baissez le four à th.6 (180°C).",
+    "Versez la créme dans les fonds de tarte. Répartissez les myrtilles sur la créme.",
+    "Saupoudrez de sucre glace et enfournez 20 min. Sortez du four.",
+    "Laissez tiédir avant de démouler."
+  ],
+  "tags": [
+    "desserts",
+    "tartes",
+    "tartelettes sucrées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:45Z"
+}

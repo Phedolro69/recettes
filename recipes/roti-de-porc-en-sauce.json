@@ -1,0 +1,51 @@
+{
+  "id": "roti-de-porc-en-sauce",
+  "title": "Rôti de porc en sauce",
+  "url": "https://www.cuisineaz.com/recettes/roti-de-porc-en-sauce-8690.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": 55,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c rôti de porc"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouillon de volaille"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "moutarde"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites revenir le rôti quelques minutes. Salez et poivrez.",
+    "Diluez le bouillon dans de l'eau chaude et arrosez le rôti. Laissez cuire pendant 40 min.",
+    "Badigeonnez le rôti de moutarde avant de servir."
+  ],
+  "tags": [
+    "rôti de porc en sauce",
+    "plats traditionnels",
+    "rôtis",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:34Z"
+}

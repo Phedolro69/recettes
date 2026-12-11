@@ -1,0 +1,84 @@
+{
+  "id": "club-italien",
+  "title": "Club italien",
+  "url": "https://www.cuisineaz.com/recettes/club-italien-704.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": 1,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tranche pain de mie"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "tranche mozzarella"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "rondelles tomate"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tranche jambon de parme"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poignée pousse d'épinard"
+    },
+    {
+      "qty": 100,
+      "unit": "",
+      "name": "melon"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "vinaigre balsamique"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "grain coriandre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites mariner la mozzarella avec l'huile, le vinaigre, du sel, du poivre et les graines de coriandre pendant 2 heures.",
+    "Toastez le pain de mie, égouttez la mozzarella, garnissez 2 toasts de mozzarella, de tomates et de jambon.",
+    "Superposez les 2 toasts, recouvrez avec le troisiéme. Enfilez les boules de melon sur des pique-sandwiches.",
+    "Avec un fort couteau, coupez le club en 4 parts triangulaires (facultatif), piquez chaque portion avec les petites brochettes de boules de melon. Entourez d'épinards, assaisonnez du reste de marinade."
+  ],
+  "tags": [
+    "club italien",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recette club italien"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:30Z"
+}

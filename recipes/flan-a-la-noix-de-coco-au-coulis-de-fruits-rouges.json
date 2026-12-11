@@ -1,0 +1,60 @@
+{
+  "id": "flan-a-la-noix-de-coco-au-coulis-de-fruits-rouges",
+  "title": "Flan à la noix de coco au coulis de fruits rouges",
+  "url": "https://www.cuisineaz.com/recettes/flan-a-la-noix-de-coco-au-coulis-de-fruits-rouges-8915.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 45,
+  "totalTime": 55,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/03/23/i123633-flan-a-la-noix-de-coco-au-coulis-de-fruits-rouges.jpeg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "lait concentré sucré"
+    },
+    {
+      "qty": 120,
+      "unit": "",
+      "name": "noix noix de coco râpée"
+    },
+    {
+      "qty": 0.5,
+      "unit": "l",
+      "name": "lait"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf entier"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre"
+    }
+  ],
+  "steps": [
+    "Dans une jatte, mélangez tous les ingrédients a l'aide d'un fouet.",
+    "Préchauffez le four th.5 (150°C).",
+    "Mettez la préparation dans un moule à cake et faites cuire au bain marie dans le four pendant 45 min.",
+    "Le dessus doit être un peu doré.",
+    "Réservez au frais.",
+    "Démoulez le gâteau une fois que celui-ci est trés frais."
+  ],
+  "tags": [
+    "desserts",
+    "patisseries",
+    "flans",
+    "flan coco",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:57Z"
+}

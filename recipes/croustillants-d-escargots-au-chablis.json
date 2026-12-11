@@ -1,0 +1,82 @@
+{
+  "id": "croustillants-d-escargots-au-chablis",
+  "title": "Croustillants d'escargots au chablis",
+  "url": "https://www.cuisineaz.com/recettes/croustillants-d-escargots-au-chablis-8497.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 25,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "bouteille chablis"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "escargot"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte mélange forestier"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "persil"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Laissez ramolir votre beurre pour en faire un beurre pommade.",
+    "Retirez le germe de l'ail. Hachez le persil et l'ail, mélangez-les au beurre, ajoutez du sel, du poivre, la persillade est prête.",
+    "Etalez la pâte feuilletée, prenez un petit moule à tartelette puis découpez des emporte-pieces.",
+    "Disposez-les sur une plaque, badigeonnez la pâte avec le jaune d'oeuf.",
+    "Faites cuire pendant 6 à 7 min.",
+    "Une fois la cuisson réalisée, prenez les croûtes et coupez-les en 2 horizontalement et reservez.",
+    "Faites chauffer une poêle à feu vif, une fois bien chaude, mettez-y le beurre persillé, ajoutez-y les escargots, égoutez votre mélange forestier et rajoutez-le aux escargots, salez et poivrez.",
+    "Laissez rissoler 5 min tout en remuant puis ajoutez le chablis, laissez à feu vif et faites réduire. Ajoutez la créme liquide. Laissez cuire encore 5 min puis disposez le mélange entre les croûtes."
+  ],
+  "tags": [
+    "plats",
+    "fruits de mer",
+    "escargots",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:46Z"
+}

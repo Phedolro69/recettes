@@ -1,0 +1,58 @@
+{
+  "id": "pain-perdu-sale-au-basilic",
+  "title": "Pain perdu salé au basilic",
+  "url": "https://www.cuisineaz.com/recettes/pain-perdu-sale-au-basilic-8863.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": 10,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i39722-pain-perdu-sale-au-basilic.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "tranche pain"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "c basilic"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "margarine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Battez les oeufs, salez et poivrez.",
+    "Ajoutez, pour le goût, soit le basilic, soit l'origan.",
+    "Trempez les tranches de pain une à une, des deux côtés.",
+    "Faites-les directement dorer dans la margarine très chaude !",
+    "Ne laissez pas cuire trop longtemps pour que l'oeuf n'attache pas à la poêle..."
+  ],
+  "tags": [
+    "bases",
+    "bases de pâtes",
+    "pâte à pain",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 16
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:21Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "truffes-au-chocolat-de-lulu",
+  "title": "Truffes au chocolat de Lulu",
+  "url": "https://www.cuisineaz.com/recettes/truffes-au-chocolat-de-lulu-8522.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "cognac"
+    },
+    {
+      "qty": 1,
+      "unit": "dl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "coco en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sucre glace"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noisette grillée"
+    }
+  ],
+  "steps": [
+    "Cassez le chocolat en morceaux et faites-le fondre au bain marie en melangeant dés qu'il commence à fondre, jusqu'a ce qu'il forme une créme lisse. Retirez du bain marie.",
+    "Faites chauffer la créme fleurette dans une casserole et lorsqu'elle est tiéde, incorporez-la peu à peu au chocolat fondu en melangeant.",
+    "Laissez refroidir à température ambiante.",
+    "Versez le cognac et battez énergiquement la préparation jusqu'a ce qu'elle pâlisse et forme des pics entre les branches de l'appareil.",
+    "Laissez durcir pendant au moins 1heure au frigo",
+    "Disposez 3 assiettes et tamisez dans l'une, un peu de cacao, dans la seconde, du sucre glace et dans la derniére, mettez des noisettes grillées en miettes.",
+    "Prélevez 1 c. à café de pâte de chocolat et faites une boule que vous roulerez dans l'assiette de votre choix : noisettes, sucre ou cacao. Pourquoi pas les 3 ou dans la poudre de coco.",
+    "Gardez les truffes au frigo et sortez les 10 min avant de les manger, si vous résistez jusque là !!"
+  ],
+  "tags": [
+    "confiseries",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:37Z"
+}

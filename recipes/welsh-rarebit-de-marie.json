@@ -1,0 +1,70 @@
+{
+  "id": "welsh-rarebit-de-marie",
+  "title": "Welsh rarebit de Marie",
+  "url": "https://www.cuisineaz.com/recettes/welsh-rarebit-de-marie-8537.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 5,
+  "totalTime": 20,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/1179x1179/2016/04/28/i71474-welsh-rarebit-de-marie.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "fromage"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pain de campagne"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "verre bière brune"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "moutarde"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "worcestershire sauce"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "piment"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Râpez le fromage.",
+    "Faites-le fondre doucement dans une casserole à fond épais, ajoutez la biére, tournez avec une cuillére en bois, ajoutez le piment et le poivre. Le mélange ne doit pas bouillir.",
+    "Faites griller les tartines, tartinez-les de moutarde et de sauce worcestershire, placez-les dans une assiette allant au four, versez dessus le fromage fondu.",
+    "Enfournez et laisser dorer sous le gril pendant 5 min.",
+    "Rajoutez de la sauce suivant le goût de chacun.",
+    "Dégustez avec une biére anglaise et ..... des frites !!"
+  ],
+  "tags": [
+    "welsh rarebit de marie",
+    "plats traditionnels",
+    "welsh",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:30Z"
+}

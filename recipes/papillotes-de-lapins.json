@@ -1,0 +1,70 @@
+{
+  "id": "papillotes-de-lapins",
+  "title": "Papillotes de lapins",
+  "url": "https://www.cuisineaz.com/recettes/papillotes-de-lapins-913.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": 55,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "lapin"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "moutarde"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "romarin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Coupez le lapin en morceaux et mettez-les dans un plat.",
+    "Salez et poivrez, répartissez le thym.",
+    "Couvrez et laissez mariner 2 heures au frais.",
+    "Pelez, épépinez et concassez les tomates.",
+    "Répartissez les morceaux de lapin badigeonnés de moutarde sur 4 morceaux d'aluminium, déposez le romarin, les tomates et le serpolet.",
+    "Arrosez avec la marinade. Fermez les papillotes.",
+    "Enfournez pour 40 min."
+  ],
+  "tags": [
+    "papillotes de lapins",
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:03Z"
+}

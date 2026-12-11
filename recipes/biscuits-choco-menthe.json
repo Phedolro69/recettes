@@ -1,0 +1,81 @@
+{
+  "id": "biscuits-choco-menthe",
+  "title": "Biscuits choco-menthe",
+  "url": "https://www.cuisineaz.com/recettes/biscuits-choco-menthe-8455.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "chocolat"
+    },
+    {
+      "qty": 300,
+      "unit": "ml",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "poudre"
+    },
+    {
+      "qty": 150,
+      "unit": "",
+      "name": "c sucre blanc"
+    },
+    {
+      "qty": 125,
+      "unit": "ml",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bâton vanille"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "crème de menthe"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Mélangez la farine, le sel et la poudre à pâte.",
+    "Travaillez ensemble le beurre, le sucre, la vanille et l'oeuf.",
+    "Cassez le chocolat en petits morceaux.",
+    "Mélangez tous les ingrédients, réfrigérez 1 heure.",
+    "Déposez sur une tôle anti-adhésive.",
+    "Enfournez pendant 15 min (jusqu'à ce que les biscuits soient un peu dorés).",
+    "Laissez refroidir avant de passer la spatule sous les biscuits."
+  ],
+  "tags": [
+    "biscuits choco menthe",
+    "petit déjeuner & goûter",
+    "biscuits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:02Z"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "limandes-sauce-au-raifort",
+  "title": "Limandes sauce au raifort",
+  "url": "https://www.cuisineaz.com/recettes/limandes-sauce-au-raifort-970.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 10,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/06/22/i130300-limandes-sauce-au-raifort.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "",
+      "name": "filet limande"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "raifort"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 75,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche à 20%"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "chapelure"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Rincez les filets de limande et épongez-les.",
+    "Versez la farine dans une assiette creuse et la chapelure dans une autre, cassez et battez l'oeuf entier dans une troisiéme assiette, salez et poivrez.",
+    "Passez les filets successivement dans la farine, l'oeuf battu puis la chapelure, des deux côtés.",
+    "Tenez le plat de service au chaud.",
+    "Faites chauffer une poêle contenant le beurre, lorsqu'il mousse, déposez les filets de poisson panés et faites cuire 3 min de chaque côté, à feu moyen.",
+    "Dressez-les sur le plat de service et assaisonnez-les de sel et de poivre. Réservez au chaud.",
+    "Jetez le beurre de cuisson, versez le jus de citron dans la poêle ainsi que la créme fraîche, faites bouillir 1 min, puis ajoutez le raifort et mélangez hors du feu.",
+    "Servez la sauce en sauciére et accompagnez de brocoli cuits à la vapeur."
+  ],
+  "tags": [
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:24Z"
+}

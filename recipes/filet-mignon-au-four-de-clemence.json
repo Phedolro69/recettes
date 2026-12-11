@@ -1,0 +1,53 @@
+{
+  "id": "filet-mignon-au-four-de-clemence",
+  "title": "Filet mignon au four de Clémence",
+  "url": "https://www.cuisineaz.com/recettes/filet-mignon-au-four-de-clemence-8441.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 40,
+  "totalTime": 50,
+  "servings": 3,
+  "image": "https://img.cuisineaz.com/1110x1110/2016/04/28/i6338-filet-mignon-au-four-de-clemence.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet gousse d'ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet oignon"
+    },
+    {
+      "qty": 200,
+      "unit": "ml",
+      "name": "crème"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet gruyère râpé"
+    }
+  ],
+  "steps": [
+    "La veille, coupez le filet mignon en gros dés, saupoudrez-le avec le sachet de poudre de soupe.",
+    "Couvrez et laissez reposer au frigo.",
+    "Le lendemain, préchauffez le four th.6 (180°C).",
+    "Mettez la viande dans un plat allant au four, versez dessus le pot de créme et enfournez pendant 30 min.",
+    "Ajoutez du gruyére rapé et laissez cuire encore 10 min."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "filet mignon",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:07Z"
+}

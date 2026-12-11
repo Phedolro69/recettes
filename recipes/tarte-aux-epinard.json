@@ -1,0 +1,46 @@
+{
+  "id": "tarte-aux-epinard",
+  "title": "Tarte aux epinard",
+  "url": "https://www.cuisineaz.com/recettes/tarte-aux-epinard-9163.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "épinard"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Étalez la pâte feuilletée dans un moule à tarte beurré, faites cuire les épinards dans un poêle environ 10 min à feu moyen, quand les épinards sont cuits, incorporez-y la créme et mélangez jusqu'a ce que les épinards et la créme ne fasse plus qu'un.",
+    "Versez le mélange sur la pâte feuilletée et enfournez pendant 20 min."
+  ],
+  "tags": [
+    "tarte aux epinard",
+    "entrées",
+    "tartes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:41Z"
+}

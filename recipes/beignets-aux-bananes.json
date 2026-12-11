@@ -1,0 +1,72 @@
+{
+  "id": "beignets-aux-bananes",
+  "title": "Beignets aux bananes",
+  "url": "https://www.cuisineaz.com/recettes/beignets-aux-bananes-8336.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 10,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/667x667/2018/02/12/i135620-beignets-de-bananes.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "banane"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 250,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile végétale"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sucre roux"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "vanille en poudre"
+    }
+  ],
+  "steps": [
+    "Versez le lait dans une casserole et chauffez-le à feu doux. Dans un saladier, mélangez la farine, la levure chimique, l’huile végétale, le sucre roux, la vanille en poudre et les jaunes d’œufs. Ajoutez progressivement le lait tiède tout en mélangeant à l’aide d’un fouet. Lorsque la pâte est lisse et homogène, couvrez-la d’un linge propre et faites-la reposer 1 heure à température ambiante.",
+    "Montez les blancs d’œufs en neige ferme. Incorporez-les délicatement à la pâte à l’aide d’une maryse. Faites chauffer de l’huile de friture.",
+    "Ôtez la peau des bananes et coupez-les en 3. Plongez chaque morceau de banane dans la pâte puis plongez-les aussitôt dans le bain d’huile chaud. Faites cuire environ 5 minutes en les retournant à mi-cuisson.",
+    "Lorsqu’ils sont bien dorés, déposez les beignets de bananes sur une feuille de papier absorbant. Saupoudrez de sucre glace et servez aussitôt."
+  ],
+  "tags": [
+    "beignets aux bananes",
+    "desserts",
+    "beignets",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 16
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:44Z"
+}

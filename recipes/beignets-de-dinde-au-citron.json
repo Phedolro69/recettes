@@ -1,0 +1,80 @@
+{
+  "id": "beignets-de-dinde-au-citron",
+  "title": "Beignets de dinde au citron",
+  "url": "https://www.cuisineaz.com/recettes/beignets-de-dinde-au-citron-8347.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "escalope de dinde"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "verre bière"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée piment de cayenne"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "paprika"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez les escalopes de dinde en laniéres.",
+    "Préparez une marinade avec le jus de citron, le paprika, le piment et du poivre.",
+    "Mettez les escalopes dans cette marinade 1 heure au frais.",
+    "Préparez la pâte à beignets :",
+    "Ajoutez les oeufs à la farine puis la biére. Ajoutez une pincée de sel. Laissez reposer 1 heure.",
+    "Au bout de ce temps, égoutter les escalopes.",
+    "Faites chauffer l'huile, plongez les morceaux d'escalopes dans la pâte à beignets et dans la friture pendant 2 à 3 min.",
+    "Servez avec une sauce mayonnaise citronnée et de l'ébly, ou une salade parsemée de petits morceaux de gruyére et de croutons."
+  ],
+  "tags": [
+    "apéritif",
+    "beignets salés",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:40Z"
+}

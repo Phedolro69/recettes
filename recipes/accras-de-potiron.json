@@ -1,0 +1,76 @@
+{
+  "id": "accras-de-potiron",
+  "title": "Accras de potiron",
+  "url": "https://www.cuisineaz.com/recettes/accras-de-potiron-8104.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/667x667/2015/09/24/i22724-accra-potiron.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "potiron"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 0.5,
+      "unit": "dl",
+      "name": "eau"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "piment haché"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "zeste zeste de citron vert"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet levure chimique"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile pour friture"
+    }
+  ],
+  "steps": [
+    "Mélangez la farine et la levure, ajoutez le sel et le sucre puis versez l'eau en fouettant jusqu'à l'obtention d'une pâte lisse.",
+    "Râpez la pulpe de potiron avec une râpe à gros trous, incorporez-la à la pâte en ajoutant le zeste de citron râpé et le piment.",
+    "Formez les accras avec 2 cuillères à café et plongez-les dans l'huile très chaude. Laissez-les cuire jusqu'à ce qu'ils soient bien dorés. Egouttez-les avec une araignée et posez-les sur du papier absorbant avant de servir."
+  ],
+  "tags": [
+    "accras de potiron",
+    "apéritif",
+    "beignets salés",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:07Z"
+}

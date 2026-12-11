@@ -1,0 +1,63 @@
+{
+  "id": "sauce-sucree-salee",
+  "title": "Sauce sucrée salée",
+  "url": "https://www.cuisineaz.com/recettes/sauce-sucree-salee-649.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "aubergine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "piment oiseau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "melon"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préparez la sauce la veille.",
+    "Pelez les tomates, épépinez-les et coupez-les en petits dés.",
+    "Lavez la courgette, ôtez les extrémités et coupez-la en petits dés ainsi que la chair du melon (gardez quelques pépins).",
+    "Mettez tous les éléments dans une jatte, ajoutez le piment, les pépins, mélangez, couvrez et mettez au frais 24 heures.",
+    "Servez avec une viande blanche grillée."
+  ],
+  "tags": [
+    "sauce sucrée salée",
+    "bases",
+    "sauces",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:03Z"
+}

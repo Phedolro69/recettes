@@ -1,0 +1,82 @@
+{
+  "id": "salade-aux-foies-de-volaille",
+  "title": "Salade aux foies de volaille",
+  "url": "https://www.cuisineaz.com/recettes/salade-aux-foies-de-volaille-8981.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": 10,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1125x1125/2016/04/28/i99140-salade-aux-foies-de-volaille.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "mâche"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "foie de volaille"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "noix noix"
+    },
+    {
+      "qty": 100,
+      "unit": "c. à soupe",
+      "name": "raisins secs"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre de framboise"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre balsamique"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile de noix"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "raisin"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à soupe",
+      "name": "moutarde de dijon"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "café"
+    }
+  ],
+  "steps": [
+    "Pour la vinaigrette :",
+    "Mélangez le vinaigre balsamique l'huile et la moutarde. Rajoutez le miel. Il n'est pas nécessaire de saler mais vous pouvez poivrer un peu si vous aimez.",
+    "Puis rajoutez la salade et mettez au frais jusqu'au dernier moment.",
+    "Dans une poêle, à un feu moyen, mettez le vinaigre de framboise avec les noix et les raisins, aprés 1 min, ajoutez les foies de volaille. Laissez cuire 10 min.",
+    "Quand cela est cuit, sortez la salade de mâche, versez le foie et le reste dessus et servez de suite."
+  ],
+  "tags": [
+    "plats",
+    "salades",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:25Z"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "vacherin-minute-aux-fruits-frais",
+  "title": "Vacherin minute aux fruits frais",
+  "url": "https://www.cuisineaz.com/recettes/vacherin-minute-aux-fruits-frais-8972.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "meringue"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "sorbet"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "sorbet à la poire"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "noisette concassée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "framboise"
+    }
+  ],
+  "steps": [
+    "Mixez les framboises avec la moitié du jus de citron.",
+    "Réservez l'autre moitié du jus de citron et quelques framboises pour la suite.",
+    "Mettez le coulis obtenu au frais.",
+    "Lavez les pommes, essuyez-les. Coupez-les en quartiers, retirez le coeur et les pépins et taillez-les en fines lamelles. Disposez-les dans un plat creux et arrosez-les du reste de jus de citron.",
+    "Cassez les meringues en gros morceaux.",
+    "Dans six coupes, répartissez les morceaux de meringues, ajoutez 1 cuillére de sorbet de poire et de passion et finissez par les lamelles de pommes.",
+    "Ajoutez quelques framboises fraîches, parsemez de noisettes concassées et arrosez de coulis de framboises.",
+    "Servez aussitôt."
+  ],
+  "tags": [
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:30Z"
+}

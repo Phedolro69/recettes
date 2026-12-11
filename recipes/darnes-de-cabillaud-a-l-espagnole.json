@@ -1,0 +1,84 @@
+{
+  "id": "darnes-de-cabillaud-a-l-espagnole",
+  "title": "Darnes de cabillaud à l'espagnole",
+  "url": "https://www.cuisineaz.com/recettes/darnes-de-cabillaud-a-l-espagnole-8754.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 45,
+  "totalTime": 65,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "darne cabillaud"
+    },
+    {
+      "qty": 700,
+      "unit": "g",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 15,
+      "unit": "",
+      "name": "c vin blanc sec"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "brin persil plat"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Epluchez les pommes de terre et les oignons et coupez les en rondelles. Emincez les tomates. Faites fondre les oignons dans l'huile chaude pendant 5 min, ajoutez-y les pommes de terre en les alternant avec les tomates .Parsemez d'ail et de persil haché. Ajoutez le bouquet garni. Arrosez avec le vin blanc et complétez avec de l'eau. Salez et poivrez à votre convenance. Couvrez et laissez cuire environ 25 min. Ajoutez le poisson au milieu des pommes de terre. Couvrez et poursuivez la cuisson pendant environ 15 min."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "cabillaud",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:14Z"
+}

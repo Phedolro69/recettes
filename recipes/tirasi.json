@@ -1,0 +1,144 @@
+{
+  "id": "tirasi",
+  "title": "Tirasi",
+  "url": "https://www.cuisineaz.com/recettes/tirasi-1765.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 60,
+  "cookTime": 40,
+  "totalTime": 100,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 330,
+      "unit": "g",
+      "name": "riz"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet filet de thon rouge"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet filet de saumon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet filet de dorade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "filet chinchard"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet turbot"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet maquereau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "bouquet crevette"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "calamar"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l oursin"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "oeufs de saumon"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à café",
+      "name": "mirin"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à café",
+      "name": "café"
+    },
+    {
+      "qty": 15,
+      "unit": "cl",
+      "name": "sauce soja"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "vinaigre de riz"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "tranche gingembre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Passez le riz sous l'eau jusqu'à ce qu'elle soit limpide. Egouttez-le pendant 1 heure.",
+    "Dans une casserole avec 1 litre d'eau bouillante, faites-le cuire à couvert 2 min à feu vif puis 5 min à feu moyen.",
+    "Enfin, poursuivez la cuisson 15 min à feu doux.",
+    "Lorsque le riz est cuit, recouvrez la casserole d'un linge et replacez le couvercle. Laissez reposer 15 min.",
+    "Dans un plat long, répartissez uniformément le riz. Dans un bol, mélangezr le vinaigre de riz, 2 c. à soupe de sucre et 2 c. à café de sel. Arrosez le riz et laissez refroidir.",
+    "Salez puis laissez reposer 1 heure le maquereau auquel vous laissez la peau.",
+    "Disposez-le dans un grand plat, recouvrez-le de riz et laissez reposer encore 30 min.",
+    "Piquez sur une broche et faites-le griller côté peau pour qu'il colore. Découpez 4 tanches d'1 cm chacune environ.",
+    "Découpez 12 tranches dans le filet de thon de 3 sur 5 cm et de 6 mm d'épaisseur environ. Découpez la même chose dans le filet de chinchard. Dans les autres filets, découpez 4 tranches plus fines.",
+    "Coupez les calamars en 2.",
+    "Dans une petite casserole, mélangez le dashi, 1 c. à café de mirin, la sauce de soja et le reste de sucre.",
+    "Faites chauffer pour faire complétement fondre le sucre. Laissez refroidir.",
+    "Battez les oeufs, ajoutez le mélange précédent.",
+    "Dans une poêle antiadhésive, faites cuire une fine couche de ces oeufs. Lorsqu'elle est encore baveuse, roulez-la et réservez-la au bord de poêle, versez une seconde couche d'oeufs. Continuez de même jusqu'à l'épuisement des oeufs battus.",
+    "Dans un bol, mélangez le reste de la sauce de soja, le saké, le mirin et 4 c. à soupe d'eau.",
+    "Dans 4 assiettes creuses, répartissez le riz vinaigre, disposez par-dessus, l'assortiment de poissons.",
+    "Confectionnez des cornets avec les calamars, farcissez-les d'oeufs de saumon. Ajoutez 1 crevette décortiquée, des oursins et les tranches d'omelette.",
+    "Décorez de 2 tranches de gingembre mariné et d'1 c. à soupe de pâte de wasabi.",
+    "Avant de servir, mélangez un peu de pâte de wasabi à la sauce et arrosez-en les assiettes."
+  ],
+  "tags": [
+    "tirasi",
+    "plats",
+    "poissons",
+    "saumon",
+    "recette tirasi",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:07Z"
+}

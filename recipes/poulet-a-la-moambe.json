@@ -1,0 +1,60 @@
+{
+  "id": "poulet-a-la-moambe",
+  "title": "Poulet à la moambe",
+  "url": "https://www.cuisineaz.com/recettes/poulet-a-la-moambe-9227.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 60,
+  "cookTime": 90,
+  "totalTime": 150,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poulet"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tomate pelée"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noix moambe"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Découpez le poulet en petits morceaux et salez.",
+    "Faites-les frire dans l'huile chaude.",
+    "Faites chauffer la moambe dans une casserole pendant 30 min.",
+    "Emincez les oignons. Pelez les tomates. Ajoutez-les à la moambe. Laissez mijoter 30 min jusqu'à ce que la sauce devienne dure.",
+    "Mélangez les morceaux de poulet à la sauce."
+  ],
+  "tags": [
+    "poulet à la moambe",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:13Z"
+}

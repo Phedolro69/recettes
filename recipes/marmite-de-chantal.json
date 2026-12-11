@@ -1,0 +1,112 @@
+{
+  "id": "marmite-de-chantal",
+  "title": "Marmite de Chantal",
+  "url": "https://www.cuisineaz.com/recettes/marmite-de-chantal-8890.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 60,
+  "totalTime": 90,
+  "servings": 10,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "côte de porc"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "cuisses de poulet"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "gambas"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "lamelles encornet"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet fruits de mer"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tomate fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "couscous"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "safran"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "poivron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "basilic"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez les viandes en 2, faites-les revenir dans un peu d'huile d'olive, retirez-les.",
+    "Coupez les poivrons en lamelles. Coupez les tomates en dés.",
+    "Faites frire tous les poissons un à un, retirez et faites frire les oignons, les poivrons, l'ail, le sel, le poivre et le safran.",
+    "Ajoutez les tomates et mélangez le tout, rectifiez l'assaisonnement puis couvez, le temps que la viande soit cuite, réservez.",
+    "Avant de manger, mouillez le couscous, ajoutez un peu de beurre ramolli. Faites cuire le couscous.",
+    "10 min avant de passer à table, remettez le plat à chauffer, puis incorporez le couscous aux autres ingrédients.",
+    "Coupez finement le basilic, tournez délicatement et bon appétit !"
+  ],
+  "tags": [
+    "marmite de chantal",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:09Z"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "feta-panee",
+  "title": "Feta panée",
+  "url": "https://www.cuisineaz.com/recettes/feta-panee-8667.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/02/06/i120819-feta-panee.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "feta"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "chapelure"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "origan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre moulu"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    }
+  ],
+  "steps": [
+    "Dans une assiette creuse, mélangez la chapelure, le poivre et l'origan.",
+    "Dans une autre assiette creuse, battez les oeufs.",
+    "Couper les fetas en 4.",
+    "Panez chaque morceau deux fois (oeufs-chapelure-oeufs-chapelure) et faites-les frire jusqu'à ce qu'ils soient dorés.",
+    "Servez avec des potatos, de la salade greque (tomate,concombre,feta,oignon,basilic) et des sauces (americaine,blanche et barbecue)."
+  ],
+  "tags": [
+    "feta panée",
+    "plats",
+    "recette feta panée",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.4,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:45Z"
+}

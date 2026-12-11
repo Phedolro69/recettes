@@ -1,0 +1,110 @@
+{
+  "id": "alcazar-a-la-framboise",
+  "title": "Alcazar à la framboise",
+  "url": "https://www.cuisineaz.com/recettes/alcazar-a-la-framboise-6112.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 50,
+  "totalTime": 70,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 125,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 125,
+      "unit": "",
+      "name": "sucre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 125,
+      "unit": "",
+      "name": "sucre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 60,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot confiture de framboise"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "poudre d'amandes"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "poudre d'amandes"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "blanc d'œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "amande mondée"
+    }
+  ],
+  "steps": [
+    "Pour la pâte, mélangez la farine tamisée, le sucre, le beurre ramolli, l'oeuf et une pincée de sel.",
+    "Pétrissez et laissez reposer.",
+    "Préchauffez le four th.6 (180°C).",
+    "Pour la garniture : séparez les blancs des jaunes, travaillez 1 oeuf et 2 jaunes avec le sucre à l'aide d'un fouet. Lorsque le mélange blanchit, ajoutez la poudre d'amandes.",
+    "Battez les blancs d'oeufs en neige. Incorporez-les délicatement à la créme d'amandes.",
+    "Ajoutez le beurre fondu tiédi. Etalez la pâte et foncez-en un moule à manqué beurré.",
+    "Mettez une couche de confiture à la framboise sur la pâte puis ajoutez la créme d'amandes par dessus.",
+    "Enfournez pendant 45 min.",
+    "10 min avant la fin de la cuisson, préparez une meringue pour la décoration en battant le blanc en neige avec le sucre et la poudre d'amandes. Mettez le tout dans une douille munie d'un embout cannelé pour dessiner des croisillons au-dessus du gâteau.",
+    "Démoulez le gâteau sur une grille.",
+    "Décorez-le avec la meringue et remettez-le au four pendant quelques minutes, juste pour que la meringue blondisse. Remplissez le creux des losanges de confiture et décorez avec des amandes mondées."
+  ],
+  "tags": [
+    "alcazar à la framboise",
+    "desserts",
+    "gâteaux",
+    "gateaux aux fruits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:52Z"
+}

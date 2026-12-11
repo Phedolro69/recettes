@@ -1,0 +1,103 @@
+{
+  "id": "bavarois-de-legumes-en-terrine",
+  "title": "Bavarois de légumes en terrine",
+  "url": "https://www.cuisineaz.com/recettes/bavarois-de-legumes-en-terrine-8306.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 20,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "betterave rouge cuite"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "crevette décortiquée"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "coeur de palmier"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "botte cresson"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "boîte jus de tomate"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "mayonnaise"
+    },
+    {
+      "qty": 6,
+      "unit": "feuille",
+      "name": "gélatine"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "brin persil"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "ketchup"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Pelez toutes les carottes et coupez-les en petits morceaux.",
+    "Faites les cuire 15 min dans de l'eau buillante salée et égouttez-les.",
+    "Epluchez la betterave et coupez-la en petits morceaux. Chauffez 1 verre de jus de tomates dans une casserole.",
+    "Retirez du feu dés ébullition. Faites-y fondre les feuilles de gélatine préalablement ramollies dans de l'eau froide.",
+    "Mettez la créme dans un saladier. Versez-y le ketchup et le jus de tomates restant en le délayant puis ajoutez-y la gélatine fondue dans le jus. Ajoutez les crevettes, les carottes et la betterave.",
+    "Tapissez un moule rectangulaire de papier alu en le faisant dépasser du bord.",
+    "Versez-y 1/4 du mélange. Faites prendre 10 min au frigo.",
+    "Posez dessus 4 coeurs de palmiers.",
+    "Recouvrez d'1/4 du mélange et remettez 10 min au frigo.",
+    "Faites de même avec 2 coeurs de palmier et 1/4 du mélange, puis ensuite 4 coeurs de palmier et le dernier quart de mélange.",
+    "Placez 3 heures au frigo.",
+    "Epluchez et lavez le cresson. Passez les feuilles au mixeur, mélangez-y la mayonnaise.",
+    "Salez et poivrez. Versez ce mélange dans une sauciére.",
+    "Démoulez la terrine de légumes sur un plat. Décorez de persil.",
+    "Accompagnez de la mayonnaise au cresson.",
+    "Vous pouvez remplacer les coeurs de palmier par des blancs de poireaux cuits 10 min, et bien egouttés."
+  ],
+  "tags": [
+    "entrées",
+    "entrées froides",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:54Z"
+}

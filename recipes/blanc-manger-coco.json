@@ -1,0 +1,67 @@
+{
+  "id": "blanc-manger-coco",
+  "title": "Blanc manger coco",
+  "url": "https://www.cuisineaz.com/recettes/blanc-manger-coco-8469.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1126x1126/2016/04/28/i21538-blanc-manger-coco.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "noix noix de coco"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte lait de coco"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte lait concentré non sucré"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "vanille"
+    },
+    {
+      "qty": 4,
+      "unit": "feuille",
+      "name": "gélatine"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "arôme d'amande amère"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "cannes de sucre d'orge"
+    }
+  ],
+  "steps": [
+    "Faites bouillir le lait concentré et le lait de coco avec la gousse de vanille jusqu'à frémissement.",
+    "Mettez la coco rapée à gonfler dedans pendant 30 min. Puis passez la coco. Ne gardez que le lait.",
+    "Faites fondre les feuilles de gelatine avec la cuiller à soupe d'arome d'amande. Ajoutez le sucre roux.",
+    "Mélangez au lait et laissez sur feu trés doux 10 min en remuant. Mettez au frigo, laissez reposer minimum 4 heures."
+  ],
+  "tags": [
+    "blanc manger coco",
+    "desserts",
+    "cremes desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:56Z"
+}

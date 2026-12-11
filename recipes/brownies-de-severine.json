@@ -1,0 +1,78 @@
+{
+  "id": "brownies-de-severine",
+  "title": "Brownies de Séverine",
+  "url": "https://www.cuisineaz.com/recettes/brownies-de-severine-8528.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/907x907/2023/05/12/i193562-brownies-de-severin.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "cerneaux de noix"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "beurre mou"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pincée cannelle"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "noix beurre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à th.4 (120°C). Beurrez un moule rectangulaire.",
+    "Cassez le chocolat en morceaux et faites-le fondre au bain marie ou au four micro-ondes. Lissez-le ensuite à l'aide d'une spatule.",
+    "Râpez les cerneaux de noix.",
+    "Mettez le beurre dans une terrine. Ajoutez le sucre et la cannelle et mélangez vivement à la spatule, jusqu'à ce que la préparation blanchisse.",
+    "Ajoutez les oeufs un à un, et la farine en trois fois, aprés chaque oeuf, sans cesser de travailler.",
+    "Versez le chocolat dans la terrine en remuant vivement.",
+    "Ajoutez les noix et mélangez une derniére fois.",
+    "Versez la préparation dans le moule beurré et lissez la surface à la spatule.",
+    "Glissez au four et laissez cuire 15 min."
+  ],
+  "tags": [
+    "brownies de séverine",
+    "desserts",
+    "gâteaux",
+    "brownies",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:33Z"
+}

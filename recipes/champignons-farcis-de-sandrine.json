@@ -1,0 +1,57 @@
+{
+  "id": "champignons-farcis-de-sandrine",
+  "title": "Champignons farcis de Sandrine",
+  "url": "https://www.cuisineaz.com/recettes/champignons-farcis-de-sandrine-8714.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": 25,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/658x658/2016/10/05/i76594-champignons-farcis-de-sandrine.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "champignon de paris"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "riz cuit"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "lardons fumés"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "sauce tomate"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "gruyère râpé"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à th.8 (240°C).",
+    "Pelez et enlevez le pied de chaque champignon.",
+    "Mettez les pieds des champignons, la sauce tomate, les lardons et 100 g de gruyère dans un mixeur, hachez le tout.",
+    "Ajoutez le riz cuit, mélangez bien puis farcissez-en les champignons. Parsemez du reste de gruyère.",
+    "Enfournez et laissez cuire environ 15 min."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "légumes farcis",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 74
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:25Z"
+}

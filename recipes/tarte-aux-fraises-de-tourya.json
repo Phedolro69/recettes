@@ -1,0 +1,70 @@
+{
+  "id": "tarte-aux-fraises-de-tourya",
+  "title": "Tarte aux fraises de Tourya",
+  "url": "https://www.cuisineaz.com/recettes/tarte-aux-fraises-de-tourya-8708.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 30,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "rouleau pâte feuilletée"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "fraise"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 250,
+      "unit": "",
+      "name": "c fromage blanc"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "extrait de vanille"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Cassez les oeufs dans une jatte et battez-les vivement comme une omelette en incorporant le sucre, jusqu'à ce que le mélange blanchisse.",
+    "Ajoutez quelques gouttes d'extrait de vanille puis la créme fraîche et le fromage blanc, sans cesser de battre. On doit obtenir une créme onctueuse.",
+    "Farinez un moule à tarte et tapissez-le de la pâte feuilletée. Régularisez les bords à l'aide d'un couteau, sans trop écraser la pâte.",
+    "Répartissez la préparation uniformément dans le fond de tarte et mettez à cuire pendant environ 30 min. Les bords de la tarte doivent être bien croustillants.",
+    "Lavez les fraises sous un filet d'eau froide puis ôtez leurs queues.",
+    "Coupez les fraises en tranches.",
+    "Attendez que la tarte refroidisse puis décorez-la des fraises. Disposez-les bien réguliérement en éventail, de l'extérieur vers le centre de la tarte."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:27Z"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "brochettes-d-emmental-a-la-japonaise",
+  "title": "Brochettes d'emmental à la japonaise",
+  "url": "https://www.cuisineaz.com/recettes/brochettes-d-emmental-a-la-japonaise-9338.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 8,
+  "totalTime": 23,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/320x320/2013/12/20/i40766-photo-de-brochettes-d-emmental.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 120,
+      "unit": "",
+      "name": "bâtonnet bâtonnet"
+    },
+    {
+      "qty": 600,
+      "unit": "",
+      "name": "tranche porc"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "branche petite branche de cèleri"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pincée sucre en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée piment d'espelette"
+    },
+    {
+      "qty": 8,
+      "unit": "c. à soupe",
+      "name": "brochet"
+    }
+  ],
+  "steps": [
+    "Montez les brochettes : enfilez les bâtonnets d’emmental puis les petites branches de céleri sur les pics.",
+    "Enroulez de viande et maintenez serré à l’aide d’une ficelle.",
+    "Faites mariner les brochettes : disposez les brochettes dans un plat creux, arrosez de sauce soja, saupoudrez de sucre en poudre et pimentez légérement.",
+    "Laissez mariner 30 min.",
+    "Egouttez les brochettes et faites-les cuire 7 à 8 min, soit à la poêle soit dans un four chaud, sans matiére grasse.",
+    "Retirez la ficelle et servez les brochettes d’emmental filant avec un concassé de tomates un peu sucré."
+  ],
+  "tags": [
+    "plats",
+    "barbecue",
+    "brochettes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:50Z"
+}

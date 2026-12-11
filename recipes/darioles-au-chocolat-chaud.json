@@ -1,0 +1,69 @@
+{
+  "id": "darioles-au-chocolat-chaud",
+  "title": "Darioles au chocolat chaud",
+  "url": "https://www.cuisineaz.com/recettes/darioles-au-chocolat-chaud-8888.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "moule"
+    }
+  ],
+  "steps": [
+    "Cassez le chocolat en morceaux et faites-le fondre au bain-marie ou 1 min au micro ondes.",
+    "Mélangez le chocolat et le beurre ramolli.",
+    "Cassez les oeufs dans une jatte.",
+    "Ajoutez le sucre en pluie en fouettant jusqu'à ce que le mélange devienne mousseux.",
+    "Saupoudrez de farine et mélangez.",
+    "Ajoutez la préparation au chocolat et laissez reposer 4 heures au frais.",
+    "Préchauffez le four th.6/7 (200°C).",
+    "Beurrez les moules à darioles.",
+    "Remplissez-les au 3/4 avec la préparation refroidie.",
+    "Enfournez 6 à 7 min.",
+    "Retournez les gâteaux sur une assiette et servez chaud."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "fondants",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:11Z"
+}

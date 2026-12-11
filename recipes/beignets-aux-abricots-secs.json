@@ -1,0 +1,57 @@
+{
+  "id": "beignets-aux-abricots-secs",
+  "title": "Beignets aux abricots secs",
+  "url": "https://www.cuisineaz.com/recettes/beignets-aux-abricots-secs-8334.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 180,
+      "unit": "g",
+      "name": "abricots secs"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sucre vanillé"
+    }
+  ],
+  "steps": [
+    "Faites tremper les abricots secs 1 heure dans de l'eau tiéde.",
+    "Préparez une pâte avec la farine, le sucre, les oeufs battus et l'eau. Elle doit être assez liquide.",
+    "Egouttez les abricots puis épongez-les bien.",
+    "Faites-les tremper dans la pâte et faites-les frire.",
+    "Dés que les beignets sont bien gonflés, poudrez-les de sucre vanillé."
+  ],
+  "tags": [
+    "desserts",
+    "beignets",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:45Z"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "biscuit-aux-noix-fraiches",
+  "title": "Biscuit aux noix fraîches",
+  "url": "https://www.cuisineaz.com/recettes/biscuit-aux-noix-fraiches-8369.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 40,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "noix"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "café"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "rhum ambré"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "beurre"
+    }
+  ],
+  "steps": [
+    "Pesez les noix sans leur coque.",
+    "Préchauffez le four th.7 (210°C).",
+    "Séparez les jaunes des blancs des oeufs.",
+    "Dans un grand saladier, mettez les jaunes d'oeufs et le sucre et fouettez jusqu'à ce que le ruban se forme.",
+    "Réduisez les noix en miettes, non en poudre et ajoutez-les avec le café aux oeufs, puis le rhum et la farine, battez bien.",
+    "Fouettez les blancs d'oeufs en neige ferme et incorporez-les à la préparation precédente.",
+    "Beurrez le moule et mettez-y la pâte.",
+    "Enfournez pendant 40 min.",
+    "Vérifiez la cuisson avec un couteau pointu, si ce n'est pas cuit, prolongez un peu la cuisson.",
+    "Laissez reposer 10 min avant de démouler."
+  ],
+  "tags": [
+    "petit déjeuner & goûter",
+    "biscuits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:31Z"
+}

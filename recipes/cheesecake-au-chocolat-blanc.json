@@ -1,0 +1,92 @@
+{
+  "id": "cheesecake-au-chocolat-blanc",
+  "title": "Cheesecake au chocolat blanc",
+  "url": "https://www.cuisineaz.com/recettes/cheesecake-au-chocolat-blanc-8847.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 40,
+  "totalTime": 65,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/768x768/2013/12/20/i49927-cheesecake-au-chocolat-blanc.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 280,
+      "unit": "g",
+      "name": "palet breton"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "ricotta"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "fromage frais"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "chocolat blanc"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "beurre fondu"
+    },
+    {
+      "qty": 35,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "blanc d'œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fruit rouge"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.5 (150°C).",
+    "Faites égouttez le fromage frais.",
+    "Mixez grossièrement les gâteaux secs.",
+    "Faites fondre le beurre et ajoutez-le aux gâteaux pour obtenir une pâte homogène.",
+    "Tapissez-en le fond et les bords d'un moule à génoise ou à manqué beurré, à l'aide d'une cuillère en bois.",
+    "Dans un saladier, mélangez les deux sortes de fromage au fouet pour les alléger.",
+    "Préparez la meringue :",
+    "Montez les blancs en neige serrés avec 10 g de sucre semoule.",
+    "Cassez le chocolat en morceaux et faites-le fondre.",
+    "Mélangez dans un bol, le chocolat, le sucre glace, le sucre vanillé et le reste de sucre semoule.",
+    "Incorporez ce mélange aux blancs en neige en soulevant et en tournant très délicatement.",
+    "Mélangez la meringue au fromage frais aussi délicatement que précédemment.",
+    "Versez cette mousse sur le fond de pâte, ajoutez quelques gouttes de coulis de fruits rouges et enfournez pendant 30 min.",
+    "Attendez le complet refroidissement pour découper au couteau électrique."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "cheesecakes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 76
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:27Z"
+}

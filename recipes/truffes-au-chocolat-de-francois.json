@@ -1,0 +1,75 @@
+{
+  "id": "truffes-au-chocolat-de-francois",
+  "title": "Truffes au chocolat de François",
+  "url": "https://www.cuisineaz.com/recettes/truffes-au-chocolat-de-francois-8523.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat amer"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "crème fraîche à 20%"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "cacao"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "orange pressée"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "amande"
+    },
+    {
+      "qty": 20,
+      "unit": "",
+      "name": "noix noix"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "café"
+    }
+  ],
+  "steps": [
+    "Cassez le chocolat en morceaux.",
+    "Faites-le fondre avec le beurre au bain marie.",
+    "Aprés 5 min, mélangez bien en faisant bien fondre le chocolat.",
+    "Ajouter la créme.",
+    "Ajouter le parfum choisi (orange ou amande ou noix ou café).",
+    "Laissez refroidir 15 min à température ambiante.",
+    "Mettez au froid 1 heure.",
+    "Faites des petites boules dans le creux de la main, roulez-les dans le cacao.",
+    "Mettez au froid pendant 30 min avant de servir."
+  ],
+  "tags": [
+    "confiseries",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:36Z"
+}

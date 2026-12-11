@@ -1,0 +1,70 @@
+{
+  "id": "creme-de-citrouille",
+  "title": "Crème de citrouille",
+  "url": "https://www.cuisineaz.com/recettes/creme-de-citrouille-8494.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 40,
+  "totalTime": 65,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i37161-photo-de-creme-de-citrouille.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citrouille"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "champignon"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Nettoyez les champignons et faites-les sauter rapidement dans l’huile chaude. Réservez.",
+    "Découpez le chapeau de la citrouille. Retirez les pépins et les fibres à l’aide d’une cuillére à soupe et évidez-la de sa chair. Gardez la citrouille évidée au frais.",
+    "Epluchez et coupez les pommes de terre et la chair de citrouille en morceaux.",
+    "Mettez le tout dans une casserole. Couvrez d’eau et faites cuire jusqu’à ce que les légumes soient tendres. Retirez du feu et mixez finement.",
+    "Ajoutez la créme fraîche, la muscade, salez et poivrez.",
+    "Remettez sur feu doux et ajoutez les champignons. Faites réchauffer quelques minutes en mélangeant. Aux premiers frémissements, retirez du feu. Rectifiez l’assaisonnement.",
+    "Versez la soupe dans la citrouille évidée et servez aussitôt."
+  ],
+  "tags": [
+    "crème de citrouille",
+    "entrées",
+    "veloutés",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 83
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:47Z"
+}

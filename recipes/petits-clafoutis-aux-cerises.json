@@ -1,0 +1,79 @@
+{
+  "id": "petits-clafoutis-aux-cerises",
+  "title": "Petits clafoutis aux cerises",
+  "url": "https://www.cuisineaz.com/recettes/petits-clafoutis-aux-cerises-8875.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 40,
+  "totalTime": 70,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/690x690/2013/12/20/i40405-petits-clafoutis-aux-cerises.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "cerise"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "lait entier"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "rhum"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Lavez les cerises sans les équeuter.",
+    "Essuyez et équeutez les cerises sans les dénoyauter.",
+    "Préchauffez le four Th.6 (180°C).",
+    "Pâte : faites bouillir le lait et laissez-le tiédir. Battez les oeufs en omelette dans un saladier.",
+    "Ajoutez le sucre, le sel et le rhum. Fouettez la pâte pour la rendre mousseuse.",
+    "Ajoutez la farine tamisée. Mélangez jusqu'à l'obtention d'une pâte bien homogène.",
+    "Incorporez le beurre fondu. Ajoutez le lait tiède en remuant délicatement.",
+    "Beurrez 4 caquelons et disposez les cerises dedans. Versez la pâte sur les cerises.",
+    "Disposez les caquelons sur la grille à mi hauteur.",
+    "Enfournez pendant 40 min.",
+    "Servez les clafoutis à peine tièdes ou froids."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "clafoutis",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 77
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:15Z"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "pave-au-chocolat-et-au-rhum",
+  "title": "Pavé au chocolat et au rhum",
+  "url": "https://www.cuisineaz.com/recettes/pave-au-chocolat-et-au-rhum-8328.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i1945-photo-de-pave-chocolat-rhum.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "rhum ambré"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6/7 (200°C). Coupez le beurre en morceaux, cassez le chocolat en carrés. Mettez-les dans une casserole et faites fondre doucement au bain marie.",
+    "Versez le mélange chocolat/beurre fondu dans un saladier. Fouettez pour bien lisser. Ajoutez le rhum puis le sucre glace en fouettant bien. Ajoutez les oeufs un par un et enfin la farine.",
+    "Beurrez un moule et versez la pâte dedans. Enfournez et faites cuire 30 min. Vérifiez la cuisson en cours en plongeant la pointe d'un couteau.",
+    "Sortez du four et laissez tiédir avant de démouler dans un plat. Saupoudrez de surce glace et servez avec un sorbet coco."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "gateaux au chocolat",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 72
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:46Z"
+}

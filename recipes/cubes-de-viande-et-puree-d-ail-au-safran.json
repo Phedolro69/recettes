@@ -1,0 +1,57 @@
+{
+  "id": "cubes-de-viande-et-puree-d-ail-au-safran",
+  "title": "Cubes de viande et purée d'ail au safran",
+  "url": "https://www.cuisineaz.com/recettes/cubes-de-viande-et-puree-d-ail-au-safran-3467.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 25,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "filet blanc de poulet"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 15,
+      "unit": "cl",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "safran"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez la viande en cubes.",
+    "Préchauffez le four th.6 (180°C).",
+    "Faites cuire au four pendant 15 min les gousses d'ail non pelées dans un petit plat couvert contenant 10 cl d'huile d'olive. Egouttez les gousses, pressez la peau pour en faire sortir la pulpe, mélangez-la à l'huile de cuisson.",
+    "Ajoutez un peu d'eau chaude, du safran, du sel et du poivre, mélangez bien.",
+    "Faites saisir dans l'huile chaude d'une poêle la viande. Salez et poivrez copieusement. Servez les cubes de viande et la sauce ensemble avec des pique-olives."
+  ],
+  "tags": [
+    "plats",
+    "pommes de terre",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:54Z"
+}

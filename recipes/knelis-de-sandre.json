@@ -1,0 +1,61 @@
+{
+  "id": "knelis-de-sandre",
+  "title": "Knelis de sandre",
+  "url": "https://www.cuisineaz.com/recettes/knelis-de-sandre-3518.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 10,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "",
+      "name": "filet sandre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tranche pain blanc"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "verre verre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "verre confiture de lait"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites tremper le pain dans le lait pendant 5 min.",
+    "Hachez au robot les filets de sandre et le pain, salez, poivrez et mélangez avec la créme fraîche.",
+    "A l'aide d'une cuillére, mettez les knelis dans une poêle beurrée, recouvrez d'eau froide, faites cuire à faible ébullition 6 min et sortez-les.",
+    "Servez avec du beurre."
+  ],
+  "tags": [
+    "knelis de sandre",
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:40Z"
+}

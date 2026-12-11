@@ -1,0 +1,77 @@
+{
+  "id": "petits-cakes-aux-fraises-et-coulis-de-fruits-rouges",
+  "title": "Petits cakes aux fraises et coulis de fruits rouges",
+  "url": "https://www.cuisineaz.com/recettes/petits-cakes-aux-fraises-et-coulis-de-fruits-rouges-8807.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 35,
+  "totalTime": 55,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 160,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 160,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 130,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "levure"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pincée sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "barquette fraise"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sucre semoule"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Mélangez la farine avec la levure, les oeufs, le sucre et le sel au mixer.",
+    "Ajoutez le beurre fondu en dernier.",
+    "Versez cette préparation dans 8 moules en aluminium beurrés et farinés.",
+    "Enfoncez 1 fraise au milieu de la pâte.",
+    "Enfournez 30 à 35 min. Démoulez.",
+    "Pour le coulis :",
+    "Mixez 1/2 barquette de fraises avec le sucre semoule.",
+    "Dressez sur chaque assiette 1 ou 2 cake(s) aux fraises.Disposez quelques fraises autour et versez un peu de coulis.",
+    "Servez le reste dans une tasse à part."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:44Z"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "cacaomallow",
+  "title": "Cacaomallow",
+  "url": "https://www.cuisineaz.com/recettes/cacaomallow-8672.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "chocolat pâtissier"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "mashmallow"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Cassez le chocolat en morceaux.",
+    "Faites fondre le chocolat et le beurre au bain-marie.",
+    "Dans un saladier, mélangez les jaunes d'oeufs, la farine et le sucre. Ajoutez-y le beurre et le chocolat.",
+    "Coupez les marshmallows en dés et ajoutez-les à la préparation.",
+    "Montez les blancs en neige et ajoutez-les au mélange.",
+    "Mettez dans un moule beurré et enfournez 30 min."
+  ],
+  "tags": [
+    "cacaomallow",
+    "desserts",
+    "gâteaux",
+    "gateaux au chocolat",
+    "recette cacaomallow",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:42Z"
+}

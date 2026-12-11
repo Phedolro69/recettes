@@ -1,0 +1,76 @@
+{
+  "id": "gateau-cookie-de-bara",
+  "title": "Gâteau cookie de Bara",
+  "url": "https://www.cuisineaz.com/recettes/gateau-cookie-de-bara-9203.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": 55,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/03/23/i123809-gateau-cookie-de-bara.jpeg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 175,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 175,
+      "unit": "g",
+      "name": "sucre roux"
+    },
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "levure"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tablette pépite de chocolat"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Faites fondre le beurre au bain marie ou au micro ondes.",
+    "Ajoutez le sucre et le sucre roux et mélangez.",
+    "Ajoutez la farine, la levure, le sucre vanillé et mélangez.",
+    "Ajoutez les 2 oeufs.",
+    "Coupez grossiérement le chocolat et ajoutez-le à la préparation.",
+    "Huilez un plat à gateau et versez-y la pâte.",
+    "Mettez au four pendant 35 min."
+  ],
+  "tags": [
+    "gâteau cookie de bara",
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:27Z"
+}

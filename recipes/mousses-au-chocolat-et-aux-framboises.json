@@ -1,0 +1,67 @@
+{
+  "id": "mousses-au-chocolat-et-aux-framboises",
+  "title": "Mousses au chocolat et aux framboises",
+  "url": "https://www.cuisineaz.com/recettes/mousses-au-chocolat-et-aux-framboises-8932.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 5,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2014/12/16/i94881-mousses-au-chocolat-et-aux-framboises.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "chocolat pâtissier"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "framboise fraîche"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Cassez le chocolat en morceaux.",
+    "Faites fondre le chocolat au bain marie en remuant de temps en temps.",
+    "Séparez les blancs des jaunes des oeufs.",
+    "Réservez les blancs au frais.",
+    "Quand le chocolat est fondu et bien lisse, versez-le dans un saladier.",
+    "Ajoutez les jaunes d'oeufs en fouettant.",
+    "A part, fouettez la créme liquide en saupoudrant de sucre glace quand elle commence à monter.",
+    "Incorporez délicatement la crème fouettée au chocolat fondu.",
+    "Montez les blancs d’œufs en neige très ferme avec le sel.",
+    "Incorporez-les à leur tour très délicatement à la préparation.",
+    "Répartissez la mousse dans 4 coupes, disposez les framboises et laissez reposer pendant au moins 2 heures."
+  ],
+  "tags": [
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 75
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:49Z"
+}

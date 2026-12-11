@@ -1,0 +1,62 @@
+{
+  "id": "soupe-de-melon-de-michele",
+  "title": "Soupe de melon de Michèle",
+  "url": "https://www.cuisineaz.com/recettes/soupe-de-melon-de-michele-3445.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "melon"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "c lait concentré sucré"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron vert"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "blanc d'œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "édulcorant"
+    }
+  ],
+  "steps": [
+    "Pressez le citron vert, récupérez-en le jus. Coupez les melons en 2, éliminez les pépins. A l'aide d'un cuillére parisienne (à boules), prélevez 24 à 28 billes dans la partie la plus mûre. Réservez les billes au frigo.",
+    "Prélevez le reste de la chair du melon et placez-la dans le bol d'un mixeur.",
+    "Ajoutez le porto, le jus de citron vert, la créme, 1 c. à soupe d'édulcorant. Actionnez l'appareil jusqu'à ce que vous obteniez une fine purée bien lisse. Mettez-la au frigo au moins 1 heure.",
+    "Au dernier moment, montez les blancs en neige avec une pincée de sel. A mi-parcours, incorporez 1 c. d'édulcorant. Ajoutez ces blancs à la la purée de melon en soulevant la masse.",
+    "Répartissez dans 4 coupes.Disposez les billes de melon et décorez de brins de menthe. Servez aussitôt."
+  ],
+  "tags": [
+    "desserts",
+    "fruits cuisines",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:56Z"
+}

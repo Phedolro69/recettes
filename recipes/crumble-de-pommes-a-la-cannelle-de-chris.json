@@ -1,0 +1,75 @@
+{
+  "id": "crumble-de-pommes-a-la-cannelle-de-chris",
+  "title": "Crumble de pommes à la cannelle de Chris",
+  "url": "https://www.cuisineaz.com/recettes/crumble-de-pommes-a-la-cannelle-de-chris-8717.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/05/13/i127578-.jpeg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 110,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "paquet sucre vanillé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée cannelle"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four à th.8 (240°C).",
+    "Epluchez les pommes et découpez-les en dés.",
+    "Mélangez les pommes, le sucre, le sel et la cannelle dans un saladier.",
+    "Mettez le tout dans un grand moule ou éventuellement, 4 petits moules.",
+    "Pétrissez le beurre et la farine à la main afin d'obtenir des miettes.",
+    "Ajoutez le sucre, versez les miettes sur les pommes et enfournez. Laissez cuire 30 min.",
+    "Servez le crumble froid ou chaud avec de la chantilly ou la glace vanille."
+  ],
+  "tags": [
+    "desserts",
+    "crumbles",
+    "crumbles aux pommes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:23Z"
+}

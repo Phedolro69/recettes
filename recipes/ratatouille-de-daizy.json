@@ -1,0 +1,52 @@
+{
+  "id": "ratatouille-de-daizy",
+  "title": "Ratatouille de Daizy",
+  "url": "https://www.cuisineaz.com/recettes/ratatouille-de-daizy-9223.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 45,
+  "totalTime": 60,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte macédoine de légumes"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "boîte petite boulette"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "sachet sauce béarnaise"
+    }
+  ],
+  "steps": [
+    "Faites cuire les pommes de terre.",
+    "Quand elles sont cuites, mélangez les boulettes et la macédoine.",
+    "Puis ajoutez la sauce.",
+    "Bon appétit."
+  ],
+  "tags": [
+    "ratatouille de daizy",
+    "plats traditionnels",
+    "ratatouille",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:20Z"
+}

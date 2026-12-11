@@ -1,0 +1,76 @@
+{
+  "id": "bottes-de-poireaux-vinaigrette",
+  "title": "Bottes de poireaux vinaigrette",
+  "url": "https://www.cuisineaz.com/recettes/bottes-de-poireaux-vinaigrette-8806.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/401x401/2013/12/20/i99658-bottes-de-poireaux-vinaigrette.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "poireau"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet ciboulette"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "huile de noisette"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre de xérès"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Nettoyez les poireaux. Coupez-en la partie verte et ficelez ensuite les poireaux en deux bottes de 6.",
+    "Portez à ébullition une grande marmite d’eau salée. Plongez-y les bottes de poireaux et faites-les cuire 20 min.",
+    "Egouttez-les et déficelez les bottes. Mettez les poireaux dans un plat et laissez-les refroidir.",
+    "Pendant ce temps, pelez et hachez les oignons et les gousses d’ail. Lavez, séchez et ciselez la ciboulette.",
+    "Faites chauffer 1 c. à soupe d’huile dans une poêle et faites-y revenir rapidement les oignons et l'ail hachés en remuant pendant 5 min.",
+    "Retirez du feu et laissez refroidir.",
+    "Mélangez l’ail, l’oignon et la ciboulette avec l’huile de noisette et le vinaigre de Xérès. Salez et poivrez.",
+    "Versez la vinaigrette sur les poireaux et servez-les tièdes ou froids."
+  ],
+  "tags": [
+    "entrées",
+    "entrées froides",
+    "crudites",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.4,
+    "count": 19
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:45Z"
+}

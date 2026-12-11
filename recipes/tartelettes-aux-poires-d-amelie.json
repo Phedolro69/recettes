@@ -1,0 +1,54 @@
+{
+  "id": "tartelettes-aux-poires-d-amelie",
+  "title": "Tartelettes aux poires d'Amélie",
+  "url": "https://www.cuisineaz.com/recettes/tartelettes-aux-poires-d-amelie-8914.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 12,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/06/22/i129856-tarte-aux-poires-et-au-fromage-blanc.jpeg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "poire"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cannelle"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Etalez la pâte et, à l'aide d'un l'emporte piéce rond de 10 cm de diamétre, découpez une douzaine de ronds.",
+    "Pelez les poires puis coupez-les en lamelles fines.",
+    "Disposez 4 ou 5 lamelles sur un rond de pâte, faites de même avec tout les morceaux.",
+    "Saupoudrez de sucre et de cannelle et enfournez les tartelettes pendand 10 min.",
+    "Laissez refroidir 5 min puis régalez vous !"
+  ],
+  "tags": [
+    "desserts",
+    "tartes",
+    "tartelettes sucrées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:58Z"
+}

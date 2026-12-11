@@ -1,0 +1,60 @@
+{
+  "id": "tomates-cerise-au-vert",
+  "title": "Tomates-cerise au vert",
+  "url": "https://www.cuisineaz.com/recettes/tomates-cerise-au-vert-538.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": null,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "tomate cerise"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "fromage frais"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "estragon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot yaourt"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Mélangez le fromage frais, le yaourt, l'estragon, les oignons blancs, salez, poivrez et mettez 1 heure dans le réfrigérateur pour raffermir la préparation.",
+    "Découpez un chapeau sur chacune des tomates, avec une cuillére à moka, enlevez les graines, salez légérement l'intérieur des tomates, retournez-les sur un papier absorbant, 15 min pour qu'elles rendent leur eau.",
+    "A l'aide d'une cuillére à moka, remplissez les tomates avec la préparation au fromage et remettez les chapeaux."
+  ],
+  "tags": [
+    "tomates cerise au vert",
+    "entrées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:41Z"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "coeur-de-laitue-a-la-vinaigrette-de-navets-et-de-thon",
+  "title": "Coeur de laitue à la vinaigrette de navets et de thon",
+  "url": "https://www.cuisineaz.com/recettes/coeur-de-laitue-a-la-vinaigrette-de-navets-et-de-thon-658.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "laitue"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "navet"
+    },
+    {
+      "qty": 0,
+      "unit": "",
+      "name": "botte cerfeuil"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte thon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron vert"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 1,
+      "unit": "dl",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Prélevez les plus belles feuilles de laitue.",
+    "Épluchez et râpez les navets avec la grille pour carottes râpées.",
+    "Égouttez et fragmentez le thon.",
+    "Émulsionnez le jus de citron jaune avec l'huile, le sel et le poivre, arrosez les navets de cette vinaigrette.",
+    "Disposez 3 feuilles de laitue par assiette, répartissez au centre les navets, les morceaux de thon, des tranches de citron vert et parsemez de cerfeuil ciselé."
+  ],
+  "tags": [
+    "plats",
+    "salades",
+    "salades composees",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:03Z"
+}

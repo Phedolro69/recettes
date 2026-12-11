@@ -1,0 +1,118 @@
+{
+  "id": "bisque-de-scampis-au-basilic",
+  "title": "Bisque de scampis au basilic",
+  "url": "https://www.cuisineaz.com/recettes/bisque-de-scampis-au-basilic-8456.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1000x1000/2023/05/12/i193550-bisque-de-scampis-au-basilic.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "scampi"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "côte de céleri"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "c cognac"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte concentré de tomates"
+    },
+    {
+      "qty": 2,
+      "unit": "dl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "maïzena"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "c basilic"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "cube cubes de bouillon"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1.5,
+      "unit": "dl",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre de cayenne"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Décortiquez les scampis et faites-les revenir rapidement dans une cocotte contenant le beurre et l'huile.",
+    "Emincez les légumes.",
+    "Quand les scampis sont bien colorés, retirez-les et faites revenir à leur place les légumes.",
+    "Mélangez et quand ils sont devenus transparents, arrosez de cognac.",
+    "Faites réduire de moitié sur feu vif.",
+    "Ajoutez ensuite l'eau, les cubes de bouillon émiettés et le concentré de tomates.",
+    "Portez à ébullition et laissez mijoter 15 min.",
+    "Passez le potage au mixer puis au chinois pour en extraire le maximum de jus.",
+    "Réservez une douzaine de scampis et versez les autres dans le potage, mixez à nouveau.",
+    "Hachez grossiérement les scampis réservés.",
+    "Ajoutez-les ainsi que la créme et remettez sur le feu.",
+    "Ajoutez peu à peu de la maïzena express jusqu'à l'obtention la consistance voulue.",
+    "Rectifiez l'assaisonnement en sel et poivre et ajoutez une pointe de poivre de cayenne.",
+    "Au moment de servir, réchauffez le potage et ajoutez le basilic finement haché.",
+    "Servez avec des tranches de baguette grillées ou de fins biscuits au parmesan."
+  ],
+  "tags": [
+    "entrées",
+    "soupes",
+    "soupe de poisson",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:02Z"
+}

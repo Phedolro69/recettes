@@ -1,0 +1,65 @@
+{
+  "id": "crostinis-a-la-tapenade",
+  "title": "Crostinis à la tapenade",
+  "url": "https://www.cuisineaz.com/recettes/crostinis-a-la-tapenade-668.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte thon"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "tapenade"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "roquette"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "tranche pain de campagne"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "parmesan râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Mixez le thon. Faites toaster le pain.",
+    "Tartinez chaque tranche avec une couche de tapenade, une couche de thon, une couche de feuilles de roquette, les copeaux de parmesan et terminez de dresser avec un trait d'huile d'olive."
+  ],
+  "tags": [
+    "crostinis à la tapenade",
+    "apéritif",
+    "toasts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:20Z"
+}

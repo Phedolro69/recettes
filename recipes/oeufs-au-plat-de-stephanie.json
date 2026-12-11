@@ -1,0 +1,59 @@
+{
+  "id": "oeufs-au-plat-de-stephanie",
+  "title": "Oeufs au plat de Stéphanie",
+  "url": "https://www.cuisineaz.com/recettes/oeufs-au-plat-de-stephanie-9117.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": null,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 30,
+      "unit": "",
+      "name": "boudoirs"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet vanille"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte oreillon d'abricot"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "crème chantilly"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "vermicelle"
+    }
+  ],
+  "steps": [
+    "Mettez les boudoirs sur le côté dans le fond d'un plat moyen.",
+    "Videz le jus des oreillons dessus pour qu'ils s'imbibent de celui-ci.",
+    "Préparez votre pudding comme indiqué au dos du sachet et versez-le sur les boudoirs.Laissez refroidir au frais.",
+    "Lorsque celui-ci est bien pris, mettez la chantilly (faite maison, c'est meilleur !), puis disposez les oreillons d'abricots.",
+    "Remettez au frais.",
+    "Ajoutez le vermicelle au moment de servir et régalez-vous !"
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "oeufs",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:09Z"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "green-hat",
+  "title": "Green hat",
+  "url": "https://www.cuisineaz.com/recettes/green-hat-2884.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": 5,
+  "servings": 1,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "cl",
+      "name": "gin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau gazeuse"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "quartier citron vert"
+    }
+  ],
+  "steps": [
+    "Versez dans un large verre, le gin et le peppermint.",
+    "Ajoutez 3 glaçons et complétez d'eau gazeuse.",
+    "Décorez avec les quartiers de citron verts piqués sur un bâtonnet."
+  ],
+  "tags": [
+    "green hat",
+    "boissons",
+    "cocktails alcoolises",
+    "gin",
+    "recette green hat",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:53Z"
+}

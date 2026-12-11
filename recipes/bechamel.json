@@ -1,0 +1,66 @@
+{
+  "id": "bechamel",
+  "title": "Béchamel",
+  "url": "https://www.cuisineaz.com/recettes/bechamel-8332.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": 30,
+  "servings": 1,
+  "image": "https://img.cuisineaz.com/1200x1200/2016/10/18/i42384-bechamel.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noix de muscade"
+    }
+  ],
+  "steps": [
+    "Coupez l'oignon très finement et faites-le fondre dans 50 g de beurre jusqu'à ce qu'il devienne transparent.",
+    "Ajoutez la farine et laissez cuire un instant en mélangeant régulièrement.",
+    "Mélangez bien pour que la farine ne brûle pas sur les bords de la casserole.",
+    "Ajoutez le lait, mélangez bien puis laissez cuire à feux doux.",
+    "Ajoutez le bouquet garni et la noix de muscade à votre préparation.",
+    "Faites cuire au minimum 15 min.",
+    "Goûtez, et rectifiez la sauce si besoin.",
+    "Ça y est (déjà) ! Votre sauce béchamel est prête !"
+  ],
+  "tags": [
+    "béchamel",
+    "bases",
+    "recette béchamel",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:45Z"
+}

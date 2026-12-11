@@ -1,0 +1,77 @@
+{
+  "id": "lasagnes-de-courgettes-et-tomates-sechees",
+  "title": "Lasagnes de courgettes et tomates séchées",
+  "url": "https://www.cuisineaz.com/recettes/lasagnes-de-courgettes-et-tomates-sechees-9064.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 40,
+  "cookTime": 10,
+  "totalTime": 50,
+  "servings": 3,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "lasagne"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot tomate séchée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "parmesan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "comté"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l sel poivre"
+    }
+  ],
+  "steps": [
+    "Portez une casserole d'eau salée et poivrée à ébullition. Faites-y cuire les pâtes pendant 10 min.",
+    "Pendant ce temps, découpez les courgettes en dés et faites-les dorer dans une poêle à feu doux avec un fillet d'huile d'olive, du sel et du poivre. Remuez de temps en temps, idem pour les pâtes.",
+    "Pendant la cuisson, taillez de fines lamelles de comté.",
+    "Dans une casserole, faites fondre 6 c. à soupe de créme fraîche.",
+    "Egouttez vos pâtes.",
+    "Dressez les lasagnes dans une assiette :",
+    "Pâte, comté, créme, courgettes, fromage",
+    "Pâte, comté, créme, tomates, fromage, et ainsi de suite.",
+    "Déposez quelques morceaux de courgettes sur le tour de votre assiette avec 1 c.à café de tomates, soupoudrez de fromage....",
+    "Et servez de suite."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "lasagnes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:55Z"
+}

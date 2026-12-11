@@ -1,0 +1,79 @@
+{
+  "id": "cookies-maison-de-sylvie",
+  "title": "Cookies maison de Sylvie",
+  "url": "https://www.cuisineaz.com/recettes/cookies-maison-de-sylvie-8969.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 8,
+  "totalTime": 23,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "cassonade"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 450,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.7 (210°C).",
+    "Battez les oeufs entiers avec le sucre, la cassonade, le sel et le sucre vanillé pour obtenir un mélange mousseux.",
+    "Cassez le chocolat en morceaux.",
+    "Ajoutez le beurre fondu, la farine et la levure ainsi que le chocolat.",
+    "Mélangez bien et laissez reposer 30 min au réfrigérateur (ou dans un endroit frais).",
+    "Formez les cookies sur une plaque allant au four, recouvert d'une feuille alu beurrée ou mieux encore sur une feuille de cuisson.",
+    "Enfournez pendant 8 min."
+  ],
+  "tags": [
+    "petit déjeuner & goûter",
+    "cookies",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:32Z"
+}

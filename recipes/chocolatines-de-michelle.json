@@ -1,0 +1,57 @@
+{
+  "id": "chocolatines-de-michelle",
+  "title": "Chocolatines de Michelle",
+  "url": "https://www.cuisineaz.com/recettes/chocolatines-de-michelle-9168.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 5,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2015/10/27/i95007-chocolatines-de-michelle.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "margarine"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "cacao en poudre non sucré"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "noix de coco râpée"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "rhum"
+    }
+  ],
+  "steps": [
+    "Faites fondre la margarine.",
+    "Mélangez les autres ingrédients dans un plat et incorporez la margarine fondue et mélangez.",
+    "Répartissez ce mélange dans un plat rectangulaire et tassez bien.",
+    "Placez au frais pendant 24 heures et découpez en petits morceaux individuels."
+  ],
+  "tags": [
+    "petit déjeuner & goûter",
+    "viennoiseries",
+    "pains au chocolat",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:39Z"
+}

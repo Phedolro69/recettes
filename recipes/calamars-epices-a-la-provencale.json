@@ -1,0 +1,69 @@
+{
+  "id": "calamars-epices-a-la-provencale",
+  "title": "Calamars épicés à la provençale",
+  "url": "https://www.cuisineaz.com/recettes/calamars-epices-a-la-provencale-8780.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": 20,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "anneaux de calamar"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet mélange d'épices"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "vin blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bocal / bocaux maïs"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    }
+  ],
+  "steps": [
+    "Passez les calamars à la poêle pour qu'ils perdent leur eau.",
+    "Hachez les oignons et l'ail et coupez les tomates en dés.",
+    "Dans une poêle, faites revenir le tout.",
+    "Ajoutez-y le vin blanc mélangé au Spigol et laissez mijoter 15 min.",
+    "Versez l'aïoli au moment de servir.",
+    "Servez avec du riz, des haricots coco ou des pommes de terre."
+  ],
+  "tags": [
+    "plats",
+    "fruits de mer",
+    "calamar",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:01Z"
+}

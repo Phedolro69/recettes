@@ -1,0 +1,72 @@
+{
+  "id": "tarte-poires-chocolat",
+  "title": "Tarte poires chocolat",
+  "url": "https://www.cuisineaz.com/recettes/tarte-poires-chocolat-8926.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 35,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "boîte poire au sirop"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "chocolat à cuire"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "rouleau pâte brisée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet sachet de sucre vanillé"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Etalez la pâte. Garnissez-en un moule à tarte.",
+    "Cassez le chocolat en morceaux.",
+    "Faites fondre le chocolat au bain marie.",
+    "Tartinez-le à la spatule sur la pâte.",
+    "Egouttez les poires.",
+    "Tranchez-les en fines lamelles dans le sens de la longueur.",
+    "Posez-les sur le chocolat.",
+    "Appuyez doucement dessus pour qu'elles s'enfoncent légérement.",
+    "Dans un bol, battez l'oeuf avec la créme fraîche.",
+    "Versez sur les poires.",
+    "Enfournez pendant 35 min.",
+    "Vous pouvez ajouter le sucre vanillé au mélange oeuf-créme."
+  ],
+  "tags": [
+    "tarte poires chocolat",
+    "desserts",
+    "tartes",
+    "tartes aux poires",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:52Z"
+}

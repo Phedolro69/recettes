@@ -1,0 +1,86 @@
+{
+  "id": "galette-de-veau-aux-epinards",
+  "title": "Galette de veau aux épinards",
+  "url": "https://www.cuisineaz.com/recettes/galette-de-veau-aux-epinards-3513.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "veau"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "épinards cuit"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "purée de pomme de terre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 15,
+      "unit": "cl",
+      "name": "bouillon de volaille"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "persil hâché"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": 60,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Hachez la viande, mélangez-la aux épinards et à la purée.",
+    "Pelez, hachez l'oignon, faites-le blondir dans du beurre, saupoudrez de farine, mouillez de bouillon, portez à ébullition et laissez tiédir, incorporez le tout aux légumes, ajoutez le persil, rectifiez l'assaisonnement.",
+    "Façonnez en boulettes aplaties, passez-les dans la farine, laissez-les durcir au réfrigérateur.",
+    "Faites dorer dans une grande poêle, dans du beurre et de l'huile, sur les 2 faces, accompagnez de salade."
+  ],
+  "tags": [
+    "plats",
+    "galette",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:40Z"
+}

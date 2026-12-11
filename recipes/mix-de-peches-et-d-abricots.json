@@ -1,0 +1,51 @@
+{
+  "id": "mix-de-peches-et-d-abricots",
+  "title": "Mix de pêches et d'abricots",
+  "url": "https://www.cuisineaz.com/recettes/mix-de-peches-et-d-abricots-1200.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "pêche jaune congelée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "abricot"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet sucre vanillé"
+    }
+  ],
+  "steps": [
+    "Mixez les pêches et les abricots.",
+    "Ajoutez le jus du citron, puis le sucre vanillé.",
+    "Remuez.",
+    "Filtrez avant de servir sur des glaçons."
+  ],
+  "tags": [
+    "boissons",
+    "smoothies",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:18Z"
+}

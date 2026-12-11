@@ -1,0 +1,77 @@
+{
+  "id": "epinards-en-bouillabaisse",
+  "title": "Epinards en Bouillabaisse",
+  "url": "https://www.cuisineaz.com/recettes/epinards-en-bouillabaisse-1271.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "épinard"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée safran"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "brin fenouil"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel, poivre"
+    }
+  ],
+  "steps": [
+    "Pelez et coupez les pommes de terre en rondelles épaisses.",
+    "Nettoyez les épinards et plongez-les dans de l'eau bouillante pendant 5 min. Egouttez-les, pressez-les et hâchez-les. Pelez et hâchez l'oignon, faites-le fondre à l'huile d'olive, ajoutez les épinards, puis les pommes de terre. Assaisonnez, (sel, poivre et safran), joignez l'ail et le fenouil, mouillez d'eau bouillante.",
+    "Laissez cuire 20 min (jusqu'à ce que les pommes de terre soient cuites).",
+    "Cassez alors délicatement les oeufs 1 à 1 à la surface du liquide pour les pocher (3 min environ). Servez à chacun une louche de bouillon comportant 1 oeuf poché, des épinards et des pommes de terre que vous verserez sur une tranche de pain de campagne."
+  ],
+  "tags": [
+    "entrées",
+    "soupes",
+    "soupe de poisson",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:02Z"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "champignons-de-paris-au-boursin",
+  "title": "Champignons de Paris au Boursin®",
+  "url": "https://www.cuisineaz.com/recettes/champignons-de-paris-au-boursin-9107.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/662x662/2016/01/16/i95951-champi-boursin.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "champignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte boursin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (200°C).",
+    "Lavez les champignons, séchez-les bien. Retirez la queue et farcissez-les de boursin, salez et poivrez.",
+    "Deposez les champignons sur un plat, faites couler un filet d'huile d'olive, enfournez pendant 10 min environ et degiustez !!"
+  ],
+  "tags": [
+    "plats",
+    "légumes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 21
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:21Z"
+}

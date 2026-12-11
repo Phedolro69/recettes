@@ -1,0 +1,70 @@
+{
+  "id": "aubergines-au-lait-de-coco",
+  "title": "Aubergines au lait de coco",
+  "url": "https://www.cuisineaz.com/recettes/aubergines-au-lait-de-coco-9279.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1125x1125/2016/04/28/i36460-aubergines-au-lait-de-coco.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "aubergine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "lait de coco"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Portez à ébullition l'eau et salez.",
+    "Pelez les aubergines. L'aubergine remplacera le poisson, aussi la découpe est importante. Soit en longueur, soit en rondelles, ni trop fines ni trop épaisses.",
+    "Faites-les blanchir dans l'eau. Laissez-les refroidir dans une passoire sans les rincer.",
+    "Pendant ce temps, découpez l'oignon en rondelles fines et les tomates en rondelles.",
+    "Pressez les cocos râpés pour obtenir le lait de coco. Salez cette préparation suivant le goût.",
+    "Une fois les aubergines refroidies, placez-les dans un grand saladier, rajoutez les oignons, les tomates et le jus de citron.",
+    "Remuez le tout et rajoutez enfin le lait de coco.",
+    "C'est prêt, bon appétit !"
+  ],
+  "tags": [
+    "plats",
+    "légumes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:44Z"
+}

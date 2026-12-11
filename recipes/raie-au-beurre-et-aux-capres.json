@@ -1,0 +1,64 @@
+{
+  "id": "raie-au-beurre-et-aux-capres",
+  "title": "Raie au beurre et aux câpres",
+  "url": "https://www.cuisineaz.com/recettes/raie-au-beurre-et-aux-capres-3418.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "raie"
+    },
+    {
+      "qty": 150,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "court-bouillon pour poisson"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "câpre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre du moulin"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.8 (240°C).",
+    "Ebouillantez pendant 2 min le morceau de raie à l'eau salée, enlevez la peau noire, coupez en 6 morceaux, rangez-les dans un plat creux allant au four, couvrez de court-bouillon. Mettez 6 min au four, couvrez avec une feuille d'aluminium.",
+    "Egouttez, mettez sur les assiettes chaudes.",
+    "Pelez à vif les citrons et coupez-les en dés.",
+    "Faites fondre le beurre, donnez-lui un bouillon, ajoutez les câpres, salez et poivrez.",
+    "Faites bouillir doucement 1 min à feu doux. Versez sur les morceaux de raie, parsemez de dés de citron et, servez."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "raie",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:26Z"
+}

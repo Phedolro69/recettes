@@ -1,0 +1,59 @@
+{
+  "id": "pizza-du-chef",
+  "title": "Pizza du chef",
+  "url": "https://www.cuisineaz.com/recettes/pizza-du-chef-9073.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pâte à pizza"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "merguez"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fromage"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sauce tomate"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivron rouge"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Préparez la pâte, mettez la sauce tomates sur la pâte à pizza.",
+    "Coupez les merguez en petits ou gros morceaux et disposez-les sur la pâte à pizza.",
+    "Coupez les poivrons en lamelles et ajoutez-les sur le dessus.",
+    "Enfournez pendant 20 min."
+  ],
+  "tags": [
+    "pizza du chef",
+    "plats",
+    "pizzas",
+    "recette pizza du chef",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:51Z"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "hypocras",
+  "title": "Hypocras",
+  "url": "https://www.cuisineaz.com/recettes/hypocras-9243.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": 5,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/667x667/2019/01/05/i145476-hypocras.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 5,
+      "unit": "l",
+      "name": "vin rouge"
+    },
+    {
+      "qty": 625,
+      "unit": "g",
+      "name": "miel"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "cannelle"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "gingembre moulu"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "clou de girofle"
+    }
+  ],
+  "steps": [
+    "Dans un grand contenant, déposez toutes les épices ainsi que le miel. Versez par-dessus le vin rouge.",
+    "Laissez reposer pendant trois jours puis filtrez.",
+    "Répartissez la préparation dans des verres et déguster."
+  ],
+  "tags": [
+    "hypocras",
+    "boissons",
+    "cocktails alcoolises",
+    "vin",
+    "recette hypocras",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:02Z"
+}

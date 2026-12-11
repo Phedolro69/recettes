@@ -1,0 +1,72 @@
+{
+  "id": "saint-jacques-aux-oeufs-de-cabillaud",
+  "title": "Saint Jacques aux oeufs de cabillaud",
+  "url": "https://www.cuisineaz.com/recettes/saint-jacques-aux-oeufs-de-cabillaud-850.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noix de saint jacques"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "oeuf de cabillaud"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "salade"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "aneth"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte poivre vert"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Dans un pilon, écrasez les oeufs de cabillaud avec le jus de citron et l'huile, poivrez et ajoutez de l'eau en suffisance pour obtenir une sauce fluide. Lavez et essorez la salade.",
+    "Escalopez les noix en 3.",
+    "Sur les assiettes de service, déposez les feuilles de salade et répartissez les noix de Saint-Jacques, parsemez de baies de poivre vert égouttées, décorez de pluches d'aneth.",
+    "Entourez de sauce aux oeufs de cabillaud et servez sans attendre."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "oeufs",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:35Z"
+}

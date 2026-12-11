@@ -1,0 +1,69 @@
+{
+  "id": "poivrons-farcis-d-emilie",
+  "title": "Poivrons farcis d'Emilie",
+  "url": "https://www.cuisineaz.com/recettes/poivrons-farcis-d-emilie-8865.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "poivron rouge"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "steak haché"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "roquefort"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gruyère râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "herbes de provence"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Coupez les poivrons en 2 dans la longueur et enfournez-les pendant 10 min.",
+    "Coupez les oignons. Faites revenir les steacks hachés en les émiettant et ajoutez-y les oignons.",
+    "Salez, poivrez et ajoutez les herbes.",
+    "Coupez le roquefort en dés et ajoutez-les au steacks hachée une fois la poêle retirée du feu.",
+    "Retirez les poivrons, (laissez le four allumé), farcissez-les avec le mélange et recouvrez de gruyére rapé.",
+    "Remettez au four pendant 10 à 15 min."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "légumes farcis",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:20Z"
+}

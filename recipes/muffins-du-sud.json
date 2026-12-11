@@ -1,0 +1,84 @@
+{
+  "id": "muffins-du-sud",
+  "title": "Muffins du sud",
+  "url": "https://www.cuisineaz.com/recettes/muffins-du-sud-1223.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 9,
+      "unit": "",
+      "name": "bœuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "laitue"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "poivron"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "thon à l'huile"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "mayonnaise"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "brin thym"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "c basilic"
+    },
+    {
+      "qty": 4,
+      "unit": "feuille",
+      "name": "persil"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites revenir les poivrons grillés avec l'ail, le thym, le sel et le poivre.",
+    "Mélangez le thon avec la mayonnaise.",
+    "Coupez les muffins en 3 tranches et toastez-les.",
+    "Tartinez la premiére tranche avec le mélange thon-mayonnaise, ajoutez une belle feuille de salade.",
+    "Garnissez la deuxiéme tranche avec les poivrons, le basilic et le persil et recouvrez avec la derniére tranche."
+  ],
+  "tags": [
+    "muffins du sud",
+    "apéritif",
+    "cakes salés",
+    "recette muffins du sud",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:11Z"
+}

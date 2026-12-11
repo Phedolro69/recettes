@@ -1,0 +1,95 @@
+{
+  "id": "poulet-de-fanny",
+  "title": "Poulet de Fanny",
+  "url": "https://www.cuisineaz.com/recettes/poulet-de-fanny-9283.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 35,
+  "totalTime": 55,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i6653-photo-de-poulet-aux-tomates-et-aux-champignons.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poulet"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon émincé"
+    },
+    {
+      "qty": 800,
+      "unit": "g",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "champignon de paris"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "lard fumé"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "laurier"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "vin blanc sec"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez les pommes de terre en dés, coupez le lard en lardons, émincez les champignons.",
+    "Dans une cocotte, faites dorer le poulet dans l'huile, retirez-le et dorez les lardons, quand ils sont rissolés, retirez-les.",
+    "Dorez l'oignon émincé. Faites fondre le beurre et ajoutez les pommes de terre et les champignons, laissez les légumes blondir.",
+    "Ajoutez les lardons, le poulet, le thym, le laurier, le vin blanc et l'eau.",
+    "Salez et poivrez, couvrez et mijotez à feu doux pendant 25 min."
+  ],
+  "tags": [
+    "poulet de fanny",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recette poulet de fanny"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:41Z"
+}

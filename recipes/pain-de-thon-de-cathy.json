@@ -1,0 +1,63 @@
+{
+  "id": "pain-de-thon-de-cathy",
+  "title": "Pain de thon de Cathy",
+  "url": "https://www.cuisineaz.com/recettes/pain-de-thon-de-cathy-9213.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 0.5,
+      "unit": "l",
+      "name": "lait tiède"
+    },
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "biscotte"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte thon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "ciboulette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Mélangez tous les ingrédients dans un saladier, versez la préparation dans un plat à cake.",
+    "Enfournez au bain marie pendant 30 min.",
+    "Une fois cuit, placez-le au réfrigérateu pendant 6 heures."
+  ],
+  "tags": [
+    "pain de thon de cathy",
+    "plats",
+    "poissons",
+    "thon",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:24Z"
+}

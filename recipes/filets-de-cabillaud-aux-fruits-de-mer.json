@@ -1,0 +1,82 @@
+{
+  "id": "filets-de-cabillaud-aux-fruits-de-mer",
+  "title": "Filets de cabillaud aux fruits de mer",
+  "url": "https://www.cuisineaz.com/recettes/filets-de-cabillaud-aux-fruits-de-mer-851.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 45,
+  "totalTime": 65,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/03/23/i123522-filets-de-cabillaud-aux-fruits-de-mer.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "filet de cabillaud"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "crevettes roses"
+    },
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "coques"
+    },
+    {
+      "qty": 350,
+      "unit": "",
+      "name": "brocoli"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "c vin blanc sec"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "bacon"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "blé"
+    },
+    {
+      "qty": 50,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez le trognon des brocolis et séparez les bouquets. Lavez et égouttez-les.",
+    "Lavez les coques plusieurs fois à grande eau pour en extraire tout le sable.",
+    "Faites cuire le blé 15 min à l'eau bouillante salée.",
+    "Pendant ce temps, dans une sauteuse, versez le vin et ajoutez les coques. Faites-les ouvrir àr feu doux. Egouttez-les et gardez-les au chaud. Filtrez le bouillon, portez-le à frémissement et faites cuire les crevettes 5 min dedans. Egouttez, réservez-les avec les coques.",
+    "Dans le bouillon de cuisson, faites pocher les filets de poisson 7 min . Egouttez, réservez au chaud.",
+    "Dans le même bouillon de cuisson, faites cuire les bouquets de brocolis 2 min. Retirez -les et réservez-les avec les autres ingrédients au chaud.",
+    "Réduisez le bouillon jusqu'à ce qu'il ressemble à un sirop.",
+    "Egouttez le blé, versez-le dans une jatte, ajoutez une noix de beurre. Mélangez.",
+    "Tapissez le fond d'un plat de service avec le blé, répartissez poissons et fruits de mer, arrosez de bouillon et servez chaud."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "cabillaud",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:14Z"
+}

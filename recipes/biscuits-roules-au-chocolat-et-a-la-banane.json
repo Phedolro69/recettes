@@ -1,0 +1,91 @@
+{
+  "id": "biscuits-roules-au-chocolat-et-a-la-banane",
+  "title": "Biscuits roulés au chocolat et à la banane",
+  "url": "https://www.cuisineaz.com/recettes/biscuits-roules-au-chocolat-et-a-la-banane-8381.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 8,
+  "totalTime": 28,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "cacao amer en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "zestes de citron"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "banane"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "crème fouettée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "morceau chocolat"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sucre glace"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "chocolat"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (175°C).",
+    "Battez les oeufs entiers avec le sucre et le zeste de citron, au fouet électrique jusqu'à l'obtention d'un mélange mousseux.",
+    "Ajoutez à la main la farine tamisée avec le cacao, tout en tournant.",
+    "Étalez la pâte sur une plaque à pâtisserie recouverte de papier graissé et fariné et enfournez pendant 7 à 8 min.",
+    "Renversez la pâte chaude sur un torchon humide, saupoudrez de sucre, puis enroulez-la une premiére fois pour lui donner la forme.",
+    "Garnissez avec la créme et enroulez de nouveau.",
+    "Coupez les extrémités en biais, saupoudrez de sucre glace et servez avec du chocolat râpé.",
+    "Préparation de la créme :",
+    "Écrasez les bananes avec le jus de citron et ajoutez la créme fouettée et les petits morceaux de chocolat."
+  ],
+  "tags": [
+    "petit déjeuner & goûter",
+    "biscuits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:27Z"
+}

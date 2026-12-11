@@ -1,0 +1,53 @@
+{
+  "id": "beignets-fourres-de-coralie",
+  "title": "Beignets fourrés de Coralie",
+  "url": "https://www.cuisineaz.com/recettes/beignets-fourres-de-coralie-8942.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": 20,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre lait"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.7 (210°C).",
+    "Mélangez le lait et la farine, ajoutez l'oeuf battu.",
+    "Enfournez cette préparation 15 à 20 min, la pâte obtenue doit être compacte mais encore blanche.",
+    "Coupez des cubes d'environ 2 cm de côté, mettez-les dans l'huile froide et faites chauffer.",
+    "Les beignets vont alors gonfler.",
+    "Lorsqu'ils sont dorés, égouttez-les avec une écumoire, présentez-les avec des confitures, du nutella, du miel..."
+  ],
+  "tags": [
+    "desserts",
+    "beignets",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:46Z"
+}

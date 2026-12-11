@@ -1,0 +1,51 @@
+{
+  "id": "veloute-de-courgettes-de-malika",
+  "title": "Velouté de courgettes de Malika",
+  "url": "https://www.cuisineaz.com/recettes/veloute-de-courgettes-de-malika-8999.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 3,
+  "cookTime": 10,
+  "totalTime": 13,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2016/06/14/i87294-veloute-de-courgettes-de-malika.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Grattez un peu les courgettes, lavez-les et coupez-les en morceaux.",
+    "Faites-les cuire dans une casserole d'eau salée 10 min.",
+    "Hors du feu, mixez et ajoutez la crème fraîche.",
+    "Salez et poivrez."
+  ],
+  "tags": [
+    "entrées",
+    "veloutés",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 17
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:21Z"
+}

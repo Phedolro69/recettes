@@ -1,0 +1,86 @@
+{
+  "id": "brochettes-de-poulet-a-la-japonaise",
+  "title": "Brochettes de poulet à la japonaise",
+  "url": "https://www.cuisineaz.com/recettes/brochettes-de-poulet-a-la-japonaise-8665.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 10,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/02/02/i119767-brochettes-de-poulet-a-la-japonaise.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 600,
+      "unit": "c. à soupe",
+      "name": "blanc de poulet"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "champignon noir"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "raifort"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "brin de ciboulette"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vin blanc"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Réhydratez les champignons noirs 30 min dans de l'eau chaude. Coupez la moitié des blancs de poulet en dés de 2 cm environ.",
+    "Dans un plat creux, mélangez 2 c. à soupe de sauce soja, le saké, 1 c. a café de sucre. Tournez les morceaux de poulet dans cette marinade, laissez mariner 30 min.",
+    "Hachez finement l'autre moitié des blancs de poulet. Coupez la carotte en trés petits dés. Egouttez et hachez les champignons noirs. Mélangez ces trois ingrédients. Incorporez ensuite l'oeuf, le reste de la sauce soja et le reste de sucre.",
+    "Façonnez des boulettes un peu applaties et enfilez-les par 3 sur des brochettes en bois.",
+    "Egouttez les morceaux de poulet et enfilez-les aussi sur des brochettes.",
+    "Faites cuire 8 min sous le gril en les tournant à plusieurs reprises.",
+    "Hachez la ciboulette. Délayez une pointe de wasabi avec un peu d'eau.",
+    "Au moment de les servir, parsemez les boulettes de ciboulette et les morceaux de poulet du mélange wasabi-eau. Servez trés vite."
+  ],
+  "tags": [
+    "plats",
+    "barbecue",
+    "brochettes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:46Z"
+}

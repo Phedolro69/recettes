@@ -1,0 +1,89 @@
+{
+  "id": "lapin-au-comte",
+  "title": "Lapin au comté",
+  "url": "https://www.cuisineaz.com/recettes/lapin-au-comte-8916.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2018/03/19/i138827-lapin-saute-a-la-creme.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "lapin"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "farine"
+    },
+    {
+      "qty": 0.33,
+      "unit": "l",
+      "name": "eau"
+    },
+    {
+      "qty": 0.33,
+      "unit": "l",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c vin blanc sec"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poignée persil hâché"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "comté râpé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Découpez le lapin en morceaux et faites-le revenir avec un peu de beurre (ou huile), dans une cocotte en fonte.",
+    "Saupoudrez de farine.",
+    "Ajoutez l'eau, le lait et le vin pour que le lapin soit immergé aux 3/4. Respectez bien la quantité (ex : 1 verre de chaque) et par ordre alphabétique (eau /lait /vin) et remuez.",
+    "Salez et remuez.",
+    "Laissez cuire doucement en remuant de temps en temps.",
+    "En fin de cuisson, ajoutez le persil hâché, le jus de citron et le comté.",
+    "Enfournez pendant 15 min ( le comté doit être fondu).",
+    "Servez avec du riz."
+  ],
+  "tags": [
+    "lapin au comté",
+    "plats",
+    "viandes",
+    "gibiers",
+    "lapin",
+    "recette lapin au comté"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:56Z"
+}

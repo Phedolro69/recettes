@@ -1,0 +1,71 @@
+{
+  "id": "petits-pois-gourmands",
+  "title": "Petits pois gourmands",
+  "url": "https://www.cuisineaz.com/recettes/petits-pois-gourmands-8320.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1126x1126/2016/04/28/i97537-petits-pois-gourmands.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte petits pois surgelés"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poignée pois gourmand"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "laitue"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "lardons"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "morceau sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "cube herbes de provence"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "verre eau"
+    }
+  ],
+  "steps": [
+    "Emincez les feuilles vertes de laitue.",
+    "Emincez les oignons et faites-les revenir jusqu'à ce qu'ils soient dorés, réservez.",
+    "Faites revenir les lardons, remettez les oignons, ajoutez les petits pois et les feuilles vertes de laitue émincées, un morceau de sucre, le cube et l'eau, laissez mijoter à feu moyen en surveillant la quantité de liquide, au bout de 10 min, ajoutez une poignée de pois gourmands, salez (pas trop si le cube est salé) et poivrez."
+  ],
+  "tags": [
+    "petits pois gourmands",
+    "plats",
+    "légumes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:50Z"
+}

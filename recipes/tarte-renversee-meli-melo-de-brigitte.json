@@ -1,0 +1,84 @@
+{
+  "id": "tarte-renversee-meli-melo-de-brigitte",
+  "title": "Tarte renversée méli-mélo de Brigitte",
+  "url": "https://www.cuisineaz.com/recettes/tarte-renversee-meli-melo-de-brigitte-8727.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "banane"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poire"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ananas"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "rhum"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four à th.6 (180°C).",
+    "Epluchez les fruits, découpez-les en dés, mettez-les dans un saladier et arrosez de citron et de rhum suivant votre goût.",
+    "Mélangez et réservez.",
+    "Dans un plat à tarte, parsemez quelques morceaux de beurre, éparpillez suffisamment de sucre en poudre pour faire un caramel, ajoutez un peu d'eau et mettez le plat au four.",
+    "Quand le caramel commence à faire quelques bulles, retirez le plat, versez les fruits et mettez la pâte par dessus en prenant soin de passer les bords sous les fruits. Faites cuire pendant 25 min.",
+    "Surveillez la cuisson.",
+    "Démoulez dans un plat de service."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:20Z"
+}

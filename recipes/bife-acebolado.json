@@ -1,0 +1,74 @@
+{
+  "id": "bife-acebolado",
+  "title": "Bife acebolado",
+  "url": "https://www.cuisineaz.com/recettes/bife-acebolado-8617.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 30,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "escalope"
+    },
+    {
+      "qty": 900,
+      "unit": "g",
+      "name": "riz"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "sauce de soja"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "cube bouillon de volaille"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Coupez les oignons en julienne et réservez dans un récipient avec de l'eau.",
+    "Dans un autre récipient, émiettez le cube de bouillon, écrasez la gousse d'ail et ajoutez 2 c. à soupe de sauce de soja. Ensuite, assaisonnez les escalopes avec ce mélange et laissez cuire à feu doux pendant 10 min dans une poêle chaude, avec un peu d'huile.",
+    "Pendant ce temps, faites cuire le riz comme indiqué sur le paquet.",
+    "Egouttez les oignons, et ajoutez-les à la viande quand celle-ci est presque cuite.",
+    "Laissez cuire à feu doux, et remuez, pour que les oignons deviennent bruns, et bien cuits.",
+    "Ajoutez le reste de la sauce de soja au-dessus : cela donnera du goût à vos oignons et les fera brunir."
+  ],
+  "tags": [
+    "bife acebolado",
+    "plats",
+    "recette bife acebolado",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.0,
+    "count": 19
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:02Z"
+}

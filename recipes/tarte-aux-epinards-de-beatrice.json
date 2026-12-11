@@ -1,0 +1,58 @@
+{
+  "id": "tarte-aux-epinards-de-beatrice",
+  "title": "Tarte aux épinards de Béatrice",
+  "url": "https://www.cuisineaz.com/recettes/tarte-aux-epinards-de-beatrice-8973.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 45,
+  "totalTime": 55,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pâte brisée"
+    },
+    {
+      "qty": 700,
+      "unit": "g",
+      "name": "épinard haché"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "roquefort"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "fromage de chèvre frais"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Mélangez les oeufs et les fromages.",
+    "Ajoutez les épinards hachés.",
+    "Mettez la préparation sur la pâte.",
+    "Décorez avec des graines de sésame",
+    "Enfournez pendant 40 à 45 min."
+  ],
+  "tags": [
+    "entrées",
+    "tartes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:29Z"
+}

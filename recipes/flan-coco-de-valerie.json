@@ -1,0 +1,61 @@
+{
+  "id": "flan-coco-de-valerie",
+  "title": "Flan coco de Valérie",
+  "url": "https://www.cuisineaz.com/recettes/flan-coco-de-valerie-8424.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 45,
+  "totalTime": 55,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 125,
+      "unit": "",
+      "name": "noix noix de coco râpée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte lait concentré sucré"
+    },
+    {
+      "qty": 0.5,
+      "unit": "l",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "caramel"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6/7 (180/210°C).",
+    "Beurrez un moule à cake, mettez du caramel dans le moule et faites-le bien glisser sur les 4 côtés du moule, mettez-le au frais (au congélateur, le temps de la préparation de la pâte).",
+    "Mélangez les oeufs, la noix de coco rapée et le lait.",
+    "Versez dans le moule à cake.",
+    "Faites cuire au bain-marie pendant 45 min dans le four.",
+    "Faites-le de préférence la veille et mettez-le au frais."
+  ],
+  "tags": [
+    "flan coco de valérie",
+    "desserts",
+    "patisseries",
+    "flans",
+    "flan coco",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:13Z"
+}

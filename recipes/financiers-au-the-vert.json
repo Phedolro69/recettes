@@ -1,0 +1,66 @@
+{
+  "id": "financiers-au-the-vert",
+  "title": "Financiers au thé vert",
+  "url": "https://www.cuisineaz.com/recettes/financiers-au-the-vert-8499.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "poudre d'amandes"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "blanc d'œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "thé vert"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Faites fondre le beurre et laissez refroidir.",
+    "Fouettez les blancs avec un fouet à main jusqu’à ce qu’ils soient mousseux. Ajoutez alors le sucre glace, mélangez. Ajoutez la farine, la poudre d’amandes et le thé vert. Mélangez bien. Versez enfin le beurre très doucement en remuant sans arrêt.",
+    "Beurrez les moules à financiers et remplissez-les de pâte.",
+    "Enfournez et faites cuire 15 min.",
+    "Démoulez-les sur une grille et laissez-les tiédir avant de servir.",
+    "Vous pouvez les conserver plusieurs jours dans une boîte fermée hermétiquement."
+  ],
+  "tags": [
+    "financiers au thé vert",
+    "desserts",
+    "patisseries",
+    "financier",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.4,
+    "count": 21
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:45Z"
+}

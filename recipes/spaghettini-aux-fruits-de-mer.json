@@ -1,0 +1,84 @@
+{
+  "id": "spaghettini-aux-fruits-de-mer",
+  "title": "Spaghettini aux fruits de mer",
+  "url": "https://www.cuisineaz.com/recettes/spaghettini-aux-fruits-de-mer-1233.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i16664-photo-de-spaghettini-aux-fruits-de-mer.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "spaghettis"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "moules de bouchot"
+    },
+    {
+      "qty": 2,
+      "unit": "l",
+      "name": "coques"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "brin persil"
+    },
+    {
+      "qty": 4,
+      "unit": "feuille",
+      "name": "céleri"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "verre vin blanc"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "ciboulette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites dégorger les coques, 1 heure dans l'eau froide pour éliminer le sable, rincez et égouttez.",
+    "Grattez et lavez les moules.",
+    "Faites ouvrir séparément et à feu vif les coques et les moules en partageant les échalotes hachées, le persil et le vin blanc, salez et poivrez.",
+    "Décoquillez, réservez, filtrez séparément les jus de cuisson et ajoutez dans chacun, 1 c. à soupe de créme, laissez réduire de moitié.",
+    "Remettez les coques et les moules dans leur jus respectif, tenez au chaud.",
+    "Faites cuire les pâtes \"al dente\", égouttez-les et versez-les dans un saladier préchauffé.",
+    "Ajoutez les coquillages, mélangez et parsemez de ciboulette."
+  ],
+  "tags": [
+    "plats",
+    "fruits de mer",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:32Z"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "moelleux-au-chocolat-de-maryse",
+  "title": "Moelleux au chocolat de Maryse",
+  "url": "https://www.cuisineaz.com/recettes/moelleux-au-chocolat-de-maryse-8783.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 175,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.5 (150°C).",
+    "Cassez le chocolat en morceaux. Faites fondre le chocolat avec le beurre et l'eau.",
+    "Battez le sucre avec les jaunes d'oeufs jusqu'à ce que le mélange blanchisse puis ajoutez-les au chocolat fondu.",
+    "Ajoutez la farine, mélangez jusqu'à l'obtention d'une pâte bien lisse.",
+    "Battez les blancs en neige et incorporez-les délicatement à la pâte.",
+    "Enfournez pendant 30 min.",
+    "Passez la lame du couteau pour voir la cuisson, il faut que ça reste moelleux.",
+    "Sortez du four, attendez 15 min avant de démouler.",
+    "Vous pouvez le déguster tiéde avec une créme anglaise, c'est encore meilleur."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "moelleux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:59Z"
+}

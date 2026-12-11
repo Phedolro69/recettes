@@ -1,0 +1,59 @@
+{
+  "id": "petits-paquets-de-saumon",
+  "title": "Petits paquets de saumon",
+  "url": "https://www.cuisineaz.com/recettes/petits-paquets-de-saumon-808.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 11,
+  "totalTime": 26,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2013/12/20/i10582-ratte-du-touquet-et-saumon-fume-en-petits-paquets.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "",
+      "name": "saumon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poireau"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "aneth"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Lavez les poireaux, coupez le pied, retirez le vert sombre mais pas trop. Sur la longueur, faites une incision et réservez huit grandes feuilles. Blanchissez-les 3 min à l'eau bouillante salée puis égouttez-les sur du papier absorbant.",
+    "Badigeonnez les filets de saumon avec quelques gouttes d'huile d'olive sur les deux faces, salez et poivrez-les.",
+    "Enroulez-les sur eux-mêmes en plaçant une branche d'aneth sur le bord du filet. Enveloppez-les ensuite d'une feuille de poireau.",
+    "Faites-les cuire à la vapeur 8 min.",
+    "Dressez les paquets de saumon sur des assiettes chaudes.",
+    "Arrosez d'un filet d'huile d'olive, décorez de pluches d'aneth, d'une pincée de gros sel et d'un tour de moulin à poivre."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "saumon",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:23Z"
+}

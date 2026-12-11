@@ -1,0 +1,77 @@
+{
+  "id": "croquettes-de-fenouil",
+  "title": "Croquettes de fenouil",
+  "url": "https://www.cuisineaz.com/recettes/croquettes-de-fenouil-1683.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 45,
+  "totalTime": 60,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i15542-photo-de-croquettes-de-fenouil.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "bulbes fenouil"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 20,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 15,
+      "unit": "",
+      "name": "lait"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile pour friture"
+    }
+  ],
+  "steps": [
+    "Pelez et lavez les bulbes de fenouil, coupez-les en morceaux et faites-les cuire à l'eau bouillante salée pendant 15 min puis égouttez-les.",
+    "Pendant ce temps, pelez les pommes de terre, lavez et coupez-les en morceaux.",
+    "Mettez-les dans une casserole, couvrez d'eau froide salée et laissez cuire 20 min à partir de l'ébullition, puis égouttez.",
+    "Ecrasez au presse-purée, ajoutez le lait et le beurre, mélangez bien.",
+    "Hachez grossiérement le fenouil avec un couteau et mélangez à la purée de pommes de terre, ajoutez les oeufs, 60 g de farine, salez, poivrez et mélangez bien.",
+    "Versez le reste de la farine dans une assiette, formez des boulettes avec la préparation et roulez-les dans la farine.",
+    "Faites chauffer l'huile de friture et plongez-y les croquettes.",
+    "Laissez cuire jusqu'à ce qu'elles soient bien dorées, égouttez-les sur un papier absorbant et servez aussitôt avec une salade verte."
+  ],
+  "tags": [
+    "croquettes de fenouil",
+    "entrées",
+    "entrées chaudes",
+    "croquettes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:08Z"
+}

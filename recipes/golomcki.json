@@ -1,0 +1,57 @@
+{
+  "id": "golomcki",
+  "title": "Golomcki",
+  "url": "https://www.cuisineaz.com/recettes/golomcki-9375.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 60,
+  "cookTime": 25,
+  "totalTime": 85,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "chou vert"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "riz"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "chair à saucisse"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Dans une casserole d'eau chaude salée, faites blanchir les grandes feuilles de choux.",
+    "En même temps, faites cuire le riz dans un grand volume d'eau salé.",
+    "Quant le riz est cuit, mélangez-le à la chair à saucisse pour préparer une farce.",
+    "Quand les feuilles de choux sont blanchies, farcissez-les avec la préparation, roulez-les pour bien les fermer et faites dorer à la poêle de chaque côté. Rangez le tout dans une marmite garnie avec les oignons, les petites feuilles de choux et un peu d'eau dans le fond, assaisonnez. Laissez cuire à feu trés doux 25 min environ."
+  ],
+  "tags": [
+    "golomcki",
+    "plats",
+    "recette golomcki",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:30Z"
+}

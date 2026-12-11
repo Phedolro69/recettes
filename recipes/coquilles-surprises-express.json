@@ -1,0 +1,60 @@
+{
+  "id": "coquilles-surprises-express",
+  "title": "Coquilles surprises express",
+  "url": "https://www.cuisineaz.com/recettes/coquilles-surprises-express-3416.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 5,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1023x1023/2024/12/14/i203131-coquilles-surprises-express.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "boîte chocolat"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "glace vanille"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "fraise des bois"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "liqueur"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "miel liquide"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jus de citron"
+    }
+  ],
+  "steps": [
+    "Dans une petite casserole à fond épais, versez le miel liquide, le jus de citron et la liqueur de fraises. Faites fondre à feu trés doux en remuant. Réservez.",
+    "A l'aide d'un couteau-scie, découpez la glace en cubes. Placez les coquilles dans des coupelles, répartissez les fraises et les cubes de glace dedans, arrosez de sauce et servez de suite.",
+    "Décorez de fruits rouges à votre goût bien sur."
+  ],
+  "tags": [
+    "petit déjeuner & goûter",
+    "viennoiseries",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:26Z"
+}

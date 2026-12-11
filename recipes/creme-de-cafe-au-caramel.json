@@ -1,0 +1,75 @@
+{
+  "id": "creme-de-cafe-au-caramel",
+  "title": "Crème de café au caramel",
+  "url": "https://www.cuisineaz.com/recettes/creme-de-cafe-au-caramel-8934.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 80,
+  "cookTime": 20,
+  "totalTime": 100,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/398x398/2013/12/20/i34071-creme-de-cafe-au-caramel.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 60,
+      "unit": "cl",
+      "name": "lait entier"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "café moulu"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chantilly"
+    },
+    {
+      "qty": 450,
+      "unit": "g",
+      "name": "sucre cristal"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Versez le lait dans une casserole, ajoutez le café moulu.",
+    "Portez à ébullition puis retirez du feu, laissez infuser 3 min et filtrez.",
+    "Remettez la casserole sur le feu et faites reprendre l’ébullition.",
+    "Mélangez vivement les jaunes d'oeufs et le sucre au fouet, jusqu’à ce que le mélange blanchisse et double de volume puis versez très doucement le lait aromatisé au café presque bouillant sans cesser de remuer avec une cuillère en bois ou une spatule.",
+    "Remettez le tout dans la casserole et faites cuire doucement à feu modéré, sans laisser bouillir, et en remuant toujours jusqu’à ce que le mélange nappe franchement la cuillère.",
+    "A ce moment-là, filtrez à travers une passoire fine dans un saladier lui-même installé dans une jatte de glace. Continuez de tourner à la cuillère régulièrement pendant que le mélange refroidisse puis réservez au réfrigérateur en continuant de tourner de temps à autre.",
+    "Au bout d’1 heure environ, incorporez la chantilly à la spatule avec délicatesse.",
+    "Répartissez cette crème onctueuse dans 6 petites coupes ou 6 verres et placez au frais 2 heures avant de servir.",
+    "Dans une casserole, mélangez l’eau et le sucre, faites chauffer ce mélange en nettoyant régulièrement les bords de la casserole avec un pinceau humide mais ne touchez pas au mélange.",
+    "Dès le stade de l’ébullition, vérifiez régulièrement la couleur du caramel. Stoppez net la cuisson lorsqu’il a atteint une jolie couleur brun doré en trempant rapidement le fond de la casserole dans une bassine d’eau froide.",
+    "Huilez légèrement le dos d’une louche, récupérez une cuillerée de caramel et versez celle-ci au-dessus de la casserole sur la partie bombée de la louche. Le caramel va se figer et durcir en épousant la forme de la louche. Récupérez les coques de caramel le plus délicatement possible et posez-les sur un plateau recouvert d’une feuille de papier sulfurisé.",
+    "Réservez-les dans un endroit sec et frais et posez-les sur la crème juste sortie du réfrigérateur au moment de servir."
+  ],
+  "tags": [
+    "desserts",
+    "cremes desserts",
+    "crème caramel",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 20
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:49Z"
+}

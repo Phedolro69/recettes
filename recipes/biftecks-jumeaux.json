@@ -1,0 +1,99 @@
+{
+  "id": "biftecks-jumeaux",
+  "title": "Biftecks jumeaux",
+  "url": "https://www.cuisineaz.com/recettes/biftecks-jumeaux-8360.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 25,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "",
+      "name": "c bœuf"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "fromage"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cresson"
+    },
+    {
+      "qty": 12,
+      "unit": "feuille",
+      "name": "salade verte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron rouge"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron vert"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": 10,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (200°C).",
+    "Salez et poivrez la viande, mettez-la avec l’œuf, le jaune d’œuf et mélangez bien.",
+    "Mettez sur la rôtissoire préalablement graissée, en formant une couche de 1 cm d’épaisseur. Enfournez pendant 15 min. Sortez du four et laissez refroidir.",
+    "Avec un verre de 5 cm de diamétre (approximativement), faites 24 biftecks. Vous pouvez faire également des biftecks carrés (c’est plus économique).",
+    "Sur les 12 biftecks, mettez 1 feuille de salade.",
+    "Lavez les poivrons, coupez-les en 4. Faites-les sauter avec du beurre et du vinaigre pendant 1 min. Laissez refroidir.",
+    "Coupez les 3/4 du fromage en petits dés et mélangez avec des légumes. Râpez le reste de fromage.",
+    "Sur les feuilles de salade, mettez un peu de poivron avec le fromage, couvrez par un bifteck.",
+    "Lavez et séchez le cresson. Coupez-le aux ciseaux.",
+    "Servez les biftecks en les saupoudrant du fromage râpé et du cresson. Décorez avec les feuilles du persil."
+  ],
+  "tags": [
+    "biftecks jumeaux",
+    "plats",
+    "viandes",
+    "viande rouge",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:36Z"
+}

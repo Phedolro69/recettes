@@ -1,0 +1,54 @@
+{
+  "id": "confiture-en-oeuf-a-la-coque",
+  "title": "Confiture en oeuf à la coque",
+  "url": "https://www.cuisineaz.com/recettes/confiture-en-oeuf-a-la-coque-9352.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i104456-photo-de-confiture-en-oeuf-a-la-coque.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot confiture de fraises"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot confiture d'abricots"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "yaourt"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "baguette"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "œuf"
+    }
+  ],
+  "steps": [
+    "Cassez le dessus des oeufs comme pour des oeufs à la coque, videz les oeufs et lavez-les à l’eau délicatement de façon à ne pas en briser la coquille.",
+    "Ouvrez les yaourts et mélangez-les avec 1 cuillére à café. Regarnissez les oeufs avec le yaourt à l’aide d’une petite cuillére. Placez-les dans des coquetiers pour ne pas qu’ils se renversent. Puis déposez un peu de confiture de fraises au centre du yaourt pour reproduire le jaune de l’oeuf. Coupez la baguette en mouillettes puis tartinez-les de confiture. Il n’y a plus qu’à faire trempette !"
+  ],
+  "tags": [
+    "petit déjeuner & goûter",
+    "confiture",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:44Z"
+}

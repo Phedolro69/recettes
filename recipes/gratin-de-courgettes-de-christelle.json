@@ -1,0 +1,59 @@
+{
+  "id": "gratin-de-courgettes-de-christelle",
+  "title": "Gratin de courgettes de Christelle",
+  "url": "https://www.cuisineaz.com/recettes/gratin-de-courgettes-de-christelle-9019.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 40,
+  "totalTime": 70,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "hachis de boeuf"
+    },
+    {
+      "qty": 30,
+      "unit": "cl",
+      "name": "bouillon de poule"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "riz"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gruyère râpé"
+    }
+  ],
+  "steps": [
+    "Coupez les courgettes en rondelles et faites-les cuire dans le bouillon de poule.",
+    "Pendant ce temps, faites cuire le hachis de boeuf sans matiére grasse dans une poêle.",
+    "Préchauffez le four th.8 (250°C).",
+    "Quand les courgettes sont cuites, égouttez-les et faites cuire le riz dans le reste de bouillon pour que le riz s'imprégne bien du jus des courgettes.",
+    "Dans un plat allant au four, alternez une couche de courgettes, une couche de hachis de boeuf et une couche de riz,",
+    "Mettez le gruyére sur la préparation et enfournez pendant 30 min.",
+    "Bon appétit !"
+  ],
+  "tags": [
+    "plats",
+    "gratins de courgettes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 74
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:12Z"
+}

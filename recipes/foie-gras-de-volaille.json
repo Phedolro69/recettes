@@ -1,0 +1,53 @@
+{
+  "id": "foie-gras-de-volaille",
+  "title": "Foie gras de volaille",
+  "url": "https://www.cuisineaz.com/recettes/foie-gras-de-volaille-9118.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 15,
+  "totalTime": 35,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/03/23/i123591-foie-gras-de-volaille.jpeg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "foie de volaille"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "beurre demi-sel"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "cognac"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Faites cuire le foie de volaille pendant 15 min dans une poêle.",
+    "Une fois qu'il est refroidi, mixez-le avec le beurre.",
+    "Ajoutez du poivre et le cognac.",
+    "Placez le tout dans une terrine et laissez reposer 1 nuit.",
+    "Démoulez la terrine en la laissant quelques intants dans l'eau chaude."
+  ],
+  "tags": [
+    "foie gras de volaille",
+    "entrées",
+    "foie gras",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:08Z"
+}

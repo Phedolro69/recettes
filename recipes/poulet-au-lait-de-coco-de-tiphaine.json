@@ -1,0 +1,89 @@
+{
+  "id": "poulet-au-lait-de-coco-de-tiphaine",
+  "title": "Poulet au lait de coco de Tiphaine",
+  "url": "https://www.cuisineaz.com/recettes/poulet-au-lait-de-coco-de-tiphaine-9233.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 800,
+      "unit": "c. à soupe",
+      "name": "blanc de poulet"
+    },
+    {
+      "qty": 50,
+      "unit": "cl",
+      "name": "lait de coco"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "cacahuète"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "zeste citron vert"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu coriandre fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "coriandre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sauce nuoc mam"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "curry en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée poivre de cayenne"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Faites griller les cacahuétes dans une poêle puis hachez-les grossiérement. Réservez.",
+    "Découpez les blancs de poulet en fines lamelles. Réservez.",
+    "Versez le lait de coco dans une sauteuse (évitez les poêles larges et évasées qui accélérent l'évaporation et desséchent la recette). Ajoutez le zeste de citron et le sucre. Saupoudrez de curry et de poivre de cayenne. Arrosez de sauce nuoc-mâm. Salez. Mélangez et faites bouillir 1 min.",
+    "Ajoutez les lamelles de poulet. Laissez-les revenir dans la sauteuse pendant 15 min environ sans cesser de remuer.",
+    "Versez le tout dans un plat creux (sur un lit de riz blanc). Parsemez de cacahuétes et de coriandre fraîche ciselée. Servez chaud."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:12Z"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "sucre-sale-de-crottin-de-chavignol",
+  "title": "Sucré-salé de crottin de Chavignol",
+  "url": "https://www.cuisineaz.com/recettes/sucre-sale-de-crottin-de-chavignol-8733.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 5,
+  "totalTime": 25,
+  "servings": 5,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i9506-salade-de-riz-sucree-salee-aux-crottins-de-chevre.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "crottin de chavignol"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "reinettes"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "caramel"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "mâche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "courge"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "chocolat"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "chocolat blanc"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "verveine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l sel de guérande"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "branche thym"
+    }
+  ],
+  "steps": [
+    "Coupez les pommes et le fromage en fines tranches.",
+    "Sur une plaque allant au four, posez une tranche de pomme, une tranche de fromage, un peu de créme de caramel salée, du poivre et l'assaisonnement (chocolat salé épicé). Répétez l’opération jusqu’à ce que vous ayez utilisé toute les pommes.",
+    "Enfournez pendant quelques minutes.",
+    "Dressez la mâche sur le bord de l’assiette. Arrosez légérement d’huile de pépins de courge.",
+    "Décorez avec une branche de verveine et de la pimprenelle. Piquez le thym et passez- le à la flamme pour développer son odeur."
+  ],
+  "tags": [
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:17Z"
+}

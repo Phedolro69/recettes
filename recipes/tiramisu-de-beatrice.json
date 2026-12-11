@@ -1,0 +1,76 @@
+{
+  "id": "tiramisu-de-beatrice",
+  "title": "Tiramisu de Béatrice",
+  "url": "https://www.cuisineaz.com/recettes/tiramisu-de-beatrice-8947.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre roux"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "mascarpone"
+    },
+    {
+      "qty": 24,
+      "unit": "",
+      "name": "biscuit à la cuillère"
+    },
+    {
+      "qty": 0.5,
+      "unit": "l",
+      "name": "café"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "cacao amer"
+    }
+  ],
+  "steps": [
+    "Séparez les blancs des jaunes des oeufs.",
+    "Mélangez les jaunes d'oeufs avec le sucre roux et le sucre vanillé.",
+    "Ajoutez le mascarpone au fouet.",
+    "Montez les blancs d'oeufs en neige.",
+    "Incorporez-les délicatement à la spatule au mélange précédent.",
+    "Préparez du café noir.",
+    "Mouillez les biscuits dans le café.",
+    "Tapissez le fond du moule avec les biscuits.",
+    "Recouvrez d'une couche de créme, oeuf, sucre, mascarpone.",
+    "Alternez biscuits et créme.",
+    "Terminez par une couche de créme.",
+    "Saupoudrez de cacao.",
+    "Mettez au réfrigérateur 4 heures minimum."
+  ],
+  "tags": [
+    "tiramisu de béatrice",
+    "desserts",
+    "tiramisu",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:37Z"
+}

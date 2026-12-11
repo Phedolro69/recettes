@@ -1,0 +1,58 @@
+{
+  "id": "quiche-provencale-express",
+  "title": "Quiche provençale express",
+  "url": "https://www.cuisineaz.com/recettes/quiche-provencale-express-8858.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": 30,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "rouleau pâte brisée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte miette de thon à la tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte tomate"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poignée gruyère râpé"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Garnissez un plat à tarte avec la pâte brisée déroulée.",
+    "Dans un saladier, mélangez la ratatouille, le thon à la tomate, les oeufs et le fromage rapé. Mélangez bien.",
+    "Versez le mélange sur la pâte.",
+    "Enfournez pendant 30 min."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "quiches",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:23Z"
+}

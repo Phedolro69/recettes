@@ -1,0 +1,39 @@
+{
+  "id": "amuses-bouches-de-daniel",
+  "title": "Amuses bouches de Daniel",
+  "url": "https://www.cuisineaz.com/recettes/amuses-bouches-de-daniel-9162.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "tomate cerise"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tranche vache qui rit"
+    }
+  ],
+  "steps": [
+    "Coupez les tranches de fromage en bande de 1,5 cm.",
+    "Enroulez dans chaque bande de fromage, 1 tomate-cerise et maintenez le tout avec une pic en bois genre \"cure dent\"."
+  ],
+  "tags": [
+    "apéritif",
+    "amuse bouche",
+    "recettes"
+  ],
+  "rating": {
+    "value": 3.6,
+    "count": 20
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:42Z"
+}

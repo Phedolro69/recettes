@@ -1,0 +1,99 @@
+{
+  "id": "cake-fondant-pomme-chocolat-pralin",
+  "title": "Cake fondant pomme chocolat pralin",
+  "url": "https://www.cuisineaz.com/recettes/cake-fondant-pomme-chocolat-pralin-8843.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 5,
+  "totalTime": 30,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/1101x1101/2016/04/28/i46955-cake-pommes-chocolat.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pomme golden"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 150,
+      "unit": "ml",
+      "name": "lait concentré non sucré"
+    },
+    {
+      "qty": 3,
+      "unit": "feuille",
+      "name": "gélatine"
+    },
+    {
+      "qty": 9,
+      "unit": "",
+      "name": "biscuit"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "pralin"
+    },
+    {
+      "qty": 150,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sucre glace"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Dans un saladier, mélangez l'oeuf avec la farine, le pralin et le sucre glace.",
+    "Faites ramollir 1 feuille de gélatine dans un bol d'eau froide. Egouttez-la.",
+    "Dans une casserole, faites chauffer le lait avec la feuille de gélatine.",
+    "Versez le lait sur la préparation au pralin. Mélangez puis reversez dans la casserole. Faites bouillir 1 min en mélangeant.",
+    "Versez dans un moule à cake recouvert de film alimentaire.",
+    "Répartissez les biscuits en les posant les uns contre les autres.",
+    "Placez au réfrigérateur 30 min.",
+    "Dans un bol contenant de l'eau, faites ramollir la gélatine restante. Egouttez-la.",
+    "Cassez le chocolat en morceaux.",
+    "Dans une casserole, faites doucement chauffer le lait concentré et ajoutez le chocolat.",
+    "Ajoutez la gélatine.",
+    "Faites chauffer 1 à 2 min à feu doux jusqu'à ce qu'elle soit fondue.",
+    "Lavez, pelez, épépinez et coupez la pomme en dés.",
+    "Mélangez la ganache et les dés de pomme au chocolat refroidi.",
+    "Versez sur les biscuits et placez le tout au réfrigérateur 2 heures.",
+    "Démoulez et décorez le dessus d'une pincée de pralin."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "gateaux au chocolat",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.2,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:29Z"
+}

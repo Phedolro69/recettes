@@ -1,0 +1,78 @@
+{
+  "id": "oeuf-poche-meurette",
+  "title": "Oeuf poché meurette",
+  "url": "https://www.cuisineaz.com/recettes/oeuf-poche-meurette-8739.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 35,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2016/01/09/i107895-oeufs-en-meurette.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche pain de mie"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "champignon"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "lardons"
+    },
+    {
+      "qty": 75,
+      "unit": "cl",
+      "name": "vin rouge"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 30,
+      "unit": "",
+      "name": "oignon grelot"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "morceau sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "beurre"
+    }
+  ],
+  "steps": [
+    "Dans une cocotte en fonte, faites fondre le beurre et colorez les lardons avec les champignons, singez avec la farine et mouillez avec le vin rouge.",
+    "Aprés 10 min, jetez les oignons grelots et le sucre. Laissez réduire encore 15 min à feu moyen, puis cassez les oeufs directement dans la sauce et laissez cuire 3 min afin d'obtenir des oeufs mollets.",
+    "Dressez dans une coupelle accompagnée de tranches de pain de mie toastés.",
+    "Selon vos goûts, mettez du persil haché."
+  ],
+  "tags": [
+    "oeuf poché meurette",
+    "entrées",
+    "entrées chaudes",
+    "oeufs",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:47Z"
+}

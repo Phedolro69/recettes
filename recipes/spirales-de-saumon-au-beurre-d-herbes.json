@@ -1,0 +1,70 @@
+{
+  "id": "spirales-de-saumon-au-beurre-d-herbes",
+  "title": "Spirales de saumon au beurre d'herbes",
+  "url": "https://www.cuisineaz.com/recettes/spirales-de-saumon-au-beurre-d-herbes-787.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "saumon fumé"
+    },
+    {
+      "qty": 50,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche liquide 30% de matière grasse"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "cerfeuil haché"
+    },
+    {
+      "qty": 4,
+      "unit": "feuille",
+      "name": "céleri"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Mélangez le beurre, la créme, le jus de citron, les herbes hachées, salez et poivrez.",
+    "Séparez les tranches de saumon les unes des autres, tartinez chaque tranche du mélange prédédent.",
+    "Roulez chaque tranche sur elle-même en partant du bout le plus étroit.",
+    "Enveloppez chaque tranche dans une feuille d'aluminium, mettez 1 heure dans le réfrigérateur.",
+    "Développez le saumon et coupez ces rouleaux en rondelles.",
+    "Pour servir, disposez sur un plat froid, décorez de feuilles de céleri.",
+    "Vous pouvez aussi présenter ces spirales de saumon sur des mini-blinis tartinés d'oeufs brouillés."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "saumon",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:32Z"
+}

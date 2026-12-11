@@ -1,0 +1,48 @@
+{
+  "id": "sauce-agnes",
+  "title": "Sauce Agnès",
+  "url": "https://www.cuisineaz.com/recettes/sauce-agnes-9009.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 2,
+  "totalTime": 12,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte concentré de tomates"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "noix beurre"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "mayonnaise"
+    }
+  ],
+  "steps": [
+    "Faites fondre tout doucement la noix de beurre dans un poelon.",
+    "Réchauffez-y lentement le concentré de tomates sans le laisser bouillir.",
+    "Au moment de servir, ajoutez la mayonnaise et, sans jamais cesser de mélanger, laissez légérement réchauffer le tout.",
+    "Versez sur un steack grillé ou en accompagnement de tranches de rosbeef."
+  ],
+  "tags": [
+    "sauce agnès",
+    "bases",
+    "sauces",
+    "recette sauce agnès",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:18Z"
+}

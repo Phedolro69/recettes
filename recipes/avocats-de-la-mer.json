@@ -1,0 +1,63 @@
+{
+  "id": "avocats-de-la-mer",
+  "title": "Avocats de la mer",
+  "url": "https://www.cuisineaz.com/recettes/avocats-de-la-mer-9097.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "avocat"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte thon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "poignée surimi"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "mayonnaise"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poignée crevette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez les avocats en 2 et videz-les.",
+    "Attention à ne pas perforer la peau de l'avocat car vous allez en avoir besoin.",
+    "Dans un saladier, versez la chair de l'avocat, le surimi, le thon et les crevettes. Malaxez le tout. Ajoutez-y la mayonnaise. Salez et poivrez.",
+    "Le mélange est terminé. Il ne vous reste plus qu'à remplir les coques de l'avocat avec le mélange."
+  ],
+  "tags": [
+    "avocats de la mer",
+    "plats",
+    "poissons",
+    "thon",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 77
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:40Z"
+}

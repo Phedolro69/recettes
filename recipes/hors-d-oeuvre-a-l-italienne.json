@@ -1,0 +1,88 @@
+{
+  "id": "hors-d-oeuvre-a-l-italienne",
+  "title": "Hors d'oeuvre à l'italienne",
+  "url": "https://www.cuisineaz.com/recettes/hors-d-oeuvre-a-l-italienne-1238.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 35,
+  "cookTime": 50,
+  "totalTime": 85,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/03/23/i124142-hors-d-oeuvre-a-l-italienne.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche jambon de parme"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivron rouge"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "poivron jaune"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "champignon de paris"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "mozzarella"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "parmesan"
+    },
+    {
+      "qty": 8,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre balsamique"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel, poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C) pendant 10 min.",
+    "Parez les petits champignons, lavez-les, épongez-les soigneusement et placez-les dans un bol avec 2 c. à soupe d'huile d'olive. Laissez mariner.",
+    "Faites cuire les poivrons sur la grille du four pendant 45 min. Retirez le pédoncule et les graines, pelez-les, découpez-les en larges laniéres et allongez-les dans un plat à hors-d'oeuvres.",
+    "Pelez une gousse d'ail, écrasez-la au presse-ail au dessus d'un bol, versez dedans 3 c. à soupe d'huile d'olive, le vinaigre balsamique, du sel, du poivre. Mélangez et versez cette sauce sur les poivrons.",
+    "Placez-les 1 heure au frais.",
+    "Nettoyez les gros champignons, lavez-les, épongez-les, émincez-les finement. Mettez-les sur un plat, salez, poivrez et arrosez de 3 c. à soupe d'huile d'olive. Placez au frais.",
+    "Coupez les tranches de jambon de Parme en 2.",
+    "Détaillez le morceau de mozarella en 8 cubes et enveloppez-les chacun dans une demie tranche de jambon.",
+    "Dressez 4 brochettes en alternant petits champignons et cubes de jambon-mozarella.",
+    "Détaillez le parmesan en copeaux et parsemez-en les champignons marinés.",
+    "10 min avant de servir, allumez le gril du four et passez-y les brochettes 5 min.",
+    "Servez les trois hors-d'oeuvres en même temps."
+  ],
+  "tags": [
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:16Z"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "pates-au-thon-d-isa",
+  "title": "Pâtes au thon d'Isa",
+  "url": "https://www.cuisineaz.com/recettes/pates-au-thon-d-isa-9106.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 12,
+  "totalTime": 32,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1125x1125/2016/04/28/i22319-pates-au-thon-d-isa.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte thon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "paquet pâtes"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte champignon frais"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "noisette noisette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "basilic"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "persil"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites cuire les pâtes dans de l'eau bouillante salée (suivant les conseils du paquet).",
+    "Pendant ce temps, coupez l'oignon en dés, émiettez le thon avec une fourchette, lavez et émincez les champignons si nécessaire.",
+    "Faites revenir l'oignon dans le beurre et l'huile d'olive",
+    "Ajoutez-y les champignons, le sel, le poivre et le basilic, puis rajoutez le thon émietté et un filet de jus de citron.",
+    "Laissez mijoter à feux doux et faites réduire puis ajoutez la créme fraîche à feu doux.",
+    "Servez cette sauce sur les pâtes."
+  ],
+  "tags": [
+    "pâtes au thon d'isa",
+    "plats",
+    "pâtes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:21Z"
+}

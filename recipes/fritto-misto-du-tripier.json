@@ -1,0 +1,126 @@
+{
+  "id": "fritto-misto-du-tripier",
+  "title": "Fritto misto du tripier",
+  "url": "https://www.cuisineaz.com/recettes/fritto-misto-du-tripier-1375.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1024x1024/2025/06/23/i205654-bollito-misto-a-la-sauce-verte.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "foie de veau"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "ris de veau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cervelle de veau"
+    },
+    {
+      "qty": 300,
+      "unit": "",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 40,
+      "unit": "",
+      "name": "lait"
+    },
+    {
+      "qty": 300,
+      "unit": "",
+      "name": "chou-fleur"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "aubergine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet persil hâché"
+    },
+    {
+      "qty": 30,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "cornichon"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "huile"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "huile pour friture"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Mettez la cervelle et le ris de veau dans 2 saladiers séparés, avec dans chacun le jus d'un citron, couvrez d'eau froide et laissez dégorger 2 heures.",
+    "Préparez la pâte à beignets : mélangez la farine avec une pincée de sel et 2 c à soupe d'huile, cassez les oeufs en séparant les blancs des jaunes. Ajoutez les jaunes dans la farine, mélangez en ajoutant peu à peu le lait. Laissez reposer la pâte.",
+    "Détachez les bouquets de chou-fleur, épluchez et coupez en dés les aubergines et les courgettes.",
+    "Mettez le ris de veau dans une casserole d'eau froide, portez à ébullition, salez, laissez frémir 8 min, égouttez-le, passez-le sous l'eau froide, enlevez les peaux et les parties cartilagineuses.",
+    "Égouttez la cervelle, débarrassez-la de sa membrane. Faites-la pocher 15 min à partir d'une eau froide, salez.",
+    "Préparez une mayonnaise avec un jaune d'oeuf, 25 cl d'huile, du sel et du poivre, ajoutez le persil et les cornichons hachés.",
+    "Coupez en tranches, la cervelle et le ris de veau refroidis.",
+    "Coupez le foie de veau en gros bâtonnets, faites-les dorer 2 min dans le beurre.",
+    "Montez les blancs d'oeufs en neige, ajoutez-les délicatement dans la pâte. Mettez-y les morceaux d'abats et les légumes.",
+    "Plongez-les, en petite quantité dans l'huile de friture chaude, égouttez sur papier absorbant.",
+    "Servez avec du persil et des quartiers de citron."
+  ],
+  "tags": [
+    "fritto misto du tripier",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "veau",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:09Z"
+}

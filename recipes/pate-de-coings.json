@@ -1,0 +1,47 @@
+{
+  "id": "pate-de-coings",
+  "title": "Pâte de coings",
+  "url": "https://www.cuisineaz.com/recettes/pate-de-coings-9017.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 60,
+  "cookTime": 10,
+  "totalTime": 70,
+  "servings": 10,
+  "image": "https://img.cuisineaz.com/1200x1200/2015/05/12/i69177-pate-de-coings.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "coing"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sucre cristal"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "vanille"
+    }
+  ],
+  "steps": [
+    "Pelez et nettoyez les coings, passez à la vapeur, écrasez à la moulinette.",
+    "Vous obtiendrez une purée que vous mélangerez avec le sucre et la vanille. Mettez dans une marmite qui ne colle pas à feu vif. Utilisez une cuillère en bois pour remuer le mélange jusqu'a ce que le sucre soit absorbé (vérifiez en metttant un peu de confiture dans une assiette).",
+    "Etalez la pâte dans un plateau carré.",
+    "Après 2 jours, vous pouvez couper la pâte en carré ou rectangle."
+  ],
+  "tags": [
+    "pâte de coings",
+    "plats",
+    "recette pâte de coings",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 16
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:14Z"
+}

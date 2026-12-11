@@ -1,0 +1,63 @@
+{
+  "id": "rata-de-sylvie",
+  "title": "Rata de Sylvie",
+  "url": "https://www.cuisineaz.com/recettes/rata-de-sylvie-8566.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 60,
+  "totalTime": 90,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "paquet saucisse"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte corned-beef"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte concentré de tomates"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "margarine"
+    }
+  ],
+  "steps": [
+    "Faites fondre de la margarine dans un faitout.",
+    "Coupez l'oignon en rondelles et les saucisses en rondelles et faites revenir le tout à feu doux dans le faitout.",
+    "Epluchez les pommes de terre, lavez-les et coupez-les en quatre puis ajoutez-les.",
+    "Remplissez le faitout d'eau jusqu'à couvrir les pommes de terre ensuite ajoutez-y la boîte de concentré de tomates.",
+    "Mélangez bien le tout. A mi-cuisson, ajoutez le corned beef et laissez cuire en remuant de temps en temps jusqu'à la cuisson compléte des pommes de terre."
+  ],
+  "tags": [
+    "rata de sylvie",
+    "plats",
+    "recette rata de sylvie",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:20Z"
+}

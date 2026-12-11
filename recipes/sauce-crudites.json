@@ -1,0 +1,46 @@
+{
+  "id": "sauce-crudites",
+  "title": "Sauce crudités",
+  "url": "https://www.cuisineaz.com/recettes/sauce-crudites-9110.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": 5,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "ketchup"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Mélangez la créme fraîche au ketchup puis poivrez (il faut obtenir un sauce rose).",
+    "Selon les goûts, rajoutez du ketchup."
+  ],
+  "tags": [
+    "sauce crudités",
+    "bases",
+    "sauces",
+    "recette sauce crudités",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:11Z"
+}

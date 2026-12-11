@@ -1,0 +1,95 @@
+{
+  "id": "compote-de-lapereau-aux-herbes",
+  "title": "Compote de lapereau aux herbes",
+  "url": "https://www.cuisineaz.com/recettes/compote-de-lapereau-aux-herbes-1193.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 45,
+  "totalTime": 70,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/1125x1125/2016/04/28/i3346-compote-de-lapereau-aux-herbes.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "cuisses"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pied"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "céleri"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tête ail"
+    },
+    {
+      "qty": 1,
+      "unit": "feuille",
+      "name": "basilic"
+    },
+    {
+      "qty": 75,
+      "unit": "",
+      "name": "c vin blanc"
+    },
+    {
+      "qty": 2,
+      "unit": "l",
+      "name": "fond de veau"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée epices"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "clou de girofle"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel, poivre"
+    }
+  ],
+  "steps": [
+    "Détaillez les carottes et le céleri en bâtonnets et épluchez l'ail.",
+    "Dans une grande cocotte, mettez les morceaux de lapin, les pieds de veau, les légumes en bâtonnets, l'ail, les épices, le vin et le fond de veau.",
+    "Couvrez et laissez cuire 45 min, vérifiez la cuisson du lapin, la chair doit se détacher des os.",
+    "Désossez la viande, coupez-la en gros dés. Si vous aimez le pied de veau, désossez-le également.",
+    "Disposez la viande dans une terrine. Filtrez le bouillon de cuisson, ajoutez la ciboulette et le persil ciselés, versez sur la viande, couvez-la et laissez prendre au frais 24 heures.",
+    "Coupez en tranches pour servir avec une salade et des cornichons."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "gibiers",
+    "lapin",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:19Z"
+}

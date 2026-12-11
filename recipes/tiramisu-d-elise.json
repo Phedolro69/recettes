@@ -1,0 +1,79 @@
+{
+  "id": "tiramisu-d-elise",
+  "title": "Tiramisu d'Elise",
+  "url": "https://www.cuisineaz.com/recettes/tiramisu-d-elise-8438.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/1200x1200/2018/03/19/i138931-tiramisu-de-philippe.jpeg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sucre poudre"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "mascarpone"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "paquet biscuit"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "café"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "cacao amer"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "chocolat"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "amaretto"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Séparez les blancs des jaunes des oeufs.",
+    "Dans un saladier, mélangez les jaunes des oeufs avec 210 g de sucre. Mixez la créme jusqu'à blanchissement.",
+    "Ajoutez le mascarpone et réservez au réfrigérateur.",
+    "Dans un autre saladier, mélanges les blancs des oeufs avec le sel, incorporez-y au fur et à mesure le reste de sucre.",
+    "Montez les blancs en neige et incorporez-les délicatement au mélange jaunes d'oeufs/mascarpone.",
+    "Dans la cafetiére de café fort, incorporez l'amaretto, trempez les biscuits côté non sucré et disposez-les côté sucré au fond d'un plat, mettez une couche de gâteaux, une couche de créme, une couche de gâteaux, une couche de créme et saupoudrez du mélange de cacao amer et nesquik."
+  ],
+  "tags": [
+    "tiramisu d'elise",
+    "desserts",
+    "tiramisu",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:09Z"
+}

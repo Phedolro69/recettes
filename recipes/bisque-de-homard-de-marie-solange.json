@@ -1,0 +1,104 @@
+{
+  "id": "bisque-de-homard-de-marie-solange",
+  "title": "Bisque de homard de Marie Solange",
+  "url": "https://www.cuisineaz.com/recettes/bisque-de-homard-de-marie-solange-8450.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 50,
+  "totalTime": 65,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "homard"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte râpée"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "gousse ail écrasé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote émincée"
+    },
+    {
+      "qty": 0.25,
+      "unit": "l",
+      "name": "fumet de poisson"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet persil"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "crème 15%"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "concentré de tomate"
+    },
+    {
+      "qty": 2,
+      "unit": "cl",
+      "name": "cognac"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c vin blanc sec"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée poivre"
+    }
+  ],
+  "steps": [
+    "Faites cuire le homard dans de l'eau. Réservez la carapace et faites dorer la chair dans une sauteuse, dans la moitié d'huile et l'autre de beurre.",
+    "Versez le cognac sur la chair et flambez. Réservez.",
+    "Dans une marmite, faites revenir dans l'huile la carotte, l'échalote, l'ail, le concentré de tomates et le vin blanc.",
+    "Mouillez avec le fumet et prolongez la cuisson à feu doux 45 min.",
+    "Coupez le homard en petits cubes et ajoutez-le.",
+    "Dans un bol, battez le jaune d'oeuf avec la créme, ajoutez-le à la sauteuse, mêlez bien, chauffez quelques minutes et servez avec des croûtons."
+  ],
+  "tags": [
+    "entrées",
+    "soupes",
+    "soupe de poisson",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:04Z"
+}

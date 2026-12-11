@@ -1,0 +1,108 @@
+{
+  "id": "pommes-de-terre-au-rouget",
+  "title": "Pommes de terre au rouget",
+  "url": "https://www.cuisineaz.com/recettes/pommes-de-terre-au-rouget-905.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 60,
+  "cookTime": 75,
+  "totalTime": 135,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "filets rouget-barbet"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "moule"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "crevette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf de caille"
+    },
+    {
+      "qty": 1,
+      "unit": "dl",
+      "name": "crème fraîche à 20%"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c vinaigre blanc"
+    },
+    {
+      "qty": 60,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "branche cerfeuil"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "vinaigre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Enveloppez chaque pomme de terre dans du papier d'aluminium. Enfournez pendant 50 min.",
+    "Enlevez le papier d'aluminium, coupez le dessus des pommes de terre et évidez-les à l'aide d'une petite cuillére.",
+    "Hachez 3 brins de cerfeuil.",
+    "Dans une jatte, mélangez la pulpe, le beurre, le cerfeuil, du sel et du poivre.",
+    "Farcissez les pommes de terre de cette purée en laissant un trou au centre.",
+    "Pelez et hachez 1 échalote. Coupez les filets de rouget en 2. Lavez et grattez les moules.",
+    "Dans une casserole, faites chauffer le vin blanc et l'échalote, faites-y ouvrir les moules. Une fois refroidies, enlevez les coquilles.",
+    "Dans une poêle, avec une noix de beurre, faites revenir la 2éme échalote hachée. Ajoutez les rougets, laissez cuire 3 min.",
+    "Ajoutez les crevettes décortiquées, les moules et la créme fraîche. Portez à ébullition, récupérez les rougets à l'aide d'une écumoire et laissez réduire la sauce.",
+    "Réservez 8 crevettes et 8 moules. Passez le reste au chinois en récupérant la sauce.",
+    "Incorporez à cette sauce le jaune d'œuf et 20 g de beurre.",
+    "Dans une petite casserole d'eau bouillante vinaigree, faites pocher les œufs de caille 1 par 1.",
+    "Déposez sur chaque pomme de terre un filet de rouget et un œuf poché.",
+    "Décorez d'une moule et d'une crevette ainsi qu'un brin de cerfeuil.",
+    "Nappez de sauce. Servez aussitôt."
+  ],
+  "tags": [
+    "plats",
+    "pommes de terre",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:04Z"
+}

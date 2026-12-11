@@ -1,0 +1,65 @@
+{
+  "id": "berangere-au-chocolat",
+  "title": "Bérangère au chocolat",
+  "url": "https://www.cuisineaz.com/recettes/berangere-au-chocolat-8356.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 5,
+  "totalTime": 20,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "biscuit"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "crème chantilly"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Réduisez en miettes les biscuits pour obtenir une poudre fine. Réservez.",
+    "Cassez le chocolat en morceaux et faites-les fondre au bain-marie avec 3 c. à soupe d'eau.",
+    "Un fois fondu, ajoutez le beurre et mélangez bien. Ajoutez les oeufs 1 à 1 et mélangez jusqu'à l'obtention d'une pâte trés lisse.",
+    "Faites bouillir la créme, ajoutez-la au mélange.",
+    "Versez la préparation sur la poudre de bicuits, amalagamez bien.",
+    "Chemisez un moule à cake de papier aluminium ou sulfurisé. Remplissez-le du mélange.",
+    "Faites prendre au moins 4 heures au réfrigérateur.",
+    "Servez en tranches fines."
+  ],
+  "tags": [
+    "bérangère au chocolat",
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:38Z"
+}

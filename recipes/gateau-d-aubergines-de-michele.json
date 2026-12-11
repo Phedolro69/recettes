@@ -1,0 +1,95 @@
+{
+  "id": "gateau-d-aubergines-de-michele",
+  "title": "Gâteau d'aubergines de Michèle",
+  "url": "https://www.cuisineaz.com/recettes/gateau-d-aubergines-de-michele-3420.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 75,
+  "totalTime": 105,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "aubergine"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "macaroni"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "ricotta"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "sauce béchamel"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "concentré de tomates"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "origan séché"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "café"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Faites chauffer le lait.",
+    "Plongez les macaronis dans beaucoup d'eau bouillante salée pendant 8 min, égouttez-les, mettez-les dans un plat chaud, arrosez avec le lait chaud, couvrez et laissez-les gonfler.",
+    "Lavez et essuyez les aubergines. Pelez-en 1, coupez la chair en petits dés en éliminant les pépins. Coupez les autres en fines tranches dans le sens de la longueur. Poudrez-les de sel fin et laissez dégorger 10 min. Pelez",
+    "Et émincez l'ail et l'oignon.",
+    "Faites chauffer 2 c. d'huile dans une poêle. Mettez l'ail, l'oignon et les dés d'aubergines à revenir doucement pendant 8 min, puis ajoutez le concentré de tomates, l'origan, le thym, salez et poivrez. Laissez cuire à petit feu en remuant de temps en temps pendant 10 min.",
+    "Installez dans le four un grand plat avec de l'eau à mi-hauteur pour préparer un bain-marie. Huilez un moule à charlotte.",
+    "Faites chauffer le reste d'huile dans une poêle. Essuyez les tranches d'aubergines puis faites-les frire rapidement sur les deux faces. Egouttez-les sur du papier absorbant.",
+    "Tapissez le fond et les bord du moule avec les tranches d'aubergines frites. Elles doivent se chevaucher légérement pour que la farce ne s'échappe pas. Réservez-en 2 tranches pour le dessus du gâteau.",
+    "Egouttez les macaronis. Versez-les dans un grand saladier, ajoutez le contenu de la poêle, la ricotta émiettée, la béchamel, salez et poivrez, remuez pour que la farce soit homogéne.",
+    "Remplissez l'intérieur du moule tapissé d'aubergines avec cette préparation. Recouvrez avec les tranches",
+    "D'aubergine réservées. Placez dans le bain-marie du four et faites cuire 40 min.",
+    "Démoulez le gâteau et servez chaud accompagné d'un coulis de tomates bien relevé."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:59Z"
+}

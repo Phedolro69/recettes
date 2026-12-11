@@ -1,0 +1,65 @@
+{
+  "id": "tarte-a-la-compote-et-au-fromage-blanc",
+  "title": "Tarte à la compote et au fromage blanc",
+  "url": "https://www.cuisineaz.com/recettes/tarte-a-la-compote-et-au-fromage-blanc-8414.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": 55,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/667x667/2016/12/11/i114376-tarte-a-la-compote-et-au-fromage-blanc.jpeg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte brisée"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "compote de pomme"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "fromage blanc"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sucre vanillé"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Disposez la pâte dans un moule à tarte. Ajoutez la compote de pommes.",
+    "Séparez les blancs des jaunes d'oeufs.",
+    "Dans un saladier, mélangez le fromage blanc, le sucre et les jaunes d'oeufs.",
+    "Battez les blancs d'oeufs en neige.",
+    "Incorporez-les délicatement à la préparation et versez sur la compote.",
+    "Enfourner pendant 40 min."
+  ],
+  "tags": [
+    "desserts",
+    "tartes",
+    "tartes aux fruits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:16Z"
+}

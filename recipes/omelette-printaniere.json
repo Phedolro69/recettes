@@ -1,0 +1,77 @@
+{
+  "id": "omelette-printaniere",
+  "title": "Omelette printanière",
+  "url": "https://www.cuisineaz.com/recettes/omelette-printaniere-582.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 40,
+  "cookTime": 30,
+  "totalTime": 70,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i324-photo-de-omelette-printaniere.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "haricots rosés"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "navet"
+    },
+    {
+      "qty": 200,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 50,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tablette blette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Effilez les haricots verts et coupez-les en morceaux de 2 cm environ.",
+    "Pelez les carottes et les navets puis coupez-les en bâtonnets de 1/2 cm d'épaisseur.",
+    "Lavez, égouttez et séchez soigneusement ces légumes.",
+    "Faites-les cuire dans une casserole de 2 l de bouillon de poule en ébullition, salez légérement et maintenez l'ébullition pendant 25 min.",
+    "Egouttez les légumes et mettez-les dans un saladier avec 20 g de beurre, mélangez.",
+    "Dans une jatte, battez les oeufs jusqu'à ce qu'ils fassent de grosses bulles puis ajoutez le lait, assaisonnez de sel et poivre.",
+    "Faites fondre le reste du beurre dans une grande poêle, de préférence en fonte, lorsqu'il mousse, ajoutez les légumes en mélangeant pour les rouler dans le beurre, versez l'omelette et laissez prendre 2 min sans la toucher en tournant la poêle et en l'inclinant, puis soulevez avec une spatule en bois pour faire couler l'omelette en son milieu.",
+    "Lorsqu'elle est cuite selon votre souhait, retournez l'omelette sur un plat afin de la servir côté légumes ou pliez-la en chausson. Pour cela, faites-la glisser à moitié sur le plat de service et repliez l'autre moitié dessus, en faisant basculer la poêle d'un mouvement sec du poignet."
+  ],
+  "tags": [
+    "omelette printanière",
+    "entrées",
+    "entrées chaudes",
+    "oeufs",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:34Z"
+}

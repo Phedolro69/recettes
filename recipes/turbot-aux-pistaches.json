@@ -1,0 +1,74 @@
+{
+  "id": "turbot-aux-pistaches",
+  "title": "Turbot aux pistaches",
+  "url": "https://www.cuisineaz.com/recettes/turbot-aux-pistaches-9320.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 40,
+  "cookTime": 30,
+  "totalTime": 70,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i30872-photo-de-troncons-de-bar.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "pavé turbot"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "pistache"
+    },
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "poireau"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile de pépin de raisin"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile de noisette"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile de tournesol"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre de xérès"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Lavez, épluchez et coupez les poireaux en tronçons. Nouez-les en botte et plongez-les dans l’eau bouillante salée. Faites-les cuire 20 min.",
+    "Concassez finement les pistaches. Mettez-les dans un saladier, salez et poivrez légérement, arrosez d’huile de pépins de raisin et mélangez bien.",
+    "Posez les pavés de turbot dans le panier d’un cuit vapeur. Recouvrez-les de pistaches concassées. Posez le panier sur une casserole adaptée remplie d’eau bouillante à mi-hauteur. Couvrez et faites cuire 20 min.",
+    "Pendant ce temps, émulsionnez les deux huiles restantes avec le vinaigre, salez et poivrez.",
+    "Egouttez les poireaux, dénouez-les et répartissez-les dans les assiettes. Posez délicatement les pavés de turbot dans les assiettes. Arrosez les poireaux de vinaigrette et servez aussitôt."
+  ],
+  "tags": [
+    "turbot aux pistaches",
+    "plats",
+    "poissons",
+    "turbot",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:19Z"
+}

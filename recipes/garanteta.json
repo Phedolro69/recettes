@@ -1,0 +1,65 @@
+{
+  "id": "garanteta",
+  "title": "Garantéta",
+  "url": "https://www.cuisineaz.com/recettes/garanteta-8940.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 40,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1126x1126/2016/03/17/i9577-calentica.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine de pois chiches"
+    },
+    {
+      "qty": 0.5,
+      "unit": "l",
+      "name": "eau"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "verre huile"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "cumin en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Mettez la farine de pois chiches dans un saladier, ajoutez l'eau, l'huile, du sel, du poivre, le cumin et l'oeuf.",
+    "Mélangez le tout au mixer.",
+    "Beurrez un moule et versez-y la préparation.",
+    "Enfournez pendant 40 min.",
+    "Servez chaud, accompagné d'harissa et de pain bien croustillant."
+  ],
+  "tags": [
+    "garantéta",
+    "plats",
+    "pois chiches",
+    "recette garantéta",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:47Z"
+}

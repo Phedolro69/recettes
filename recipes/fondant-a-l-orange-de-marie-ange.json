@@ -1,0 +1,77 @@
+{
+  "id": "fondant-a-l-orange-de-marie-ange",
+  "title": "Fondant à l'orange de Marie Ange",
+  "url": "https://www.cuisineaz.com/recettes/fondant-a-l-orange-de-marie-ange-8967.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 3,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 115,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 115,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 115,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ration glaçage"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "zeste orange"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "levure"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre glace"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Dans un saladier, mélangez le beurre et le sucre pour obtenir une pâte collante.",
+    "Ajoutez les oeufs, la farine et la levure.",
+    "Versez petit à petit le jus d'orange et le zeste d'orange rapé.",
+    "Versez la pâte dans un moule beurré.",
+    "Enfournez pendant 30 min.",
+    "Quand le gâteau est cuit, démoulez-le tout de suite et arrosez-le avec la moitié du glaçage .",
+    "Quand le gâteau est froid ,versez l'autre moitié.",
+    "Décorez le gâteau avec les rondelles d'oranges coupées trés fines."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "fondants",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:32Z"
+}

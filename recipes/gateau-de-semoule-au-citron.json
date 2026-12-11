@@ -1,0 +1,79 @@
+{
+  "id": "gateau-de-semoule-au-citron",
+  "title": "Gâteau de semoule au citron",
+  "url": "https://www.cuisineaz.com/recettes/gateau-de-semoule-au-citron-9174.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 45,
+  "totalTime": 60,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i22596-gateau-de-semoule-au-citron.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 310,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "zestes de citron"
+    },
+    {
+      "qty": 80,
+      "unit": "ml",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "semoule"
+    },
+    {
+      "qty": 95,
+      "unit": "g",
+      "name": "poudre d'amandes"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 125,
+      "unit": "ml",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.5/6 (170°C).",
+    "Séparez les blancs des jaunes des oeufs.",
+    "Graissez un moule et chemisez la base de papier sulfurisé.",
+    "Dans une jatte, mettez les jaunes d'oeufs, 250 g de sucre, le zeste de citron, et 2 c. à café de jus, battez à l'aide d'un batteur électrique environ 8 min, jusqu'à ce que le mélange blanchisse et fasse un ruban.",
+    "Montez les blancs d'oeufs en neige et ajoutez-les délicatement à la préparation précédente en alternant avec la semoule, la poudre d'amandes et la farine.",
+    "Veillez à ne pas trop battre.",
+    "Répartissez la préparation dans le moule, lissez la surface et enfournez 30 à 35min, jusqu'à ce que la pointe du couteau piqué au centre ressorte sans trace.",
+    "Laissez tiédir 5 min, démoulez et laissez refroidir complètement.",
+    "Percez le gâteau par endroit.",
+    "Dans une casserolle, mettez le jus de citron restant, ajoutez l'eau et chauffez à feu doux sans cesser de remuer jusqu'à ce que le sucre soit dissous.",
+    "Augmentez le feu et faites cuire 3 min jusqu'à l'obtention d'un sirop épais.",
+    "Nappez le gâteau et servez accompagné de crème."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 78
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:36Z"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "generic",
+  "title": "Generic",
+  "url": "https://www.cuisineaz.com/recettes/generic-2634.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": 5,
+  "servings": 1,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "cl",
+      "name": "jus d'ananas"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "cognac"
+    }
+  ],
+  "steps": [
+    "Mettez tous les ingrédients dans un shaker. Mélangez énergiquement et servez immédiatement."
+  ],
+  "tags": [
+    "generic",
+    "boissons",
+    "recette generic",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:06Z"
+}

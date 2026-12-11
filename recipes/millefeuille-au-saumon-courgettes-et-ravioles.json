@@ -1,0 +1,65 @@
+{
+  "id": "millefeuille-au-saumon-courgettes-et-ravioles",
+  "title": "Millefeuille au saumon, courgettes et ravioles",
+  "url": "https://www.cuisineaz.com/recettes/millefeuille-au-saumon-courgettes-et-ravioles-8379.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "plaque raviole"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "part truite saumonée"
+    },
+    {
+      "qty": 30,
+      "unit": "cl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "comté râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Rapez les courgettes entiéres avec leur peau (même rape que pour des carottes rapées).",
+    "Versez dans le fond d'un plat à gratin, la moitié des courgettes. Salez, poivrez.",
+    "Etendez par dessus les filets de poisson puis les plaques de ravioles. Terminez le millefeuilles par l'autre moitié des courgettes rapées, salez, poivrez et ajoutez la créme liquide.",
+    "Parsemez du fromage de votre choix rapé.",
+    "Enfourner 30 min."
+  ],
+  "tags": [
+    "millefeuille au saumon",
+    "courgettes et ravioles",
+    "entrées",
+    "courgettes et ravioles",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 16
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:28Z"
+}

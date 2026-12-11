@@ -1,0 +1,65 @@
+{
+  "id": "chausson-patissier-aux-abricots",
+  "title": "Chausson pâtissier aux abricots",
+  "url": "https://www.cuisineaz.com/recettes/chausson-patissier-aux-abricots-9214.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1024x1024/2025/06/19/i205568-chausson-patissier-aux-abricots.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte sablée"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "crème pâtissière"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 750,
+      "unit": "g",
+      "name": "abricot"
+    },
+    {
+      "qty": 30,
+      "unit": "cl",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sauce caramel solo italia"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6-7 (200°C).",
+    "Déposez la pâte sablée dans un plat à tarte. Piquez avec une fourchette",
+    "Puis faites cuire à blanc pendant environ 20 min.",
+    "Pendant ce temps, pochez les abricots pour enlever toute l’acidité : faites chauffer l’eau et le sucre sur le feu. Ouvrez les abricots en deux, retirez le noyau et posez-le dans le fond d’eau sucrée. Laissez pocher quelques minutes de chaque côté. Attention à les retourner délicatement pour ne pas les casser.",
+    "Lorsque le fond de tarte est cuit, nappez-le de Créme Pâtissiére Solo Italia. Disposez ensuite les oreillons d’abricots, la partie bombée sur le dessus. Faites réduire le jus des abricots à feu vif et ajoutez-le sur la tarte.",
+    "Repliez les côtés opposés de la pâte, pour former un chausson.",
+    "Avant de servir, nappez de Sauce Caramel Solo Italia."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "feuilletes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 23
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:23Z"
+}

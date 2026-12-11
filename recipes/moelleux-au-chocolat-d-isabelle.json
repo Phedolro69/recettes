@@ -1,0 +1,58 @@
+{
+  "id": "moelleux-au-chocolat-d-isabelle",
+  "title": "Moelleux au chocolat d'Isabelle",
+  "url": "https://www.cuisineaz.com/recettes/moelleux-au-chocolat-d-isabelle-8958.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 25,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "farine"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Cassez le chocolat en morceaux.",
+    "Séparez les blancs des jaunes des oeufs.",
+    "Faites fondre le chocolat au bain marie avec le beurre. Laissez tiédir quelques minutes et ajoutez les jaunes d'oeufs à cette préparation. Ajoutez ensuite le sucre et la farine. Battez les blancs d'oeufs en neige et ajoutez-les à la préparation. Beurrez et farinez un moule.",
+    "Enfournez pendant 20 min."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "moelleux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:35Z"
+}

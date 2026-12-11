@@ -1,0 +1,57 @@
+{
+  "id": "mantecaos-de-michele",
+  "title": "Mantecaos de Michèle",
+  "url": "https://www.cuisineaz.com/recettes/mantecaos-de-michele-3484.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "",
+      "name": "farine"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cannelle"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "zeste zestes de citron"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Mélangez la farine, le sucre, l'huile et le zeste de citron râpé.",
+    "Formez des boules que vous disposez sur une plaque farinée.",
+    "Enfournez pendant 15 à 20 min.",
+    "A la sortie du four, saupoudrez chaque gâteau de cannelle en poudre."
+  ],
+  "tags": [
+    "mantecaos de michèle",
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.4,
+    "count": 21
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:23Z"
+}

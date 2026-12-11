@@ -1,0 +1,61 @@
+{
+  "id": "foie-de-volaille",
+  "title": "Foie de volaille",
+  "url": "https://www.cuisineaz.com/recettes/foie-de-volaille-9332.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/03/23/i123592-foie-de-volaille.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "foie de volaille"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques feuilles persil"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "sirop d'érable"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites blondir les échalotes dans l'huile d'olive puis ajoutez les foies, au bout de 5 min, ajoutez le sirop.",
+    "Salez, poivrez. N'oubliez pas de rajouter le persil à la fin."
+  ],
+  "tags": [
+    "foie de volaille",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:03Z"
+}

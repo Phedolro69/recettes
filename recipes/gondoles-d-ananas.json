@@ -1,0 +1,77 @@
+{
+  "id": "gondoles-d-ananas",
+  "title": "Gondoles d'ananas",
+  "url": "https://www.cuisineaz.com/recettes/gondoles-d-ananas-8950.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ananas"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "banane"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "sucre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c rhum"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "fraise"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "glace vanille"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "chantilly"
+    }
+  ],
+  "steps": [
+    "Coupez l'ananas en 2 dans le sens de la hauteur, y compris les feuilles.",
+    "Prélevez la chair du fruit. Coupez-la en dés.",
+    "Mettez à macérer avec le sucre et le rhum au réfrigérateur au moins 1 heure.",
+    "Nettoyez les fraises.",
+    "Coupez les bananes en rondelles et arrosez-les de citron.",
+    "Mélangez-les aux dés d'ananas.",
+    "Au moment de servir, remplissez le fond des coques d'ananas avec de la glace à la vanille, puis le mélange ananas-bananes.",
+    "Décorez le bol des coques avec les fraises et la chantilly."
+  ],
+  "tags": [
+    "gondoles d'ananas",
+    "desserts",
+    "fruits cuisines",
+    "salade de fruits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:37Z"
+}

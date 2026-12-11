@@ -1,0 +1,57 @@
+{
+  "id": "anchoiade-de-cathy",
+  "title": "Anchoïade de Cathy",
+  "url": "https://www.cuisineaz.com/recettes/anchoiade-de-cathy-9159.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": null,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "pot anchois à l'huile"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet vinaigre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Débarassez les anchois de leur aréte et de leur queue (pour les anchois à l'huile, rincez-les bien sous l'eau tiéde pour les débarasser des derniéres arétes).",
+    "Epluchez et écrasez l'ail.",
+    "Dans un mortier, pilez les anchois, ajoutez le vinaigre, un peu de poivre, les gousses d'ail et montez à l'huile d'olive.",
+    "On doit obtenir une purée onctueuse qui enrobe bien les légumes frais."
+  ],
+  "tags": [
+    "anchoïade de cathy",
+    "apéritif",
+    "tartinables",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:43Z"
+}

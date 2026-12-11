@@ -1,0 +1,59 @@
+{
+  "id": "tarte-au-saumon-et-asperges",
+  "title": "Tarte au saumon et asperges",
+  "url": "https://www.cuisineaz.com/recettes/tarte-au-saumon-et-asperges-8701.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "tranche saumon fumé"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "boîte crème épaisse"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot asperge"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte à tarte"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.7 (210°C).",
+    "Mélangez les oeufs et la créme épaisse dans un saladier.",
+    "Mettez la pâte dans un plat à tarte et piquez-la.",
+    "Coupez le saumon en petits morceaux et déposez-les sur la pâte.",
+    "Disposez les asperges en étoiles.",
+    "Incorporez le mélange oeufs et créme épaisse.",
+    "Enfournez pendant 30 min."
+  ],
+  "tags": [
+    "entrées",
+    "tartes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:30Z"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "salade-joyeux-noel",
+  "title": "Salade Joyeux Noël",
+  "url": "https://www.cuisineaz.com/recettes/salade-joyeux-noel-8889.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 10,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ananas"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 250,
+      "unit": "c. à soupe",
+      "name": "raisins secs"
+    },
+    {
+      "qty": 150,
+      "unit": "",
+      "name": "noix noix de cajou"
+    },
+    {
+      "qty": 6,
+      "unit": "branche",
+      "name": "céleri"
+    }
+  ],
+  "steps": [
+    "Coupez l'ananas et les pommes en petits dés.",
+    "Coupez le céleri en laniéres. Mélangez le tout dans un saladier.",
+    "Ajoutez la noix de cajou au moment de servir et...bon appétit"
+  ],
+  "tags": [
+    "salade joyeux noël",
+    "plats",
+    "salades",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:10Z"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "darnes-de-saumon-au-coulis-de-brocolis",
+  "title": "Darnes de saumon au coulis de brocolis",
+  "url": "https://www.cuisineaz.com/recettes/darnes-de-saumon-au-coulis-de-brocolis-1688.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 25,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2014/11/27/i87626-saumon-aux-graines-de-pavot-et-puree-de-brocolis.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "darne saumon"
+    },
+    {
+      "qty": 300,
+      "unit": "",
+      "name": "brocoli"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "navet"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "basilic"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "court-bouillon pour poisson"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préparez le court-bouillon selon le mode d'emploi, plongez-y les darnes, amenez à ébullition et laissez frémir 10 min.",
+    "Eteignez le feu et laissez reposer dans le court-bouillon 10 min.",
+    "Coupez les grosses branches des brocolis, passez le brocoli à l'eau bouillante salée pendant 8 min, égouttez.",
+    "Passez au mixer pour obtenir une purée fine, ajoutez la créme fraîche, gardez à feu trés doux.",
+    "Pelez les carottes et les navets, coupez les carottes en batonnets, les navets en dés, faites cuire à l'eau bouillante salée 5 min, égouttez.",
+    "Placez les darnes de saumon sur des assiettes individuelles, ajoutez le coulis de brocolis. Salez et poivrez.",
+    "Décorez avec les légumes et quelques feuilles de basilic."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:22Z"
+}

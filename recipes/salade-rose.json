@@ -1,0 +1,86 @@
+{
+  "id": "salade-rose",
+  "title": "Salade rose",
+  "url": "https://www.cuisineaz.com/recettes/salade-rose-9280.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 5,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/662x662/2013/12/20/i72491-photo-de-radis-roses-en-salade.jpeg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "betterave cuite"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "salade trévise"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "radis"
+    },
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "tomate cerise"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche poitrine fumée"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "arôme"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "eau"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "moutarde"
+    }
+  ],
+  "steps": [
+    "Lavez et essorez la salade.",
+    "Lavez les tomates-cerises et coupez-les en 2.",
+    "Lavez les radis et coupez-les en fines rondelles.",
+    "Coupez la betterave en bâtonnets.",
+    "Réalisez la vinaigrette : mixez 50 g de betterave (environ), l'arome maggi, l'eau, le jus de citron, l'huile et la moutarde. Poivrez.",
+    "Dans une poêle chaude sans matiére grasse, faites griller les tranches de poitrine fumée.",
+    "Disposez tous les ingrédients dans un saladier, ajoutez la vinaigrette et mélangez."
+  ],
+  "tags": [
+    "salade rose",
+    "plats",
+    "salades",
+    "recette salade rose",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:43Z"
+}

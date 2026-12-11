@@ -1,0 +1,54 @@
+{
+  "id": "rougail-saucisse-d-amandine",
+  "title": "Rougail saucisse d'Amandine",
+  "url": "https://www.cuisineaz.com/recettes/rougail-saucisse-d-amandine-8674.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 50,
+  "totalTime": 65,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "saucisse"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte tomate pelée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "branche thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez les saucisses en rondelles puis faites-les dorer avec une noisette de beurre dans une cocotte.",
+    "Une fois dorées, ajoutez un peu d'eau et couvrez jusqu'à l'absorption totale.",
+    "Ajoutez ensuite les tomates pelées, le thym, le sel et le poivre et laissez mijoter à feu doux pendant 45 min."
+  ],
+  "tags": [
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:41Z"
+}

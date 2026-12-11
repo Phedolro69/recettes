@@ -1,0 +1,110 @@
+{
+  "id": "truite-aux-poivrons",
+  "title": "Truite aux poivrons",
+  "url": "https://www.cuisineaz.com/recettes/truite-aux-poivrons-8731.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 50,
+  "totalTime": 80,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "truite"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron rouge"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron vert"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron jaune"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "champignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre porto rouge"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "bouteille vin rouge"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "fromage râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym, laurier"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Découpez les poivrons, la tomate, l'oignon et les champignons en petits dés. Coupez l'ail grossiérement.",
+    "Faites-les revenir dans un poêlon à feu vif. Lorsque les oignons commencent à brunir, versez le verre de porto et ajoutez-y 1/2 verre d'eau si nécessaire, poivrez et portez à ébullition.",
+    "Une fois que le porto s'est évaporé, couvrez la cuisson de vin rouge jusqu'à noyade des ingrédients.",
+    "Laissez mijoter à feu doux.",
+    "Préchauffez votre four th.6 (180°C).",
+    "Beurrez un plat allant au four, coupez les oignons et les tomates restantes en rondelles, couvrez le plat de la valeur d'un oignon et ensuite d'une tomate. Placez les deux truites sur le lit ainsi fait, couvrez les truites de la cuisson (poivrons,etc...), ajustez le niveau de vin rouge afin de noyer les truites. Placez les rondelles de tomates pour couvrir les truites et couvrez les tomates avec les rondelles d'oignons. Couvrez le tout du fromage rapé et placez au four pendant 30 min. Vérifiez la cuisson des truites par moment. La chair de la truite doit devenir rosée."
+  ],
+  "tags": [
+    "truite aux poivrons",
+    "plats",
+    "poissons",
+    "truite",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:18Z"
+}

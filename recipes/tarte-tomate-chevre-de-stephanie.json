@@ -1,0 +1,80 @@
+{
+  "id": "tarte-tomate-chevre-de-stephanie",
+  "title": "Tarte tomate-chèvre de Stéphanie",
+  "url": "https://www.cuisineaz.com/recettes/tarte-tomate-chevre-de-stephanie-8627.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "rouleau pâte brisée"
+    },
+    {
+      "qty": 5,
+      "unit": "l",
+      "name": "tomate séchée"
+    },
+    {
+      "qty": 50,
+      "unit": "cl",
+      "name": "crème épaisse"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "moutarde"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "crottin de chavignol"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate cerise"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.7 (210°C).",
+    "Mixez les tomates sechées, la créme, la moutarde, l'oeuf et le crottin jusqu'a l'obtention d'une texture homogéne.",
+    "Poivrez et salez si nécessaire (attention ! Le fromage et la moutarde sont déjà salés).",
+    "Etalez la pâte dans un moule à tarte sans enlever le papier de protection et piquez-la avec une fourchette.",
+    "Versez la préparation sur la pâte et \"plantez\" les tomates-cerise dans cette préparation.",
+    "Soupoudrez de thym.",
+    "Enfournez pendant 30 min.",
+    "A la sortie du four, laissez reposer au moins 15 min pour que la tarte \"prenne\" et ne soit pas liquide lorsque vous la découperez."
+  ],
+  "tags": [
+    "entrées",
+    "tartes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:58Z"
+}

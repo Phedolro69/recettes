@@ -1,0 +1,71 @@
+{
+  "id": "puree-d-aubergines-et-tomates",
+  "title": "Purée d'aubergines et tomates",
+  "url": "https://www.cuisineaz.com/recettes/puree-d-aubergines-et-tomates-8859.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 15,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/565x565/2013/12/20/i14805-puree-d-aubergines-et-tomates.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 900,
+      "unit": "g",
+      "name": "aubergine"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "basilic"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Epluchez et égrainez les aubergines, coupez-les en petits dés et arrosez-les de la moitié du jus de citron. Laissez-les reposer 20 min environ",
+    "Plongez les tomates dans de l’eau bouillante salée quelques secondes. Egouttez et épluchez-les, enlevez les graines et coupez-les en petits dés.",
+    "Hachez finement les gousses d’ail.",
+    "Placez ensuite les aubergines dans le panier de la cocotte, et cuisez-les à la vapeur 10 min.",
+    "Egouttez soigneusement les aubergines, mélangez-les avec les tomates, le basilic, l’huile d’olive, l’ail et le jus de citron restant.",
+    "Mixez le tout finement pour obtenir une purée et poivrez.",
+    "Placez cette purée dans des ramequins individuels, puis placez-les au réfrigérateur 20 min avant de servir.",
+    "NB : vous pouvez servir cette purée d’aubergines avec des toasts grillés, des crudités ou encore des grillades de viandes blanches ou de poissons en été."
+  ],
+  "tags": [
+    "plats",
+    "légumes",
+    "purées de légumes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:23Z"
+}

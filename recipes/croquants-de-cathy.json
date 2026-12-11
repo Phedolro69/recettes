@@ -1,0 +1,62 @@
+{
+  "id": "croquants-de-cathy",
+  "title": "Croquants de Cathy",
+  "url": "https://www.cuisineaz.com/recettes/croquants-de-cathy-8854.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/667x667/2022/09/09/i187681-croquants-amandes.jpeg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf entier"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "zeste citron"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c fleur d'oranger"
+    },
+    {
+      "qty": 125,
+      "unit": "",
+      "name": "morceau amande"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.8 (240°C).",
+    "Mélangez d'abord la farine et le sucre.",
+    "Ajoutez le zeste de citron, la fleur d'oranger, les oeufs et terminez par les amandes.",
+    "Réalisez des boudins un peu aplatis et faites-les cuire au four 15 min.",
+    "Sortez-les du four et coupez-les en tranches d'environ 1 cm d'épaisseur puis remettez-les à cuire environ 10 min."
+  ],
+  "tags": [
+    "croquants de cathy",
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:25Z"
+}

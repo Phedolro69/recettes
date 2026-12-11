@@ -1,0 +1,77 @@
+{
+  "id": "terrine-de-ricotta-au-jambon-de-parme",
+  "title": "Terrine de ricotta au jambon de parme",
+  "url": "https://www.cuisineaz.com/recettes/terrine-de-ricotta-au-jambon-de-parme-8491.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "tranche jambon de parme"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "ricotta"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche liquide 30% de matière grasse"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "feuille de gélatine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tranche ananas"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "branche estragon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noix de muscade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites tremper la feuille de gélatine 15 min dans un verre d'eau froide, égouttez-la puis mettez-la dans une petite casserole sur feu doux avec la créme. Portez à ébullition en mélangeant jusqu'à ce que la gélatine soit complétement fondu. Hachez grossiérement les feuilles d'estragon et mettez-les dans un saladier avec la ricotta.",
+    "Coupez en petits cubes les deux tranches d'ananas, débarrassez-vous du coeur central dur et ajoutez-les à la ricotta avec le jus de citron et la créme tiéde. Salez et poivrez, ajoutez un peu de noix de muscade. Tapissez une terrine rectangulaire d'un film étirable en le faisant dépasser largement.",
+    "Tapissez ensuite la terrine avec les tranches de jambon en les faisant dépasser suffisamment pour qu'elles recouvrent par la suite le sommet de la terrine. Versez le mélange ricotta et ananas et tassez bien. Recouvrez avec les tranches de jambon qui dépassent, puis avec le film plastique. Placez une planchette et un poids sur la terrine et laissez reposer au frigo au moins 6 heures.",
+    "Au moment de servir, démoulez la terrine en tirant le film plastique et décorez d'estragon frais."
+  ],
+  "tags": [
+    "entrées",
+    "entrées froides",
+    "terrines",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:48Z"
+}

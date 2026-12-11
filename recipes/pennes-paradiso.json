@@ -1,0 +1,92 @@
+{
+  "id": "pennes-paradiso",
+  "title": "Pennes paradiso",
+  "url": "https://www.cuisineaz.com/recettes/pennes-paradiso-8781.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "pennes"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "lardons fumés"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron vert"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron rouge"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "crème"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "ketchup"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "c basilic"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez tous les ingrédients en cubes ou lamelles et faites-les revenir dans un wok avec un filet d'huile d'olive ou un peu de beurre (n'en mettez pas trop car les lardons rendent déjà du gras), puis réservez au chaud.",
+    "Faites cuire les pennes et préparez une sauce moitié créme et moitié ketchup (on peut aussi utiliser de la sauce tomates, si on préfére).",
+    "Disposez les pennes puis la préparation et versez la sauce dessus, c'est délicieux."
+  ],
+  "tags": [
+    "pennes paradiso",
+    "plats",
+    "pâtes",
+    "recette pennes paradiso",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:00Z"
+}

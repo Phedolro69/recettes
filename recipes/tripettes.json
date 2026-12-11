@@ -1,0 +1,86 @@
+{
+  "id": "tripettes",
+  "title": "Tripettes",
+  "url": "https://www.cuisineaz.com/recettes/tripettes-1445.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 360,
+  "totalTime": 375,
+  "servings": 5,
+  "image": "https://img.cuisineaz.com/1023x1023/2024/12/30/i203450-tripettes.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "kg",
+      "name": "blé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c pied de porc"
+    },
+    {
+      "qty": 750,
+      "unit": "g",
+      "name": "oignon"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "concentré de tomates"
+    },
+    {
+      "qty": 3,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet persil"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "clou de girofle"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Blanchissez le gras-double à l'eau bouillante pendant 10 min.",
+    "Coupez-le en laniéres de 2 sur 6 cm environ et faites-le revenir dans quelques cuillerées d'huile d'olive.",
+    "Épluchez et coupez les oignons et l'ail. Ajoutez-les au gras-double et faites-les dorer.",
+    "Ajoutez le concentré de tomates, le persil, le laurier, les clous de girofle, poivrez puis ajoutez le pied de porc, salez légérement, mélangez bien. Couvrez largement d'eau.",
+    "Laissez mijoter 6 heures à feu doux en surveillant la cuisson.",
+    "Servez avec des pommes-vapeur."
+  ],
+  "tags": [
+    "tripettes",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recette tripettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:59Z"
+}

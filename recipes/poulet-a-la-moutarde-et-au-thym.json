@@ -1,0 +1,70 @@
+{
+  "id": "poulet-a-la-moutarde-et-au-thym",
+  "title": "Poulet à la moutarde et au thym",
+  "url": "https://www.cuisineaz.com/recettes/poulet-a-la-moutarde-et-au-thym-8510.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poulet entier"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "c. à soupe moutarde"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "noix beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pincée thym"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "cube bouillon de volaille"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "verre verre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Mélangez dans un grand bol le beurre, la moutarde, le sel (prendre en compte que le cube est généralement salé), le poivre et le thym.",
+    "Ecrasez le cube de bouillon et ajoutez-le.",
+    "Enduisez le poulet avec ce mélange et mettez-le dans un sachet spécial four.",
+    "Fermez bien le sachet et piquez-le avec un couteau avant de le mettre dans un plat allant au four en ajoutant l'eau.",
+    "Laissez cuire jusqu'à ce que le poulet prenne une belle couleur.",
+    "Servez chaud avec des pommes de terres sautées."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:41Z"
+}

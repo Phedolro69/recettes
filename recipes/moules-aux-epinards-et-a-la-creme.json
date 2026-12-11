@@ -1,0 +1,89 @@
+{
+  "id": "moules-aux-epinards-et-a-la-creme",
+  "title": "Moules aux épinards et à la crème",
+  "url": "https://www.cuisineaz.com/recettes/moules-aux-epinards-et-a-la-creme-777.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 15,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "kg",
+      "name": "épinard"
+    },
+    {
+      "qty": 2,
+      "unit": "kg",
+      "name": "moule"
+    },
+    {
+      "qty": 1,
+      "unit": "dl",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c vinaigre blanc"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "c. à café maïzena"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "brin thym"
+    },
+    {
+      "qty": 1,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 25,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Epluchez et hachez l'ail et l'échalote.",
+    "Dans une grande marmite, déposez les épinards lavés sans les égoutter, faites-les fondre à feu vif pendant 5 à 6 min et égouttez-les. Couvrez la marmite et mettez de côté.",
+    "Dans un faitout, déposez les moules rincées puis ajoutez le vin, l'échalote et l'ail, le thym et le laurier. Faites bouillir le tout jusqu'à ce que les moules soient ouvertes, retirez-les alors aussitôt. Otez-les des coquilles puis conservez-les au chaud.",
+    "Passez le jus des moules et faites-le réduire de moitié.",
+    "Mélangez la créme à la maïzena puis versez le mélange dans le jus des moules. Portez le tout à ébullition puis une fois votre sauce veloutée, ajoutez le poivre et le beurre en fouettant.",
+    "Dans les assiettes chaudes, disposez les épinards et déposez les moules au milieu puis nappez de sauce et servez aussitôt."
+  ],
+  "tags": [
+    "plats",
+    "fruits de mer",
+    "moules",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:26Z"
+}

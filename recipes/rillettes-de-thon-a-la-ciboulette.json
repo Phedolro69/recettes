@@ -1,0 +1,54 @@
+{
+  "id": "rillettes-de-thon-a-la-ciboulette",
+  "title": "Rillettes de thon à la ciboulette",
+  "url": "https://www.cuisineaz.com/recettes/rillettes-de-thon-a-la-ciboulette-8463.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": 5,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/667x667/2016/05/18/i78110-rillettes-thon.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte thon"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "ciboulette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Écrasez à la fourchette le thon, la créme fraîche, la ciboulette. Salez et poivrez. Ajoutez un filet d’huile d’olive. Conservez au frais jusqu'à la consommation."
+  ],
+  "tags": [
+    "entrées",
+    "entrées froides",
+    "terrines",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.4,
+    "count": 16
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:59Z"
+}

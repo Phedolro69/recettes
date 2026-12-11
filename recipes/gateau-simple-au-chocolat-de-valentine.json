@@ -1,0 +1,72 @@
+{
+  "id": "gateau-simple-au-chocolat-de-valentine",
+  "title": "Gâteau simple au chocolat de Valentine",
+  "url": "https://www.cuisineaz.com/recettes/gateau-simple-au-chocolat-de-valentine-8651.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat pâtissier"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "paquet levure"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Préchaffez le four th.6 (180°C).",
+    "Cassez le chocolat en morceaux.",
+    "Faites fondre le chocolat et le beurre.",
+    "Séparez les blancs des jaunes d'oeufs.",
+    "Mélangez les jaunes et le sucre. Ajoutez-les au mélange de chocolat et de beurre.",
+    "Mélangez jusqu'à ce que le ce soit lisse.",
+    "Ajoutez ensuite la farine et la levure et mélangez.",
+    "Montez les blancs en neige avec le sel, puis incorporez délicatement au mélange.",
+    "Mettez la pâte dans un moule beurré et faites cuire environ 30 min."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "gateaux au chocolat",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:50Z"
+}

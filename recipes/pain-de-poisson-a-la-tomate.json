@@ -1,0 +1,59 @@
+{
+  "id": "pain-de-poisson-a-la-tomate",
+  "title": "Pain de poisson à la tomate",
+  "url": "https://www.cuisineaz.com/recettes/pain-de-poisson-a-la-tomate-8956.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2018/03/19/i138547-pain-de-poisson-a-la-tomate.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "filets saumon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte concentré de tomates"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Laissez égoutter le saumon dans une passoire",
+    "Beurrez un moule à cake, émiettez le saumon dans le moule.",
+    "Dans un saladier, battez les oeufs, salez, poivrez et ajoutez 10 cl de créme fraîche.",
+    "Mélangez le reste de la créme fraîche avec le concentré de tomates, mettez le mélange dans le saladier, battez le tout et ajoutez la préparation dans le moule à cake.",
+    "PiqueZ le fond avec une fourchette.",
+    "Enfournez pendant 20 à 30 min (bain marie)."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:35Z"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "boeuf-a-la-russe-de-veronique",
+  "title": "Boeuf à la russe de Véronique",
+  "url": "https://www.cuisineaz.com/recettes/boeuf-a-la-russe-de-veronique-8552.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 800,
+      "unit": "",
+      "name": "tranche faux filet"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 0.25,
+      "unit": "l",
+      "name": "bouillon de volaille"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "moutarde"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "concentré de tomates"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "paprika"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites un roux avec le beurre et la farine, mouillez avec le bouillon, faites cuire 10 min en remuant.",
+    "Ajoutez la moutarde forte, le concentré de tomates, salez et poivrez.",
+    "Hâchez les oignons et joignez-les au beurre revenu, à part.",
+    "Coupez le faux filet en fines tranches, faites-les sauter vivement au beurre à la poêle.",
+    "Mélangez la créme au paprika doux et liez à la sauce. Nappez la viande.",
+    "Servez avec des pommes de terre persillées."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande rouge",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:25Z"
+}

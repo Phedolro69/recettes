@@ -1,0 +1,65 @@
+{
+  "id": "pichade-de-celine",
+  "title": "Pichade de Céline",
+  "url": "https://www.cuisineaz.com/recettes/pichade-de-celine-8726.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 30,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon doux"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fromage râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four à th.6 (180°C).",
+    "Pelez les courgettes et rapez-les dans un saladier.",
+    "Salez et laissez dégorger environ 20 min.",
+    "Retirez l'eau des courgettes.",
+    "Emincez les oignons et mélangez-les aux courgettes rapées, poivrez à votre goût.",
+    "Etendez la préparation sur une la pâte feuilletée, ajoutez un filet d'huile d'olive dessus et parsemez de fromage rapé.",
+    "Enfournez pendant 30 min."
+  ],
+  "tags": [
+    "pichade de céline",
+    "plats",
+    "gratin de légumes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:20Z"
+}

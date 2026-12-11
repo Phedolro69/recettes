@@ -1,0 +1,57 @@
+{
+  "id": "rougail-de-tomates-piquantes",
+  "title": "Rougail de tomates piquantes",
+  "url": "https://www.cuisineaz.com/recettes/rougail-de-tomates-piquantes-8606.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": 1,
+  "totalTime": 6,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i17678-rougail-de-tomates-piquantes.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citron vert"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "piment"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "huile d'olive"
+    }
+  ],
+  "steps": [
+    "Lavez les tomates. Retirez les pédoncules et plongez-les 1 min dans l’eau bouillante.",
+    "Quand la peau se défait, égouttez et rafraîchissez les tomates. Pelez et épépinez-les. Mettez la chair dans le bol d’un mixeur.",
+    "Pelez et hachez l’oignon. Lavez et épépinez les piments. Pressez le citron.",
+    "Mettez l’oignon, le piment, le jus de citron et l’huile d’olive dans un mixeur. Faites tourner jusqu’à obtention d’une purée fine. Salez et poivrez. Versez dans un bocal et réservez au frais.",
+    "Servez en accompagnement d’une viande ou d’un poisson."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "plats mijotés",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:05Z"
+}

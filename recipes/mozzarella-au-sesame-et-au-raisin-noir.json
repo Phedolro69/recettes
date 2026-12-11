@@ -1,0 +1,51 @@
+{
+  "id": "mozzarella-au-sesame-et-au-raisin-noir",
+  "title": "Mozzarella au sésame et au raisin noir",
+  "url": "https://www.cuisineaz.com/recettes/mozzarella-au-sesame-et-au-raisin-noir-9178.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i23043-photo-de-mozarella-au-raisin.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 15,
+      "unit": "",
+      "name": "mozzarella"
+    },
+    {
+      "qty": 30,
+      "unit": "",
+      "name": "grain raisin noir"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "graines de sésame"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l sel, poivre blanc"
+    }
+  ],
+  "steps": [
+    "Lavez et séchez les grains de raisin.",
+    "Coupez les mozzarellas en deux (ou en dés si c'est une boule entiére) et disposez-les dans un plat.",
+    "Salez-les et poivrez-les légérement.Parsemez de graines de sésames.",
+    "Piquez chaque grain de raisin sur un petit pic en bois puis enfoncez-les dans les mozzarellas.",
+    "Servez aussitôt, ou réservez au frais sous film alimentaire."
+  ],
+  "tags": [
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.2,
+    "count": 32
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:34Z"
+}

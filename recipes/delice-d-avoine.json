@@ -1,0 +1,58 @@
+{
+  "id": "delice-d-avoine",
+  "title": "Délice d'avoine",
+  "url": "https://www.cuisineaz.com/recettes/delice-d-avoine-8631.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "paquet avoine"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "lardons fumés"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "morceau oignon émincé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "cube bouillon de bœuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Faites revenir dans une sauteuse les lardons et l'oignon.",
+    "Versez les pâtes (crues), faites revenir l'ensemble pour que les pâtes dorent un peu.",
+    "Mettez le cube de bouillon de boeuf et recouvrez d'eau.",
+    "Laissez mijoter en remuant de temps en temps, jusqu'à l'évaporation compléte de l'eau.",
+    "C'est prêt !"
+  ],
+  "tags": [
+    "délice d'avoine",
+    "desserts",
+    "recette délice d'avoine",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:56Z"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "pane-de-chevre",
+  "title": "Pané de chèvre",
+  "url": "https://www.cuisineaz.com/recettes/pane-de-chevre-8464.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 1,
+  "cookTime": 2,
+  "totalTime": 3,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "chèvre frais"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "chapelure"
+    }
+  ],
+  "steps": [
+    "Recouvez les chévres de chapelure.",
+    "Faites-les cuire environ 2 min à la poêle.",
+    "Servez chaud."
+  ],
+  "tags": [
+    "pané de chèvre",
+    "plats",
+    "recette pané de chèvre",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:59Z"
+}

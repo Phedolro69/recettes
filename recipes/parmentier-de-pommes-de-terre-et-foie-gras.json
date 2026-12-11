@@ -1,0 +1,58 @@
+{
+  "id": "parmentier-de-pommes-de-terre-et-foie-gras",
+  "title": "Parmentier de pommes de terre et foie gras",
+  "url": "https://www.cuisineaz.com/recettes/parmentier-de-pommes-de-terre-et-foie-gras-8903.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i3336-photo-de-parmentier-de-foie-gras.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "foie gras"
+    },
+    {
+      "qty": 7,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "truffe noire"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre du moulin"
+    }
+  ],
+  "steps": [
+    "Détaillez une moitié de la truffe en fines lamelles puis l’autre moitié en fin hachis.",
+    "Pelez les pommes de terre et placez-les dans une grande casserole d’eau froide salée.",
+    "Portez à ébullition puis laissez cuire 10 min. Vérifiez la cuisson avec la pointe d’un couteau.",
+    "Egouttez et écrasez à la fourchette tout en y incorporant l’huile d’olive et la truffe hachée. Salez et poivrez.",
+    "A l’aide d’un cercle, répartissez cette purée dans 4 assiettes.",
+    "Faites chauffer une poêle puis faites cuire les escalopes de foie gras 2 min de chaque côté. Salez, poivrez et placez sur les cercles de pommes de terre. Décorez avec les lamelles de truffe et servez bien chaud."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "hachis",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 96
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:02Z"
+}

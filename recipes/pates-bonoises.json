@@ -1,0 +1,98 @@
+{
+  "id": "pates-bonoises",
+  "title": "Pâtes bônoises",
+  "url": "https://www.cuisineaz.com/recettes/pates-bonoises-9373.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 45,
+  "cookTime": 60,
+  "totalTime": 105,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "lin"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poulet"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poignée pois chiches"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "concentré de tomate"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "branche de céleri"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile végétale"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel, poivre noir"
+    }
+  ],
+  "steps": [
+    "Préparez les pâtes : mélangez la semouline avec le sel et l'eau tiéde jusqu'à l'obtention d'une pâte souple, laissez reposer 15 min. Etalez cette pâte sous forme de cercles avec une épaisseur de 3 mm.",
+    "Sur une tôle chauffée auparavent, disposez ces cercle et retournez-les de suite, n'attendez pas leur cuisson, coupez-les en forme de spaghetti avec la machine à pâte ou le couteau et coupez-les encore en dés, enduisez-les d'huile et laissez-les reposer.",
+    "Préparez la sauce : coupez le poulet en 8 morceaux, hachez l'oignon et l'ail.",
+    "Dans un couscoussier ou équivalent, mettez le beurre et l'huile végétale, ajoutez l'oignon et l'ail avec les morceaux de poulet, ensuite salez, poivrez et ajoutez le concentré de tomates avec un peu d'eau.",
+    "Laissez mijoter quelques minutes et ajoutez l'eau tiéde et la branche de céléri, laissez cuire.",
+    "Mettez le haut du couscousier, aprés echappement de la vapeur, mettez les pâtes et laissez cuire à feu moyen pendant 30 min, enlevez les pâtes et arrosez-les avec un peu de sauce de cuisson et un peu d'eau chaude, laissez les pâtes absorber la sauce ensuite refaites cette opération deux fois, ne pas oublier d'enlever les morceaux de poulet dés leur cuisson, au bout de la troisiéme cuisson des pâtes, n'arrosez pas avec la sauce mais beurrez les pâtes et laissez refroidir.",
+    "Passez la sauce de cuisson au chinois, enlevez les pois chiches, remettez la sauce à feu doux et ajoutez les pâtes en remuant jusqu'à l'absorption de la sauce, ensuite ajoutez 25 g de beurre.",
+    "Servez les pâtes chaudes dans une assiette creuse, mettez les morceaux de viande en cercle et au milieu, les pois chiches."
+  ],
+  "tags": [
+    "pâtes bônoises",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recette pâtes bônoises"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:31Z"
+}

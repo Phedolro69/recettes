@@ -1,0 +1,75 @@
+{
+  "id": "beignets-de-carnaval-a-la-canelle",
+  "title": "Beignets de carnaval à la canelle",
+  "url": "https://www.cuisineaz.com/recettes/beignets-de-carnaval-a-la-canelle-8343.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 30,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/667x667/2017/02/24/i121459-beignets.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "morceau sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bol farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bol eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "bâton de cannelle"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "zeste citron vert"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l huile de friture"
+    }
+  ],
+  "steps": [
+    "Lavez et séchez le citron vert, puis râpez-en le zeste. Choisissez idéalement un citron vert bio (ou au moins non traité après récolte) car la peau des agrumes issus de l'agriculture conventionnelle contiennent souvent beaucoup de produits chimiques néfastes pour la santé.",
+    "Dans une casserole, faites bouillir l'eau avec la cannelle (en bâtons) et le zeste de citron vert afin que l'eau s'imprègne de leur arôme. Filtrez ensuite cette eau parfumée.",
+    "Puis ajoutez le sucre et le beurre coupé en morceaux, et en dernier la farine (tamisée si possible afin d'éviter la création de grumeaux).",
+    "Remuez l'ensemble sur feux doux avec une cuillère en bois jusqu'à la formation d'une boule.",
+    "Arrêtez alors le feu et ajoutez les oeufs un à un tout en mélangeant, jusqu'à l'obtention d'une pâte fluide.",
+    "Faites chauffer de l'huile de friture dans une friteuse ou, à défaut, dans une casserole.",
+    "A l'aide de 2 petites cuillères, formez des petites boules de pâte. Déposez-les dans la friture. Les beignets doivent être légers et se retourner tout seul dans le bain de friture.",
+    "Dès que les beignets sont dorés, égouttez-les, déposez-les sur du papier absorbant pour ôter l'excès d'huile et servez-les saupoudrés de cannelle moulue et de sucre glace."
+  ],
+  "tags": [
+    "desserts",
+    "beignets",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:42Z"
+}

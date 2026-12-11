@@ -1,0 +1,52 @@
+{
+  "id": "oeufs-durs-a-la-tomate-d-ines",
+  "title": "Oeufs durs à la tomate d'Inès",
+  "url": "https://www.cuisineaz.com/recettes/oeufs-durs-a-la-tomate-d-ines-8971.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf dur"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tube mayonnaise"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "brin de ciboulette"
+    }
+  ],
+  "steps": [
+    "Coupez la base de l'oeuf dur.",
+    "Coupez la tomates en deux, évidez-la et placez l'une des deux moitiés sur le haut de l'oeuf.",
+    "Décorez le dessus de la tomate de petits points de mayonnaise.",
+    "Faites de même avec les autres oeufs en répartissant bien les moitiés de tomates."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "oeufs",
+    "recettes"
+  ],
+  "rating": {
+    "value": 3.9,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:30Z"
+}

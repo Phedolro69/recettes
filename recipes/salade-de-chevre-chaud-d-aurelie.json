@@ -1,0 +1,83 @@
+{
+  "id": "salade-de-chevre-chaud-d-aurelie",
+  "title": "Salade de chèvre chaud d'Aurélie",
+  "url": "https://www.cuisineaz.com/recettes/salade-de-chevre-chaud-d-aurelie-8540.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 5,
+  "totalTime": 20,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i70717-salade-chevre-chaud.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "salade verte"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "toasts"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bûche de chèvre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "miel"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte maïs"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "betterave"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "lardons"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four Th.6 (180°C).",
+    "Préparez les toasts :",
+    "Coupez la pomme en petits morceaux et la bûche de chèvre en rondelles.",
+    "Tartinez-les de miel. Disposez ensuite des morceaux de pommes. Ajoutez une rondelle de fromage de chèvre sur chaque toast. Ajoutez encore des morceaux de pommes et terminez par un peu de miel.",
+    "Enfournez 5 minutes.",
+    "Préparez la salade :",
+    "Coupez les tomates en rondelles et la betterave en dés.",
+    "Préparez la salade directement dans les assiettes. Mélangez la salade, les tomates, les lardons, les dés de betterave et le maïs.",
+    "Assaisonnez.",
+    "Retirez le chèvre chaud du four et disposez-le sur la salade préparée.",
+    "Il ne vous reste plus qu'à déguster !"
+  ],
+  "tags": [
+    "plats",
+    "salades",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:29Z"
+}

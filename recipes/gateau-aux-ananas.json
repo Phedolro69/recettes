@@ -1,0 +1,77 @@
+{
+  "id": "gateau-aux-ananas",
+  "title": "Gâteau aux ananas",
+  "url": "https://www.cuisineaz.com/recettes/gateau-aux-ananas-1451.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i20256-photo-de-gateau-aux-ananas.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 0.35,
+      "unit": "g",
+      "name": "ananas au sirop"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "amandes en poudre"
+    },
+    {
+      "qty": 150,
+      "unit": "",
+      "name": "farine"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "sucre roux"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 110,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "rhum"
+    }
+  ],
+  "steps": [
+    "Mettez dans une jatte le beurre en petits morceaux, le sucre blond et le rhum.",
+    "Fouettez au fouet électrique tout en ajoutant les oeufs entiers, 1 à 1.",
+    "Mélangez ensemble les cubes d'ananas, la poudre d'amandes et la farine.",
+    "Ajoutez délicatement au premier mélange avec une spatule en bois.",
+    "Préchauffez le four th.4/5 (140°C).",
+    "Beurrez un moule à génoise, versez-y la préparation.",
+    "Enfournez pendant 30 min.",
+    "Démoulez en sortant du four et saupoudrez la surface de sucre glace.",
+    "Ce gâteau peut se consommer tiéde ou froid."
+  ],
+  "tags": [
+    "gâteau aux ananas",
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:57Z"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "la-terrine-de-milo",
+  "title": "La terrine de Milo",
+  "url": "https://www.cuisineaz.com/recettes/la-terrine-de-milo-9007.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 90,
+  "totalTime": 120,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "foie de volaille"
+    },
+    {
+      "qty": 500,
+      "unit": "",
+      "name": "tranche barde fine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre calvados"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "branche thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques feuilles laurier"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.7 (210°C).",
+    "Hachez le foie, la barde, l'oignon et l'ail avec un hachoir à viande grosse grille, ou alors grossiérement avec un mixer.",
+    "Ajoutez les oeufs, l'assaisonnement, l'alcool et mélangez le tout.",
+    "Tapissez les cotés et le fond de la (ou des) terrine(s) avec la barde fine.",
+    "Remplissez du mélange et décorez avec la branche de thym et le laurier.",
+    "Jointez le couvercle avec de la farine et de l'eau.",
+    "Enfournez pendant 1 h 30 au bain-marie.",
+    "Mettez au réfrigérateur pendant 24 heures.",
+    "Bon appétit !"
+  ],
+  "tags": [
+    "la terrine de milo",
+    "entrées",
+    "entrées froides",
+    "terrines",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:19Z"
+}

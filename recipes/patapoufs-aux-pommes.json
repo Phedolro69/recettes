@@ -1,0 +1,69 @@
+{
+  "id": "patapoufs-aux-pommes",
+  "title": "Patapoufs aux pommes",
+  "url": "https://www.cuisineaz.com/recettes/patapoufs-aux-pommes-8599.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 40,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i10229-photo-de-bourdelots-aux-pommes.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "pomme reinette"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "poudre d'amandes"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "chapelure"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "cannelle en poudre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Rapez les pommes.",
+    "Laissez ramollir le beurre à température ambiante puis travaillez-le dans une terrine.",
+    "Ajoutez 80 g de sucre, la poudre d'amandes, la chapelure et la farine. Mélangez.",
+    "Pelez et épépinez les pommes et râpez-les, puis mélangez-les avec le reste du sucre et la cannelle dans un saladier.",
+    "Beurrez les 6 ramequins, versez-y 1 c. à soupe de la préparation puis étalez une couche de pommes rapées et recouvrez avec le reste de la pâte (1 c. à soupe dans chaque ramequin).",
+    "Enfournez à mi-hauteur pendant 30 min, et servez accompagné de créme fraîche."
+  ],
+  "tags": [
+    "patapoufs aux pommes",
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:08Z"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "aligot-de-marc",
+  "title": "Aligot de Marc",
+  "url": "https://www.cuisineaz.com/recettes/aligot-de-marc-5864.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 40,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "tomme"
+    },
+    {
+      "qty": 90,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "crème fraîche à 20%"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites cuire les pommes de terre non pelées pendant 30 min. Coupez la tomme en fines lamelles.",
+    "Une fois les pommes de terre cuites, épluchez-les et préparez-les en purée.",
+    "Incorporez le beurre, l'ail et le fromage. Salez et poivrez.",
+    "Mettez la purée à feu doux et battez l'ensemble de façon à obtenir une pâte lisse.",
+    "Servez chaud."
+  ],
+  "tags": [
+    "aligot de marc",
+    "plats",
+    "légumes",
+    "purées de légumes",
+    "recette aligot de marc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:04Z"
+}

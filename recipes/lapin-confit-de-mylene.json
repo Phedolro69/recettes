@@ -1,0 +1,70 @@
+{
+  "id": "lapin-confit-de-mylene",
+  "title": "Lapin confit de Mylène",
+  "url": "https://www.cuisineaz.com/recettes/lapin-confit-de-mylene-8753.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 180,
+  "totalTime": 195,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "lapin"
+    },
+    {
+      "qty": 75,
+      "unit": "",
+      "name": "c vin blanc"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "brin romarin"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "vinaigre balsamique"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "huile d'olive"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.5-6 (160°C).",
+    "Découpez le lapin en morceaux.",
+    "Passez à la moulinette l'ail et le romarin, enduisez le lapin et mettez-le dans un plat bien serré.",
+    "Rajoutez le vin blanc, le vinaigre et l'huile d'olive puis en cours de cuisson, ajoutez les échalotes.",
+    "Enfournez et laissez cuire environ 3 heures."
+  ],
+  "tags": [
+    "lapin confit de mylène",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "canard",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:14Z"
+}

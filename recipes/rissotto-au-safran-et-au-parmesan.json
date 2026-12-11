@@ -1,0 +1,69 @@
+{
+  "id": "rissotto-au-safran-et-au-parmesan",
+  "title": "Rissotto au safran et au parmesan",
+  "url": "https://www.cuisineaz.com/recettes/rissotto-au-safran-et-au-parmesan-8862.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2023/04/14/i192874-risotto-au-safran-et-parmesan.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "riz rond"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "bouillon de volaille"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "brin safran"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "parmesan"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Hachez finement l'oignon. Faites-le revenir dans une casserole avec l'huile.",
+    "Ajoutez le riz et faites-le revenir jusqu'à ce qu'il soit translucide.",
+    "Ajoutez le safran et le bouillon. Laissez cuire à feu moyen. Ajoutez un peu plus d'eau si le riz n' est pas assez cuit. Il faut garder un peu d'eau pour faire la sauce. Quand le riz est cuit, ajoutez le parmesan puis rectifiez l'assaisonnement et remuez. Servez aussitot."
+  ],
+  "tags": [
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:22Z"
+}

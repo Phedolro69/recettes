@@ -1,0 +1,58 @@
+{
+  "id": "gateau-crepe-d-aurelie",
+  "title": "Gâteau crêpe d'Aurélie",
+  "url": "https://www.cuisineaz.com/recettes/gateau-crepe-d-aurelie-8790.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": 35,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/467x467/2017/06/24/i130392-.jpeg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "verre sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre lait"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre farine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sucre vanillé"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Dans un saladier, versez la farine, le sucre, les oeufs, le lait et le sucre vanillé.",
+    "Battez bien le tout pour faire une pâte bien fluide.",
+    "Beurrez un moule à tarte et versez-y la pâte avec quelques noisettes de beurre.",
+    "Enfournez pendant 25 min."
+  ],
+  "tags": [
+    "gâteau crêpe d'aurélie",
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:57Z"
+}

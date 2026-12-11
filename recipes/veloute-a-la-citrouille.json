@@ -1,0 +1,59 @@
+{
+  "id": "veloute-a-la-citrouille",
+  "title": "Velouté à la citrouille",
+  "url": "https://www.cuisineaz.com/recettes/veloute-a-la-citrouille-8787.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 40,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "citrouille"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "graisse de canard"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites fondre la matiére grasse et faites revenir les oignons coupés en lamelles jusqu'à ce qu'ils deviennent blonds.",
+    "Mettez la citrouille épluchée et coupée en morceaux, couvrez à peine d'eau.",
+    "Salez et poivrez.",
+    "Faites cuire environ 30 min.",
+    "Mixez trés finement jusqu'à l'obtention d'un velouté (ne pas mettre toute l'eau)",
+    "Ajoutez la créme fraîche et servez."
+  ],
+  "tags": [
+    "velouté à la citrouille",
+    "entrées",
+    "veloutés",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:54Z"
+}

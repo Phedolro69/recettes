@@ -1,0 +1,78 @@
+{
+  "id": "brownies-d-alicia",
+  "title": "Brownies d'Alicia",
+  "url": "https://www.cuisineaz.com/recettes/brownies-d-alicia-8529.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "noix"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "amande"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.7 (210°C).",
+    "Cassez le chocolat en morceaux.",
+    "Au bain marie, faites fondre le chocolat, le beurre et l'eau.",
+    "Dans un même temps, battez dans un saladier les oeufs et le sucre.",
+    "Dés que le chocolat est fondu, incorporez cette sauce avec le sucre et les oeufs. Tout en remuant énergiquement, incorporez-y doucement la farine.",
+    "Ecrasez les noix et les amandes puis ajoutez le tout à la pâte.",
+    "Beurrez un plat rectangulaire et versez le tout dans le plat.",
+    "Enfournez pendant 20 min.",
+    "Laissez refroidir puis coupez le gâteau en carrés."
+  ],
+  "tags": [
+    "brownies d'alicia",
+    "desserts",
+    "gâteaux",
+    "brownies",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:33Z"
+}

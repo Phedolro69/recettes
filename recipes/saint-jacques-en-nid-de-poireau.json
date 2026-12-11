@@ -1,0 +1,54 @@
+{
+  "id": "saint-jacques-en-nid-de-poireau",
+  "title": "Saint Jacques en nid de poireau",
+  "url": "https://www.cuisineaz.com/recettes/saint-jacques-en-nid-de-poireau-884.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 10,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/632x632/2023/04/22/i193155-saint-jacques-a-la-fondue-de-poireaux.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noix de saint jacques"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poireau"
+    },
+    {
+      "qty": 30,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Epluchez les poireaux et coupez les hauts de tiges.",
+    "Nettoyez bien les noix de Saint-Jacques et laissez-les s'égoutter sur du papier absorbant.",
+    "Dans un faitout, faites cuire les poireaux 8 min dans de l'eau bouillante salée. Passez-les sous l'eau froide et laissez-les s'égoutter soigneusement.",
+    "Faites revenir les noix de Saint-Jacques dans le beurre, 1 min de chaque côté, assaisonnez.",
+    "Entourez chaque noix de Saint-Jacques avec un poireau et maintenez l'ensemble avec une pique en bois.",
+    "Servez chaud."
+  ],
+  "tags": [
+    "plats",
+    "fruits de mer",
+    "saint jacques",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:34Z"
+}

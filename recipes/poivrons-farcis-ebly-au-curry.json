@@ -1,0 +1,57 @@
+{
+  "id": "poivrons-farcis-ebly-au-curry",
+  "title": "Poivrons farcis ebly au curry",
+  "url": "https://www.cuisineaz.com/recettes/poivrons-farcis-ebly-au-curry-9129.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 30,
+  "totalTime": 60,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "poivron vert"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "viande hachée"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "ebly"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "curry"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "brique coulis"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Videz les poivrons et disposez-les dans un plat allant au four, faites cuire l'ebly.",
+    "Dans une poêle avec un peu d'huile d'olive, faites cuire la viande hachée, ajoutez-y le curry et le tomato coulis puis l'ebly.",
+    "Farcissez les poivrons et enfournez-les pendant 30 min.",
+    "(Je fais précuire au préalable les poivrons)."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "légumes farcis",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:55Z"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "potage-a-la-banane",
+  "title": "Potage à la banane",
+  "url": "https://www.cuisineaz.com/recettes/potage-a-la-banane-9153.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "banane"
+    },
+    {
+      "qty": 800,
+      "unit": "g",
+      "name": "tomate pelée"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "eau"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "curry"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "cubes de bouillon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu crème fraîche"
+    }
+  ],
+  "steps": [
+    "Faites fondre le beurre, ajoutez la farine puis l'eau.",
+    "Coupez les bananes en morceaux.",
+    "Ajoutez-les, ainsi que les tomates, les cubes de bouillon et le curry.",
+    "Laissez cuire 20 min, passez le potage et terminez l'assaisonnement (sel, poivre).",
+    "Avant de servir, ajoutez un peu de créme."
+  ],
+  "tags": [
+    "potage à la banane",
+    "entrées",
+    "soupes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:46Z"
+}

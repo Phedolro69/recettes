@@ -1,0 +1,106 @@
+{
+  "id": "borchtch-de-dominique",
+  "title": "Borchtch de Dominique",
+  "url": "https://www.cuisineaz.com/recettes/borchtch-de-dominique-8557.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 300,
+  "totalTime": 330,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "bœuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "betterave crue"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "chou"
+    },
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "carotte"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "purée de tomate"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "laurier"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet persil"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Placez la viande et l'os à moelle dans une marmite.",
+    "Couvrez d'eau puis portez à ébullition trés doucement. Salez.",
+    "Laissez bouillir 10 à 15 min en écumant soigneusement.",
+    "Pelez, lavez et émincez les betteraves. Versez-les dans la marmite.",
+    "Au bout d'une heure, rajoutez les carottes, le chou, les oignons, les échalotes, l'ail et les aromates.",
+    "Prolongez la cuisson 1h 30 puis ajoutez les pommes de terre et la purée de tomates.",
+    "Laissez cuire à feu doux pendant 2 heures environ."
+  ],
+  "tags": [
+    "borchtch de dominique",
+    "plats",
+    "viandes",
+    "viande rouge",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:24Z"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vin-de-coquelicots",
+  "title": "Vin de coquelicots",
+  "url": "https://www.cuisineaz.com/recettes/vin-de-coquelicots-3452.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": null,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2018/03/19/i137371-vin-de-coquelicots.jpeg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "coque"
+    },
+    {
+      "qty": 500,
+      "unit": "",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "eau bouillante"
+    }
+  ],
+  "steps": [
+    "Mettez les fleurs dans une terrine, couvrez avec l'eau bouillante et laissez macérer 24 heures, puis faites bouillir, filtrez en pressant bien pour exprimer tout le jus.",
+    "Faites fondre le sucre dans un 1/2 verre d'eau, portez à ébullition puis ajoutez l'eau des fleurs et faites mijoter jusqu'à ce que le tout pése 105° (sur le pése sirop ou soit à la perle). Laissez refroidir et mettez en bouteille.",
+    "Ce sirop se conserve d'une année sur l'autre. Delicieux étendu d'eau, il parfume une limonade et on peut en sucrer une infusion du soir."
+  ],
+  "tags": [
+    "vin de coquelicots",
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:55Z"
+}

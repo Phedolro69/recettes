@@ -1,0 +1,63 @@
+{
+  "id": "tiramisu-de-farah",
+  "title": "Tiramisu de Farah",
+  "url": "https://www.cuisineaz.com/recettes/tiramisu-de-farah-9239.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 5,
+  "image": "https://img.cuisineaz.com/1200x1200/2018/03/19/i136834-tiramisu-de-farah.jpeg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "mascarpone"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 25,
+      "unit": "",
+      "name": "boudoirs"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bol café"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cacao"
+    }
+  ],
+  "steps": [
+    "Fouettez les oeufs au fouet électrique pour bien les faire monter.",
+    "Ajoutez le sucre et continuez à fouetter. Ajoutez le mascarpone et fouettez 1 min ou 2 pour incorporer le mascarpone.",
+    "Dans un plat rectangulaire, mettez une rangée de boudoirs trempés dans du café fort. Versez la moitié de la préparation dessus. Remettez une rangée de boudoirs et versez le reste de la préparation.",
+    "Soupoudrez de cacao amer (+ un peu de café selon le goût) et laissez reposer 24 heures dans le frigo.",
+    "Bon appétit."
+  ],
+  "tags": [
+    "tiramisu de farah",
+    "desserts",
+    "tiramisu",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:03Z"
+}

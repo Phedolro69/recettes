@@ -1,0 +1,107 @@
+{
+  "id": "bigos-d-ewa",
+  "title": "Bigos d'Ewa",
+  "url": "https://www.cuisineaz.com/recettes/bigos-d-ewa-8362.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 190,
+  "totalTime": 210,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/02/02/i119588-bigos-d-ewa.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "choucroute"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "chou blanc"
+    },
+    {
+      "qty": 200,
+      "unit": "",
+      "name": "c côte"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sauté de veau"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "son"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "poitrine fumée"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "lard gras"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte concentré de tomates"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "champignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu vin rouge"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Lavez et coupez la choucroute, faites-la cuire dans un peu d'eau bouillante pendant 1 heure.",
+    "Faites bouillir à part, le chou blanc haché dans un peu d'eau bouillante salée (30 min).",
+    "Faites revenir la viande et salez-la.",
+    "Mettez la viande, les champignons et la poitrine fumée dans la choucroute, laissezr cuire 40 min.",
+    "Coupez le lard en petits morceaux et faites-le fondre, mettez la couenne dans la choucroute et la viande.",
+    "Sur le lard fondu, faites un roux avec la farine et l'oignon.",
+    "Retirez la viande, les champignons et la poitrine de la choucroute et coupez les champignons en petits morceaux.",
+    "Mélangez les 2 choux, ajoutez le roux.",
+    "Otez la peau du saucisson etcoupez-le en morceaux.",
+    "Remettez la viande et les champignons coupés dans les 2 choux, ajoutez le saucisson.",
+    "Ajoutez le concentré de tomates (quantité selon le goût).",
+    "Laissez mijoter 1 bonne heure."
+  ],
+  "tags": [
+    "bigos d'ewa",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recette bigos d'ewa"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:35Z"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "estouffade-de-boeuf",
+  "title": "Estouffade de boeuf",
+  "url": "https://www.cuisineaz.com/recettes/estouffade-de-boeuf-8769.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 90,
+  "cookTime": 180,
+  "totalTime": 270,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "gousse d'ail"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "bouillon de bœuf"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "olives noires dénoyautée"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "vin blanc"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "laurier"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "persil"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez le paleron en morceaux de 100 g environ.",
+    "Hachez finement le lard.Coupez le petit salé en lardons et émincez les oignons.",
+    "Faites un bouquet garni (thym, laurier, persil).",
+    "Blanchissez les olives. Pelez et épépinez-les puis concassez les tomates.",
+    "Dans une cocotte, faites fondre le lard. Puis faites revenir les lardons de petit salé, retirez-les et remplacez-les par les morceaux de boeuf, laissez colorer.",
+    "Ajoutez les oignons, les gousses d'ail non épluchées. Laissez prendre un peu de couleur.",
+    "Saupoudrez de farine et mouillez avec le vin et de l'eau jusqu'à recouvrir la viande.",
+    "Ajoutez le bouquet garni, assaisonnez et laissez mijoter 2 heures.",
+    "Otez le bouquet garni, dégraissez la sauce, ajoutez les tomates, les lardons et les olives dénoyautées.",
+    "Faites cuire à nouveau 1 heure.",
+    "Avant de servir, ajoutez une persillade."
+  ],
+  "tags": [
+    "estouffade de boeuf",
+    "plats",
+    "viandes",
+    "viande rouge",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:03Z"
+}

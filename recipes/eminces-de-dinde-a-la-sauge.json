@@ -1,0 +1,72 @@
+{
+  "id": "eminces-de-dinde-a-la-sauge",
+  "title": "Emincés de dinde à la sauge",
+  "url": "https://www.cuisineaz.com/recettes/eminces-de-dinde-a-la-sauge-1341.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "escalope de dinde"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "brin sauge"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "vin blanc"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Découpez les escalopes en lamelles sur toute leur longueur puis poivrez-les.",
+    "Epluchez la gousse d'ail.",
+    "Faites chauffer l'huile d'olive dans une sauteuse, ajoutez l'ail et les feuilles de sauge.",
+    "Baissez le feu au minimum et remuez doucement, pendant 2 min afin de faire prendre le parfum à l'huile.",
+    "Ajoutez les lamelles de dinde, faites-les revenir à feu moyen pendant 10 min. Salez.",
+    "Aprés avoir ôté les lamelles de dinde, versez dans la poêle, le jus de citron et le vin blanc. Faites réduire pendant 2 à 3 min en remuant constamment.",
+    "Remettez les lamelles de dinde, aprés avoir baissé le feu et mélangez bien.",
+    "Servez aussitôt en agrémentant d'un brin de sauge."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "dinde",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:01Z"
+}

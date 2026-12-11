@@ -1,0 +1,75 @@
+{
+  "id": "a-la-bonne-crepe",
+  "title": "A la bonne crêpe",
+  "url": "https://www.cuisineaz.com/recettes/a-la-bonne-crepe-8101.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 5,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 0.5,
+      "unit": "l",
+      "name": "lait"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile de tournesol"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre salé"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "sachet sucre vanillé"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "calvados"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Dans une terrine, versez la farine et le sel. Faites un puits, ajoutez-y un par un les jaunes d'oeufs et mélangez peu à peu.",
+    "Versez l'huile, le sucre vanillé et mélangez.",
+    "Puis, petit à petit, versez le lait en remuant trés délicatement.",
+    "A cet instant, ajoutez le calvados.",
+    "Laissez reposer la pâte 3 heures.",
+    "Faites chauffer la crêpiére, badigeonnez-la d'huile à l'aide d'un chiffon imbibé, versez la pâte et laissez saisir.",
+    "Retournez ou faites sauter la crêpe en y ajoutant une noix de beurre salé et régalez-vous !"
+  ],
+  "tags": [
+    "a la bonne crêpe",
+    "desserts",
+    "crepes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.0,
+    "count": 29
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:08Z"
+}

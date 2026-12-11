@@ -1,0 +1,57 @@
+{
+  "id": "avocat-en-mayonnaise-de-tourya",
+  "title": "Avocat en mayonnaise de Tourya",
+  "url": "https://www.cuisineaz.com/recettes/avocat-en-mayonnaise-de-tourya-8686.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "avocat"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Partagez l'avocat en deux, ôtez-en le noyau, pelez-le et coupez-le grossiérement.",
+    "Pelez la gousse d'ail et passez-la dans un presse-ail au-dessus du bol d'un mixer.",
+    "Ajoutez-y les morceaux d'avocat, l'huile et le jus de citron. Salez et poivrez. Faites tourner l'appareil jusqu'à obtention d'une créme lisse et mousseuse.",
+    "Versez en sauciére, vérifiez l'assaisonnement et servez."
+  ],
+  "tags": [
+    "entrées",
+    "entrées froides",
+    "crudites",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:35Z"
+}

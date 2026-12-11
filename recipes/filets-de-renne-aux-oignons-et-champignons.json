@@ -1,0 +1,90 @@
+{
+  "id": "filets-de-renne-aux-oignons-et-champignons",
+  "title": "Filets de renne aux oignons et champignons",
+  "url": "https://www.cuisineaz.com/recettes/filets-de-renne-aux-oignons-et-champignons-814.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i8362-photo-de-filet-de-renne-aux-oignons-et-champignons.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 900,
+      "unit": "",
+      "name": "filet gousse d'ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "champignon des bois"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote hachée"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche à 20%"
+    },
+    {
+      "qty": 40,
+      "unit": "cl",
+      "name": "bouillon de bœuf"
+    },
+    {
+      "qty": 50,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon rouge"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "brin persil ciselé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préparez la sauce :",
+    "Dans une casserole, faites réduire le porto à feu moyen, ajoutez le bouillon de boeuf et continuez la réduction. Ajoutez la créme, laissez cuire quelques instants, vérifiez l'assaisonnement, réservez.",
+    "Émincez les oignons et plongez-les 5 min à l'eau bouillante, réservez.",
+    "Nettoyez et émincez les champignons. Faites-les sauter à l'huile avec l'échalote hachée, ajoutez les oignons égouttés, le persil ciselé. Versez le tout dans la sauce.",
+    "Préchauffez le four th.7 (210°C).",
+    "Faites dorer le filet de renne de tous côtés dans un mélange de beurre et d'huile. Égouttez, mettez dans un plat allant au four et enfournez 10 min.",
+    "Laissez le filet reposer, couvert, 10 min avant de le découper en tranches de 1 cm.",
+    "Servez chaud avec la sauce aux champignons."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:07Z"
+}

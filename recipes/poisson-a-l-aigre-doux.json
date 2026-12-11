@@ -1,0 +1,85 @@
+{
+  "id": "poisson-a-l-aigre-doux",
+  "title": "Poisson à l'aigre-doux",
+  "url": "https://www.cuisineaz.com/recettes/poisson-a-l-aigre-doux-3543.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 10,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet poisson"
+    },
+    {
+      "qty": 5,
+      "unit": "dl",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "jus d'orange"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "estragon"
+    },
+    {
+      "qty": 2,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "zeste orange"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "poivron vert"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "ciboulette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites chauffer le beurre dans une poêle et faites-y sauter les filets de poisson, puis mettez-les de côté.",
+    "Mélangez tous les autres ingrédients, versez le mélange sur le poisson, couvrez et mettez au réfrigérateur pendant au moins 12 heures."
+  ],
+  "tags": [
+    "poisson à l'aigre doux",
+    "plats",
+    "poissons",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:37Z"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "pommes-reinettes-aux-endives-et-au-crabe",
+  "title": "Pommes reinettes aux endives et au crabe",
+  "url": "https://www.cuisineaz.com/recettes/pommes-reinettes-aux-endives-et-au-crabe-3432.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2015/10/27/i113270-endives-aux-miettes-de-crabe.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "endive"
+    },
+    {
+      "qty": 40,
+      "unit": "",
+      "name": "cerneaux de noix"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "crabe"
+    },
+    {
+      "qty": 100,
+      "unit": "",
+      "name": "branche céleri branche"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 100,
+      "unit": "",
+      "name": "noix pain aux noix"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ciboulette"
+    },
+    {
+      "qty": 1,
+      "unit": "trait",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piment d'espelette"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "moutarde"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez les pommes en biais à partir du haut. Creusez-les. Dans un saladier, mélangez les endives, le crabe, la ciboulette ciselée, la créme, l'huile, la moutarde, le piment, 16 cerneaux de noix concassées, salez, poivrez et ajoutez le pain aux noix émietté.",
+    "Remplissez les pommes avec le mélange, placez-les au centre des assiettes, entourez du celeri émincé et de cerneaux de noix."
+  ],
+  "tags": [
+    "plats",
+    "légumes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:56Z"
+}

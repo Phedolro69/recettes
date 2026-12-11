@@ -1,0 +1,79 @@
+{
+  "id": "compote-de-fruits-frais-et-secs",
+  "title": "Compote de fruits frais et secs",
+  "url": "https://www.cuisineaz.com/recettes/compote-de-fruits-frais-et-secs-1523.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 5,
+  "totalTime": 25,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poire"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "abricot sec"
+    },
+    {
+      "qty": 75,
+      "unit": "c. à soupe",
+      "name": "raisins secs"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "rhum"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "cannelle"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 60,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sucre brun en poudre"
+    }
+  ],
+  "steps": [
+    "Faites tremper les raisins secs dans un peu d'eau tiéde et le rhum.",
+    "Pelez les pommes et les poires, coupez-les en petits cubes et citronnez-les.",
+    "Coupez les abricots secs en 2. Egouttez les raisins secs, réservez le jus.",
+    "Faites fondre le beurre dans une grande poêle, ajoutez tous les fruits et faites-les revenir rapidement à feu moyen.",
+    "Ajoutez alors le sucre brun, le jus de citron, le jus au rhum, la cannelle et laissez mijoter quelques minutes.",
+    "Laissez tiédir et répartissez dans des coupes individuelles."
+  ],
+  "tags": [
+    "desserts",
+    "fruits cuisines",
+    "compotes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:14Z"
+}

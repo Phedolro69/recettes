@@ -1,0 +1,91 @@
+{
+  "id": "poulet-a-la-provencale-pimente",
+  "title": "Poulet à la provençale pimenté",
+  "url": "https://www.cuisineaz.com/recettes/poulet-a-la-provencale-pimente-8390.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 105,
+  "totalTime": 125,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "poulet"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "feuille de laurier"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "cubes de knor"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "piment de cayenne"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "vin blanc"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez le poulet en morceaux.",
+    "Mixez ensemble l'ail, l'oignon, la carotte et la tomate.",
+    "Faites dorer les morceaux de poulet puis réservez-les.",
+    "Dans le suc de la viande, faites revenir l'oignon, l'ail, la tomate et la carotte mixés.",
+    "Lorsque le tout est bien doré, ajoutez les cubes knor, le poivre, le sel, le thym, le laurier et le vin blanc.",
+    "Laissez mijoter pendant 10 min à feu moyen puis ajoutez les morceaux de poulet et laissez mijoter pendant 1 h 15 à 1 h 30 selon la qualité du poulet (ajoutez un verre d'eau si cela est nécessaire, il faut que le poulet reste ferme aprés cuisson).",
+    "En dernier lieu, ajoutez le piment de cayenne (facultatif)."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:23Z"
+}

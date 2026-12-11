@@ -1,0 +1,87 @@
+{
+  "id": "brochettes-de-poulet-marine-a-la-citronnelle",
+  "title": "Brochettes de poulet mariné à la citronnelle",
+  "url": "https://www.cuisineaz.com/recettes/brochettes-de-poulet-marine-a-la-citronnelle-8675.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 6,
+  "totalTime": 21,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2018/03/19/i137740-brochettes-de-poulet-marine-a-la-citronnelle.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "blanc de poulet"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon rouge"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "orange"
+    },
+    {
+      "qty": 16,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "orange"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "citronnelle"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "piment oiseau"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "huile d'olive"
+    }
+  ],
+  "steps": [
+    "2 heures à l'avance, coupez le poulet en cubes. Arrosez d'huile d'olive, de jus d'orange et de jus de citron. Ajoutez la citronnelle et le piment.",
+    "Mélangez et laissez mariner au frais pendant 2 heures en mélangeant plusieurs fois.",
+    "Entre temps, lavez et séchez la courgette, détaillez-la en rondelles sans la peler. Epluchez l'oignon et coupez-le en quartiers.",
+    "Piquez les ingrédients sur des brochettes en alternance et insérez la viande égouttée. Faites cuire 3 min de chaque côté."
+  ],
+  "tags": [
+    "plats",
+    "barbecue",
+    "brochettes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:40Z"
+}

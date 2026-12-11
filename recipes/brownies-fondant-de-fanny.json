@@ -1,0 +1,74 @@
+{
+  "id": "brownies-fondant-de-fanny",
+  "title": "Brownies fondant de Fanny",
+  "url": "https://www.cuisineaz.com/recettes/brownies-fondant-de-fanny-9282.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": 35,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 125,
+      "unit": "",
+      "name": "noix noix de pécan"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "chocolat"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "pralin"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "miel"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Faites caraméliser à la poêle les noix de pécan avec 30 g de sucre et le miel.",
+    "Mélangez les oeufs avec le reste de sucre et ajoutez petit à petit la farine.",
+    "Faites fondre au micro-ondes (sur décongélation) le beurre avec le chocolat et le pralin.",
+    "Ajoutez à la préparation au chocolat, les noix de pécan caramélisées, mélangez bien le tout.",
+    "Beurrez un moule et enfournez 18 min."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "gateaux au chocolat",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:41Z"
+}

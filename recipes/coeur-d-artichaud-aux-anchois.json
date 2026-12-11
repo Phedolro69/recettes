@@ -1,0 +1,39 @@
+{
+  "id": "coeur-d-artichaud-aux-anchois",
+  "title": "Coeur d'artichaud aux anchois",
+  "url": "https://www.cuisineaz.com/recettes/coeur-d-artichaud-aux-anchois-9310.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "cœur"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "filets filet d'anchois"
+    }
+  ],
+  "steps": [
+    "Coupez le coeur d'artichaud en 4 morceaux et égouttez-les.",
+    "Sur chaque morceau d'artichaud, piquez avec un cure-dent, un filet d'anchois."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:26Z"
+}

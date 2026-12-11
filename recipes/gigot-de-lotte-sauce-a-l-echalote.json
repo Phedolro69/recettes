@@ -1,0 +1,67 @@
+{
+  "id": "gigot-de-lotte-sauce-a-l-echalote",
+  "title": "Gigot de lotte sauce à l'échalote",
+  "url": "https://www.cuisineaz.com/recettes/gigot-de-lotte-sauce-a-l-echalote-966.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "lotte"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "lardons fumés"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 20,
+      "unit": "",
+      "name": "gouttes beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (190°C).",
+    "Pelez les gousses d'ail et fendez-les dans la longueur, retirez le germe.",
+    "Piquez la lotte de 10 demies gousses, assez profondément.",
+    "Posez la lotte dans le plat de cuisson beurré, salez et poivrez puis ajoutez dessus, 30 g de beurre en petits morceaux, arrosez de 3 c. à soupe d'eau et laissez cuire 30 min.",
+    "Pendant la cuisson, faites blanchir les gousses d'ail restantes pendant 10 min, égouttez et écrasez-les à la fourchette dans une assiette.",
+    "Dans une petite casserole, faites dorer les lardons dans le reste de beurre, ajoutez les échalotes et laissez-les fondre 5 min à feu doux.",
+    "Eteignez le four. Dressez le poisson sur le plat de service et remettez-le au chaud.",
+    "Versez le jus de cuisson de la lotte dans la casserole, ajoutez la purée d'ail, donnez un bouillon et versez dans la sauciére. Servez la sauce à part."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:24Z"
+}

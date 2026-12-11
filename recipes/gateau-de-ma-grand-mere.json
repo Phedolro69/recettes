@@ -1,0 +1,64 @@
+{
+  "id": "gateau-de-ma-grand-mere",
+  "title": "Gâteau de ma grand-mère",
+  "url": "https://www.cuisineaz.com/recettes/gateau-de-ma-grand-mere-8603.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 45,
+  "totalTime": 65,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1023x1023/2024/10/31/i201664-gateau-de-grand-mere.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "levure chimique"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sucre en poudre"
+    }
+  ],
+  "steps": [
+    "Pesez les 6 oeufs, mettez leur poids en farine et enlevez-en 2.",
+    "Pesez les 4 oeufs, mettez leur poids en sucre et enlevez-en 2.",
+    "Pesez les 2 oeufs et mettez leur poids en beurre.",
+    "Dans un saladier, mettez la farine, le beurre, la levure chimique et le sucre, mélangez bien.",
+    "Ajoutez-y les oeufs en entier, et remélangez jusqu'à l'obtention d'une pâte lisse et homogéne.",
+    "Prenez une cocotte (en fonte de préférence), et mettez-y une feuille d'alluminium.",
+    "Mettez la pâte dans la cocotte.",
+    "Préchauffez votre four th. 6 (180°C) pendant 10 min.",
+    "Avant d'enfourner votre gâteau, le soupoudrer de sucre. Enfournez-le pendant 45 min.",
+    "En fin de cuisson, vérifiez la cuisson à l'aide d'une pointe de couteau.",
+    "Sortez-le de la cocotte aussitôt cuit et enlevez la feuille d'alu. Elle doit se décoller facilement."
+  ],
+  "tags": [
+    "gâteau de ma grand mère",
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:07Z"
+}

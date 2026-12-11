@@ -1,0 +1,70 @@
+{
+  "id": "tarte-au-citron-meringuee-de-tourya",
+  "title": "Tarte au citron meringuée de Tourya",
+  "url": "https://www.cuisineaz.com/recettes/tarte-au-citron-meringuee-de-tourya-8742.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 35,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "pâte sablée"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "beurre"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.7 (210°C).",
+    "Etalez la pâte et placez-la dans un moule beurré. Séparez les jaunes des blancs des oeufs. Dans un saladier, mélangez les jaunes avec le sucre. Fouettez jusqu'à ce que le mélange blanchisse puis ajoutez le jus des citrons et zeste d'un citron finement râpé. Mélangez avec soin et incorporez la créme fraîche.",
+    "Versez cette préparation sur la pâte et enfournez pendant 30 min environ.",
+    "Lorsque la tarte est cuite, sortez-la du four et laissez-la refroidir.",
+    "Lorsqu'elle est pratiquement froide, battez les blancs des oeufs en neige ferme et incorporez le sucre glace à la fin.",
+    "Recouvrez la tarte de ces blancs en neige et faites dorer au four sous le gril. Surveillez bien. Dés que la tarte commence à dorer, sortez-la du four.",
+    "Servez tiéde ou froid."
+  ],
+  "tags": [
+    "desserts",
+    "tartes",
+    "tarte au citron",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:16Z"
+}

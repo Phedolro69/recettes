@@ -1,0 +1,69 @@
+{
+  "id": "tajine-aux-navets-de-najiba",
+  "title": "Tajine aux navets de Najiba",
+  "url": "https://www.cuisineaz.com/recettes/tajine-aux-navets-de-najiba-8936.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 90,
+  "totalTime": 120,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/06/22/i129642-tajine-aux-navets-de-najiba.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "jarret d'agneau"
+    },
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "navet"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon émincé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "botte coriandre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "safran"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "huile de table"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Emincez les oignons.",
+    "Mettez la viande dans une cocotte, ajoutez-y la moitié des oignons, le sel, le poivre, le curcumin et l'huile.",
+    "Faites revenir le tout, ajoutez-y la viande et ajoutez de l'eau à hauteur, fermez la cocotte et laissez cuire.",
+    "Epluchez les navets et coupez-les grossiérement.",
+    "Lavez et coupez la coriandre.",
+    "Ouvrez la cocotte : si la viande est à point, enlevez-la et mettez les navets, la coriandre et le reste d'oignons, réctifiez l'assaisonnement sur les navets, ajoutez du poivre ou du sel si nécessaire.",
+    "Si la viande n'est pas encore à point, mettez les navets dessus et le restes des ingrédients, refermez la cocotte et laissez mijoter. Ne mettez pas beaucoup d'eau car les navets n'absorbe pas l'eau."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "plats mijotés",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 88
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:48Z"
+}

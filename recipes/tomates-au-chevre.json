@@ -1,0 +1,53 @@
+{
+  "id": "tomates-au-chevre",
+  "title": "Tomates au chèvre",
+  "url": "https://www.cuisineaz.com/recettes/tomates-au-chevre-9276.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bûche de chèvre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "basilic"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.7 (210°C), pendant 10 min, puis éteignez.",
+    "Videz les tomates. Coupez la buche de chévre en 4 parts égales.",
+    "Disposez chaque morceau de chévre dans une tomate.",
+    "Arrosez d'un peu d'huile d'olive et de basilic.",
+    "Glissez au four.",
+    "Servez en entrée avec une salade verte."
+  ],
+  "tags": [
+    "tomates au chèvre",
+    "entrées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:45Z"
+}

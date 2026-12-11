@@ -1,0 +1,81 @@
+{
+  "id": "magrets-de-canard-aux-radis-confits",
+  "title": "Magrets de canard aux radis confits",
+  "url": "https://www.cuisineaz.com/recettes/magrets-de-canard-aux-radis-confits-919.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 15,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2018/03/19/i138829-magrets-aux-radis-confits.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "magret de canard"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "botte radis"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron vert"
+    },
+    {
+      "qty": 100,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "crème fraîche à 20%"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre vin blanc"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Nettoyez les radis et faites-les blanchir 1 min à l'eau bouillante salée.",
+    "Incisez la peau des magrets de quelques coups de couteau, faites chauffer l'huile et 30 g de beurre dans une grande poêle, faites dorer les magrets, côtés peau en premier, à feu assez vif, retournez-les côté chair et laissez cuire 8 min à feu plus doux.",
+    "Laissez reposer 5 min sous une feuille d'aluminium avant de couper en tranches.",
+    "Dégraissez la cuisson des magrets, ajoutez le vin blanc, laissez réduire, versez la créme, laissez épaissir, salez et poivrez.",
+    "Faites sauter les radis dans le reste de beurre, saupoudrez de sucre.",
+    "Coupez la peau du citron vert en fines languettes, plongez-les 5 min dans l'eau bouillante, réservez.",
+    "Servez les magrets accompagnés des radis, de la sauce et parsemez de zestes de citron vert."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "canard",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:26Z"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "carottes-douces",
+  "title": "Carottes douces",
+  "url": "https://www.cuisineaz.com/recettes/carottes-douces-9202.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2014/02/17/i31522-carottes-douces.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "curry"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "miel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "huile d'olive"
+    }
+  ],
+  "steps": [
+    "Pelez vos carottes, puis decoupez-les en dés.",
+    "Dans une casserole, versez l'huile puis mettez-y les carottes.",
+    "Faites-les cuire pendant 5 min en les remuant très fréquemment puis baissez le feu. Laissez cuire durant 5 min puis versez-y le curry. Mélangez et ajoutez le miel. Re-mélangez, puis laissez cuire pendant 10 min (surveillez de près la cuisson).",
+    "Servez très chaud."
+  ],
+  "tags": [
+    "carottes douces",
+    "plats",
+    "légumes",
+    "recette carottes douces",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:28Z"
+}

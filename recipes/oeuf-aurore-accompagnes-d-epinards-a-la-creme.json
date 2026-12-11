@@ -1,0 +1,71 @@
+{
+  "id": "oeuf-aurore-accompagnes-d-epinards-a-la-creme",
+  "title": "Oeuf aurore accompagnés d'épinards à la crème",
+  "url": "https://www.cuisineaz.com/recettes/oeuf-aurore-accompagnes-d-epinards-a-la-creme-9075.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 15,
+  "totalTime": 35,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "",
+      "name": "branche épinard"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 50,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche liquide 30% de matière grasse"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "ketchup"
+    }
+  ],
+  "steps": [
+    "Préparez vos oeufs durs.",
+    "Dans un faitout, faites cuire les épinards en branches avec un peu d'eau. Couvrez.",
+    "Sauce \" aurore \" :",
+    "Dans une casserole, faites fondre le beurre à feu doux. ajoutez-y la farine petit à petit jusqu'à ce que la préparation devienne mousseuse.",
+    "Faites chauffer le lait, incorporez la préparation en fouettant énergiquement.",
+    "Laisses cuire 10 min à feu doux sans laisser bouillir. Ajoutez-y du ketchup jusqu'à ce que la sauce soit légérement sucrée, puis réservez.",
+    "Une fois les épinard cuits, ajoutez-y la créme fraîche liquide, laissez cuire à feu doux.",
+    "Enfin, présentez dans une assiette les oeufs durs coupés en deux, ajoutez-y la sauce aurore dessus, puis ajoutez les épinards à la créme."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "oeufs",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:50Z"
+}

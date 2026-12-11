@@ -1,0 +1,75 @@
+{
+  "id": "haricots-rouges",
+  "title": "Haricots rouges",
+  "url": "https://www.cuisineaz.com/recettes/haricots-rouges-9092.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 120,
+  "totalTime": 150,
+  "servings": 5,
+  "image": "https://img.cuisineaz.com/538x538/2023/04/04/i192236-haricots-rouges.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "haricots rouges"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "lard maigre salé et fumé"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "échalote émincée"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée bicarbonate"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Triez et lavez les haricots rouges. Faites-les tremper la veille dans un récipient rempli d'eau.",
+    "Le lendemain, changez l'eau des haricots, mettez-les dans une cocotte, couvrez d'eau, salez et ajoutez le bicarbonate.",
+    "Portez à ébullition et laissez cuire 1 heure. Aprés ce temps, faites chauffer l'huile dans une cocotte et faites fondre les échalotes, puis ajoutez l'ail et le lard.",
+    "Augmentez le feu et faites revenir en remuant bien.",
+    "A l'aide d'une louche, ajoutez les haricots à moitié cuits avec leur jus, ajoutez le bouquet garni et le poivre. Le jus doit couvrir les haricots.",
+    "Faites mijoter à couvert pendant 1 heure. Pour épaissir la sauce, écrasez quelques haricots contre la paroi de la cocotte."
+  ],
+  "tags": [
+    "haricots rouges",
+    "plats",
+    "légumes",
+    "recette haricots rouges",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:41Z"
+}

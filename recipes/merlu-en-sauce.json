@@ -1,0 +1,81 @@
+{
+  "id": "merlu-en-sauce",
+  "title": "Merlu en sauce",
+  "url": "https://www.cuisineaz.com/recettes/merlu-en-sauce-859.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/06/22/i130301-merlu-en-sauce.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "palourde"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "moule"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "filets filet"
+    },
+    {
+      "qty": 8,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre vin blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "persil ciselé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Pressez l'ail.",
+    "Faites revenir à la cocotte, dans l'huile, l'ail et le persil.",
+    "Ajoutez la farine en la mélangeant à l'huile.",
+    "Mouillez avec le vin et mettez les palourdes, les moules et les filets de merlu.",
+    "Faites cuire 5 min de chaque côté.",
+    "Servez décoré de persil haché."
+  ],
+  "tags": [
+    "merlu en sauce",
+    "plats",
+    "poissons",
+    "merlu",
+    "recette merlu en sauce",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:04Z"
+}

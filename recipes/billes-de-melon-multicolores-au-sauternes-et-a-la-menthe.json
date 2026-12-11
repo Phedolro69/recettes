@@ -1,0 +1,71 @@
+{
+  "id": "billes-de-melon-multicolores-au-sauternes-et-a-la-menthe",
+  "title": "Billes de melon multicolores au Sauternes et à la menthe",
+  "url": "https://www.cuisineaz.com/recettes/billes-de-melon-multicolores-au-sauternes-et-a-la-menthe-8363.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 800,
+      "unit": "g",
+      "name": "melon"
+    },
+    {
+      "qty": 900,
+      "unit": "g",
+      "name": "melon galia"
+    },
+    {
+      "qty": 800,
+      "unit": "g",
+      "name": "pastèque"
+    },
+    {
+      "qty": 40,
+      "unit": "cl",
+      "name": "sauternes"
+    },
+    {
+      "qty": 10,
+      "unit": "g",
+      "name": "miel"
+    },
+    {
+      "qty": 5,
+      "unit": "g",
+      "name": "gingembre"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "botte menthe"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jus de citron"
+    }
+  ],
+  "steps": [
+    "Coupez le melon en 2. Enlevez les pépins à l'aide d'1 cuillére à pommes parisiennes, retirez un maximum de pulpe. Faites de même avec le melon galia et la pastéque.",
+    "Dans le bol du mixeur, versez le Sauternes, le miel, le gingembre épluché, les feuilles de menthe et le jus de citron. Mixez et réservez au frais pendant 1 heure.",
+    "Au moment de servir le dessert, répartissez les billes en jouant avec les couleurs. Versez la sauce et décorez de quelques feuilles de menthe."
+  ],
+  "tags": [
+    "desserts",
+    "fruits cuisines",
+    "salade de fruits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:34Z"
+}

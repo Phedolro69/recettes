@@ -1,0 +1,69 @@
+{
+  "id": "soupe-de-courgettes-facile",
+  "title": "Soupe de courgettes facile",
+  "url": "https://www.cuisineaz.com/recettes/soupe-de-courgettes-facile-8417.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 25,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "vache qui rit"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gruyère râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "croûton"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Epluchez les courgettes et coupez-les en dés pas trop gros.",
+    "Faites fondre le beurre et ajoutez-y les courgettes, faites-les blondir.",
+    "Ajoutez les vaches qui rit et laissez rissoler à feu trés doux, jusqu'à ce que les vaches qui rit soient fondues.",
+    "Ajoutez l'eau. Salez et poivrez.",
+    "Laissez cuire en cocotte minutes 15 min environ.",
+    "Moulinez jusqu'à l'obtention d'un velouté.",
+    "Servez trés chaud."
+  ],
+  "tags": [
+    "entrées",
+    "soupes aux légumes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:15Z"
+}

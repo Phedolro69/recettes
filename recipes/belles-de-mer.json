@@ -1,0 +1,106 @@
+{
+  "id": "belles-de-mer",
+  "title": "Belles de mer",
+  "url": "https://www.cuisineaz.com/recettes/belles-de-mer-8353.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 5,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 40,
+      "unit": "",
+      "name": "crevette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poignée moule"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "avocat"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote hachée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "truffe"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "botte persil"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "cube bouillon de cube spécial poisson"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vin blanc"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "vinaigrette"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "mayonnaise"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Jetez les moules, l'échalote et le vin blanc dans une casserole.",
+    "Faites cuire à feu vif, arrêtez la cuisson dés que les moules sont ouvertes.",
+    "Filtrez et reservez le jus de cuisson.",
+    "Versez le court bouillon dans une casserole. Portez à ébullition, plongez-y les crevettes 30 secondes, égouttez-les et décortiquez-les.",
+    "A l'aide d'une cuillére à pomme parisienne (petite cuillére du style cuillére à créme glacée mais mini), faites des boules dans l'avocat, la pomme et la tomate.",
+    "Arrosez de vinaigrette puis réservez.",
+    "Coupez les truffes en lamelles.",
+    "Mélangez le jus des moules avec la mayonnaise et garnissez-en les fonds d'assiettes.",
+    "Déposez les moules et les crevettes en rosace au centre.",
+    "Ajoutez les boules de légumes, parsemez de lamelles de truffes.",
+    "Si vous n'avez pas de cuillére à pommes parisiennes, faites des tranches cela fera moins d'effet mais sera aussi bon."
+  ],
+  "tags": [
+    "belles de mer",
+    "plats",
+    "fruits de mer",
+    "crevettes",
+    "recette belles de mer",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:39Z"
+}

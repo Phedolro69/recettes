@@ -1,0 +1,67 @@
+{
+  "id": "cake-aux-trois-fromages-de-christelle",
+  "title": "Cake aux trois fromages de Christelle",
+  "url": "https://www.cuisineaz.com/recettes/cake-aux-trois-fromages-de-christelle-8791.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": 55,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "gruyère râpé"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "mozzarella"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "camembert"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot crème fraîche"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Mélangez les oeufs et la farine dans un saladier. Faites un puits et ajoutez-y le reste des ingrédients tout en mélangeant.",
+    "Beurrez un moule à cake et versez-y la préparation.",
+    "Enfournez et laissez cuire 40 min.",
+    "Sortez le cake du four et laissez-le tiédir puis démoulez-le dans un plat."
+  ],
+  "tags": [
+    "apéritif",
+    "cakes salés",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:53Z"
+}

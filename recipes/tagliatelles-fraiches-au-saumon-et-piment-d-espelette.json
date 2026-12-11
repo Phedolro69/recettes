@@ -1,0 +1,71 @@
+{
+  "id": "tagliatelles-fraiches-au-saumon-et-piment-d-espelette",
+  "title": "Tagliatelles fraîches au saumon et piment d'espelette",
+  "url": "https://www.cuisineaz.com/recettes/tagliatelles-fraiches-au-saumon-et-piment-d-espelette-9065.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 10,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/667x667/2016/10/08/i95933-tagliatelles-fraiches-au-saumon-et-piment-d-espelette.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet tagliatelles fraîches"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "filets saumon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "brique crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "piment d'espelette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu vin blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "noix beurre demi-sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    }
+  ],
+  "steps": [
+    "Découpez en petits dés les filets de saumon. Disposez-les dans une assiette, versez le jus du citron et parsemez du piment d’Espelette. Laissez mariner 1 heure au réfrigérateur.",
+    "Faites ensuite revenir le saumon et sa marinade à feu vif, dans un peu de beurre demi-sel.",
+    "Pendant ce temps, faites chauffer l'eau des pâtes. Quand le saumon est suffisamment saisi, déglacez avec un peu de vin blanc, laissez le poisson s'en imbiber et ajoutez la crème fraîche.",
+    "Une fois que les tagliatelles sont cuites, mélangez-les au saumon avec sa sauce, parsemez de ciboulette ciselée et servez bien chaud."
+  ],
+  "tags": [
+    "plats",
+    "pâtes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:55Z"
+}

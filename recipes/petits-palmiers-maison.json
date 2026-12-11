@@ -1,0 +1,48 @@
+{
+  "id": "petits-palmiers-maison",
+  "title": "Petits palmiers maison",
+  "url": "https://www.cuisineaz.com/recettes/petits-palmiers-maison-9380.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2013/12/20/i96168-petits-palmiers-maison.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d'œuf"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Étalez la pâte feuilletée et saupoudrez-la de sucre en poudre.",
+    "Roulez la pâte, des bords vers le milieu, jusqu'à ce que les bords se rejoignent (cela doit former un cœur).",
+    "Coupez le rouleau obtenu en fines tranches.",
+    "Mettez une feuille de papier sulfurisé sur la plaque du four, déposez les tranches sur la plaque et badigeonnez-les de jaune d'oeuf.",
+    "Enfournez pendant 10 min."
+  ],
+  "tags": [
+    "petits palmiers maison",
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:28Z"
+}

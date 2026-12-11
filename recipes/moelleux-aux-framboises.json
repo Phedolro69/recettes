@@ -1,0 +1,117 @@
+{
+  "id": "moelleux-aux-framboises",
+  "title": "Moelleux aux framboises",
+  "url": "https://www.cuisineaz.com/recettes/moelleux-aux-framboises-8840.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 40,
+  "cookTime": 45,
+  "totalTime": 85,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 110,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "levure"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 110,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "barquette framboise"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "morceau pâte d'amande"
+    }
+  ],
+  "steps": [
+    "Pour la pâte :",
+    "Préchauffez votre four th.6 (180°C).",
+    "Faites ramollir le beurre puis mixez-le avec le sucre.",
+    "Mélangez la farine, la levure et la fécule.",
+    "Ajoutez le tout ainsi que les oeufs au mélange beurre-sucre.",
+    "Versez cette pâte dans un moule à manqué beurré.",
+    "Enfournez 45 min.",
+    "Baissez la température à mi-cuisson en continuant de vérifier la cuisson.",
+    "Démoulez chaud.",
+    "Pour la créme :",
+    "Mélangez dans une casserole les jaunes d'oeufs avec le sucre et fouettez.",
+    "Ajoutez peu à peu la farine et le lait bouillant.",
+    "Cuisez 4 min à feu doux, fouettez toujours.",
+    "Versez la créme dans un saladier.",
+    "Ajoutez le beurre ramolli en morceaux.",
+    "Fouettez et laissez refroidir.",
+    "Réservez 1/3 de cette créme pour décorer le gâteau.",
+    "Dans le reste de créme, ajoutez la moitié des framboises entiéres et la liqueur de framboises.",
+    "Coupez le gâteau en 3 épaisseurs.",
+    "Sur la premiére, étalez de la créme aux framboises.",
+    "Etalez de la créme sur la deuxiéme épaisseur et recouvrez.",
+    "Etalez la créme réservée (sans framboise) autour et sur le gâteau.",
+    "Aplatissez la pâte d'amande au rouleau à pâtisserie.",
+    "Formez un rectangle.",
+    "Ecrivez dessus au pinceau trempé dans du chocolat chaud, par exemple : \"bonne fête maman\".",
+    "Recouvrez le gâteau de framboises.",
+    "Posez le rectangle de pâte d'amande.",
+    "Mettez au frais."
+  ],
+  "tags": [
+    "moelleux aux framboises",
+    "desserts",
+    "gâteaux",
+    "moelleux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:31Z"
+}

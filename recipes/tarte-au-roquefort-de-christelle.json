@@ -1,0 +1,70 @@
+{
+  "id": "tarte-au-roquefort-de-christelle",
+  "title": "Tarte au roquefort de Christelle",
+  "url": "https://www.cuisineaz.com/recettes/tarte-au-roquefort-de-christelle-8413.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 45,
+  "totalTime": 75,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "morceau roquefort"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte lardons fumés"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Lavez, pelez les pommes de terre et faites-les bouillir.",
+    "Emincez l'oignon.",
+    "Pendant ce temps, faites revenir les lardons et l'oignon. Une fois les pommes de terres cuites, coupez-les en morceaux et faites-les revenir avec les lardons et l'oignon.",
+    "Ecrasez le roquefort à l'aide d'une fouchette, puis mélangez-le à l'oeuf et à la créme fraîche.",
+    "Mettez la pâte feuilletée dans un moule à tarte.",
+    "Incorporez les pommes de terre cuites au mélange de roquefort, puis mettez le tout dans le moule.",
+    "Enfournez pendant 45 min."
+  ],
+  "tags": [
+    "entrées",
+    "tartes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:16Z"
+}

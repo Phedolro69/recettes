@@ -1,0 +1,101 @@
+{
+  "id": "dorade-a-la-basquaise",
+  "title": "Dorade à la basquaise",
+  "url": "https://www.cuisineaz.com/recettes/dorade-a-la-basquaise-868.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/02/06/i120718-dorade-a-la-basquaise.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "gousse d'ail"
+    },
+    {
+      "qty": 15,
+      "unit": "",
+      "name": "c oignon"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "piment d'espelette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet persil"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "thym"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "brindille romarin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre vinaigre blanc"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Demandez au poissonnier de vider et d'écailler la dorade.",
+    "Préchauffez le four th.6/7 (200°C).",
+    "Pelez les pommes de terre et coupez-les en fines rondelles.",
+    "Pelez 1 gousse d'ail et frottez-en un plat à gratin. Pelez les oignons.",
+    "Disposez les pommes de terre, les oignons et le piment entier dans le plat.",
+    "Mouillez avec le vin blanc et ajoutez un peu d'eau pour couvrir juste les pommes de terre.",
+    "Ajoutez 3 c. à soupe d'huile, salez, poivrez et enfournez pendant 10 min.",
+    "Pendant ce temps, hachez finement le persil et la gousse d'ail restante, coupez les tomates en 2 et garnissez-les de ce hachis.",
+    "Aprés 10 min de cuisson, sortez le plat du four et déposez-y la dorade.",
+    "Arrosez-le avec le reste de l'huile, salez, poivrez et parsemez de thym.",
+    "Entourez-le de tomates, mettez au four et poursuivez la cuisson encore 20 min.",
+    "Arrosez fréquemment. Servez ce plat, aussitôt cuit, dans le plat de cuisson."
+  ],
+  "tags": [
+    "dorade à la basquaise",
+    "plats",
+    "poissons",
+    "dorade",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:05Z"
+}

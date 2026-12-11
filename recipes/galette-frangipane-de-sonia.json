@@ -1,0 +1,101 @@
+{
+  "id": "galette-frangipane-de-sonia",
+  "title": "Galette frangipane de Sonia",
+  "url": "https://www.cuisineaz.com/recettes/galette-frangipane-de-sonia-9359.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 40,
+  "totalTime": 60,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu lait"
+    },
+    {
+      "qty": 0.5,
+      "unit": "l",
+      "name": "lait"
+    },
+    {
+      "qty": 15,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 15,
+      "unit": "g",
+      "name": "maïzena"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 70,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf entier"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "poudre d'amandes"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "quelques gouttes amande amère"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Faites la créme pâtissiére : faites bouillir le lait, le sucre vanillé et le sucre, ajoutez les oeufs battus et la farine et faites cuire doucement, laissez refroidir.",
+    "Faites la créme d'amandes : faites fondre le beurre, ajoutez la poudre d'amandes et les quelques gouttes d'amande amére puis le sucre, mélangez les 2 préparations.",
+    "Etalez 1 pâte feuilletée, versez la préparation mais pas tout ! Mettez la deuxiéme pâte par dessus, pincez les bords avec la pointe d'un couteau, puis faites des \"dessins\" sur la pâte, dorez avec le jaune d'oeuf battu avec un peu de lait et saupoudrez de sucre en poudre. Enfournez pendant 30 min jusqu'à ce que la pâte soit bien dorée.",
+    "Bonne dégustation !!!!"
+  ],
+  "tags": [
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:35Z"
+}

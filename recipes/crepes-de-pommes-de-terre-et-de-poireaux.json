@@ -1,0 +1,71 @@
+{
+  "id": "crepes-de-pommes-de-terre-et-de-poireaux",
+  "title": "Crêpes de pommes de terre et de poireaux",
+  "url": "https://www.cuisineaz.com/recettes/crepes-de-pommes-de-terre-et-de-poireaux-8911.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 30,
+  "totalTime": 55,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "vert de poireau"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "muscade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Epluchez les pommes de terre, lavez et rapez-les.",
+    "Hachez les poireaux.",
+    "Mélangez les pommes de terre, les poireaux, le sel, le poivre, les oeufs entiers, la muscade et à la fin, incorporez la farine pour lier le tout. Faites cuire dans une poêle avec de l'huile en faisant des petits tas, 2 min par coté.",
+    "Mangez de suite avec une salade."
+  ],
+  "tags": [
+    "plats",
+    "galette",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:58Z"
+}

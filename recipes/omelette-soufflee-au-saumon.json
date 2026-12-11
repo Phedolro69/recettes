@@ -1,0 +1,76 @@
+{
+  "id": "omelette-soufflee-au-saumon",
+  "title": "Omelette soufflée au saumon",
+  "url": "https://www.cuisineaz.com/recettes/omelette-soufflee-au-saumon-634.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 5,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "saumon fumé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "yaourt à la grecque"
+    },
+    {
+      "qty": 1,
+      "unit": "trait",
+      "name": "tabasco"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "ciboulette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Séparez les blancs des jaunes d'oeufs, travaillez les jaunes avec la farine puis ajoutez 1 blanc d'oeuf, le tabasco, le sel et le poivre.",
+    "Battez le dernier blanc en neige trés ferme avec une pincée de sel, ajoutez-le délicatement au mélange précédent.",
+    "Faites chauffer l'huile dans une poêle anti-adhérente, répartissez le mélange aux oeufs dans la poêle. Faites cuire comme une omelette quelques minutes de chaque côté sans la rouler.",
+    "Déposez la moitié du saumon sur un plat bien froid, couvrez-le de l'omelette, étalez le yaourt, salez, poivrez, parsemez de ciboulette. Couvrez du reste de saumon.",
+    "Arrosez de citron et servez frais."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:33Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "gateau-de-pain-de-marie",
+  "title": "Gâteau de pain de Marie",
+  "url": "https://www.cuisineaz.com/recettes/gateau-de-pain-de-marie-8691.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 60,
+  "totalTime": 75,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pain rassis"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "raisin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "rhum"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "lait"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre th.7 (210°C).",
+    "Emiettez le pain rassis puis mouillez-le avec du lait. Il faut que le pain soit bien trempé.",
+    "Trempez les raisins de corynthe dans le rhum et ajoutez-les, puis enfournez 1 heure, surveillez la cuisson. Les enfants adorent ce gâteau !!"
+  ],
+  "tags": [
+    "gâteau de pain de marie",
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:33Z"
+}

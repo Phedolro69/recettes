@@ -1,0 +1,81 @@
+{
+  "id": "taboule-en-coques-de-fenouil",
+  "title": "Taboulé en coques de fenouil",
+  "url": "https://www.cuisineaz.com/recettes/taboule-en-coques-de-fenouil-1260.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 15,
+  "totalTime": 35,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "bulbes fenouil"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "boulghour"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 1,
+      "unit": "feuille",
+      "name": "menthe"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "olive noire"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel, poivre"
+    }
+  ],
+  "steps": [
+    "Versez le boulghour dans une jatte, couvrez-le d'eau chaude, laissez-le gonfler 10 min, égouttez longuement.",
+    "Ébouillantez les tomates, enlevez la peau, les graines, concassez la chair.",
+    "Epluchez et émincez finement les oignons.",
+    "Ajoutez les tomates et les oignons dans le boulghour, ajoutez le jus de 2 citrons, les herbes ciselées, l'huile, le sel et le poivre, mélangez. Laissez macérer 2 heures dans le réfrigérateur.",
+    "Enlevez les premiéres feuilles fibreuses des bulbes de fenouil. Coupez chaque bulbe en 2 dans la hauteur, enlevez le centre (réservez-le pour une salade), de façon à obtenir des coques.",
+    "Plongez les coques de fenouil dans de l'eau bouillante salée avec le jus d'1 citron, laissez cuire 6 à 7 min, rafraîchissez à l'eau glacée, égoutter sur un linge.",
+    "Découpez le dernier citron en quartiers puis en triangles, coupez les olives en 2.",
+    "Remplissez les coques de fenouil de taboulé, décorez avec le citron et les olives."
+  ],
+  "tags": [
+    "plats",
+    "salades",
+    "taboulé",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:31Z"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "lotte-aux-deux-parfums",
+  "title": "Lotte aux deux parfums",
+  "url": "https://www.cuisineaz.com/recettes/lotte-aux-deux-parfums-837.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1125x1125/2015/12/15/i1605-tajine-de-lotte.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 14,
+      "unit": "kg",
+      "name": "lotte"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "algues déshydratée"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "trompette de la mort séchée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "céleri rave"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "fève écossée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet cerfeuil"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "dosette safran"
+    },
+    {
+      "qty": 25,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites tremper les trompettes de la mort dans l'eau tiéde pour les réhydrater.",
+    "Détaillez les filets de lotte en portion de 50 g chacune, entourez chaque morceau de laniéres de gombus, maintenez avec une pique en bois. Réservez au frais.",
+    "Plongez la tomate 30 secondes dans l'eau bouillante, enlevez la peau et les graines, coupez-la en dés. Plongez de même les féves 2 min et enlevez la petite peau qui les recouvre.",
+    "Épluchez le céleri, coupez-le en bâtonnets, faites-le cuire 5 min à l'eau bouillante salée, avec le safran.",
+    "Égouttez et séchez les trompettes, coupez-les en fines laniéres, faites-les sauter au beurre.",
+    "Sur le fond perforé d'un cuit-vapeur, déposez une couche de gombus puis les filets de lotte et laissez cuire 5 min, salez et poivrez.",
+    "Servez sur des assiettes chaudes avec les légumes croquants mais chauds. Décorez de dés de tomate et de pluches de cerfeuil."
+  ],
+  "tags": [
+    "lotte aux deux parfums",
+    "plats",
+    "poissons",
+    "lotte",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:15Z"
+}

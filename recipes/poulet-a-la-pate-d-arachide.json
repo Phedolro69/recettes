@@ -1,0 +1,68 @@
+{
+  "id": "poulet-a-la-pate-d-arachide",
+  "title": "Poulet à la pâte d'arachide",
+  "url": "https://www.cuisineaz.com/recettes/poulet-a-la-pate-d-arachide-8954.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 90,
+  "totalTime": 105,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2018/03/19/i138238-poulet-a-la-pate-d-arachide.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poulet"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tasse pâte d'arachide"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "piment vert"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile végétale"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Lavez soigneusement le poulet, coupez-le en morceaux.",
+    "Coupez les oignons en rondelles, salez et ajoutez un peu d'eau. Faites bouillir dans une marmite pendant 40 min, jusqu'à l'obtention d'une huile.",
+    "Faites sauter le poulet dans la marmite jusqu'a ce que les morceaux soient dorés (pendant 10 min), ajoutez l'huile et la pâte d'arachide en remuant pendant 10 min enfin rajoutez du sel, les piments et de l'eau et laissez cuire pendant 45 min pour obtenir une pâte bien lourde.",
+    "Servez chaud avec du riz ou du manioc."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:36Z"
+}

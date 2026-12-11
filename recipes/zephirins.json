@@ -1,0 +1,54 @@
+{
+  "id": "zephirins",
+  "title": "Zéphirins",
+  "url": "https://www.cuisineaz.com/recettes/zephirins-8474.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "blanc d'œuf"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "chocolat"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "beurre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Mettez dans une casserole les blancs d'oeuf et le sucre de glace.",
+    "Battez au fouet, à feu doux jusqu'à ce que la préparation devienne bien ferme.",
+    "Puis, éteingnez le feu et incorporez le chocolat râpé. Mélangez bien.",
+    "Beurrez la plaque du four et disposez par petite quantité.",
+    "Laissez cuire 10 min."
+  ],
+  "tags": [
+    "zéphirins",
+    "desserts",
+    "recette zéphirins",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:54Z"
+}

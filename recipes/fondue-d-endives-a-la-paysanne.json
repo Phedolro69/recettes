@@ -1,0 +1,83 @@
+{
+  "id": "fondue-d-endives-a-la-paysanne",
+  "title": "Fondue d'endives à la paysanne",
+  "url": "https://www.cuisineaz.com/recettes/fondue-d-endives-a-la-paysanne-9382.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 60,
+  "totalTime": 90,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "endive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 2,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "lardons"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "vin blanc"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "fond de veau"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l sel poivre"
+    }
+  ],
+  "steps": [
+    "Epluchez puis émincez l'oignon blanc et l'échalotte ainsi que les gousses d'ail.",
+    "Lavez les endives et coupez-les en lamelles d'envion 1,5 cm.",
+    "Dans une cocotte, versez l'huile d'olive et faites chauffer. Faites revenir l'oignon blanc et l'échalote ainsi que l'ail. Lorsque l'ensemble commence à être saisi, ajoutez les lardons ainsi que les feuilles de laurier. Laissez revenir l'ensemble.",
+    "Dans un récipient, mélangez le vin blanc et le fond de veau. Ajoutez dans la cocotte les endives coupées ainsi que le mélange vin et fond de veau. Salez et poivrez à votre goût. Mélangez bien le tout et laissez cuire environ 45 min à feu moyen pour entretenir un léger bouillon. Mélangez réguliérement pour éviter que ça ne s'accroche à la cocotte.",
+    "Si nécessaire, ajoutez un peu d'eau.",
+    "Servez, c'est prêt !"
+  ],
+  "tags": [
+    "plats traditionnels",
+    "fondue",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:27Z"
+}

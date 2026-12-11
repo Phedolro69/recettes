@@ -1,0 +1,87 @@
+{
+  "id": "vrais-brownies-au-chocolat",
+  "title": "Vrais brownies au chocolat",
+  "url": "https://www.cuisineaz.com/recettes/vrais-brownies-au-chocolat-8481.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "cacao en poudre"
+    },
+    {
+      "qty": 225,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 100,
+      "unit": "",
+      "name": "éclats chocolat blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet sachet de levure"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "sachet sucre vanillé"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 225,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 150,
+      "unit": "",
+      "name": "noix noix de pécan"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Battez les oeufs avec le sucre et le sucre vanillé pour obtenir un mélange mousseux.",
+    "Tamisez ensemble la farine, la levure et le cacao.",
+    "Faites fondre le beurre.",
+    "Mélangez le beurre fondu avec les oeufs battus et incorporez le mélange farine/cacao.",
+    "Cassez le chocolat en morceaux. Faites-le fondre au bain marie. Pillez les noix.",
+    "Ajoutez le chocolat au mélange ainsi que les noix et les éclats de chocolat blanc.",
+    "Versez la pâte dans un moule carré à larges bords beurré et faites cuire 30 min.",
+    "Découpez le gâteau refroidi en brownies carrés ou rectangulaires."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "gateaux au chocolat",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:51Z"
+}

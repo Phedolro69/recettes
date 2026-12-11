@@ -1,0 +1,70 @@
+{
+  "id": "tarte-au-citron-et-aux-kiwis-de-beatrice",
+  "title": "Tarte au citron et aux kiwis de Béatrice",
+  "url": "https://www.cuisineaz.com/recettes/tarte-au-citron-et-aux-kiwis-de-beatrice-8803.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/667x667/2017/01/10/i115471-tarte-au-citron-et-aux-kiwis-de-beatrice.jpeg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte brisée"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "kiwi"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 250,
+      "unit": "ml",
+      "name": "lait"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 35,
+      "unit": "g",
+      "name": "farine de maïs"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "jaune d'œuf"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four à th.7/8 (210/240°C).",
+    "Déroulez la pâte dans un moule à tarte et faites-la cuire à blanc pendant 10 min. Laissez refroidir 30 min.",
+    "Dans une casserole, faites chauffer le lait.",
+    "Dans un saladier, mélangez le sucre avec la farine et les jaunes d'oeufs. Versez le lait chaud sur cette préparation puis reversez le tout dans la casserole.",
+    "Laissez épaissir en remuant 5 min à feu moyen. Ajoutez hors feu le jus du citron.",
+    "Nappez le fond de tarte de cette préparation et laissez refroidir 30 min.",
+    "Pelez et coupez les kiwis en rondelles. Disposez-les sur la tarte et réservez au frais."
+  ],
+  "tags": [
+    "desserts",
+    "tartes",
+    "tarte au citron",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:46Z"
+}

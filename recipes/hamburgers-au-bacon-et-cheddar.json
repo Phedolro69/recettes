@@ -1,0 +1,72 @@
+{
+  "id": "hamburgers-au-bacon-et-cheddar",
+  "title": "Hamburgers au bacon et cheddar",
+  "url": "https://www.cuisineaz.com/recettes/hamburgers-au-bacon-et-cheddar-1224.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i96960-photo-de-hamburgers-au-bacon-et-cheddar.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "pain"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "tranche tranche de bacon"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "tranche cheddar"
+    },
+    {
+      "qty": 6,
+      "unit": "feuille",
+      "name": "laitue"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "concombre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "ketchup"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four en position gril.",
+    "Découpez les oignons, les cornichons et les tomates en rondelles.",
+    "Déposez une tranche de cheddar sur chaque demi-pain et faites-les fondre sous le gril.",
+    "Faites saisir le bacon à la poêle.",
+    "Garnissez les hamburgers avec le bacon, les feuilles de laitue, les oignons, les cornichons et un trait de ketchup."
+  ],
+  "tags": [
+    "plats",
+    "burger",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:33Z"
+}

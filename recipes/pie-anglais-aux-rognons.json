@@ -1,0 +1,91 @@
+{
+  "id": "pie-anglais-aux-rognons",
+  "title": "Pie anglais aux rognons",
+  "url": "https://www.cuisineaz.com/recettes/pie-anglais-aux-rognons-486.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 60,
+  "totalTime": 75,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i99299-photo-de-pie-anglais-aux-rognons.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "rognon de veau"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "champignon de paris"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "persil hâché"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "thym"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée noix de muscade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Égouttez les champignons et faites-les sauter au beurre.",
+    "Émincez les rognons et les oignons.",
+    "Mélangez-les avec le thym, le persil et la muscade.",
+    "Versez dans un plat à pie.",
+    "Mouillez d’eau pour recouvrir la garniture.",
+    "Étendez la pâte.",
+    "Appliquez une bande sur le bord du plat pour faciliter la soudure du couvercle.",
+    "Couvrez-en le plat aprés avoir mouillé à nouveau la bande de pâte.",
+    "Coupez au couteau ce qui dépasse.",
+    "Dorez au jaune d’œuf.",
+    "Enfournez à pendant 30 min, puis baissez le th. à 6 (180°C) et laissez cuire encore 30 min."
+  ],
+  "tags": [
+    "pie anglais aux rognons",
+    "desserts",
+    "tartes",
+    "tartes aux pommes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:06Z"
+}

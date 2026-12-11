@@ -1,0 +1,84 @@
+{
+  "id": "legumes-tiedes-a-la-vinaigrette",
+  "title": "Légumes tièdes à la vinaigrette",
+  "url": "https://www.cuisineaz.com/recettes/legumes-tiedes-a-la-vinaigrette-2224.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "aubergine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivron rouge"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "poivre vert"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 5,
+      "unit": "l",
+      "name": "persil"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Coupez les aubergines, dans le sens de la longueur, en tranches.",
+    "Disposez-les dans un plat creux et laissez-les dégorger 30 min aprés les avoir saupoudrées de sel. Déposez-les sur du papier absorbant.",
+    "Coupez les tomates en 2. Passez les poivrons sous l'eau froide. Pelez et coupez les oignons en rondelles.",
+    "Dans un plat à gratins huilé, disposez les poivrons, les tomates et les oignons. Versez l'eau dans le fond et 2 c. à soupe d'huile sur les légumes, salez et poivrez.",
+    "Enfournez 30 min.",
+    "Dans un bol, mélangez le reste de l'huile, le vinaigre et le persil ciselé.",
+    "Servez les légumes tiédes avec la vinaigrette à part."
+  ],
+  "tags": [
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:43Z"
+}

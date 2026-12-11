@@ -1,0 +1,82 @@
+{
+  "id": "riz-au-lait-de-beatrice",
+  "title": "Riz au lait de Béatrice",
+  "url": "https://www.cuisineaz.com/recettes/riz-au-lait-de-beatrice-8808.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i63504-photo-de-riz-au-lait-a-la-vanille.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "riz rond"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "lait"
+    },
+    {
+      "qty": 140,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "vanille"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème liquide non allégée très froide"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "eau de fleur d'oranger"
+    },
+    {
+      "qty": 5,
+      "unit": "g",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Coupez la gousse de vanille en 2 dans sa longueur.",
+    "Faites bouillir doucement la moitié du lait et la vanille.",
+    "Battez les jaunes d'oeufs avec 50 g de sucre jusqu'à ce que le mélange devienne crémeux.",
+    "Versez le lait bouillant en battant au fouet.",
+    "Versez le tout dans la casserole et portez à feu vif tout en battant.",
+    "Lorsque la créme commence à épaissir, retirez du feu et versez dans une jatte.",
+    "Continuez à fouetter quelques minutes pour refroidir. Attention pas d'ébullition !",
+    "Dans une casserole couverte, mettez le riz à cuire à feu doux avec le reste de lait, 70 g de sucre et le sel jusqu'à compléte absorption.",
+    "Battez la créme liquide en chantilly épaisse avec le reste de sucre.",
+    "Mélangez-la à la créme anglaise refroidie.",
+    "Ajoutez l'eau de fleur d'oranger. Jetez la vanille.",
+    "Mélangez le riz cuit et tiédi à cette préparation.",
+    "Mettez à refroidir dans un plat couvert.",
+    "Laissez reposer une nuit.",
+    "Servez nature ou accompagné de quartiers d'oranges pelés à vif."
+  ],
+  "tags": [
+    "riz au lait de béatrice",
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:43Z"
+}

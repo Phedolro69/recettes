@@ -1,0 +1,85 @@
+{
+  "id": "fondue-d-emmental-aux-deux-boudins",
+  "title": "Fondue d'emmental aux deux boudins",
+  "url": "https://www.cuisineaz.com/recettes/fondue-d-emmental-aux-deux-boudins-9343.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 10,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1024x1024/2025/06/08/i205271-photo-de-fondue-d-emmental.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 16,
+      "unit": "",
+      "name": "minis boudins blancs"
+    },
+    {
+      "qty": 16,
+      "unit": "",
+      "name": "boudin noir"
+    },
+    {
+      "qty": 16,
+      "unit": "c. à soupe",
+      "name": "raisin blanc"
+    },
+    {
+      "qty": 16,
+      "unit": "c. à soupe",
+      "name": "brochet"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "gousse gousse d'ail"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "c vin blanc sec"
+    },
+    {
+      "qty": 225,
+      "unit": "g",
+      "name": "emmental"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "kirsch"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre noir"
+    }
+  ],
+  "steps": [
+    "Faites dorer les mini boudins dans une poêle, avec un filet d’huile.",
+    "Formez les brochettes en alternant 1 mini boudin noir et 1 mini boudin blanc avec 1 grain de raisin. Réservez au chaud.",
+    "Préparez la fondue : frottez l’intérieur d’un caquelon ou d’une petite casserole avec l’ail.",
+    "Versez le vin blanc et portez à ébullition, puis baissez le feu.",
+    "Dans un saladier, mélangez l’emmental râpé avec la farine. Incorporez peu à peu cette préparation au vin en remuant sans cesse pour que le mélange soit liquide et n’attache pas.",
+    "Lorsque la consistance est crémeuse et homogène, versez le kirsch et poivrez.",
+    "Présentez la fondue dans le caquelon ou dans des petits bols. Servez aussitôt avec les brochettes."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "fondue",
+    "recettes",
+    "hiver"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 16
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:48Z"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "tomates-cerise-a-la-mozarella",
+  "title": "Tomates-cerise à la mozarella",
+  "url": "https://www.cuisineaz.com/recettes/tomates-cerise-a-la-mozarella-9193.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2014/05/06/i711-tomates-cerise-a-la-mozarella.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "barquette tomate cerise"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "billes de mozzarella"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "feuille de basilic"
+    }
+  ],
+  "steps": [
+    "Lavez les tomates-cerise, essuyez-les dans un torchon propre et sec. Égouttez la mozzarella.",
+    "Lavez et séchez les feuilles de basilic.",
+    "Sur des piques, alternez entre tomates cerise, billes de mozzarella et feuilles de basilic.",
+    "Réservez au frais."
+  ],
+  "tags": [
+    "entrées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:30Z"
+}

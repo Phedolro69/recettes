@@ -1,0 +1,92 @@
+{
+  "id": "biscuit-fondant-au-chocolat",
+  "title": "Biscuit fondant au chocolat",
+  "url": "https://www.cuisineaz.com/recettes/biscuit-fondant-au-chocolat-8371.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 35,
+  "totalTime": 65,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "chocolat"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "beurre ramolli"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à café",
+      "name": "farine"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "café soluble"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "lait"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème anglaise"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "chocolat blanc"
+    }
+  ],
+  "steps": [
+    "Beurrez un moule à manqué carré de préference. Placez le 10 min au frigo.",
+    "Retirez-le, saupoudrez l'intérieur de farine mélangée à 1 c. à soupe de sucre.",
+    "Retournez-le pour faire tomber le surplus.",
+    "Préchauffez le four th.6 (180°C).",
+    "Séparez les blancs des jaunes des oeufs.",
+    "Cassez le chocolat en morceaux et faites-le fondre au bain-marie avec le lait.",
+    "Ajoutez le café soluble.",
+    "Fouettez le beurre en pommade avec le sucre.",
+    "Incorporez les jaunes d'oeufs et le chocolat tiéde.",
+    "Fouettez rapidement pendant 2 min.",
+    "Versez la farine en pluie et tournez pour obtenir une créme lisse.",
+    "Montez les blancs d'oeufs en neige avec une pincée de sel.",
+    "Incorporez-les à la créme au chocolat.",
+    "Versez la pâte dans le moule et laissez cuire 35 min.",
+    "Retirez du four.",
+    "Démoulez sur une grille et laissez tiédir.",
+    "A l'aide d'un couteau économe, prélevez des copeaux de chocolat blanc et noir.",
+    "Répartissez sur le gâteau.",
+    "Servez avec la créme anglaise à part."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "gateaux au chocolat",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.4,
+    "count": 17
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:30Z"
+}

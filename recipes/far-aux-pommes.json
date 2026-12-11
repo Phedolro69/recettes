@@ -1,0 +1,78 @@
+{
+  "id": "far-aux-pommes",
+  "title": "Far aux pommes",
+  "url": "https://www.cuisineaz.com/recettes/far-aux-pommes-8509.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 40,
+  "totalTime": 70,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "lait"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 50,
+      "unit": "ml",
+      "name": "calvados"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée cannelle"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Epluchez les pommes et faites-les macérer dans le calvados.",
+    "Préchauffez le four th.7 (210°C).",
+    "Mettez le lait à chauffer.",
+    "Dans un saladier, mélangez la farine, le sucre, le sel et la cannelle.",
+    "Faites un puits et mettez-y les oeufs, mélangez bien. Ajoutez le lait tiédi.",
+    "Versez sur les pommes et enfournez pendant 10 à 15 min.",
+    "Puis remettez 20 à 25 min en baissant le four à th.6 (180°C), selon la coloration.",
+    "Servez tiéde ou froid."
+  ],
+  "tags": [
+    "far aux pommes",
+    "desserts",
+    "gâteaux",
+    "far breton",
+    "recette far aux pommes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:42Z"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "filets-de-sole-aux-pommes",
+  "title": "Filets de sole aux pommes",
+  "url": "https://www.cuisineaz.com/recettes/filets-de-sole-aux-pommes-893.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 12,
+  "totalTime": 22,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/831x831/2014/02/24/i111015-filets-de-sole-aux-champignons.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 600,
+      "unit": "",
+      "name": "filets filet de sole"
+    },
+    {
+      "qty": 50,
+      "unit": "cl",
+      "name": "fumet de poisson"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "granny smith"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "poivre vert"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pincée faisselle"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.5 (150°C).",
+    "Dans un mixeur, mélangez la moitié du fumet de poisson avec le poivre vert.",
+    "Versez dans une casserole et portez à ébullition, puis incorporez la créme fraîche. Salez et laissez réduire 6 min à feu moyen. Ajoutez la muscade et le paprika. Mélangez. Goûtez et rectifiez l'assaisonnement.",
+    "Pelez, épépinez les pommes et coupez-les en lamelles. Versez-les dans la sauce et maintenez la cuisson 1 min.",
+    "Eteignez le four, mettez à chauffer le plat de service, posez la casserole dessus.",
+    "Versez le reste du fumet dans une poêle et faites pocher les filets pendant 3 à 4 min. Egouttez-les.",
+    "Sur le plat de service, déposez les filets de sole, entourez-les de pommes et nappez de sauce.",
+    "Servez sans attendre."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:12Z"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "tagliatelles-aux-cailles",
+  "title": "Tagliatelles aux cailles",
+  "url": "https://www.cuisineaz.com/recettes/tagliatelles-aux-cailles-8536.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 90,
+  "cookTime": 60,
+  "totalTime": 150,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "caille"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "orange"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 70,
+      "unit": "ml",
+      "name": "crème liquide"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "tagliatelles"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "c vin blanc"
+    },
+    {
+      "qty": 20,
+      "unit": "",
+      "name": "noisette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "raisin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jus d'orange"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites chauffer le beurre puis ajoutez les cailles, faites cuire 30 min puis versez 4 c. à soupe de jus d'orange et laissez cuire encore 30 min à feu doux.",
+    "Pelez à vif les oranges et coupez-les en quartiers. Réservez.",
+    "Faites bouillir de l'eau salée et plongez-y les tagliatelles. Une fois cuites, égoutez.",
+    "Prenez quatre assiettes et mettez-y des tagliatelles, disposez les cailles sur les tagliatelles, ajoutez la créme à la sauce. Ajoutez les oranges coupées, les noisettes et l'huile de noix.",
+    "Servez accompagné de la sauce."
+  ],
+  "tags": [
+    "plats",
+    "pâtes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:30Z"
+}

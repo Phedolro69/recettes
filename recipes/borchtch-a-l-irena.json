@@ -1,0 +1,95 @@
+{
+  "id": "borchtch-a-l-irena",
+  "title": "Borchtch a l'Irena",
+  "url": "https://www.cuisineaz.com/recettes/borchtch-a-l-irena-8549.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 190,
+  "totalTime": 220,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "betterave rouge"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "volaille"
+    },
+    {
+      "qty": 150,
+      "unit": "ml",
+      "name": "crème chantilly"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poireau"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "clou de girofle"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "graine de cumin"
+    },
+    {
+      "qty": 4,
+      "unit": "l",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Pelez les betteraves et coupez-les en dés. Epluchez les oignons et piquez-les de clous de girofle.",
+    "Flambez et parez les abattis. Dans une casserole, versez l'eau, les abattis, les oignons, l'ail et le bouquet garni. Amenez à ébullition. Ajoutez les betteraves et laissez cuire environ 3 heures jusqu'à ce que les betteraves soient décolorées.",
+    "Salez et poivrez. Ajoutez le sucre, le vinaigre et le cumin et laissez mijoter doucement pendant 10 min. Retirez les os des abattis, le bouquet garni et les oignons. Versez dans une soupiére et servez bien chaud."
+  ],
+  "tags": [
+    "borchtch a l'irena",
+    "plats traditionnels",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:26Z"
+}

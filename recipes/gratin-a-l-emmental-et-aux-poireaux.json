@@ -1,0 +1,79 @@
+{
+  "id": "gratin-a-l-emmental-et-aux-poireaux",
+  "title": "Gratin à l'emmental et aux poireaux",
+  "url": "https://www.cuisineaz.com/recettes/gratin-a-l-emmental-et-aux-poireaux-1820.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 70,
+  "totalTime": 85,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i16513-photo-de-gratinee-a-l-emmental-et-aux-poireaux.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "emmental"
+    },
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "oignon"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "poireau"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "bouillon de bœuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "baguette"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "c vin blanc sec"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 80,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Epluchez les légumes et émincez-les.",
+    "Faites caraméliser les oignons au beurre, à feu doux, pour obtenir une belle couleur dorée.",
+    "Farinez et déglacez avec le vin blanc, ajoutez les poireaux émincés, mouillez avec le bouillon de boeuf, assaisonnez.",
+    "Laissez cuire 1 heure à feu doux.",
+    "Préchuaffez le four en position gril.",
+    "Coupez la baguette en croûtons, faites-les griller au four.",
+    "Mettez la soupe dans des bols allant au four, ajoutez les croûtons et le fromage, laissez gratiner 6 min sous le gril."
+  ],
+  "tags": [
+    "plats",
+    "gratins",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:29Z"
+}

@@ -1,0 +1,111 @@
+{
+  "id": "chou-frise-des-landes",
+  "title": "Chou frisé des landes",
+  "url": "https://www.cuisineaz.com/recettes/chou-frise-des-landes-2226.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 80,
+  "totalTime": 110,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "chou"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oie"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "gésier"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "lardons fumés"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "mie de pain"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre vin blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d'arachide"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "quatre épices"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Plongez le chou nettoyé dans l'eau bouillante et faites-le cuire 10 min.",
+    "Egouttez-le et replongez-le aussitôt dans l'eau froide puis égouttez-le de nouveau.",
+    "Retirez la peau de la cuisse de d'oie et découpez-la en petits morceaux.",
+    "Hachez également le lard et les gésiers.",
+    "Faites tremper la mie de pain dans de l'eau bouillante et écrasez-la à la cuillére.",
+    "Emincez l'ail et un oignon.",
+    "Mélangez dans une terrine l'oie, les gésiers, le lard, la mie de pain, l'oignon et l'ail.",
+    "Ajoutez l'oeuf, les épices le sel et le poivre.",
+    "Répartissez la farce entre les feuilles de chou et ficelez-le.",
+    "Emincez les oignons et les carottes.",
+    "Dans une sauteuse, faites chauffer l'huile et faites-y revenir les oignons et les carottes.",
+    "Disposez le chou sur ces légumes, mouillez avec le vin blanc et plongez le bouquet garni, salez et poivrez.",
+    "Couvrez et laissez cuire 1 heure."
+  ],
+  "tags": [
+    "chou frisé des landes",
+    "plats",
+    "légumes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:00Z"
+}

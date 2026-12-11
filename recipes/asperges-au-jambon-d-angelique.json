@@ -1,0 +1,66 @@
+{
+  "id": "asperges-au-jambon-d-angelique",
+  "title": "Asperges au jambon d'Angélique",
+  "url": "https://www.cuisineaz.com/recettes/asperges-au-jambon-d-angelique-8388.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": 30,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche jambon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "bocal / bocaux asperge"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gruyère râpé"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "moutarde"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Egouttez les asperges dans une passoire.",
+    "Mélangez la créme fraîche et la moutarde dans un bol, salez et poivrez à votre goût.",
+    "Enroulez le jambon autour des asperges.",
+    "Disposez dans un plat allant au four.",
+    "Mettez la créme fraîche et recouvrez de gruyére.",
+    "Enfournez pendant 15 à 20 min."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:24Z"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "oeufs-a-la-polenta-de-farine-de-chataignes",
+  "title": "Oeufs à la polenta de farine de châtaignes",
+  "url": "https://www.cuisineaz.com/recettes/oeufs-a-la-polenta-de-farine-de-chataignes-523.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "accompagnement",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "saucisse de foie"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "joue de boeuf"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "ricotta"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "lard de poitrine fumée"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "farine de châtaigne"
+    },
+    {
+      "qty": 75,
+      "unit": "cl",
+      "name": "eau salée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites bouillir l'eau salée, ajoutez la farine de châtaignes tamisée.",
+    "Tournez sans cesse jusqu'à l'obtention d'une pâte trés dense n'adhérant plus aux parois de la marmite.",
+    "Versez sur une serviette saupoudrée de farine de châtaignes, façonnez un pain en rabattant les côtés de la serviette.",
+    "Découpez la charcuterie et faites-la dorer à sec dans un poêlon, réservez au chaud.",
+    "Faites cuire les oeufs sur le plat.",
+    "Découpez une tranche de polenta et une tranche de ricotta par personne.",
+    "Disposez sur assiette avec l'oeuf, la charcuterie et son jus de cuisson.",
+    "Dégustez en trempant la polenta dans le jus de cuisson."
+  ],
+  "tags": [
+    "plats",
+    "accompagnements",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:36Z"
+}

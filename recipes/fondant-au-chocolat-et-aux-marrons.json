@@ -1,0 +1,52 @@
+{
+  "id": "fondant-au-chocolat-et-aux-marrons",
+  "title": "Fondant au chocolat et aux marrons",
+  "url": "https://www.cuisineaz.com/recettes/fondant-au-chocolat-et-aux-marrons-8344.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": 30,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "crème de marron"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 15,
+      "unit": "cl",
+      "name": "crème fraîche"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Cassez le chocolat en morceaux et faites-les fondre au micro ondes avec un léger fond d'eau ou de café pour ne pas que le chocolat durcisse puis mélangez tous les ingrédients.",
+    "Une fois l'obtention d'un mélange homogéne, versez le tout dans un moule tapissé de papier sulfurisé.",
+    "Enfournez pendant 20 min."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "fondants",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:42Z"
+}

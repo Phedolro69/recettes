@@ -1,0 +1,46 @@
+{
+  "id": "pralin-de-coco",
+  "title": "Pralin de coco",
+  "url": "https://www.cuisineaz.com/recettes/pralin-de-coco-9088.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2016/04/28/i11107-doucelette-aux-coco-d-estelle.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "noix de coco râpée"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "morceau lait concentré sucré"
+    },
+    {
+      "qty": 0.25,
+      "unit": "l",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Faites dorer la noix de coco dans une poêle puis laissez-la refroidir dans un plat anti-adhésif.",
+    "Faites chauffer le sucre en morceaux dans une casserole, ajoutez de l'eau.",
+    "Lorsque le caramel se forme, versez-le sur la noix de coco. Laissez refroidir et mélangez avec une cuillére en bois pour émietter le mélange."
+  ],
+  "tags": [
+    "pralin de coco",
+    "desserts",
+    "recette pralin de coco",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:43Z"
+}

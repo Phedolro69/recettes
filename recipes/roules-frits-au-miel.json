@@ -1,0 +1,67 @@
+{
+  "id": "roules-frits-au-miel",
+  "title": "Roulés frits au miel",
+  "url": "https://www.cuisineaz.com/recettes/roules-frits-au-miel-739.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 20,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i3790-photo-de-roules-frits-au-miel.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "noisette concassée"
+    },
+    {
+      "qty": 500,
+      "unit": "",
+      "name": "farine"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "miel"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "bicarbonate de soude"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 50,
+      "unit": "cl",
+      "name": "huile d'arachide"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Dans une jatte, tamisez la farine, ajouter 1 pincée de sel et le bicarbonate. Creusez un puits au centre, cassez les œufs, incorporez-les à la farine pour obtenir une pâte élastique. Ajoutez tout ou partie des jaunes pour que la pâte ait la consistance souhaitée.",
+    "Confectionnez 6 petites boules de pâte. Farinez le plan de travail, étalez chaque boule en une longue bande. Découpez des bandes de 6 cm de large et de 50 cm de long.",
+    "A l'aide d'une fourchette, coincez le début d'un ruban entre 2 dents, enroulez la pâte sur elle-même.",
+    "Dans une sauteuse ou une friteuse, avec l'huile, faites cuire les roulés jusqu'à ce qu'ils soient bien dorés. Déposez-les au fur et à mesure sur du papier absorbant.",
+    "Dans un plat de service, disposez tous les roulés, arrosez de miel et saupoudrez de noisettes concassées."
+  ],
+  "tags": [
+    "roulés frits au miel",
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:20Z"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "andouillette-normande",
+  "title": "Andouillette normande",
+  "url": "https://www.cuisineaz.com/recettes/andouillette-normande-8166.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "andouillette"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "calvados"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée cannelle"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Pelez les pommes puis enlevez les coeurs et coupez-les en 6.",
+    "Faites fondre la moitié du beurre dans une poêle et faites dorer les andouillettes piquées de plusieurs coups de fourchette 10 min de chaque côté à feu moyen.",
+    "Réservez au chaud les andouillettes et faites sauter les pommes avec le reste du beurre.",
+    "Hors du feu, salez, poivrez puis fllambez au Calvados.",
+    "Ajoutez la crème fraîche et une pincée de canelle, mélangez délicatement et faites cuire encore 2 à 3 min.",
+    "Disposez les pommes et les andouillettes sur un plat de service et servez chaud.",
+    "Servez avec une purée."
+  ],
+  "tags": [
+    "andouillette normande",
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:05Z"
+}

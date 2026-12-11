@@ -1,0 +1,73 @@
+{
+  "id": "gateaux-au-chocolat-d-aurelie",
+  "title": "Gâteaux au chocolat d'Aurélie",
+  "url": "https://www.cuisineaz.com/recettes/gateaux-au-chocolat-d-aurelie-8581.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": 40,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tablette chocolat noir"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 0.5,
+      "unit": "l",
+      "name": "lait"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.4 (120°C).",
+    "Mélangez la farine avec les oeufs, ajoutez-y le sucre.",
+    "Cassez le chocolat en morceaux. Faites le fondre au bain-marie.",
+    "Ajoutez le chocolat fondu, la levure chimique, le lait, la créme fraîche et le sucre vanillé au mélange farine / oeufs. Mélangez bien.",
+    "Enfournez pendant 20 min."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "gateaux au chocolat",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.0,
+    "count": 21
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:14Z"
+}

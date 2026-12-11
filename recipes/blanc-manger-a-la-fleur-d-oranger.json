@@ -1,0 +1,84 @@
+{
+  "id": "blanc-manger-a-la-fleur-d-oranger",
+  "title": "Blanc-manger à la fleur d'oranger",
+  "url": "https://www.cuisineaz.com/recettes/blanc-manger-a-la-fleur-d-oranger-8470.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "chocolat blanc"
+    },
+    {
+      "qty": 3,
+      "unit": "feuille",
+      "name": "gélatine"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 15,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "blanc d'œuf"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "fleur d'oranger"
+    },
+    {
+      "qty": 6,
+      "unit": "feuille",
+      "name": "pépite de chocolat"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "boîte fondant"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "physalis"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "feuille menthe"
+    }
+  ],
+  "steps": [
+    "Cassez le chocolat en morceaux.",
+    "Faites-le fondre au bain-marie avec la créme fraîche et la fleur d'oranger.",
+    "Quand le mélange est homogéne, retirez du bain-marie et laissez refroidir en remuant réguliérement.",
+    "Ajoutez le sucre glace.",
+    "Mettez les feuilles de gélatine à tremper dans de l'eau froide. Dés qu'elles sont bien ramollies, ajoutez-les à la préparation au chocolat.",
+    "Montez les blancs en neige bien ferme et ajoutez-les délicatement.",
+    "Versez dans des ramequins ou petits pots individuels et décorez avec les physalis, la menthe ou les pépites de chocolat noir.",
+    "Si on aime, on peut ajouter du fondant blanc."
+  ],
+  "tags": [
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:55Z"
+}

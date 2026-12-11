@@ -1,0 +1,75 @@
+{
+  "id": "tiramisu-exotique",
+  "title": "Tiramisu exotique",
+  "url": "https://www.cuisineaz.com/recettes/tiramisu-exotique-8591.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1122x1122/2016/04/28/i72322-tiramisu-exotique.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "biscuit petit lu"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte fruit au sirop"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "mascarpone"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "",
+      "name": "noix coco râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "crème chantilly"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "meringue"
+    }
+  ],
+  "steps": [
+    "Dans un plat à gratin, déposez dans le fond les biscuits préalablement imbibés du jus des fruits au sirop (si fruits frais, faites un sirop avec trés peu d'eau et un sirop aux fruits de votre choix : grenadine, cassis...).",
+    "Pour un dessert d'adulte, vous pouvez rajouter du rhum pour imbiber les biscuits.",
+    "Battez les blancs d'oeufs en neige.",
+    "Battez les jaunes d'oeufs avec le sucre jusqu'à ce que le mélange blanchisse, rajoutez le mascarpone, la créme chantilly puis les blancs d'oeufs battus en neige, et enfin la noix de coco rapée.",
+    "Sur les biscuits, étalez les fruits coupés en morceaux puis la créme au mascarpone.",
+    "Mettez au frais au moins 2 heures et juste au moment de servir, vous pouvez soupoudrer le dessus de votre plat avec les meringues préalablement émiettées grosssiérement.",
+    "Bon appétit !"
+  ],
+  "tags": [
+    "tiramisu exotique",
+    "desserts",
+    "tiramisu",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:11Z"
+}

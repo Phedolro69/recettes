@@ -1,0 +1,108 @@
+{
+  "id": "complet-poisson",
+  "title": "Complet poisson",
+  "url": "https://www.cuisineaz.com/recettes/complet-poisson-797.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/02/06/i120344-complet-poisson.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "mulet"
+    },
+    {
+      "qty": 800,
+      "unit": "g",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "courgette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "aubergine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "cumin"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "mélange d'épices"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "harissa"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile pour friture"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez le poisson en tranches et assaisonnez-le de sel, de poivre et de cumin.",
+    "Epluchez les pommes de terre, les courgettes et les poivrons. Coupez-les en rondelles.",
+    "Faites frire les deux tiers des légumes.",
+    "Concassez les légumes frits et assaisonnez-les de tabil, du jus des citrons, d'harissa et d'huile d'olive.",
+    "Mélangez, salez, poivrez et mélangez à nouveau.",
+    "Faites frire les tranches de poisson.",
+    "Préparez les œufs au plat.",
+    "Faites frire le reste des légumes.",
+    "Servez le poisson sur un lit de légumes frits et concassés."
+  ],
+  "tags": [
+    "complet poisson",
+    "plats",
+    "poissons",
+    "recette complet poisson",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:17Z"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "pates-au-saumon-de-noemie",
+  "title": "Pâtes au saumon de Noémie",
+  "url": "https://www.cuisineaz.com/recettes/pates-au-saumon-de-noemie-8799.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 10,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "saumon fumé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot crème fraîche"
+    }
+  ],
+  "steps": [
+    "Faites cuire les pâtes.",
+    "Coupez le saumon en dés.",
+    "Quand les pâtes sont cuites, ajoutez les dés de saumon, les oeufs de lump, la créme fraîche et mélangez le tout."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "saumon",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:50Z"
+}

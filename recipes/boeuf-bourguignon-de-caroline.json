@@ -1,0 +1,83 @@
+{
+  "id": "boeuf-bourguignon-de-caroline",
+  "title": "Boeuf bourguignon de Caroline",
+  "url": "https://www.cuisineaz.com/recettes/boeuf-bourguignon-de-caroline-8518.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 190,
+  "totalTime": 210,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2014/02/21/i29559-boeuf-bourguignon-de-caroline.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "bœuf"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "lard fumé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouteille vin rouge"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre liqueur"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "morceau sucre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Emincez l'oignon. Dans une cocotte, mettez une noisette de beurre et faites suer l'oignon.",
+    "AJoutez les lardons fumés et faites revenir le tout pendant 5 min à feu doux, en remuant de temps en temps.",
+    "Découpez la viande en morceaux d'environ 5-6 cm et ajoutez-la dans la cocotte. Poivrez.",
+    "Ajoutez la farine, remuez et faites revenir pendant 1 min, toujours en remuant.",
+    "Ajoutez le vin, le bouquet garni et le morceau de sucre (qui élimine l'amertume du vin).",
+    "Mettez à couvert et laissez cuire pendant 2 h à 2h 30 à feu doux."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "boeuf bourguignon",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 21
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:38Z"
+}

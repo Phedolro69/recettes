@@ -1,0 +1,72 @@
+{
+  "id": "gateau-choco-banane",
+  "title": "Gâteau choco-banane",
+  "url": "https://www.cuisineaz.com/recettes/gateau-choco-banane-8873.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 40,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/03/23/i123839-gateau-choco-banane.jpeg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "banane"
+    },
+    {
+      "qty": 160,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Séparez les blancs des jaunes d'oeufs.",
+    "Dans un saladier, mélangez les jaunes avec le sucre. Incorporez la farine puis mettez au frais.",
+    "Montez les blancs en neige, puis mettez-les au frais.",
+    "Coupez les bananes en rondelles.",
+    "Cassez le chocolat en morceaux.",
+    "Faites fondre le chocolat dans l'eau puis ajoutez le beurre. Incorporez au mélange jaunes et sucre, puis ajoutez les blancs.",
+    "Beurrez le moule et répartissez les bananes au fond puis versez la préparation au chocolat.",
+    "Enfournez pendant 30 min environ."
+  ],
+  "tags": [
+    "gâteau choco banane",
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:16Z"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "calamars-et-tomates-a-la-plancha",
+  "title": "Calamars et tomates à la plancha",
+  "url": "https://www.cuisineaz.com/recettes/calamars-et-tomates-a-la-plancha-9111.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 10,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1193x1193/2016/04/28/i13265-calamars-et-tomates-a-la-plancha.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 600,
+      "unit": "c. à soupe",
+      "name": "calamar"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "citron vert"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "gousse ail haché"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "gingembre frais"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "brin de ciboulette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre du moulin"
+    }
+  ],
+  "steps": [
+    "Ouvrir les blancs de calamars en 2 et mettez-les à plat. Avec la pointe d'un couteau, faites des incisions en losange sur leur face interne. Si les blancs de calamars sont plus gros, découpez la chair en carré de 5 cm de côté environ.",
+    "Rincez les tomates et coupez-les en 4 tranches de même épaisseur.",
+    "Coupez 1 citron vert en 8 quartiers.",
+    "Pressez le deuxiéme citron et versez son jus dans un bol. Ajoutez l'ail, le gingembre et l'huile d'olive. Salez, poivrez et mélangez.",
+    "Faites chauffer 5 min la plaque à plancha ou un gril en fonte à feu vif. Déposez les tomates et les blancs de calamars. Faites cuire 2 min de chaque côté.",
+    "Ajoutez les quartiers de citron vert et saisissez-les 30 secondes de chaque côté.",
+    "Déposez le tout dans un plat, parsemez de ciboulette ciselée. Servez avec la sauce."
+  ],
+  "tags": [
+    "plats",
+    "plancha",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:10Z"
+}

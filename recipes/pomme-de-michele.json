@@ -1,0 +1,83 @@
+{
+  "id": "pomme-de-michele",
+  "title": "Pommé de Michèle",
+  "url": "https://www.cuisineaz.com/recettes/pomme-de-michele-3476.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2015/02/19/i113407-gateau-moelleux-aux-pommes-facile.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "pomme"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "verre sucre en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "verre farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet levure chimique"
+    },
+    {
+      "qty": 180,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "verre verre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sucre vanillé"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Mélangez dans une jatte, le sucre en poudre, la moitié du sel et les oeufs, en battant avec un fouet.",
+    "Ensuite tournez l'ensemble avec une cuillére en bois et incorporez petit à petit la farine et la levure chimique.",
+    "Ajoutez ensuite le beurre salé trés mou et le lait entier tiéde.",
+    "Epluchez les pommes, coupez-les en grosses tranches dans la pâte.",
+    "Garnissez un moule à manqué d'un fond d'aluminium ménager, puis beurré le tout.",
+    "Versez la pâte dans le moule et enfournez pendant 30 min.",
+    "Au sortir du four, saupoudrez de sucre vanillé et laissez tiédir avant le démoulage.",
+    "Se déguste tiéde."
+  ],
+  "tags": [
+    "pommé de michèle",
+    "desserts",
+    "gâteaux",
+    "gateaux aux fruits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:25Z"
+}

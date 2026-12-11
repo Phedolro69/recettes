@@ -1,0 +1,71 @@
+{
+  "id": "soupe-de-citrouille-et-chataignes",
+  "title": "Soupe de citrouille et chataignes",
+  "url": "https://www.cuisineaz.com/recettes/soupe-de-citrouille-et-chataignes-8970.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/667x667/2016/10/05/i76940-soupe-citrouille.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "citrouille"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte châtaigne"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "lait"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Epluchez la citrouille et coupez-la en dés, faites-la revenir dans un peu de beurre et couvrez d'eau (ne pas en mettre trop, la citrouille rend de l'eau à la cuisson).",
+    "Coupez la pomme de terre en dés. Faites-la cuire à part.",
+    "Quand la citrouille est cuite, ajoutez les chataignes et la pomme cuite. Faites mijoter le tout.",
+    "Mixez, ça donne une purée épaisse (qu'on peut congeler), ajoutez du lait pour délayer un peu. Salez et poivrez selon vos goûts."
+  ],
+  "tags": [
+    "entrées",
+    "soupes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:31Z"
+}

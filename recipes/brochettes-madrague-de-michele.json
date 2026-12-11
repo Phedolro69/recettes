@@ -1,0 +1,80 @@
+{
+  "id": "brochettes-madrague-de-michele",
+  "title": "Brochettes madrague de Michèle",
+  "url": "https://www.cuisineaz.com/recettes/brochettes-madrague-de-michele-8680.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 6,
+  "totalTime": 21,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 350,
+      "unit": "",
+      "name": "filet rascasse"
+    },
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "crevette"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 50,
+      "unit": "cl",
+      "name": "pastis"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "salade"
+    },
+    {
+      "qty": 1,
+      "unit": "dl",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "dose safran"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée herbes de provence"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Epluchez les crevettes. Frottez les filets de rascasse avec le safran et coupez-les en gros cubes.",
+    "Mettez le tout dans un plat avec les crevettes.",
+    "Saupoudrez d'herbes de provence, arrosez d'huile d'olive, de pastis et de citron et laissez mariner 30 min.",
+    "Egouttez le poisson et les crevettes. Alternez-les sur des brochettes, salez et poivrez.",
+    "Recouvrez un gril (pas celui du four) de papier aluminium, chauffez-le.",
+    "Mettez-y les brochettes 5 min en les tournant et en badigeonnant de marinade.",
+    "Servez sur de la salade de mâche, c'est une entrée agréable."
+  ],
+  "tags": [
+    "plats",
+    "barbecue",
+    "brochettes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:38Z"
+}

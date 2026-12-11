@@ -1,0 +1,76 @@
+{
+  "id": "hamburgers-surprises",
+  "title": "Hamburgers surprises",
+  "url": "https://www.cuisineaz.com/recettes/hamburgers-surprises-1370.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "filet filet de cabillaud"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "steak"
+    },
+    {
+      "qty": 60,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "frite"
+    },
+    {
+      "qty": 6,
+      "unit": "feuille",
+      "name": "salade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "ketchup"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites décongeler les filets de cabillaud et coupez-les en morceaux de la forme des rostis.",
+    "Dans une poêle antiadhérente, faites dorer les galettes de pommes de terre et les rostis dans un peu de beurre, 4 min de chaque côté, à feu moyen.",
+    "Poêlez les steacks hachés dans un peu de beurre, 5 min de chaque côté ou plus, selon goût.",
+    "Dans une autre poêle, faites cuire au beurre les morceaux de cabillaud, 3 min de chaque côté. Salez et poivrez toutes ces cuissons.",
+    "Pendant ce temps, plongez les frites dans un bain de friture bien chaud, égouttez-les sur papier absorbant.",
+    "Dans les assiettes de service, déposez 4 rostis, les filets de cabillaud par dessus, versez un peu de ketchup avant de placer les rostis restants.",
+    "Procédez de même avec les galettes de pommes de terre et les steaks hachés.",
+    "Accompagnez de salade et de frites bien chaudes."
+  ],
+  "tags": [
+    "hamburgers surprises",
+    "plats",
+    "burger",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:01Z"
+}

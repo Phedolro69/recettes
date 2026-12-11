@@ -1,0 +1,69 @@
+{
+  "id": "filets-de-kangourou-marines-a-la-belge",
+  "title": "Filets de kangourou marinés à la belge",
+  "url": "https://www.cuisineaz.com/recettes/filets-de-kangourou-marines-a-la-belge-9190.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 10,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/667x667/2016/11/02/i106596-filets-de-kangourou-marines-a-la-belge.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "filets filet"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "airelle"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "grain poivre noir"
+    }
+  ],
+  "steps": [
+    "Coupez l'échalote et la carotte en trés fines lamelles.",
+    "Faites mariner les filets de kangourou dans la chimay avec l'échalote et la carotte. Laissez mariner 4 heures.",
+    "Egouttez les filets, la carotte et l'échalote.",
+    "Faites fondre un peu de matiére grasse dans une poêle et mettez-y l'échalote et la carotte, laissez cuire à feu doux pendant 2 min. Ajoutez-y les airelles, mélangez le tout et laissez cuire encore 1 min.",
+    "Déposez les filets dans la poêle, salez et poivrez. Laissez cuire 5 à 8 min en les retournant de temps en temps selon votre goût, retirez-les. Ajoutez la créme et mélangez.",
+    "Nappez de sauce l'assiette et déposez-y le filet.",
+    "Servez avec une salade de saison et des pommes duchesse."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:32Z"
+}

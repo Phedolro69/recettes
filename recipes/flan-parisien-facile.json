@@ -1,0 +1,71 @@
+{
+  "id": "flan-parisien-facile",
+  "title": "Flan parisien facile",
+  "url": "https://www.cuisineaz.com/recettes/flan-parisien-facile-9269.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 60,
+  "totalTime": 85,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i1027-flan-parisien.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "pâte brisée"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "lait"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sucre roux"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.5 (150°).",
+    "Portez le lait à ébullition. Pendant ce temps, fouettez les oeufs entiers avec le sucre et le sucre vanillé puis ajoutez la farine.",
+    "Versez le lait en filet dans le mélange oeufs/sucres tout en continuant de fouetter. Réservez.",
+    "Etalez la pâte sur un plan de travail fariné en lui laissant une certaine épaisseur. Garnissez-en un moule à tarte à bords hauts beurré. Piquez le fond avec une fourchette puis versez la préparation à flan dedans.",
+    "Enfournez et faites cuire 50 min. Si la pâte colore trop vite, recouvrez la tarte de papier aluminium.",
+    "5 minutes avant la fin de la cuisson, saupoudrez de sucre roux.",
+    "Sortez la tarte du four et laissez refroidir. Puis placez au frais pendant au moins une heure avant de servir."
+  ],
+  "tags": [
+    "flan parisien facile",
+    "desserts",
+    "patisseries",
+    "flans",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 20
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:48Z"
+}

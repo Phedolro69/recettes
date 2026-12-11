@@ -1,0 +1,74 @@
+{
+  "id": "millefeuille-chaud",
+  "title": "Millefeuille chaud",
+  "url": "https://www.cuisineaz.com/recettes/millefeuille-chaud-845.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 25,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/320x320/2017/02/02/i120053-croustade-de-pintade-au-brut-imperial.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 600,
+      "unit": "g",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 18,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "crème fleurette"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "café"
+    },
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "sucre en poudre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.3 (150°C).",
+    "Etalez la pâte feuilletée sur une grande plaque rectangulaire. Mettez à four chaud pendant 15 min.",
+    "Gardez le four allumé, laissez refroidir 10 min à température ambiante et découpez en 2 parties égales.",
+    "Versez la créme dans un grand saladier et fouettez au batteur en ajoutant peu à peu le café.",
+    "La créme doit être bien prise.",
+    "Séparez les blancs d'oeufs des jaunes et montez les blancs en neige en incorporant peu à peu 1 kg de sucre en poudre pour faire une meringue.",
+    "Dans une jatte, mélangez au fouet les jaunes et le reste de sucre en poudre.",
+    "Montez le millefeuille en commençant par une plaque de pâte feuilletée.",
+    "Recouvrez de créme au café.",
+    "Recouvrez de l'autre plaque de pâte.",
+    "Recouvrez de la préparation jaunes/sucre.",
+    "Recouvrez les 4 côtés du millefeuille de meringue.",
+    "Remettez dans le four pendant 10 min.",
+    "Pour servir, découpez le millefeuille en 6 parts égales et glissez 5 min à four chaud.",
+    "La créme au café doit commencer à couler sur les côtés.",
+    "Servez immédiatement."
+  ],
+  "tags": [
+    "millefeuille chaud",
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:05Z"
+}

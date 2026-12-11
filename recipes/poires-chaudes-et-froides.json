@@ -1,0 +1,68 @@
+{
+  "id": "poires-chaudes-et-froides",
+  "title": "Poires chaudes et froides",
+  "url": "https://www.cuisineaz.com/recettes/poires-chaudes-et-froides-8837.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/632x632/2013/12/20/i73517-photo-de-poires-au-chocolat.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "boîte poire au sirop"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 1,
+      "unit": "dl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 2,
+      "unit": "dl",
+      "name": "lait"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "boule sorbet"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sucre"
+    }
+  ],
+  "steps": [
+    "Egouttez les poires. Séchez les dessus et dessous sur un torchon propre.",
+    "Formez 4 boules de sorbet avec une cuillére à glace. Posez les sur une assiette.",
+    "Remettez glace et assiette au congélateur.",
+    "Juste avant de servir :",
+    "Mettez les poires dans 4 coupes. Cassez le chocolat en petits morceaux.",
+    "Mettez-les dans une casserole. Ajoutez le lait, la créme fraîche et le sucre.",
+    "Tournez sur feu doux jusqu'à ce que le chocolat soit fondu et jusqu'a ce que tous les petits points noirs disparaissent, et que la créme s'épaississe.",
+    "Tournez en raclant bien le fond.Otez du feu.",
+    "Versez la sauce chocolat sur les poires.",
+    "Posez 1 boule de sorbet sur chaque assiette.",
+    "Servez trés chaud et trés froid."
+  ],
+  "tags": [
+    "desserts",
+    "fruits cuisines",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:32Z"
+}

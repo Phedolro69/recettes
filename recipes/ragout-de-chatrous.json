@@ -1,0 +1,85 @@
+{
+  "id": "ragout-de-chatrous",
+  "title": "Ragoût de chatrous",
+  "url": "https://www.cuisineaz.com/recettes/ragout-de-chatrous-9090.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 60,
+  "totalTime": 90,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "calamar"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "brin ciboulette"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "brin persil hâché"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "morceau piment"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "vinaigre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Ecrasez l'ail et hachez le persil.",
+    "Frottez les chatrous avec du vinaigre pour enlever le coté gluant. Lavez-les bien sous l'eau courante.",
+    "Placez-les dans une casserole d'eau et laissez cuire 40 min à feu doux. Il ne restera presque plus d'eau.",
+    "Faites revenir les cives, le persil, l'ail, le piment et le thym dans de l'huile.",
+    "Dés qu'ils commencent à blondir, ajoutez les morceaux de chatrous avec l'eau de cuisson.",
+    "Laissezr mijoter à couvert pendant 15min.",
+    "Salez, poivrez et rajoutez le jus de citron.",
+    "Le plat se sert avec des haricots rouges."
+  ],
+  "tags": [
+    "ragoût de chatrous",
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:42Z"
+}

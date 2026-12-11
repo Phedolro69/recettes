@@ -1,0 +1,103 @@
+{
+  "id": "haricots-blancs-pommes-de-terre-douces-et-saucisses",
+  "title": "Haricots blancs, pommes de terre douces et saucisses",
+  "url": "https://www.cuisineaz.com/recettes/haricots-blancs-pommes-de-terre-douces-et-saucisses-9071.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 45,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "haricots blancs"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "morceau eau"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "saucisse"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet coriandre"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "petit oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "concentré de tomates"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "paprika"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "cumin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "chili"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites tremper les haricots la veille.",
+    "Egouttez-les.",
+    "Dans un faitout, mettez tous les ingrédients sauf les pommes de terre et les saucisses et recouvrez d'eau, ajoutez un peu d'huile. Laissez cuire pendant 45 min, vérifiez la cuisson.",
+    "15 min avant la fin de cuisson, ajoutez les pommes de terre et les saucisses, surveillez la cuisson."
+  ],
+  "tags": [
+    "haricots blancs",
+    "plats",
+    "légumes",
+    "recette haricots blancs",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:53Z"
+}

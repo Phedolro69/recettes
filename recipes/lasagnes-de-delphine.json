@@ -1,0 +1,84 @@
+{
+  "id": "lasagnes-de-delphine",
+  "title": "Lasagnes de Delphine",
+  "url": "https://www.cuisineaz.com/recettes/lasagnes-de-delphine-8735.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 60,
+  "totalTime": 90,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2015/01/13/i30128-lasagnes-de-delphine.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "viande hachée"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "lardons"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot sauce béchamel"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "feuille de lasagne"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "céleri"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte tomate pelée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "paquet gruyère"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Hachez les oignons et faites-les revenir avec les lardons dans une cocotte.",
+    "Hachez les carottes et le céleri, ajoutez-les aux oignons et lardons et faites revenir.",
+    "Ajoutez la viande hachée, le sel, le poivre et les tomates pelées. Faites cuire cette préparation 20 min environ.",
+    "Beurrez un plat à four.",
+    "Dans une casserole d'eau bouillante, plongez les feuilles de lasagne quelques minutes.",
+    "Disposez-les dans le plat. Répartissez une partie du mélange viande / légumes, la béchamel et une bonne couche de gruyére, répétez cette opération trois fois. Finissez par la béchamel, servez chaud."
+  ],
+  "tags": [
+    "lasagnes de delphine",
+    "plats traditionnels",
+    "lasagnes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:56Z"
+}

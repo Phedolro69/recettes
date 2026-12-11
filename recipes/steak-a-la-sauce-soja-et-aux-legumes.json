@@ -1,0 +1,67 @@
+{
+  "id": "steak-a-la-sauce-soja-et-aux-legumes",
+  "title": "Steak à la sauce soja et aux légumes",
+  "url": "https://www.cuisineaz.com/recettes/steak-a-la-sauce-soja-et-aux-legumes-474.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i14325-photo-de-steak-sauce-soja-et-emince-de-legumes.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "steak"
+    },
+    {
+      "qty": 0,
+      "unit": "",
+      "name": "tasse sauce soja"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "fécule de maïs"
+    },
+    {
+      "qty": 0,
+      "unit": "",
+      "name": "tasse saké"
+    },
+    {
+      "qty": 0,
+      "unit": "",
+      "name": "tasse vinaigre de riz"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Dans un bol, mélangez la sauce soja, le saké, le vinaigre de riz, l'huile de sésame, l'ail et le poivre.",
+    "Déposez les steaks de tofu dans un plat et versez-y la marinade. Laissez mariner 4 à 6 heures au réfrigérateur.",
+    "Egouttez les steaks et réservez la marinade. Faites cuire sur le gril de 6 à 9 min de chaque côté.",
+    "Dans une casserole, chauffez la marinade à feu doux et liez à l'aide de la fécule de maïs.",
+    "Au moment de servir, nappez les steaks de sauce."
+  ],
+  "tags": [
+    "plats",
+    "viande végétarienne",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:44Z"
+}

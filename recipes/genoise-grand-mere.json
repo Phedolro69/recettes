@@ -1,0 +1,62 @@
+{
+  "id": "genoise-grand-mere",
+  "title": "Génoise grand-mère",
+  "url": "https://www.cuisineaz.com/recettes/genoise-grand-mere-8860.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 50,
+  "totalTime": 65,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1023x1023/2024/12/28/i203406-genoise-grand-mere.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "zeste citron"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6/7 (200°C).",
+    "Faites fondre doucement le beurre.",
+    "Dans un bol, mélangez la farine avec le sucre. Ajoutez le zeste de citron, puis mélangez avec les jaunes d'oeufs.",
+    "Ajoutez le beurre fondu et tiédi puis mélangez bien.",
+    "Battez vos blancs en neige puis, une fois bien fermes, ajoutez-les à la préparation.",
+    "Mélangez bien votre pâte puis versez dans votre moule.",
+    "Enfournez pendant environ 40 min.",
+    "A déguster avec ou sans confiture... maison bien sûr !"
+  ],
+  "tags": [
+    "génoise grand mère",
+    "desserts",
+    "gâteaux",
+    "genoise",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:22Z"
+}

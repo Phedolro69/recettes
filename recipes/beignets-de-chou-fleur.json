@@ -1,0 +1,61 @@
+{
+  "id": "beignets-de-chou-fleur",
+  "title": "Beignets de chou fleur",
+  "url": "https://www.cuisineaz.com/recettes/beignets-de-chou-fleur-8345.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 20,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2013/12/20/i95742-beignets-de-chou-fleur.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "chou-fleur"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Lavez le choux et séparez les petits bouquets. Faites cuire les bouquets de chou à la vapeur pendant 10 à 15 minutes. Égouttez et réservez.",
+    "Préparez la pâte à beignets. Pour cela, mélangez la farine, la levure, les œufs et l'oignon haché dans un grand saladier. Salez et poivrez à votre convenance.",
+    "Faites chauffer de l'huile dans votre friteuse ou dans une grande casserole. Trempez les bouquets de chou fleur dans la pâte à beignets. Plongez les beignets dans l'huile chaude. Faites frire quelques minutes. Lorsqu'ils sont bien dorés, égouttez les beignets et disposez-les sur du papier absorbant. Dégustez chauds."
+  ],
+  "tags": [
+    "beignets de chou fleur",
+    "apéritif",
+    "beignets salés",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 16
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:41Z"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "roti-de-porc-sauce-a-l-anglaise",
+  "title": "Rôti de porc sauce à l'anglaise",
+  "url": "https://www.cuisineaz.com/recettes/roti-de-porc-sauce-a-l-anglaise-9323.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 50,
+  "totalTime": 65,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carré rôti de porc"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot confiture de cerise"
+    },
+    {
+      "qty": 1,
+      "unit": "ml",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Faites dorer le rôti de chaque côté (ne pas garder la sauce de viande), déposez-le dans plat allant au four, nappez-le de picalili, de confiture, salez et poivrez.",
+    "Enfournez pendant 40 min, retournez-le de temps en temps.",
+    "Sortez-le du four et coupez-le trés fin, mélangez le picalili et la confiture avec la créme et servez",
+    "S'accompagne de pâte, purée de pommes de terre, pommes natures, etc...."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "rôtis",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:17Z"
+}

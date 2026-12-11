@@ -1,0 +1,76 @@
+{
+  "id": "yaourts-au-chocolat",
+  "title": "Yaourts au chocolat",
+  "url": "https://www.cuisineaz.com/recettes/yaourts-au-chocolat-8531.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pot yaourt"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "banane"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "chocolat"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre lait"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "extrait de vanille liquide"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sucre vanillé"
+    }
+  ],
+  "steps": [
+    "Coupez les bananes en rondelles et faites-les macérer dans un peu d'eau vanillée.",
+    "Cassez le chocolat en morceaux.",
+    "Faites-le fondre dans le lait.",
+    "Quand il forme une pâte lisse, ajoutez les yaourts et le sucre en fouettant.",
+    "Versez cette créme trés lisse dans des coupes.",
+    "Décorez chacune avec un peu de créme fraîche sucrée et vanillée et quelques rondelles de bananes.",
+    "Tenez au frais.",
+    "On peut remplacer les yaourts par des petits suisses et les bananes par des noix ou des noisettes hachées."
+  ],
+  "tags": [
+    "yaourts au chocolat",
+    "desserts",
+    "yaourts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:31Z"
+}

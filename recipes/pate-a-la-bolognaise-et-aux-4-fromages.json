@@ -1,0 +1,77 @@
+{
+  "id": "pate-a-la-bolognaise-et-aux-4-fromages",
+  "title": "Pâte à la bolognaise et aux 4 fromages",
+  "url": "https://www.cuisineaz.com/recettes/pate-a-la-bolognaise-et-aux-4-fromages-8630.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 25,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "pâtes"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pot sauce bolognaise"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "paquet fromage râpé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "morceau brie"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "morceau chèvre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "morceau roquefort"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Portez à ébullition une casserole d'eau chaude avec un peu d'huile et de sel.",
+    "Jetez-y les pâtes et laissez cuire pendant 20 min.",
+    "Pendant ce temps, coupez les fromages en dés.",
+    "Egoutez les pâtes. Mettez la bolognaise dans la casserole et ajoutez le fromage rapé.",
+    "Ajoutez les dés de fromage et mélangez le tout."
+  ],
+  "tags": [
+    "plats",
+    "pâtes bolognaise",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:57Z"
+}

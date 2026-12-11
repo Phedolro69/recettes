@@ -1,0 +1,58 @@
+{
+  "id": "quiche-aux-poireaux-et-au-saumon-fume",
+  "title": "Quiche aux poireaux et au saumon fumé",
+  "url": "https://www.cuisineaz.com/recettes/quiche-aux-poireaux-et-au-saumon-fume-8615.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 30,
+  "totalTime": 40,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/1023x1023/2024/10/19/i200891-quiche-aux-poireaux-et-au-saumon-fume.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "blanc de poireau"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "saumon fumé"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Etalez la pâte et faites la cuire à blanc pendant 30 min au four th.6 (180°C).",
+    "Lavez les blancs de poireaux etéemincez-les finement.",
+    "Faites-les revenir dans un wok jusqu'à ce qu'ils deviennent translucides.",
+    "Salez, poivrez, ajoutez la crème fraîche (au choix). Retirez du feu. Répartissez les poireaux sur la pâte.",
+    "Coupez le saumon en lamelles et disposez-le sur les poireaux. C'est prêt !"
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "quiches",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:03Z"
+}

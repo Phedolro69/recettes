@@ -1,0 +1,60 @@
+{
+  "id": "feuillete-d-anchois",
+  "title": "Feuilleté d'anchois",
+  "url": "https://www.cuisineaz.com/recettes/feuillete-d-anchois-879.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 30,
+  "totalTime": 60,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1125x1125/2016/04/28/i19915-feuillete-d-anchois.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "anchois"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "filet filet d'anchois"
+    },
+    {
+      "qty": 125,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Farinez le plan de travail, étalez la pâte en une abaisse de 0,5 cm d'épaisseur. Découpez-y 2 disques de 15 cm de diamétre. Disposez-les sur la plaque du four préalablement mouillée, cuire 20 min. Laissez refroidir sur une grille.",
+    "Rincez les anchois au sel, laissez-les tremper 5 min dans de l'eau. Détachez délicatement les 2 filets, ôtez l'arête centrale et retirez les petites arêtes des côtés. Déposez-les sur du papier absorbant.",
+    "Dans un mortier, pilez ces filets, incorporez le beurre.",
+    "Dans une casserole d'eau chaude, faites cuire 10 min les œufs. Laissez-les refroidir, écalez-les, séparez le blanc du jaune et hachez-les séparément.",
+    "Tartinez généreusement 1 disque de pâte feuilletée de beurre d'anchois. Ajoutez le 2éme disque, étalez une couche plus mince de beurre d'anchois. Eparpillez le blanc et le jaune d'œuf, décorez avec les anchois enroulés et à l'huile d'olive."
+  ],
+  "tags": [
+    "feuilleté d'anchois",
+    "entrées",
+    "entrées chaudes",
+    "feuilletes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:13Z"
+}

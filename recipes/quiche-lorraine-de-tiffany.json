@@ -1,0 +1,66 @@
+{
+  "id": "quiche-lorraine-de-tiffany",
+  "title": "Quiche lorraine de Tiffany",
+  "url": "https://www.cuisineaz.com/recettes/quiche-lorraine-de-tiffany-9262.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot lait concentré"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "lardons"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poignée fromage râpé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée poivre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée menthe"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte brisée"
+    }
+  ],
+  "steps": [
+    "Dans un récipient, mélangez tous les ingrédients. (si vous aimez le fromage vous pouvez rajoutez des carrés apéri cube). Ne rajoutez pas de sel, les lardons en contiennent déjà.",
+    "Foncez un plat à quiche avec la pâte et versez la préparation et enfin, enfournez pendant 25 min."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "quiches",
+    "quiches lorraines",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:49Z"
+}

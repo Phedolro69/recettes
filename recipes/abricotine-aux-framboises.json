@@ -1,0 +1,59 @@
+{
+  "id": "abricotine-aux-framboises",
+  "title": "Abricotine aux framboises",
+  "url": "https://www.cuisineaz.com/recettes/abricotine-aux-framboises-8119.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 180,
+  "totalTime": 200,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "abricot"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "framboise"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 1,
+      "unit": "dl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 2,
+      "unit": "feuille",
+      "name": "gélatine"
+    }
+  ],
+  "steps": [
+    "Portez à ébullition une grande casserole d'eau et plongez-y les abricots pendant 2 min. Egouttez-les, coupez-les en 2, pelez-les et retirez les noyaux.",
+    "Faites tremper la gélatine 15 min dans de l'eau froide, égouttez-la et faites-la fondre dans 2 c. à soupe d'eau chaude.",
+    "Ecrasez les abricots en purée, ajoutez-leur le sucre semoule et incorporez ensuite la gélatine.",
+    "Fouettez la crême fraîche et ajoutez-la à la préparation. Garnissez d'un rond de papier sulfurisé le fond d'un moule à brioche côtelé ou à charlotte.",
+    "Versez-y la préparation et mettez au réfrigérateur pendant 3 heures.",
+    "Pour servir, plongez le moule 20 secondes dans de l'eau tiéde, essuyez-le puis retournez-le sur un plat de service. Démoulez et ôtez le papier.",
+    "Ajoutez les framboises en garniture."
+  ],
+  "tags": [
+    "desserts",
+    "fruits cuisines",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:05Z"
+}

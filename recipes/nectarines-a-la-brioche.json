@@ -1,0 +1,78 @@
+{
+  "id": "nectarines-a-la-brioche",
+  "title": "Nectarines à la brioche",
+  "url": "https://www.cuisineaz.com/recettes/nectarines-a-la-brioche-1822.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 40,
+  "totalTime": 70,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i10784-photo-de-nectarines-a-la-brioche.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "nectarine"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "tranche brioche"
+    },
+    {
+      "qty": 50,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 25,
+      "unit": "",
+      "name": "lait"
+    },
+    {
+      "qty": 40,
+      "unit": "c. à soupe",
+      "name": "raisin"
+    },
+    {
+      "qty": 120,
+      "unit": "",
+      "name": "cassonade"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet sucre vanillé"
+    }
+  ],
+  "steps": [
+    "Mettez les raisins à tremper dans l'eau chaude 10 min.",
+    "Lavez les nectarines, retirez le noyau et détaillez-les en fines lamelles.",
+    "Battez les oeufs dans une assiette creuse, avec le lait.",
+    "Préchauffez le four th.6-7 (190°C).",
+    "Egouttez les raisins dans une passoire.",
+    "Graissez généreusement un plat à gratin avec 20 g de beurre.",
+    "Trempez rapidement 4 tranches de brioche dans l'oeuf et le lait battus et garnissez-en le fond du plat. Répartissez dessus, les raisins secs et la moitié des nectarines. Saupoudrez de 60 g de cassonade.",
+    "Divisez le reste du beurre en petits morceaux et parsemez-les dessus.",
+    "Faites cuire 40 min et laissez refroidir.",
+    "Placez au réfrigérateur et servez trés frais avec un coulis de fruits rouges."
+  ],
+  "tags": [
+    "nectarines à la brioche",
+    "petit déjeuner & goûter",
+    "brioche",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:54Z"
+}

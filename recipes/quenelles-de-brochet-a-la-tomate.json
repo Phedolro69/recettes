@@ -1,0 +1,59 @@
+{
+  "id": "quenelles-de-brochet-a-la-tomate",
+  "title": "Quenelles de brochet à la tomate",
+  "url": "https://www.cuisineaz.com/recettes/quenelles-de-brochet-a-la-tomate-392.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1024x1024/2025/06/19/i205592-quenelles-de-brochet-a-la-tomate.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "quenelle"
+    },
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "tomate"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "crevette"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "aneth"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites pocher les quenelles 10 min à l’eau frémissante salée, égouttez-les sur un torchon.",
+    "Pelez, épépinez et détaillez les tomates. Faites chauffer l’huile d’olive et versez les tomates, salez et poivrez. Laissez-les mijoter 15 min. Mixez le coulis de tomates. Faites cuire les crevettes à l’eau bouillante pendant 5 min. Egouttez-les. Répartissez le coulis de tomates sur les assiettes, ajoutez les crevettes, placez les quenelles par dessus et décorez d’aneth."
+  ],
+  "tags": [
+    "plats",
+    "quenelles",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:55Z"
+}

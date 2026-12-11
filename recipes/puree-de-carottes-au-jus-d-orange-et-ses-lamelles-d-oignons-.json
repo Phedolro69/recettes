@@ -1,0 +1,66 @@
+{
+  "id": "puree-de-carottes-au-jus-d-orange-et-ses-lamelles-d-oignons-",
+  "title": "Purée de carottes au jus d'orange et ses lamelles d'oignons frits",
+  "url": "https://www.cuisineaz.com/recettes/puree-de-carottes-au-jus-d-orange-et-ses-lamelles-d-oignons-frits-9297.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 50,
+  "totalTime": 80,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "carotte"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "orange"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c oignon rouge"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre du moulin"
+    }
+  ],
+  "steps": [
+    "Epluchez, lavez et coupez les carottes en rondelles fines.",
+    "Pressez le jus d'1 orange et réservez.",
+    "Dans une casserole, mettez les carottes à cuire avec le jus d'orange et de l'eau salée. Laissez cuire 50 min à feu doux.",
+    "Coupez l'oignon en julienne et faites-le frire en friteuse puis laissez sécher sur du papier absorbant les lamelles d'oignons.",
+    "Quand les carottes sont bien cuites, mixez le tout sans enlever l'eau de cuisson. Placez ensuite la purée sur un linge puis laissez s'egoutter le jus de la cuisson entiérement, à peu prés 1 heure.",
+    "Lorsque le jus est totalement egoutté, dans une casserole, faites chauffer la purée en ajoutant le lait et la moitié du beurre, salez et poivrez.",
+    "Avec le jus de la cuisson, ajoutez le jus des oranges restantes et faites réduire de moitié.",
+    "Montez avec le reste de beurre, salez et poivrez.",
+    "Servez la purée avec les oignons frits dessus puis la sauce au jus de carottes et d'oranges autour."
+  ],
+  "tags": [
+    "plats",
+    "pommes de terre",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:37Z"
+}

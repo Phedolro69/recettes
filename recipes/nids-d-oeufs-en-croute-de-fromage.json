@@ -1,0 +1,67 @@
+{
+  "id": "nids-d-oeufs-en-croute-de-fromage",
+  "title": "Nids d'oeufs en croûte de fromage",
+  "url": "https://www.cuisineaz.com/recettes/nids-d-oeufs-en-croute-de-fromage-8872.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche pain de campagne"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tranche jambon"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "comté râpé"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "kirsch"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Faites légérement dorer les tranches de pain au grille-pain. Beurrez-les et mouillez-les légérement avec un peu de kirsch.",
+    "Posez une tranche de jambon sur chaque tranche, couvrez avec du fromage rapé assez généreusement.",
+    "Cassez un à un les oeufs, en séparant les jaunes et les blancs. Battez les blancs en neige ferme avec une pincée de sel. Posez délicatement les blancs sur les tranches de pain, en faisant un trou au milieu pour y loger le jaune à la façon d'un nid sur chaque tranche.",
+    "Poivrez et mettez un restant de blanc sur le jaune, enfournez environ 12 min.",
+    "Dés que c'est doré, sortez les nids, le gruyére doit être fondu et passez à table."
+  ],
+  "tags": [
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:16Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "coeurs-d-amande-au-chocolat-a-l-allemande",
+  "title": "Coeurs d'amande au chocolat à l'allemande",
+  "url": "https://www.cuisineaz.com/recettes/coeurs-d-amande-au-chocolat-a-l-allemande-9219.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "amande en poudre"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "zeste citron"
+    }
+  ],
+  "steps": [
+    "Mélangez le beurre, le sucre et les zestes de citron.",
+    "Ajoutez la farine et les amandes et mettez au réfrigérateur pendant 1 heure.",
+    "Préchauffez le four th.7 (210°C).",
+    "Etalez la pâte avec un rouleau et découpez-y des coeurs.",
+    "Enfournez pendant 10 min.",
+    "Cassez le chocolat en morceaux et faites-les fondre, nappez de chocolat chaque moitié des coeurs.",
+    "Laissez refroidir et dégustez."
+  ],
+  "tags": [
+    "petit déjeuner & goûter",
+    "biscuits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:21Z"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "laitue-a-la-sauce-potage",
+  "title": "Laitue à la sauce potage",
+  "url": "https://www.cuisineaz.com/recettes/laitue-a-la-sauce-potage-8443.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 5,
+  "totalTime": 15,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "laitue"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cornichon"
+    }
+  ],
+  "steps": [
+    "Coupez les cornichons en dés.",
+    "Faites chauffer la soupe à la tomate.",
+    "Mélangez la salade bien fraîche, les cornichons et le potage tiéde.",
+    "Serez rapidement."
+  ],
+  "tags": [
+    "entrées",
+    "soupes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:07Z"
+}

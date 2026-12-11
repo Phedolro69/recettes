@@ -1,0 +1,72 @@
+{
+  "id": "tulipe-de-lindsay",
+  "title": "Tulipe de Lindsay",
+  "url": "https://www.cuisineaz.com/recettes/tulipe-de-lindsay-8384.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 15,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sucre semoule"
+    },
+    {
+      "qty": 0,
+      "unit": "l",
+      "name": "lait"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "blanc d'œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "vanille"
+    },
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Applatissez la gousse de vanille, ouvrez-la en 2 avec la pointe d'un couteau et en extraire les graines.",
+    "Dans un saladier, mélangez la farine, le sucre et le sel.",
+    "Incorporez progressivement le lait, les blancs d'oeufs et les graines de vanille.",
+    "Mélangez à l'aide d'un petit fouet. Ajoutez le beurre fondu lorsque qu'il a refroidi.",
+    "Disposez à la cuillére l'appareil sur une plaque soigneusemet beurrée.",
+    "Etalez avec le dos d'une cuillere, de maniére à obtenir une couronne d'environ 14 à 15 cm de diamétre.",
+    "Enfournez pendant 15 min.",
+    "En fin de cuisson, elle doit présenter une couleur dorée.",
+    "Mettez-la aussitôt dans une coupelle."
+  ],
+  "tags": [
+    "tulipe de lindsay",
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:25Z"
+}

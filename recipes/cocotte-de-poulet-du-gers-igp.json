@@ -1,0 +1,75 @@
+{
+  "id": "cocotte-de-poulet-du-gers-igp",
+  "title": "Cocotte de poulet du Gers IGP",
+  "url": "https://www.cuisineaz.com/recettes/cocotte-de-poulet-du-gers-igp-8822.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 75,
+  "totalTime": 95,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i11093-photo-de-cocotte-de-poulet-gers-igp.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "morceau poulet"
+    },
+    {
+      "qty": 1.5,
+      "unit": "l",
+      "name": "bouillon de volaille"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "foie gras"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème chantilly"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Dans une cocotte, faites dorer les morceaux de poulet dans l’huile.",
+    "Saupoudrez-les de farine, laissez cuire 3 min.",
+    "Versez le bouillon dans la cocotte. Ajoutez le bouquet garni, du sel et du poivre. Couvrez et laissez cuire 45 min à 1 heure à feu moyen.",
+    "Retirez les morceaux de poulet et le bouquet garni. Faites réduire le bouillon pendant 10 min, ajoutez la crème et faites réduire de nouveau pour obtenir une sauce onctueuse.",
+    "Ajoutez le foie gras en morceaux et passez au mixer à bras.",
+    "Remettez les morceaux de poulet à chauffer dans la sauce, servez avec une poêlée de champignons."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:40Z"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "tarte-aux-calamars-facon-picarde",
+  "title": "Tarte aux calamars façon picarde",
+  "url": "https://www.cuisineaz.com/recettes/tarte-aux-calamars-facon-picarde-802.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 90,
+  "totalTime": 110,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1125x1125/2016/04/28/i22063-couscous-royal.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "",
+      "name": "calamar"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "poireau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivron rouge"
+    },
+    {
+      "qty": 50,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180 °C).",
+    "Étalez la pâte au rouleau et garnissez-en un moule à tarte.",
+    "Laissez reposer 1 heure au froid.",
+    "Dorez la pâte au jaune d'oeuf légérement étendu d'eau. Piquez le fond de tarte à la fourchette.",
+    "Enfournez pour 20 min jusqu'à la coloration.",
+    "Coupez les poireaux en morceaux et faites-les cuire 20 min à l'eau bouillante salée, égouttez et réservez.",
+    "Faites blanchir les calamars 30 min à l'eau bouillante, égouttez et coupez-les en laniéres.",
+    "Faites chauffer le beurre dans une sauteuse et faites saisir les calamars, ajoutez le poivron émincé, laissez cuire 30 min en contrôlant la cuisson des calamars parfois longs à cuire.",
+    "Ajoutez les poireaux, salez, poivrez et laissez réchauffer.",
+    "Garnissez le fond de tarte de cette préparation, remettez 5 min au four et servez bien chaud."
+  ],
+  "tags": [
+    "entrées",
+    "tartes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:16Z"
+}

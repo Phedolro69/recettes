@@ -1,0 +1,89 @@
+{
+  "id": "nouilles-chinoises-de-marie-adelaide",
+  "title": "Nouilles chinoises de Marie-Adélaïde",
+  "url": "https://www.cuisineaz.com/recettes/nouilles-chinoises-de-marie-adelaide-8995.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 5,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "nouilles chinoises"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bol poireau"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bol jambon en cube"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bol porc"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bol bœuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "crème liquide"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "lait"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "noix beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l sel poivre"
+    }
+  ],
+  "steps": [
+    "Cassez les oeufs dans un bol, ajoutez-y un peu de lait, du sel et du poivre. Mélangez le tout.",
+    "Faites fondre le beurre dans une poêle et ajoutez la préparation. L'omelette doit être bien cuite, brouillez-la et déposez-la dans un plat.",
+    "Dans une une autre poêle, mettez un filet d'huile d'olive, mettez les poireaux et laissez bien cuire.",
+    "Aprés cuisson, ajoutez-les à l'omelette.",
+    "Gardez la même poêle, rajoutez un filet d'huile d'olive, et mettez-y les lamelles de boeuf et les lamelles de porc. Laissez cuire la viande à feu doux.",
+    "Portez à ébullition une grande casserole d'eau, ajoutez-y les nouilles et laissez cuire. Quand les pâtes sont cuites, mettez une passoire dans l'évier et videz la casserole. Mettez les nouilles dans un plat avec un filet de créme fraîche et ajoutez-y tous les ingrédients."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande rouge",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 77
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:22Z"
+}

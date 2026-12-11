@@ -1,0 +1,72 @@
+{
+  "id": "epinards-au-fromage-et-mandarines-de-delphine",
+  "title": "Epinards au fromage et mandarines de Delphine",
+  "url": "https://www.cuisineaz.com/recettes/epinards-au-fromage-et-mandarines-de-delphine-8588.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": 10,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "feuille",
+      "name": "épinard"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noix huile de noix"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noix vinaigre de xérès"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l mimolette"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "mandarine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "amande effilée"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sucre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Lavez et découpez en lamelle les feuilles d'épinards, essorrez-les.",
+    "Coupez le fromage en dés.",
+    "Epluchez les mandarines et coupez les quartiers en 2 si ils sont gros.",
+    "Dans un poêle chaude, faire colorer les amandes effilées en saupoudrant de sucre.",
+    "Mettez les feuilles d'épinards dans le saladier, versez les dés de fromage et les quartiers de mandarines, arrosez d'huile, de vinaigre, salez et poivrez.",
+    "Versez les amandes grillées et sucrées. Mélangez le tout."
+  ],
+  "tags": [
+    "entrées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:12Z"
+}

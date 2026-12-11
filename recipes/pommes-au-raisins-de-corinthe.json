@@ -1,0 +1,50 @@
+{
+  "id": "pommes-au-raisins-de-corinthe",
+  "title": "Pommes au raisins de Corinthe",
+  "url": "https://www.cuisineaz.com/recettes/pommes-au-raisins-de-corinthe-8561.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 45,
+  "totalTime": 60,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 800,
+      "unit": "g",
+      "name": "pomme"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "raisin de corinthe"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "cannelle"
+    },
+    {
+      "qty": 5,
+      "unit": "c. à soupe",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Epluchez les pommes et coupez-les en dés.",
+    "Mettez les dés de pommes, la cannelle, l'eau et les raisins de corinthe dans une casserole et laissez cuire 45 min.",
+    "A savourer tiéde ou froid.",
+    "Vous pouvez y additionner des noix pilées grossiérement."
+  ],
+  "tags": [
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:23Z"
+}

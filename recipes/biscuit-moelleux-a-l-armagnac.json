@@ -1,0 +1,79 @@
+{
+  "id": "biscuit-moelleux-a-l-armagnac",
+  "title": "Biscuit moelleux à l'armagnac",
+  "url": "https://www.cuisineaz.com/recettes/biscuit-moelleux-a-l-armagnac-8380.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 35,
+  "totalTime": 50,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "pruneaux dénoyautés"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "armagnac"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre mou"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Au moins 1 heure avant de commencer, sortez le beurre du frigo et faites macérer les pruneaux dans l'armagnac.",
+    "Préchauffez le four th.7 (210°C).",
+    "Beurez un moule rectangulaire. Tamisez la farine avec la levure. Séparez les blancs des jaunes d'oeufs.",
+    "Travaillez le beurre en pommade avec la créme et le sucre dans une jatte.",
+    "Ajoutez les jaunes d'oeufs un par un. Incorporez la farine tamisée avec la levure.",
+    "Montez les blancs en neige ferme avec une pincée de sel. Incorporez les délicatement à la pâte en soulevant le mélange avec une spatule pour qu'il reste aérien. Ajoutez, pour finir, les pruneaux avec ce qu'il reste d'armagnac.",
+    "Versez dans le moule puis enfournez pendant 35 min au centre du four. Vérifiez la cuisson et prolongez si nécessaire. Démoulez sur une grille, laissez refroidir puis saupoudrez de sucre glace."
+  ],
+  "tags": [
+    "petit déjeuner & goûter",
+    "biscuits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:27Z"
+}

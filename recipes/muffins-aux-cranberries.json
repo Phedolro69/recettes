@@ -1,0 +1,75 @@
+{
+  "id": "muffins-aux-cranberries",
+  "title": "Muffins aux cranberries",
+  "url": "https://www.cuisineaz.com/recettes/muffins-aux-cranberries-9056.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "cranberries séchée"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "poudre d'amandes"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "beurre fondu"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "cassonade"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "bicarbonate de soude"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "zestes de citron"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (190°C).",
+    "Beurrez un moule à muffins.",
+    "Dans un récipient, mélangez la poudre d’amandes, la farine, le bicarbonate de soude et le zeste de citron.",
+    "Dans un autre récipient, mélangez le beurre fondu, la cassonade et les œufs. Incorporez le mélange farine-citron et ajoutez les cranberries.",
+    "Remplissez les moules aux 3/4 avec 1 cuillére.",
+    "Enfournez 20 à 25 min, les muffins doivent être bien dorés et un couteau planté au milieu doit en ressortir propre.",
+    "Laissez refroidir avant de démouler."
+  ],
+  "tags": [
+    "muffins aux cranberries",
+    "petit déjeuner & goûter",
+    "muffins",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:58Z"
+}

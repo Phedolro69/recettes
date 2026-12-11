@@ -1,0 +1,83 @@
+{
+  "id": "galettes-de-polenta-aux-saucisses",
+  "title": "Galettes de polenta aux saucisses",
+  "url": "https://www.cuisineaz.com/recettes/galettes-de-polenta-aux-saucisses-663.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "accompagnement",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "polenta"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "saucisse de montbéliard"
+    },
+    {
+      "qty": 60,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "basilic"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Plongez la polenta dans 60 cl d'eau bouillante salée et poivrée.",
+    "Remuez jusqu'à ce que la polenta se détache des bords de la casserole.",
+    "Lissez-la sur une plaque et laissez-la refroidir 1 heure.",
+    "Pelez, épépinez et concassez les tomates.",
+    "Coupez-les en dés.",
+    "Faites revenir l'ail et les tomates dans l'huile d'olive.",
+    "Faites réchauffer les saucisses à l'eau bouillante.",
+    "A l'aide d'un verre, découpez 4 disques dans la pâte de polenta.",
+    "Faites-les dorer dans du beurre.",
+    "Égouttez les saucisses et découpez-les en rondelles.",
+    "Garnissez les disques dorés de polenta de purée de tomates et de rondelles de saucisses, poivrez, salez et décorez de feuilles de basilic."
+  ],
+  "tags": [
+    "plats",
+    "accompagnements",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:02Z"
+}

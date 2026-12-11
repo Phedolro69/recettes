@@ -1,0 +1,78 @@
+{
+  "id": "oeufs-sur-le-plat-aux-foies-de-volailles",
+  "title": "Oeufs sur le plat aux foies de volailles",
+  "url": "https://www.cuisineaz.com/recettes/oeufs-sur-le-plat-aux-foies-de-volailles-637.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 10,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "foie de volaille"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote ciselée"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "banyuls"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vin blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "dl",
+      "name": "jus de veau"
+    },
+    {
+      "qty": 80,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "persil hâché"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Beurrez un plat pouvant aller sur le feu.",
+    "Faites fondre l'échalote ciselée dans 30 g de beurre, ajoutez les foies et faites-les raidir rapidement en les gardant rosés, égouttez-les sur assiette.",
+    "Déglacez le récipient de cuisson avec le banyuls, le vin blanc, le fond de veau et laissez réduire, montez la sauce au fouet avec le reste de beurre et remettez les foies dans la sauce.",
+    "Cassez 2 oeufs par personne dans un plat beurré, salez poivrez. Faites cuire à feu doux jusqu'à ce que les blancs soient pris.",
+    "Servez en disposant les foies et leur sauce à côté des oeufs, parsemez de persil haché."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "oeufs",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:32Z"
+}

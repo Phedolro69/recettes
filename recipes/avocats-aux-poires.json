@@ -1,0 +1,74 @@
+{
+  "id": "avocats-aux-poires",
+  "title": "Avocats aux poires",
+  "url": "https://www.cuisineaz.com/recettes/avocats-aux-poires-9278.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "avocat"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "poire"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "persil"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "moutarde"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "vin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez les avocats en 2, éliminez le noyau, enlevez la peau (cela peut se faire avant le dénoyautage suivant la variété de l'avocat). Citronnez chaque 1/2 avocat pour éviter que ces derniers ne noircissent.",
+    "Faites la même chose avec les poires (enlevez les pépins).",
+    "Posez les avocats en alternance avec les poires coté creux.(côté bondé en haut).",
+    "Coupez aussi bien l'avocat que la poire pour obtenir des fines lamelles (dans la largeur).",
+    "Parsemez de persil et servez avec une vinaigrette relevée (moutarde, vinaigre, huile, sel et poivre selon votre goût)."
+  ],
+  "tags": [
+    "avocats aux poires",
+    "entrées",
+    "entrées froides",
+    "crudites",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:45Z"
+}

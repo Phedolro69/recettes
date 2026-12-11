@@ -1,0 +1,105 @@
+{
+  "id": "tourte-au-boeuf-et-aux-aubergines",
+  "title": "Tourte au boeuf et aux aubergines",
+  "url": "https://www.cuisineaz.com/recettes/tourte-au-boeuf-et-aux-aubergines-477.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 120,
+  "totalTime": 140,
+  "servings": 5,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i14340-photo-de-tourte-au-boeuf-et-aux-aubergines.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "navet"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte petits pois"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte brisée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 750,
+      "unit": "",
+      "name": "cube bœuf"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "aubergine"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "café"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouillon de bœuf"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile de maïs"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez le boeuf en cubes.",
+    "Dans une grande casserole, faites chauffer le beurre et faites rissoler le boeuf. Assaisonnez.",
+    "Hachez les oignons et l'ail. Ajoutez-les avec le bouquet garni. Saupoudrez de farine et mouillez avec le bouillon de boeuf. Laissez mijoter à couvert 1h15 à 1h30 min à feu doux. Réservez au chaud.",
+    "Coupez l'aubergine en tranches.",
+    "Dans une poêle, faites chauffer l'huile et faites cuire l'aubergine 1 min de chaque côté. Egouttez sur du papier essuie-tout et déposez au fond d'un plat à gratin.",
+    "Préchauffez le four th.6 (180°C).",
+    "Versez le boeuf sur les aubergines. Garnissez de bâtonnets de carottes, de navet et de petits pois. Recouvrez de l'abaisse de pâte et faites des entailles au centre à l'aide d'un couteau. Enfournez pendant 30 à 35 min."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "tourtes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:06Z"
+}

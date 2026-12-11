@@ -1,0 +1,54 @@
+{
+  "id": "croques-au-maroilles",
+  "title": "Croques au maroilles",
+  "url": "https://www.cuisineaz.com/recettes/croques-au-maroilles-8893.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 1,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tranche pain de mie"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tranche gruyère"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "maroilles"
+    }
+  ],
+  "steps": [
+    "Disposez le gruyére entre les deux tranches de pain de mie.",
+    "Coupez le maroilles en tranches.",
+    "Etalez la créme fraîche sur la tranche du dessus et posez les tranches de maroilles sur la créme fraîche.",
+    "Préchauffez le four th.6 (180°C).",
+    "Posez le croque sur une feuille d'aluminum et mettez à mi hauteur.",
+    "Faites cuire environ 10 min afin que le pain puisse être croustillant et que le fromage ne brûle pas."
+  ],
+  "tags": [
+    "croques au maroilles",
+    "plats",
+    "croques",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:08Z"
+}

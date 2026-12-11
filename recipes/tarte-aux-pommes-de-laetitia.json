@@ -1,0 +1,58 @@
+{
+  "id": "tarte-aux-pommes-de-laetitia",
+  "title": "Tarte aux pommes de Laetitia",
+  "url": "https://www.cuisineaz.com/recettes/tarte-aux-pommes-de-laetitia-8809.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 15,
+  "totalTime": 35,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four à th.8 (240°C).",
+    "Epluchez vos pommes et coupez-les en fines tranches.",
+    "Disposez la pâte feuilletée dans un plat à tarte, disposez des morceaux de beurre à différents endroits.",
+    "Disposez ensuite les pommes de façon à remplir le plat, saupoudrez d'un peu de sucre et du sucre vanillé.",
+    "Ajoutez à différents endroits des noix de beurre par dessus les pommes.",
+    "Enfournez environ 15 min."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:43Z"
+}

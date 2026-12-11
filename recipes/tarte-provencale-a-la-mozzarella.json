@@ -1,0 +1,99 @@
+{
+  "id": "tarte-provencale-a-la-mozzarella",
+  "title": "Tarte provençale à la mozzarella",
+  "url": "https://www.cuisineaz.com/recettes/tarte-provencale-a-la-mozzarella-9084.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 60,
+  "totalTime": 80,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2018/03/19/i138677-tarte-provencale-a-la-mozzarella.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte brisée"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "mozzarella"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "œuf entier"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "basilic"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Portez à ébullition une casserole d'eau et plongez les tomates. Laissez cuire 3 min.",
+    "Pelez-les et coupez-les en dés.",
+    "Lavez, séchez et coupez les courgettes en rondelles.",
+    "Portez à ébullition la cassrerole d'eau, plongez les courgettes et laissez cuire 3 min.",
+    "Egouttez-les.",
+    "Etalez la pâte et déposez dans un moule à tarte beurré et fariné.",
+    "Réservez-la au frais.",
+    "Préchauffez le four th. 7 (210°C).",
+    "Coupez la mozzarella en petits dés et disposez les rondelles de courgettes en intercalant de dés de tomates.",
+    "Battez les oeufs entiers, les jaunes d'oeufs et la créme, salez, poivrez puis ajoutez le basilic.",
+    "Versez sur les légumes.",
+    "Enfournez pendant 10 min, baissez le four th.6 (180°C) et laissez cuire pendant 35 min."
+  ],
+  "tags": [
+    "entrées",
+    "tartes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:46Z"
+}

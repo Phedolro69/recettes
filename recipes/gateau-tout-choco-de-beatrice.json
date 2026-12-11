@@ -1,0 +1,70 @@
+{
+  "id": "gateau-tout-choco-de-beatrice",
+  "title": "Gâteau tout choco de Béatrice",
+  "url": "https://www.cuisineaz.com/recettes/gateau-tout-choco-de-beatrice-8927.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": 55,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1126x1126/2023/06/02/i194278-gateau-tout-chocolat-de-mamie.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat noir"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 35,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Cassez le chocolat en morceaux.",
+    "Faites-le fondre au bain marie.",
+    "Coupez le beurre en lamelles.",
+    "Hors du feu, mélangez-y le beurre et la farine.",
+    "Laissez refroidir.",
+    "Séparez les blancs des jaunes des oeufs.",
+    "Fouettez les blancs d'oeufs en neige avec le sel.",
+    "Mélangez les jaunes d'oeufs et le sucre à la préparation au chocolat.",
+    "Beurrez et farinez un moule à gâteau.",
+    "Versez-y la préparation et enfournez 40 min.",
+    "Le gâteau doît être cuit à l'extérieur et rester moelleux à l'intérieur.",
+    "Servez froid."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:51Z"
+}

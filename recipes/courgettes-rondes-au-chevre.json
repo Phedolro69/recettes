@@ -1,0 +1,81 @@
+{
+  "id": "courgettes-rondes-au-chevre",
+  "title": "Courgettes rondes au chèvre",
+  "url": "https://www.cuisineaz.com/recettes/courgettes-rondes-au-chevre-9041.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": 55,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "courgette ronde"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "fromage"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bûchette chèvre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "graines de sésame"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gruyère"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "feuilles laurier"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Faites bouillir vos courgettes avec une peu de thym et des feuilles de laurier.",
+    "Lorsque vos courgettes sont cuites, sortez-les de l'eau, coupez-les en 2 et égouttez-les.",
+    "Creusez-les un peu et mettez un demi banon au fond de chaque demi-courgette, puis une rondelle de chévre en buche par dessus.",
+    "Installez le tout dans un plat à gratin.",
+    "Parsemez de gruyére rapé sur chaque courgette.",
+    "Ajoutez un filet d'huile d'olive, du sel, du poivre et des graines de sésames.",
+    "Faites gratiner pendant 30 min.",
+    "Servez chaud avec une salade ou une viande pour les plus gourmands."
+  ],
+  "tags": [
+    "plats",
+    "légumes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:05Z"
+}

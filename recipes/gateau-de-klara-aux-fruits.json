@@ -1,0 +1,66 @@
+{
+  "id": "gateau-de-klara-aux-fruits",
+  "title": "Gâteau de Klara aux fruits",
+  "url": "https://www.cuisineaz.com/recettes/gateau-de-klara-aux-fruits-9265.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 40,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "morceau zestes de citron"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet levure alsacienne"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fruit"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (200°C).",
+    "Mélangez tous les ingrédients au fur et à mesure et incorporez les fruits à la fin.",
+    "Enfournez pendant 40 min.",
+    "Vérifiez en piquant un couteau pour voir si le gâteau est bien cuit...."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:48Z"
+}

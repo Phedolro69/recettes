@@ -1,0 +1,103 @@
+{
+  "id": "soupe-au-soja-et-a-la-citronnelle",
+  "title": "Soupe au soja et à la citronnelle",
+  "url": "https://www.cuisineaz.com/recettes/soupe-au-soja-et-a-la-citronnelle-9235.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i98477-photo-de-soupe-au-surimi-et-a-la-citronnelle.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "c. à soupe",
+      "name": "blanc de poulet"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "piment rouge"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bâton citronnelle"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "germes de soja"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "bouillon de volaille"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "c nuoc mâm"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "cm gingembre"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile d'arachide"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu coriandre fraîche"
+    }
+  ],
+  "steps": [
+    "Epluchez et râpez le gingembre.",
+    "Emincez l'oignon et faites-le revenir dans une casserole à feu moyen avec l'huile, l'ail et le gingembre. Mouillez avec le bouillon de volaille.",
+    "Ajoutez le poulet et la citronnelle coupée en 4. Faites cuire à feu moyen pendant 15 min.",
+    "Versez le nuoc-mâm, la sauce soja, le piment, les laniéres de carotte et de courgette dans une casserole.",
+    "Ajoutez le poulet, la citronnelle et les germes de soja et laissez mijoter à couvert 10 min. Salez.",
+    "Versez la soupe fumante en ôtant les bâtons de citronnelle et parfumez de coriandre finement ciselée."
+  ],
+  "tags": [
+    "entrées",
+    "soupes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:11Z"
+}

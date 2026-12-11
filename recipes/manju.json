@@ -1,0 +1,51 @@
+{
+  "id": "manju",
+  "title": "Manju",
+  "url": "https://www.cuisineaz.com/recettes/manju-755.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 75,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 45,
+      "unit": "g",
+      "name": "lait concentré sucré"
+    },
+    {
+      "qty": 2,
+      "unit": "g",
+      "name": "levure"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Dans une jatte, mélangez la farine, le sucre et la levure. Creusez un puits et incorporez de l'eau jusqu'à l'obtention d' une pâte ferme.",
+    "Confectionnez 6 boulettes.",
+    "Faites-les cuire à la vapeur pendant 10 min."
+  ],
+  "tags": [
+    "manju",
+    "plats",
+    "recette manju",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:19Z"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "timbale-d-aubergines",
+  "title": "Timbale d'aubergines",
+  "url": "https://www.cuisineaz.com/recettes/timbale-d-aubergines-8775.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 60,
+  "cookTime": 75,
+  "totalTime": 135,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "aubergine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Epluchez les aubergines, coupez-les en dés et faites-les frire avec l' oignon dans une sauteuse ou une poêle assez grande, jusqu'à ce que tout soit bien doré. Remuez de temps en temps.",
+    "Enlevez l'excédent d'huile et ajoutez l'eau pour faire cuire les aubergines et l'oignon avec la pomme de terre en dés. Ajoutez du sel, du poivre et un 1/2 jus de citron.",
+    "Dés que pouvez, écrasez les légumes avec une fourchette, hors du feu, le tout trés finement.",
+    "Ajoutez les oeufs, battez, gôutez et ajustez l'assaisonnement.",
+    "Mettez dans un moule à cake huilé et laisser cuire 1 heure à th.7 (210°C).",
+    "Servir tiéde, en tranches avec une salade."
+  ],
+  "tags": [
+    "timbale d'aubergines",
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:03Z"
+}

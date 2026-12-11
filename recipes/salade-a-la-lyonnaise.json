@@ -1,0 +1,94 @@
+{
+  "id": "salade-a-la-lyonnaise",
+  "title": "Salade à la lyonnaise",
+  "url": "https://www.cuisineaz.com/recettes/salade-a-la-lyonnaise-575.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 800,
+      "unit": "g",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "lardons"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre de vin"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "moutarde à l'ancienne"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "persil hâché"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "ciboulette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Mettez une casserole avec un grand volume d'eau salée à bouillir. Ajoutez la feuille de laurier.",
+    "Pelez les carottes et les pommes de terre. Découpez-les en cubes. Versez-les dans la casserole d'eau bouillante et faites cuire à petits bouillons pendant 10 à 15 min. Egouttez les légumes et laissez refroidir.",
+    "Faites dorer les lardons fumés à la poêle. Hachez les échalotes et les gousses d'ail.",
+    "Préparez la vinaigrette en émulsionnant tous les ingrédients ainsi que les herbes.",
+    "Mélangez délicatement dans un plat : les carottes, les pommes de terre, les échalotes et les gousses d'ail hachées et les lardons croustillants.",
+    "Versez la vinaigrette aux herbes et servez."
+  ],
+  "tags": [
+    "salade à la lyonnaise",
+    "plats",
+    "salades",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:40Z"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "bananes-en-salade",
+  "title": "Bananes en salade",
+  "url": "https://www.cuisineaz.com/recettes/bananes-en-salade-9030.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "banane"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "orange à jus"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "sucre"
+    }
+  ],
+  "steps": [
+    "Pressez les 3 oranges et réservez le jus.",
+    "Dans un beau saladier, coupez les bananes en rondelles, puis saupoudrez-les avec le sucre.",
+    "Versez le jus d'orange, mélangez délicatement pour ne pas abimer les rondelles de bananes.",
+    "Placez au frais et dégustez !!!"
+  ],
+  "tags": [
+    "bananes en salade",
+    "desserts",
+    "fruits cuisines",
+    "salade de fruits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:09Z"
+}

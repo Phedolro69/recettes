@@ -1,0 +1,49 @@
+{
+  "id": "pascade",
+  "title": "Pascade",
+  "url": "https://www.cuisineaz.com/recettes/pascade-9152.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "verre lait"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "verre farine"
+    }
+  ],
+  "steps": [
+    "Dans un saladier, versez la farine et faites un puits.",
+    "Ajoutez les oeufs, commencez à mélanger.",
+    "Ajoutez petit à petit le lait.",
+    "Mélangez jusqu'à l'obtention d'une belle pâte homogéne.",
+    "Faites-la cuire dans une poêle comme une grosse crêpe.",
+    "Vous pouvez la manger avec du chocolat, de la confiture, du sucre, etc ..."
+  ],
+  "tags": [
+    "pascade",
+    "plats",
+    "recette pascade",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:46Z"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "brioche-de-lulu",
+  "title": "Brioche de Lulu",
+  "url": "https://www.cuisineaz.com/recettes/brioche-de-lulu-8524.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 30,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "levure de boulangerie"
+    },
+    {
+      "qty": 350,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 10,
+      "unit": "g",
+      "name": "sel"
+    },
+    {
+      "qty": 1,
+      "unit": "dl",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "dorure"
+    }
+  ],
+  "steps": [
+    "Délayez la levure avec l'eau tiéde.",
+    "Mettez la farine dans une terrine. Faites un petit levain au milieu et versez-y la levure délayée.",
+    "Mettez la terrine dans un endroit tiéde et faites pousser le levain jusqu'à ce qu'il ait doublé de volume.",
+    "Reprenez la terrine, ajoutez-y les oeufs, le sucre, le sel, un petit peu d'eau. Mélangez.",
+    "Pétrissez à pleines mains en battant la pâte énergiquement pour lui donner beaucoup d'élasticité. Il faut qu'elle se détache d'elle-même des doigts.",
+    "Ajoutez le beurre manié, mélangez et ne travaillez plus. Laissez une nuit au frais.",
+    "Moulez, puis laissez la pâte travailler jusqu'à ce qu'elle ait doublé voir triplé de volume (temps de levage variable suivant la température).",
+    "Préchauffez votre four th.8 (240°C).",
+    "Dorez au moment d'enfourner.",
+    "Laissez cuire pendant 10 min, puis mettez au th.6 (180°C), pendant 20 min."
+  ],
+  "tags": [
+    "brioche de lulu",
+    "bases",
+    "bases de pâtes",
+    "pâte à pain",
+    "recette brioche de lulu",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:35Z"
+}

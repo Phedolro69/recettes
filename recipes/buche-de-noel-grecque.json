@@ -1,0 +1,82 @@
+{
+  "id": "buche-de-noel-grecque",
+  "title": "Bûche de Noël grecque",
+  "url": "https://www.cuisineaz.com/recettes/buche-de-noel-grecque-9096.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": null,
+  "totalTime": 30,
+  "servings": 12,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "paquet cas"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tablette blette"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "noix"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "amande"
+    },
+    {
+      "qty": 200,
+      "unit": "c. à soupe",
+      "name": "raisins secs"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noisette"
+    }
+  ],
+  "steps": [
+    "Séparez les blancs des jaunes des oeufs.",
+    "Ecrasez bien les cassecroutes avec les mains et ajoutez le beurre, les jaunes d'oeufs et le sucre en poudre. Amalgamez bien le tout.",
+    "Faites monter les blancs en neige trés ferme et mélangez-les à l'appareil.",
+    "Laissez reposer quelques instants et ajoutez les noix, les amandes, les raisins secs et les noisettes.",
+    "Placez le tout sur un papier alu et formez une bûche bien serrée puis placez au congélateur.",
+    "Le lendemain, sortez la bûche, retirez le papier et mettez-la sur un plat de service.",
+    "Cassez le chocolat en morceaux et faites-les fondre au bain-marie.",
+    "Enduisez le gâteau. Vous avez le libre choix pour la décoration."
+  ],
+  "tags": [
+    "bûche de noël grecque",
+    "desserts",
+    "patisseries",
+    "bûches",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:41Z"
+}

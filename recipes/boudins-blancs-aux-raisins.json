@@ -1,0 +1,64 @@
+{
+  "id": "boudins-blancs-aux-raisins",
+  "title": "Boudins blancs aux raisins",
+  "url": "https://www.cuisineaz.com/recettes/boudins-blancs-aux-raisins-9155.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1023x1023/2024/11/09/i202039-boudins-blancs-aux-raisins.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "boudin"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "verre genièvre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "raisins blancs"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "crème épaisse"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre du moulin"
+    }
+  ],
+  "steps": [
+    "Epluchez les grains de raisin et mettez-les au frais.",
+    "Grillez les boudins dans un peu de beurre, sans les percer.",
+    "Quand ils sont dorés, ajoutez le geniévre, flambez, ajoutez la créme, salez, poivrez.",
+    "Quand le mélange est chaud, ajoutez les raisins, laissez chauffer doucement.",
+    "Servez sur assiette, nappez de sauce, décorez d'un peu de verdure."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "boudin",
+    "boudin blanc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:45Z"
+}

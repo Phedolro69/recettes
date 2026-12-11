@@ -1,0 +1,49 @@
+{
+  "id": "cuisses-de-canard-au-vinaigre-de-xeres",
+  "title": "Cuisses de canard au vinaigre de xérès",
+  "url": "https://www.cuisineaz.com/recettes/cuisses-de-canard-au-vinaigre-de-xeres-9072.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/667x667/2016/11/03/i86056-cuisses-de-canard-au-vinaigre-de-xeres.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "cuisses de canard"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte pêche au sirop"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "vinaigre de xérès"
+    }
+  ],
+  "steps": [
+    "Dans une cocotte, faites dorer les cuisses 5 min de chaque coté.",
+    "Couvrez et laissez mijoter 45 min.",
+    "Ajoutez un verre de jus de pèches au sirop et le vinaigre de xérès.",
+    "Laissez réduire 15 min.",
+    "Servez avec des pèches réchauffées à la poêle ."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "canard",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:52Z"
+}

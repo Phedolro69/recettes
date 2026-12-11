@@ -1,0 +1,76 @@
+{
+  "id": "poulet-aux-champignons",
+  "title": "Poulet aux champignons",
+  "url": "https://www.cuisineaz.com/recettes/poulet-aux-champignons-9076.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 15,
+  "totalTime": 25,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "escalope"
+    },
+    {
+      "qty": 150,
+      "unit": "",
+      "name": "lamelles champignon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "verre vin blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "persil hâché"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    }
+  ],
+  "steps": [
+    "Faites dorer le poulet dans l'huile.",
+    "Pelez et écrasez les tomates.",
+    "Rajoutez les champignons et les tomates.",
+    "Versez le vin blanc, mettez l'ail et le bouquet garni",
+    "Laissez cuire à découvert 10 min environ.",
+    "En fin de cuisson, rajoutez le persil haché et servez."
+  ],
+  "tags": [
+    "poulet aux champignons",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:49Z"
+}

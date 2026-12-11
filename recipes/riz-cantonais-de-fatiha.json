@@ -1,0 +1,88 @@
+{
+  "id": "riz-cantonais-de-fatiha",
+  "title": "Riz cantonais de Fatiha",
+  "url": "https://www.cuisineaz.com/recettes/riz-cantonais-de-fatiha-9043.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 25,
+  "totalTime": 55,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "riz"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "escalope de poulet"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte petits pois"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "bouteille sauce de soja"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "branche coriandre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Découpez les escalopes en petits dés. Ecrasez l’ail et mélangez-le aux escalopes.",
+    "Ajoutez 2 c. à soupe d'huile, un léger soupçon de poivre et recouvrez de sauce de soja (4 grandes c. au moins), remuez pour faire prendre et laissez reposer 1 heure.",
+    "Faites cuire le riz dans un auto-cuiseur, avec 1 fois et 1/2 d'eau et 1 c. à soupe d’huile. Ne salez pas.",
+    "Chauffez 1 ou 2 c. d’huile dans la poêle, mettez les dés d’escalopes à revenir en remuant bien pour qu’ils ne collent pas entre eux. S’il reste de l’assaisonnement, ajoutez-le vers la fin et laissez mijoter pour faire baisser le surplus de jus.",
+    "Ôtez l’eau des petits pois et rincez-les bien. Arrêtez le feu sur les escalopes, incorporez les petits pois en remuant. Équeutez, rincez et émincez les feuilles de coriandre.",
+    "Cassez les œufs, mettez 1 c. 1/2 à soupe de sauce de soja, battez en omelette, poivrez et ne salez pas car le soja est déjà salé. Faites cuire en omelette.",
+    "Découpez cette omelette en petits dés que vous ajouterez à la viande et aux petits pois.",
+    "Dans un grand bol, mettez le riz cuit, arrosez-le de sauce de soja (une petite bouteille), et remuez bien.",
+    "Enfin versez votre mélange viande, petits pois et omelette dans le riz et la coriandre. Mélangez une derniére fois.",
+    "Bon appétit !"
+  ],
+  "tags": [
+    "riz cantonais de fatiha",
+    "plats",
+    "riz",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:01Z"
+}

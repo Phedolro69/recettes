@@ -1,0 +1,86 @@
+{
+  "id": "medaillons-de-boeuf-couleur-cafe",
+  "title": "Médaillons de boeuf couleur café",
+  "url": "https://www.cuisineaz.com/recettes/medaillons-de-boeuf-couleur-cafe-783.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 30,
+  "totalTime": 60,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "paleron de boeuf"
+    },
+    {
+      "qty": 4,
+      "unit": "feuille",
+      "name": "laurier"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "dosette safran"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "oignon émincé"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "maïzena"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "cube bouillon de volaille"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "sauce soja"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'arachide"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préparez une infusion de safran en plongeant les filaments dans 1/2 verre d'eau chaude, réservez.",
+    "Faites sauter dans l'huile, à feu vif, les tranches de viande avec le laurier. Si la viande se déforme, donnez quelques coups de couteau aprés cuisson, pour la mettre bien à plat. Retirez les morceaux de viande et réservez-les dans un plat creux.",
+    "Déglacez le fond de la marmite avec la moitié de l'infusion de safran, 2 verres d'eau et le cube de bouillon. Ajoutez les oignons émincés, laissez cuire jusqu'à ce que les oignons soit transparents. Réservez 1/2 louche de sauce.",
+    "Mettez la viande dans une cocotte minute avec la sauce, le reste de l'infusion de safran et un peu d'eau si nécessaire. Fermez la cocotte et laissez cuire 15 min aprés la premiére rotation de la soupape.",
+    "Ouvrez la cocotte refroidie, retirez les médaillons de boeuf, disposez-les à plat dans une cocotte en fonte, salez poivrez, ajoutez la sauce de soja et tout le contenu de l'autocuiseur, sauf le laurier, faites chauffer à feu doux.",
+    "Délayez la maïzena dans la louche de bouillon réservée, versez dans la cocotte et laissez la sauce se lier jusqu'à ce qu'elle soit bien onctueuse.",
+    "Servez avec du riz basmati au safran ou des haricots verts."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande rouge",
+    "boeuf",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:25Z"
+}

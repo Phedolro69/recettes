@@ -1,0 +1,58 @@
+{
+  "id": "limandes-au-sake",
+  "title": "Limandes au saké",
+  "url": "https://www.cuisineaz.com/recettes/limandes-au-sake-764.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/290x290/2013/12/20/i4313-photo-de-limandes-au-sake.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "limande"
+    },
+    {
+      "qty": 15,
+      "unit": "cl",
+      "name": "saké"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "mirin"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "lait concentré sucré"
+    },
+    {
+      "qty": 7,
+      "unit": "cl",
+      "name": "sauce soja"
+    }
+  ],
+  "steps": [
+    "Passez les poissons sous l'eau froide.",
+    "Avec un couteau pointu, faites une fente en forme de croix sur chaque côté des filets.",
+    "Dans une grande casserole d'eau bouillante, plongez les limandes 2 secondes à peine puis trempez-les immédiatement dans l'eau froide pendant 30 secondes. Egouttez-les.",
+    "Dans un faitout, disposez les poissons, arrosez de saké, de sauce de soja, ajoutez le sucre et le mirin.",
+    "Faites cuire à couvert à feu vif pendant 10 min sans les retourner.",
+    "Disposez les limandes sur les assiettes de service et nappez-les de jus de cuisson."
+  ],
+  "tags": [
+    "limandes au saké",
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:18Z"
+}

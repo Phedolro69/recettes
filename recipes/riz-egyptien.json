@@ -1,0 +1,58 @@
+{
+  "id": "riz-egyptien",
+  "title": "Riz égyptien",
+  "url": "https://www.cuisineaz.com/recettes/riz-egyptien-8802.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "verre riz"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "verre vermicelle"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée poivre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel"
+    }
+  ],
+  "steps": [
+    "Faites chauffer l'huile dans une casserole, ajoutez le vermicelle et faites-le rougir.",
+    "Ajoutez le riz, salez et poivrez.",
+    "Ajoutez de l'eau froide jusqu'à 2 doigts au dessus du riz, couvrez la casserole et laissez cuire à feu doux.",
+    "Vérifiez la cuisson de temps en temps."
+  ],
+  "tags": [
+    "riz égyptien",
+    "plats",
+    "riz",
+    "recette riz égyptien",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:50Z"
+}

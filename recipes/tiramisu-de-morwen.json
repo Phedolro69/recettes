@@ -1,0 +1,82 @@
+{
+  "id": "tiramisu-de-morwen",
+  "title": "Tiramisu de Morwen",
+  "url": "https://www.cuisineaz.com/recettes/tiramisu-de-morwen-8434.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "mascarpone"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "biscuit"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cacao amer en poudre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l marsala"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "café"
+    }
+  ],
+  "steps": [
+    "Séparez les blancs des jaunes des oeufs.",
+    "Mélangez le mascarpone, les jaunes d'oeufs, les sucres glace et vanillé ainsi qu'un trait de marsala (vraiment un trait, il ne faut pas que la préparation soit trop liquide).",
+    "Battez le tout au fouet électrique jusqu'à l'obtention d'une préparation un peu mousseuse.",
+    "Réservez.",
+    "Battez vos blancs en neige trés ferme.",
+    "Incorporez-les délicatement à la premiére préparation. Pensez à soulever la masse pour ne pas casser les blancs.",
+    "Réservez.",
+    "Faites un café trés fort (afin d'obtenir quelque chose de vraiment fort, j'ajoute à mon café une cuillére de café lyophilisé) et versez-le dans un plat creux, ajoutez-y une bonne rasade de marsala.",
+    "Trempez vos biscuits à la cuiller rapidement dans le mélange marsala-café et tapissez le fond de votre plat.",
+    "(Pensez à prévoir un plat haut, il y a trois étages à monter).",
+    "Répartissez par dessus un peu de votre préparation au mascarpone.",
+    "Renouvelez l'opération deux fois en finissant par la préparation au mascarpone.",
+    "Laissez prendre une nuit au moins au réfrigérateur.",
+    "Saupoudrez de cacao amer avant de servir."
+  ],
+  "tags": [
+    "tiramisu de morwen",
+    "desserts",
+    "tiramisu",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:10Z"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "gratin-de-poireaux-d-aurelie",
+  "title": "Gratin de poireaux d'Aurélie",
+  "url": "https://www.cuisineaz.com/recettes/gratin-de-poireaux-d-aurelie-8963.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 20,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "poireau"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tranche jambon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet béchamel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gruyère"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Coupez le vert des poireaux, nettoyez-les.",
+    "Débitez-les en rondelles, mettez-les dans un plat allant au four.",
+    "Déposez par dessus les tranches de jambon.",
+    "Préparez la béchamel et versez-la sur le jambon.",
+    "Salez et poivrez (pas de trop!!).",
+    "Enfournez pendant 20 min environ et dégustez !!"
+  ],
+  "tags": [
+    "plats",
+    "gratins",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:33Z"
+}

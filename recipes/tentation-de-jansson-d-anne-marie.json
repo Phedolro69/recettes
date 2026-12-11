@@ -1,0 +1,60 @@
+{
+  "id": "tentation-de-jansson-d-anne-marie",
+  "title": "Tentation de Jansson d'Anne-Marie",
+  "url": "https://www.cuisineaz.com/recettes/tentation-de-jansson-d-anne-marie-8728.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 70,
+  "totalTime": 90,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon jaune"
+    },
+    {
+      "qty": 200,
+      "unit": "",
+      "name": "filets filet d'anchois"
+    },
+    {
+      "qty": 3,
+      "unit": "dl",
+      "name": "crème chantilly"
+    },
+    {
+      "qty": 30,
+      "unit": "g",
+      "name": "beurre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Pelez les pommes de terre et les oignons.",
+    "Coupez les pommes de terre en lamelles et les oignons en petits dés.",
+    "Beurrez un plat allant au four et placez-y les pommes de terre, les anchois et les oignons en couches successives .",
+    "Versez la moitié de la créme et mettez quelques morceaux de beurre sur le dessus.",
+    "Mettez au four à mi-hauteur pendant 45 min.",
+    "Versez le reste de la créme et remettez au four pendant 25 min.",
+    "Servez chaud."
+  ],
+  "tags": [
+    "plats",
+    "pommes de terre",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:47Z"
+}

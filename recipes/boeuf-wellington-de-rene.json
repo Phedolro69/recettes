@@ -1,0 +1,113 @@
+{
+  "id": "boeuf-wellington-de-rene",
+  "title": "Boeuf wellington de René",
+  "url": "https://www.cuisineaz.com/recettes/boeuf-wellington-de-rene-8548.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 45,
+  "totalTime": 65,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2013/12/20/i94943-boeuf-wellington-de-rene.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 750,
+      "unit": "g",
+      "name": "filet de boeuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "paprika"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "curry"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "champignon"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 0.25,
+      "unit": "c. à café",
+      "name": "herbes de provence"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": 450,
+      "unit": "g",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "blanc d'œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d'œuf"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four à th.7 (210°C).",
+    "Préparez la viande. Frottez bien le filet de boeuf avec le paprika, le curry et le thym. Faites chauffer l'huile pour saisir la viande rapidement de tous les côtés. Laissez refroidir et réservez le filet.",
+    "Préparez la duxelles. Nettoyez les champignons et hachez-les finement. Ajoutez le jus de citron pour éviter qu'ils ne noircissent. Émincez l'oignon et l'échalote très finement. Faites chauffer le beurre dans une sauteuse, ajoutez les oignons et les échalotes, du sel, les herbes de Provence. Faites revenir à feu vif puis ajoutez les champignons.",
+    "Préparez la croûte en pâte feuilletée. Abaissez la pâte en rectangle à 2 mm d'épaisseur. Découpez un rectangle suffisamment grand pour envelopper le filet. Déposez la viande au milieu, enduisez-la de duxelles, repliez la pâte, soudez les bords au blanc d'oeuf.",
+    "Déposez sur une plaque huilée, le bord soudé en dessous. Garnissez la surface de motifs découpés dans le restant de pâte, badigeonnez de jaune d'oeuf, piquez avec une fourchette. Enfournez pendant 35 à 40 min.",
+    "Laissez reposer quelques minutes avant de couper. Servez accompagné d'une sauce aux truffes."
+  ],
+  "tags": [
+    "plats traditionnels",
+    "wellington",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 74
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:27Z"
+}

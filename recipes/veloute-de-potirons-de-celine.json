@@ -1,0 +1,93 @@
+{
+  "id": "veloute-de-potirons-de-celine",
+  "title": "Velouté de potirons de Céline",
+  "url": "https://www.cuisineaz.com/recettes/veloute-de-potirons-de-celine-8567.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 20,
+  "totalTime": 40,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "branche de céleri"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouillon cube"
+    },
+    {
+      "qty": 40,
+      "unit": "mg",
+      "name": "fromage blanc"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "paprika"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "ciboulette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "coriandre"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "baguette"
+    },
+    {
+      "qty": 500,
+      "unit": "ml",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Epluchez et lavez tous les légumes.",
+    "Mettez-les dans une cocotte-minute avec le bouillon cube et l'eau.",
+    "Fermez la cocotte et laissez 20 min à partir du chuchotement de la soupape.",
+    "Mixez les légumes et ajoutez le fromage blanc.",
+    "Rectifiez l'assaisonnement avec du sel et les épices (paprika, ciboulette, coriandre).",
+    "Servez chaud avec des croutons à l'ail."
+  ],
+  "tags": [
+    "entrées",
+    "veloutés",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:19Z"
+}

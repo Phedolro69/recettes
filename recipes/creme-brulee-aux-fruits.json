@@ -1,0 +1,67 @@
+{
+  "id": "creme-brulee-aux-fruits",
+  "title": "Crème brûlée aux fruits",
+  "url": "https://www.cuisineaz.com/recettes/creme-brulee-aux-fruits-1540.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1124x1124/2016/04/28/i2961-creme-brulee-aux-fruits.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "crème chantilly"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "vanille"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "beurre"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "myrtille"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "cassonade"
+    }
+  ],
+  "steps": [
+    "Préchauffez le gril du four.",
+    "Faites chauffer la créme et la vanille sans faire bouillir.",
+    "Battez les jaunes d’oeufs avec le sucre.",
+    "Ajoutez lentement la créme chaude au mélange oeufs-sucre en remuant.",
+    "Faites cuire au bain-marie environ 10 min jusqu’à ce que le mélange adhére à une cuiller en bois.",
+    "Retirez du feu. Ajoutez le beurre.",
+    "Répartissez les myrtilles dans 4 ramequins.",
+    "Versez la créme sur les myrtilles. Saupoudrez de cassonnade et passez au gril juste pour caraméliser."
+  ],
+  "tags": [
+    "crème brûlée aux fruits",
+    "desserts",
+    "cremes desserts",
+    "creme brulee",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:30Z"
+}

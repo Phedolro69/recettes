@@ -1,0 +1,50 @@
+{
+  "id": "soupe-de-potimaron-au-jambon-et-chataignes",
+  "title": "Soupe de potimaron au jambon et chataignes",
+  "url": "https://www.cuisineaz.com/recettes/soupe-de-potimaron-au-jambon-et-chataignes-8574.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 35,
+  "totalTime": 65,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tranche jambon"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "châtaigne cuite"
+    }
+  ],
+  "steps": [
+    "Coupez le chapeau.",
+    "Coupez également légérment le fond pour stabiliser le potimaron.",
+    "Enlevez les graines. Avec une cuillére à soupe, raclez la chair en ne laissant qu'1 bon cm d'épaisseur.",
+    "Faites cuire la chair au cuit-vapeur pendant 20 min. Mixez-la.",
+    "Mixez la tranche de jambon.",
+    "Mettez la chair du potimaron dans une casserole, ajoutez la créme fraîche, puis le jambon et ajoutez les châtaignes.",
+    "Faites cuire pendant 10 min.",
+    "Versez la soupe dans le potimaron. Il faut que ce soit trés, trés chaud car le potimaron rique de refroidir un peu la soupe. Servez de suite."
+  ],
+  "tags": [
+    "entrées",
+    "soupes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:16Z"
+}

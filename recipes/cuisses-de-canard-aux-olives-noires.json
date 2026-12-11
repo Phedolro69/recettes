@@ -1,0 +1,85 @@
+{
+  "id": "cuisses-de-canard-aux-olives-noires",
+  "title": "Cuisses de canard aux olives noires",
+  "url": "https://www.cuisineaz.com/recettes/cuisses-de-canard-aux-olives-noires-8406.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 60,
+  "totalTime": 70,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2016/04/28/i71366-cuisses-de-canard-aux-olives-noires.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "cuisses de canard"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "olives noires"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron vert"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "herbes de provence"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.8 (240°C).",
+    "Coupez les légumes en morceaux de taille moyenne.",
+    "Dans un plat allant au four, placez tous les légumes. Posez les cuisses de canard sur les légumes.",
+    "Saupoudrez d'herbes de provence. Ne salez pas car les olives rendent beaucoup de sel, poivrez puis versez un mince filet d'huile d'olive.",
+    "Couvrez d'une feuille d'aluminium et enfournez, faites cuire à l'étouffé pendant 40 min, puis ôtez la feuille d'aluminium et terminez la cuisson dans le jus des légumes.",
+    "Lorsque la viande est bien dorée, c'est prêt."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "canard",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.4,
+    "count": 16
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:18Z"
+}

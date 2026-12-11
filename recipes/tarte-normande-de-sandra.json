@@ -1,0 +1,52 @@
+{
+  "id": "tarte-normande-de-sandra",
+  "title": "Tarte normande de Sandra",
+  "url": "https://www.cuisineaz.com/recettes/tarte-normande-de-sandra-9140.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "paquet lardons fumés"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "camembert au lait cru"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "pomme"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Faites cuire les lardons. Etalez la pâte feuilletée, déposez-y les lardons.",
+    "Coupez les pommes en lamelles et coupez le camembert en tranches.",
+    "Ajtoutez en vrac les pommes sur la pâte. Etalez par-dessus le camembert en tanches.",
+    "Enfournez pendant 30 min."
+  ],
+  "tags": [
+    "entrées",
+    "tartes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:52Z"
+}

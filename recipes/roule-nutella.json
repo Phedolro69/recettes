@@ -1,0 +1,64 @@
+{
+  "id": "roule-nutella",
+  "title": "Roulé nutella",
+  "url": "https://www.cuisineaz.com/recettes/roule-nutella-8571.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 90,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "nutella"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Montez les blancs d'oeufs en neige avec une pincée de sel.",
+    "Mélangez les jaunes avec le sucre et une pincée de sel. Ajoutez la farine.",
+    "Incorporez les blancs et mélangez trés délicatement.",
+    "Recouvrez un plat rectangulaire de papier aluminium beurré.",
+    "Versez la pâte et faites cuire au four jusqu'à ce qu'elle brunisse.",
+    "Démoulez sur un torchon et tapissez la surface avec le nutella.",
+    "Roulez le gâteau et maintenez-le dans cette forme dans le torchon.",
+    "Mettez éventuellement au réfrigérateur avant de déguster."
+  ],
+  "tags": [
+    "roulé nutella",
+    "petit déjeuner & goûter",
+    "biscuits",
+    "biscuits roules",
+    "recette roulé nutella",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:17Z"
+}

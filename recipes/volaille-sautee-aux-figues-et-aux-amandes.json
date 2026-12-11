@@ -1,0 +1,83 @@
+{
+  "id": "volaille-sautee-aux-figues-et-aux-amandes",
+  "title": "Volaille sautée aux figues et aux amandes",
+  "url": "https://www.cuisineaz.com/recettes/volaille-sautee-aux-figues-et-aux-amandes-8563.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "blanc de poulet"
+    },
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "figues fraîche"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "amandes effilées"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "porto"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "baie rose"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Emincez l'échalote.",
+    "Coupez les figues en morceaux.",
+    "Faites griller les amandes dans une poêle séche en remuant quelques minutes, retirez-les dés qu'elles blondissent.",
+    "Chauffez l'huile dans une poêle sur feu moyen et faites-y cuire les blancs de poulet pendant 10 min, en les retournant souvent. Réservez-les entre deux assiettes.",
+    "Ajoutez l'échalote dans la poêle, laissez-la fondre pendant 2 min et versez le porto. Portez à ébullition, ajoutez les figues et une pincée de sel. Laissez mijoter 5 min en remuant de temps en temps.",
+    "Coupez le beurre froid en petits morceaux, ajoutez-les d'un coup dans la poêle en remuant avec une cuillére en bois.",
+    "Lorsqu'il est fondu, incorporez les amandes grillées et faites réchauffer les blancs de poulet dans la sauce.",
+    "Présentez-les entourés de figues et nappés de jus de cuisson. Parsemez de poivre et de baies roses.",
+    "Notre conseil pour décorer, gardez 4 figues et présentez-les fendues sur le bord des assiettes"
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:21Z"
+}

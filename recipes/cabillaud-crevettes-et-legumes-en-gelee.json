@@ -1,0 +1,93 @@
+{
+  "id": "cabillaud-crevettes-et-legumes-en-gelee",
+  "title": "Cabillaud, crevettes et légumes en gelée",
+  "url": "https://www.cuisineaz.com/recettes/cabillaud-crevettes-et-legumes-en-gelee-8484.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 30,
+  "totalTime": 55,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "cabillaud"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "crevette"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "moule"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "brin estragon"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "vin blanc"
+    },
+    {
+      "qty": 2,
+      "unit": "feuille",
+      "name": "gélatine"
+    },
+    {
+      "qty": 6,
+      "unit": "c. à soupe",
+      "name": "fumet de poisson"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l sel poivre"
+    }
+  ],
+  "steps": [
+    "Dans une casserole, portez le vin blanc à ébullition 4 min.",
+    "Lavez les courgettes non épluchées et coupez-les en rondelles. Emincez la carotte.",
+    "Ajoutez le fumet de poisson au vin blanc, les courgettes, la carotte, le bouquet garni, le sel et le poivre. Laissez mijoter 20 min.",
+    "Ajoutez le filet de cabillaud, les crevettes et les moules. Laissez cuire 5 min environ. A l'aide d'une écumoire, sortez le poisson et les légumes. Répartissez-les dans chaque assiette.",
+    "Poursuivez 10 min la réduction du fumet. Passez-le au chinois.",
+    "Ramollissez les feuilles de gélatine dans de l'eau froide, égouttez-les et ajoutez-les.",
+    "Fouettez le mélange. Laissez tiédir.",
+    "Versez la gelée sur les assiettes garnies. Décorez de feuilles d'estragon. Réservezr 2 heures au refrigérateur avant de servir."
+  ],
+  "tags": [
+    "cabillaud",
+    "plats",
+    "poissons",
+    "cabillaud",
+    "recette cabillaud",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:50Z"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "tourte-aux-epinards-et-aux-oeufs-de-cailles",
+  "title": "Tourte aux épinards et aux oeufs de cailles",
+  "url": "https://www.cuisineaz.com/recettes/tourte-aux-epinards-et-aux-oeufs-de-cailles-1774.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 50,
+  "totalTime": 80,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "kg",
+      "name": "épinard"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "crème fraîche -> crème fraîche"
+    },
+    {
+      "qty": 3,
+      "unit": "feuille",
+      "name": "gélatine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf de caille"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "muscade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites cuire les oeufs de caille à l'eau bouillante pendant 8 min.",
+    "Laissez refroidir puis écallez.",
+    "Otez les grosses côtes des épinards et lavez-les soigneusement dans plusieurs eaux puis faites-les cuire 15 min à l'eau bouillante salée. Egouttez soigneusement.",
+    "Battez les oeufs de poule en omelette, ajoutez la créme fraîche, salez, poivrez et muscadez.",
+    "Faites tremper les feuilles de gélatine dans un bol d'eau froide, égouttez-les et faites-les fondre dans une casserole, à feu doux, avec un fond d'eau, puis ajoutez aux oeufs battus.",
+    "Préchauffez le four th.6 (180°C).",
+    "Beurrez une tourtiére et garnissez-la avec la pâte en la laissant légérement déborder pour faire le joint.",
+    "Garnissez avec les épinards et les oeufs de caille coupés en deux, couvrez de la préparation aux oeufs.",
+    "Etalez le reste de la pâte, recouvrez-en la tourtiére, soudez les bords ensemble avec un peu d'eau.",
+    "Pratiquez un trou au centre de la tourte pour former une cheminée et enfoncez-y un petit rouleau de papier sulfurisé.",
+    "Décorez la surface avec les restes de pâte.",
+    "A l'aide d'un pinceau, badigeonnez la tourte avec le jaune d'oeuf dilué dans un peu d'eau.",
+    "Enfournez pendant 35 min."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "tourtes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:55Z"
+}

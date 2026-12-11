@@ -1,0 +1,63 @@
+{
+  "id": "escalope-de-veau-au-marsala",
+  "title": "Escalope de veau au marsala",
+  "url": "https://www.cuisineaz.com/recettes/escalope-de-veau-au-marsala-9291.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 45,
+  "totalTime": 70,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2018/03/19/i138462-escalope-de-veau-au-marsala.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "escalope de veau"
+    },
+    {
+      "qty": 0.5,
+      "unit": "l",
+      "name": "marsala"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez les escalopes de veau en petit morceaux, trempez-les dans la farine (recto verso) puis faites-les revenir dans la poêle avec de l'huile pendant 5 min",
+    "Sortez-les de la poêle et réservez-les.",
+    "Mettez le marsala et l'eau dans la poêle puis laissez chauffer pendant 5 min, rajoutez les escalopes de veau (ajoutez un peu de farine pour faire épaissir la sauce). Laissez cuire 35 min.",
+    "Servez avec du riz basmati ou de la polenta."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "veau",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:38Z"
+}

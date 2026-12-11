@@ -1,0 +1,84 @@
+{
+  "id": "gratin-de-cigale",
+  "title": "Gratin de \"cigale\"",
+  "url": "https://www.cuisineaz.com/recettes/gratin-de-cigale-9148.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 60,
+  "totalTime": 80,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 700,
+      "unit": "g",
+      "name": "courgette"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "lardons"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tasse riz"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 0.5,
+      "unit": "c. à café",
+      "name": "herbes de provence"
+    },
+    {
+      "qty": 0.33,
+      "unit": "l",
+      "name": "lait"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "gruyère râpé"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Battez l'oeuf.",
+    "Epluchez les courgettes (une bande sur deux) et coupez-les en petits dés.",
+    "PLacez-les dans un plat à gratin, émincez l'ail et l'oignon et ajoutes-les au plat.",
+    "Ajoutez-y les lardons crus, le gruyére, le riz, l'huile d'olive et les herbes.",
+    "Enfin, mélangez le lait à l'oeuf battu et ajoutez-le à la préparation.Mélangez bien et enfournez pendant 1 heure."
+  ],
+  "tags": [
+    "gratin de \"cigale\"",
+    "plats",
+    "gratins",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 96
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:48Z"
+}

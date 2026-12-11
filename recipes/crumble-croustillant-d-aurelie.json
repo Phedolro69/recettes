@@ -1,0 +1,61 @@
+{
+  "id": "crumble-croustillant-d-aurelie",
+  "title": "Crumble croustillant d'Aurélie",
+  "url": "https://www.cuisineaz.com/recettes/crumble-croustillant-d-aurelie-8833.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 45,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 500,
+      "unit": "g",
+      "name": "pomme"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "cannes de sucre d'orge"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "beurre mou"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "corn flakes"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Beurrez un moule.",
+    "Pelez les pommes et coupez-les en fins quartiers.",
+    "Déposez-les dans le moule.",
+    "Parsemez 80 g de sucre de canne.",
+    "Dans un saladier, mélangez le beurre, la farine et le reste du sucre de canne.",
+    "Terminez en ajoutant les corn-flakes. Incorporez-les bien au mélange.",
+    "Emiettez le mélange sur les pommes.",
+    "Enfournez pendant 45 min."
+  ],
+  "tags": [
+    "desserts",
+    "crumbles",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:34Z"
+}

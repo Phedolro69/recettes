@@ -1,0 +1,74 @@
+{
+  "id": "petits-puits-de-concombres",
+  "title": "Petits puits de concombres",
+  "url": "https://www.cuisineaz.com/recettes/petits-puits-de-concombres-661.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "concombre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot tapenade"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot oeufs de saumon"
+    },
+    {
+      "qty": 100,
+      "unit": "",
+      "name": "c fromage blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "basilic"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "ciboulette"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "aneth"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Épluchez les concombres en râpant une lanière sur deux.",
+    "Découpez-les en tranches épaisses.",
+    "Evidez-les.",
+    "Mélangez la ciboulette et le fromage blanc.",
+    "Salez et poivrez.",
+    "Remplissez les concombres en alternant la tapenade, le fromage assaisonné et les œufs de saumon.",
+    "Servez frais."
+  ],
+  "tags": [
+    "apéritif",
+    "tartinables",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:02Z"
+}

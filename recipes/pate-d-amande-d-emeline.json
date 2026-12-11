@@ -1,0 +1,49 @@
+{
+  "id": "pate-d-amande-d-emeline",
+  "title": "Pâte d'amande d'Emeline",
+  "url": "https://www.cuisineaz.com/recettes/pate-d-amande-d-emeline-9000.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 3,
+  "cookTime": null,
+  "totalTime": 3,
+  "servings": 1,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "poudre d'amandes"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "amande"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "sucre glace"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu sirop de glucose"
+    }
+  ],
+  "steps": [
+    "Broyez les amandes et mélangez-les à la poudre d'amandes, ajoutez le sucre glace et mélangez bien.",
+    "Ajoutez le sirop pour lier le tout, au fur et à mesure pour éviter un surplus (si vous n'avez pas de sirop, vous pouvez utiliser un peu d'eau ou du blanc d'oeuf), et un colorant alimentaire peut rendre cette sucrerie plus attirante."
+  ],
+  "tags": [
+    "pâte d'amande d'emeline",
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:20Z"
+}

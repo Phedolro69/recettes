@@ -1,0 +1,89 @@
+{
+  "id": "tarte-a-la-citrouille",
+  "title": "Tarte à la citrouille",
+  "url": "https://www.cuisineaz.com/recettes/tarte-a-la-citrouille-8505.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 25,
+  "cookTime": 60,
+  "totalTime": 85,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/565x565/2013/12/20/i97338-recette-tarte-citrouille-citrouille-cannelle.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte sablée"
+    },
+    {
+      "qty": 750,
+      "unit": "g",
+      "name": "citrouille"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "eau"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "sucre vanillé"
+    },
+    {
+      "qty": 25,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "cannelle"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "gelée de groseille"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à café",
+      "name": "cassonade"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.7 (210°C).",
+    "Epluchez et coupez la citrouille en gros morceaux. Puis disposez-les dans une casserole. Ajoutez le lait et autant d'eau. Laissez cuire la citrouille pendant 25 min environ. La cuisson de la citrouille une fois finie, versez-la dans une passoire et égouttez ses morceaux que vous écraserez ensuite à l'aide du dos d'une fourchette.",
+    "Dans un récipient, versez la purée de citrouille. Puis incorporez le sucre, le sucre vanillé, la crème, l'oeuf battu et la cannelle. Mélangez bien, jusqu'à obtenir une préparation homogène.",
+    "Beurrez le moule à tarte et étalez la pâte sablée. Piquez à l'aide d'une fourchette le fond de celle-ci. Tapissez le fond de gelée de groseilles. Et enfin versez la purée de citrouille. Enfournez pendant 30 min environ.",
+    "Sortez la tarte du four, saupoudrez-la de cassonade. Et remettez la au four pendant 5 minutes en position grill pour caraméliser la tarte. Surveillez la cuisson. Disposez la tarte à la citrouille dans un plat de service et servez votre recette de tarte fondante chaude ou tiède accompagnée d'un peu de crème fraiche."
+  ],
+  "tags": [
+    "tarte à la citrouille",
+    "desserts",
+    "tartes",
+    "tartes aux fruits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:43Z"
+}

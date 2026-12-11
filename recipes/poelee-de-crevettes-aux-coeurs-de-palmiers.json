@@ -1,0 +1,66 @@
+{
+  "id": "poelee-de-crevettes-aux-coeurs-de-palmiers",
+  "title": "Poêlée de crevettes aux coeurs de palmiers",
+  "url": "https://www.cuisineaz.com/recettes/poelee-de-crevettes-aux-coeurs-de-palmiers-8700.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 15,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2024/10/03/i200317-poelee-crevettes.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "crevette"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "coeur de palmier"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "persil"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "ail moulu"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "crème liquide"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    }
+  ],
+  "steps": [
+    "Coupez les coeurs des palmiers en morceaux et décortiquez les crevette.",
+    "Faites poêler le tout avec un peu d'huile d'olive.",
+    "Ajoutez l'ail moulu et salez. Enfin, ajoutez la créme fraîche."
+  ],
+  "tags": [
+    "plats",
+    "fruits de mer",
+    "crevettes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:31Z"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "coka-de-maryline",
+  "title": "Coka de Maryline",
+  "url": "https://www.cuisineaz.com/recettes/coka-de-maryline-8661.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 60,
+  "totalTime": 80,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poivron"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "courgette"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "aubergine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pâte brisée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "thym"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6/7 (200°C).",
+    "Découpez en petits morceaux le poivron, la courgette, l'aubergine et les tomates et faites-les revenir dans une poêle avec un filet d'huile d'olive.",
+    "Ajoutez le sel, le poivre et le thym. Laissez mijoter pendant 15 min jusqu'à ce que les légumes soient cuits.",
+    "Etalez la pâte dans un moule à tarte. Ajoutez les légumes et étalez par dessus la 2éme pâte. Soudez les bords des 2 pâtes et mettez au four pendant 45 min."
+  ],
+  "tags": [
+    "coka de maryline",
+    "entrées",
+    "entrées chaudes",
+    "tourtes",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:47Z"
+}

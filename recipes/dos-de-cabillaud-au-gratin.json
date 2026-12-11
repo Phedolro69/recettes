@@ -1,0 +1,75 @@
+{
+  "id": "dos-de-cabillaud-au-gratin",
+  "title": "Dos de cabillaud au gratin",
+  "url": "https://www.cuisineaz.com/recettes/dos-de-cabillaud-au-gratin-9151.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 25,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1125x1125/2016/04/28/i39042-dos-de-cabillaud-au-gratin.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "dos de cabillaud"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "vin blanc"
+    },
+    {
+      "qty": 1,
+      "unit": "l",
+      "name": "beurre 1/2 sel"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "paprika"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gruyère râpé"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.8/9 (250°C).",
+    "Coupez les échalotes en trés petits morceaux. Faites fondre le beurre et faites cuire à petit feu les échalotes sans cesser de remuer. Il ne faut pas qu'elles grillent. Ajoutez trés peu de sel, du poivre et du paprika.",
+    "Puis en fin de cuisson, ajoutez un soupçon de vin blanc et de la créme fraîche.",
+    "Posez les dos de cabillaud dans un plat allant au four, salez et poivrez.",
+    "Ajoutez la sauce sur le poisson. Couvrez de gruyére rapé.",
+    "Enfournez pendant 15 min.",
+    "Servez accompagné de pommes vapeur ou de riz."
+  ],
+  "tags": [
+    "plats",
+    "poissons",
+    "cabillaud",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 90
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:47Z"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "omelette-surprise",
+  "title": "Omelette surprise",
+  "url": "https://www.cuisineaz.com/recettes/omelette-surprise-8403.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": 10,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "concentré de tomates"
+    },
+    {
+      "qty": 0.13,
+      "unit": "g",
+      "name": "viande hachée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Emincez les oignons et faites-les frire légérement dans une poêle.",
+    "Hachez l'ail et ajoutez-le ainsi que la viande hachée et poivrez.",
+    "Remuez et ajoutez le concentré de tomates.",
+    "Battez les oeufs et versez la préparation.",
+    "Faites cuire sans retourner l'omelette.",
+    "Servez avec du pain de mie."
+  ],
+  "tags": [
+    "omelette surprise",
+    "plats traditionnels",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 74
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:18Z"
+}

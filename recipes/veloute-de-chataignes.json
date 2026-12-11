@@ -1,0 +1,79 @@
+{
+  "id": "veloute-de-chataignes",
+  "title": "Velouté de chataignes",
+  "url": "https://www.cuisineaz.com/recettes/veloute-de-chataignes-9133.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 20,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1126x1126/2016/04/28/i25411-veloute-de-chataignes.jpg",
+  "category": "soupe",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "",
+      "name": "bocal / bocaux châtaigne en bocal"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "céleri rave"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "bouillon de volaille"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot crème fraîche"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "foie gras"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte truffe"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 2,
+      "unit": "l",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Rincez les chataignes à l'eau fraiche.",
+    "Faites-les cuire à feu moyen dans l'eau avec les bouillons de volaille.",
+    "Pendant ce temps, coupez le céleri en lamelles et ajoutez-le aux chataignes.",
+    "Coupez les oignons en tranches et faites-les suer dans un peu de beurre, puis ajoutez-les aux chataignes.",
+    "Quand le potage est cuit, mixez-le.",
+    "Avant de le servir, ajoutez la créme fraîche, coupez des morceaux de foie gras dans chaque assiette, versez le velouté trés chaud et ajoutez les pelures de truffe dans chaque assiette."
+  ],
+  "tags": [
+    "velouté de chataignes",
+    "entrées",
+    "veloutés",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:55Z"
+}

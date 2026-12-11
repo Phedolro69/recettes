@@ -1,0 +1,62 @@
+{
+  "id": "salade-de-canard-au-chou-vert",
+  "title": "Salade de canard au chou vert",
+  "url": "https://www.cuisineaz.com/recettes/salade-de-canard-au-chou-vert-8593.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 25,
+  "totalTime": 40,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i20218-photo-de-salade-canard-chou-vert.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bocal / bocaux confit de canard"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "chou vert"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "graisse de canard"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre de xérès"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile de noix"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Détachez les feuilles de chou les unes des autres. Coupez-les en deux ou trois selon leur grandeur.",
+    "Portez une grande casserole d’eau salée à ébullition. Plongez-y les feuilles de chou et faites-les cuire 20 min. Egouttez et laissez refroidir.",
+    "Effilochez le confit de canard.",
+    "Faites chauffer la graisse de canard dans une poêle. Ajoutez l’effiloché de canard et faites revenir rapidement à feu vif pendant 5 min. Retirez le canard de la poêle et déglacez la poêle avec le vinaigre.",
+    "Mettez les feuilles de chou dans un plat, ajoutez l’effiloché de canard, arrosez de jus de déglaçage et d'huile de noix et servez aussitôt."
+  ],
+  "tags": [
+    "plats",
+    "salades",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 22
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:10Z"
+}

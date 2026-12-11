@@ -1,0 +1,60 @@
+{
+  "id": "flan-coco-de-malya",
+  "title": "Flan coco de Malya",
+  "url": "https://www.cuisineaz.com/recettes/flan-coco-de-malya-8694.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 90,
+  "totalTime": 100,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte lait concentré"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte lait de coco"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "noix de coco râpée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l caramel"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Dans un saladier, mettez les oeufs, le lait concentré, le lait de coco et la noix de coco rapée.",
+    "Mélangez bien les ingrédients.",
+    "Dans un moule rectangulaire, mettez du caramel au fond puis versez la préparation.",
+    "Enfournez pendant 1 h 30."
+  ],
+  "tags": [
+    "flan coco de malya",
+    "desserts",
+    "patisseries",
+    "flans",
+    "flan coco",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:01:32Z"
+}

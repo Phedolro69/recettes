@@ -1,0 +1,76 @@
+{
+  "id": "mini-souffles-au-chou-fleur-et-a-l-emmental",
+  "title": "Mini soufflés au chou fleur et à l'emmental",
+  "url": "https://www.cuisineaz.com/recettes/mini-souffles-au-chou-fleur-et-a-l-emmental-9350.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i17240-photo-de-mini-souffles.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "g",
+      "name": "chou-fleur"
+    },
+    {
+      "qty": 5,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 40,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "emmental"
+    },
+    {
+      "qty": 60,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 40,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée noix de muscade"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (200°C).",
+    "Divisez le chou fleur en bouquets et faites-les cuire à l’eau salée, 12 min environ puis égouttez et mixez-les, réservez.",
+    "Beurrez 4 petits moules à soufflé. Versez dans chacun 10 g d’emmental râpé, en tournant les moules afin que le fromage adhére aux parois.",
+    "Séparez les blancs des jauness des oeufs.",
+    "Faites fondre le beurre dans une casserole, ajoutez la farine et délayez avec le lait. Poursuivez la cuisson à feu trés doux jusqu’à l'épaississement, en remuant sans cesse avec une cuillére en bois. Salez, poivrez, ajoutez la noix de muscade puis incorporez le reste d’emmental, le chou-fleur mixé et les jaunes d’oeufs.",
+    "Dans un bol, montez les blancs en neige ferme, avec une pincée de sel. Mélangez délicatement les blancs à la préparation puis versez dans les moules en ne les remplissant qu’aux 2/3.",
+    "Enfournez et laissez cuire 15 min.",
+    "Servez aussitôt."
+  ],
+  "tags": [
+    "entrées",
+    "entrées chaudes",
+    "souffles sales",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.4,
+    "count": 20
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:45Z"
+}

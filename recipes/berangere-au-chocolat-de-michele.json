@@ -1,0 +1,80 @@
+{
+  "id": "berangere-au-chocolat-de-michele",
+  "title": "Bérangère au chocolat de Michèle",
+  "url": "https://www.cuisineaz.com/recettes/berangere-au-chocolat-de-michele-8354.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": null,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "biscuit à la cuillère"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 170,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat à cuire"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "crème chantilly"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "café soluble"
+    },
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "violette en sucre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ration chantilly"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Passez les biscuits cuillére à la moulinette pour obtenir une poudre fine.",
+    "Cassez le chocolat en morceaux.",
+    "Dans une casserole, mettez le café, 2 c. à soupe d'eau et le chocolat, faites fondre doucement sans cesser de tourner. Hors du feu, ajoutez 150 g de beurre. Dés qu'il est fondu, ajoutez le sucre puis les oeufs un à un sans",
+    "Cesser de tourner.",
+    "Dans une casserole, faites chauffer la créme jusqu'à ébullition. Ajoutez-le au chocolat puis petit à petit, ajoutez la poudre de biscuits.",
+    "Beurrez un moule à cake, remplissez de pâte puis mettez au frais 3 heures.",
+    "Démoulez, décorez de chantilly et de violettes. Si vous ne trouvez pas de violettes, mettez des copeaux de chocolat ou des grains de café en chocolat."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "gateaux au chocolat",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:38Z"
+}

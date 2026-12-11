@@ -1,0 +1,47 @@
+{
+  "id": "foie-gras-frais-de-janette",
+  "title": "Foie gras frais de Janette",
+  "url": "https://www.cuisineaz.com/recettes/foie-gras-frais-de-janette-9016.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 5,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/848x848/2026/11/18/i211670-foie-gras-de-canard-frais-poche-au-bouillon.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "foie gras de canard"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "tablette cubes de bouillon kub"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Nettoyez le foie et dénervez-le. Entoure-le de gaze.",
+    "Mettez de l'eau dans une casserole avec le bouillon kub.",
+    "Lorsque l'eau frémit, ajoutez le foie. Laissez cuire 3 min à l'eau frémissante et arrétez le feu (en principe 1min par 100 g, mais si l'on veut que le foie soit un peu rosé, un peu moins).",
+    "Laissez reposer le foie dans cette eau jusqu'au complet refroidissement. Sortez le foie, salez, poivrez.",
+    "Mettez au frigo et dégustez dans les deux ou trois jours."
+  ],
+  "tags": [
+    "entrées",
+    "foie gras",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.5,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:14Z"
+}

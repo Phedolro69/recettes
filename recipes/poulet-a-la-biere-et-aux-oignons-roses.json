@@ -1,0 +1,83 @@
+{
+  "id": "poulet-a-la-biere-et-aux-oignons-roses",
+  "title": "Poulet à la bière et aux oignons roses",
+  "url": "https://www.cuisineaz.com/recettes/poulet-a-la-biere-et-aux-oignons-roses-8796.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "poulet"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "gousse ail"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "oignon rose"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "pied de cive"
+    },
+    {
+      "qty": 33,
+      "unit": "cl",
+      "name": "bière"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile de friture"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Nettoyez bien le poulet et coupez-le en 4 morceaux.",
+    "Réduisez l'ail en purée, émincez les oignons, coupez finement les carottes en longueur et hâchez les pieds de cives.",
+    "Badigeonnez bien le poulet d'ail, versez-y les oignons, les carottes, les pieds de cives et la biére.",
+    "Laissez reposer 2 heures.",
+    "Aprés le repos, retirez les morceaux de poulet puis plongez-les dans de l'huile pour friture. Retirz-les lorsque les morceaux de poulets sont dorés.",
+    "Déposez les morceaux de poulet dans une casserole, versez le mélange des carottes, oignons, pieds de cives, la biére et ajoutez 2 pincées de poivre. Faites cuire à feu doux en ajoutant deux verres d'eau.",
+    "Rectifiez l'assaissonnement selon votre goût.",
+    "Remarque : les oignons et les carottes doivent rester croquants.",
+    "Servez avec de l'igname bouilli ou de la pomme de terre vapeur. Il peut se manger avec du riz."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:52Z"
+}

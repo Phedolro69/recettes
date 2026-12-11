@@ -1,0 +1,68 @@
+{
+  "id": "tarte-renversee-a-la-papaye",
+  "title": "Tarte renversée à la papaye",
+  "url": "https://www.cuisineaz.com/recettes/tarte-renversee-a-la-papaye-8871.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 25,
+  "totalTime": 55,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte sablée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "papaye verte"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "combava"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "rhum"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gingembre"
+    }
+  ],
+  "steps": [
+    "Préchauffez votre four th.6 (180°C).",
+    "Epluchez la papaye verte et coupez-la en petits morceaux.",
+    "Faites-les revenir dans une poêle avec le beurre et le sucre, faites caraméliser et flambez avec le rhum.",
+    "Rapez le combava et coupez le gingembre en morceaux. Ajoutez le tout à la papaye.",
+    "Versez le mélange dans un moule et recouvrez avec la pâte sablée.",
+    "Enfournez pendant 20 min. Démoulez et servez avec de la créme fouettée."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:17Z"
+}

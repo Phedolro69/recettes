@@ -1,0 +1,64 @@
+{
+  "id": "magrets-de-canard-aux-raisins-et-au-the",
+  "title": "Magrets de canard aux raisins et au thé",
+  "url": "https://www.cuisineaz.com/recettes/magrets-de-canard-aux-raisins-et-au-the-8317.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/643x643/2015/10/14/i75151-canard-the.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "magret de canard"
+    },
+    {
+      "qty": 200,
+      "unit": "c. à soupe",
+      "name": "raisin blanc"
+    },
+    {
+      "qty": 15,
+      "unit": "",
+      "name": "c vin blanc sec"
+    },
+    {
+      "qty": 15,
+      "unit": "cl",
+      "name": "thé noir"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à café",
+      "name": "fond de veau déshydraté"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Incisez la peau des magrets et faites-les revenir dans une poêle pendant 8 min coté peau et 4 min de l'autre coté. Gardez-les au chaud.",
+    "Faites infuser le thé dans 15 cl d'eau bouillante.",
+    "Jetez la moitié de la graisse rendue, déglacez le reste avec le vin blanc et le thé. Réduisez la sauce de moitié, ajoutez le fond de veau, salez, poivrez et laissez épaissir à feu doux, puis poursuivez la cuisson 2 min.",
+    "Découpez les magrets en tranches, parsemez-les de raisins et présentez dans un plat ou des assiettes préalablement chauffées",
+    "Servez chaud."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "canard",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:50Z"
+}

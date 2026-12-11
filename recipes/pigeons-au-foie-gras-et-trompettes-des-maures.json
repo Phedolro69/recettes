@@ -1,0 +1,76 @@
+{
+  "id": "pigeons-au-foie-gras-et-trompettes-des-maures",
+  "title": "Pigeons au foie gras et trompettes des Maures",
+  "url": "https://www.cuisineaz.com/recettes/pigeons-au-foie-gras-et-trompettes-des-maures-9142.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 40,
+  "totalTime": 55,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "pigeon"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "foie gras mi-cuit"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "foie gras"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "trompette de maure séchée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "vin"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "armagnac"
+    },
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "verre vin blanc"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Faites mariner le foie gras mi-cuit dans un mélange de porto et d'armagnac.",
+    "Mettez les champignons à tremper dans de l'eau.",
+    "Préchauffez le four th.7 (220°C).",
+    "Ecrasez les têtes, les cous et les abats de pigeons.",
+    "Faites-les brunir dans de la graisse de foie gras. Singez légérement et couvrez de bouillon de volaille, du premier jus de trempage des trompettes, et du de vin blanc et de 1/2 verre de marinade de foie gras. Faites cuire à feu doux 30 min.",
+    "Dans un plat allant au four, placez le pigeon dans la graisse de foie gras. Enfournez pour 40 min, 5 min avant la fin de cuisson,ajoutez des morceaux de foie gras mi-cuit dans le ventre des pigeons et remettez au four.",
+    "Filtrez la sauce et ajoutez les trompettes. Laissez cuire doucement jusqu’à la fin de cuisson du pigeon.",
+    "Ajoutez le jus de cuisson du pigeon à la sauce.",
+    "Servez avec des légumes verts cuits à la vapeur."
+  ],
+  "tags": [
+    "entrées",
+    "entrées froides",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:51Z"
+}

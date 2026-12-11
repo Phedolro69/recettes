@@ -1,0 +1,65 @@
+{
+  "id": "tarte-a-la-noix-de-coco-de-sam",
+  "title": "Tarte à la noix de coco de Sam",
+  "url": "https://www.cuisineaz.com/recettes/tarte-a-la-noix-de-coco-de-sam-8421.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 45,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/566x566/2013/12/20/i8530-tarte-a-la-noix-de-coco-de-sam.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 175,
+      "unit": "",
+      "name": "noix noix de coco râpée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte lait de coco"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte crème de coco"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "noix noix de coco"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet pépite de chocolat"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Faites chauffer le lait de coco et la crème de coco.",
+    "Au premier frémissement, mettez à feux doux et ajoutez l’extrait de coco et la noix de coco râpée.",
+    "Arrêtez le feu. Vous devez obtenir une sorte de bouillie blanche ni trop épaisse, ni trop liquide.",
+    "Dans un bol, battez les œufs en omelette et ajoutez-les à la préparation.",
+    "Étalez la pâte à tarte, versez-y la préparation, ajoutez-y la moitié du sachet de pépites de chocolatet et enfournez pendant 30 min.",
+    "A la sortie, saupoudrez des dernières pépites de chocolat."
+  ],
+  "tags": [
+    "desserts",
+    "tartes",
+    "tartes aux fruits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 16
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:13Z"
+}

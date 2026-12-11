@@ -1,0 +1,47 @@
+{
+  "id": "poulet-au-coca-de-deborah",
+  "title": "Poulet au coca de Déborah",
+  "url": "https://www.cuisineaz.com/recettes/poulet-au-coca-de-deborah-8943.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 30,
+  "totalTime": 45,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "cuisses de poulet"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "feuilles coca"
+    }
+  ],
+  "steps": [
+    "Faites mariner les cuisses de poulet, les feuilles de coca et la poudre d'oignons dans une marmite d'eau, pendant 2 heures.",
+    "Préchauffez le four th.6 (180°C).",
+    "Disposez dans un plat et enfournez 30 min."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "poulet",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 16
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:46Z"
+}

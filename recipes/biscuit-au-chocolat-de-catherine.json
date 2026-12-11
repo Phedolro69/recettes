@@ -1,0 +1,65 @@
+{
+  "id": "biscuit-au-chocolat-de-catherine",
+  "title": "Biscuit au chocolat de Catherine",
+  "url": "https://www.cuisineaz.com/recettes/biscuit-au-chocolat-de-catherine-8365.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "chocolat"
+    },
+    {
+      "qty": 170,
+      "unit": "g",
+      "name": "vergeoise brune"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "jus de citron"
+    }
+  ],
+  "steps": [
+    "Cassez le chocolat en morceaux et faites-les fondre dans une casserole au bain-marie avec le beurre.",
+    "Séparez les blancs des jaunes des oeufs.",
+    "Mélangez les jaunes avec 150 g de vergeoise afin d'obtenir un mélange bien mousseux.",
+    "Ajoutez au mélange le chocolat fondu, puis introduisez la farine et mélangez bien.",
+    "Montez les blancs en neige avec le reste de vergeoise et le jus de citron et ajoutez délicatement au chocolat.",
+    "Préchauffez le four th.5 (150°C).",
+    "Beurrez un moule et mettez-y le mélange puis enfournez pendant 30 min.",
+    "Démoulez quand c'est chaud."
+  ],
+  "tags": [
+    "petit déjeuner & goûter",
+    "biscuits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:33Z"
+}

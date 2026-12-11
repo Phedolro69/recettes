@@ -1,0 +1,78 @@
+{
+  "id": "gateau-aux-noix-et-au-chocolat",
+  "title": "Gâteau aux noix et au chocolat",
+  "url": "https://www.cuisineaz.com/recettes/gateau-aux-noix-et-au-chocolat-9321.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 25,
+  "totalTime": 55,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 130,
+      "unit": "g",
+      "name": "chocolat à croquer"
+    },
+    {
+      "qty": 120,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 80,
+      "unit": "",
+      "name": "noix noix hachée"
+    },
+    {
+      "qty": 130,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 130,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "levure chimique"
+    },
+    {
+      "qty": 100,
+      "unit": "",
+      "name": "noix noix hachée"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Travaillez le beurre en mousse.",
+    "Séparez les jaunes des blancs des oeufs.",
+    "Ajoutez peu à peu le sucre et les jaunes d'oeufs au beurre.",
+    "Mélangez la farine et la levure et incorporez le mélange par petites quantités.",
+    "Cassez le chocolat en morceaux, ajoutez-les avec les noix hachées.",
+    "Battez les blancs d'oeufs en neige trés ferme et incorporez-les délicatement.",
+    "Répartissez la pâte sur la plaque beurrée, saupoudrez de noix hachées.",
+    "Enfournez pendant 25 min.",
+    "Laissez refroidir."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "gateaux au noix",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:18Z"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "tarte-au-thon-du-pacifique",
+  "title": "Tarte au thon du pacifique",
+  "url": "https://www.cuisineaz.com/recettes/tarte-au-thon-du-pacifique-9070.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 45,
+  "totalTime": 75,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2018/03/19/i137670-tarte-au-thon-du-pacifique.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 0.5,
+      "unit": "",
+      "name": "boîte tomate pelée"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "gruyère râpé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "rouleau pâte brisée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "boîte thon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "herbes de provence"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tranche tomate"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "curry"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Videz le jus et émiettez le thon.",
+    "Videz le jus de la boîte de tomates pelées et mélangez-les avec le thon.",
+    "Hachez l'oignon.",
+    "Ajoutez la créme fraîche, mélangez le jaune d'oeuf, ajoutez l'oignon, les herbes de provence, le sel, le poivre et 1 poignée de gruyére rapé.",
+    "Placez la pâte dans un moule à tarte et piquez-la avec une fourchette.",
+    "Etalez la préparation sur la pâte.",
+    "Parsemez de gruyére râpé et ajoutez quelques olives ou rondelles de tomates pour décorer."
+  ],
+  "tags": [
+    "entrées",
+    "tartes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:53Z"
+}

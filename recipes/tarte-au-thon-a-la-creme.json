@@ -1,0 +1,62 @@
+{
+  "id": "tarte-au-thon-a-la-creme",
+  "title": "Tarte au thon à la crème",
+  "url": "https://www.cuisineaz.com/recettes/tarte-au-thon-a-la-creme-8959.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": 35,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte brisée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte thon"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "sachet gruyère râpé"
+    },
+    {
+      "qty": 50,
+      "unit": "cl",
+      "name": "crème chantilly"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Etalez la pâte dans un plat à tarte.",
+    "Egouttez le thon, coupez les tomates en rondelles.",
+    "Dans un saladier, mettez le thon, les oeufs entiers, la créme, salez et poivrez.",
+    "Ajoutez le gruyére rapé, décorez avec les rondelles de tomates et enfournez pendant 25 min."
+  ],
+  "tags": [
+    "entrées",
+    "tartes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 78
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:34Z"
+}

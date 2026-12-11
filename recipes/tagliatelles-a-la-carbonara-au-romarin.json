@@ -1,0 +1,71 @@
+{
+  "id": "tagliatelles-a-la-carbonara-au-romarin",
+  "title": "Tagliatelles à la carbonara au romarin",
+  "url": "https://www.cuisineaz.com/recettes/tagliatelles-a-la-carbonara-au-romarin-3448.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "tagliatelles"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "crème fraîche à 20%"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "poitrine fumée"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "romarin"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "parmesan râpé"
+    },
+    {
+      "qty": 4,
+      "unit": "dl",
+      "name": "eau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Portez l'eau salée à ébullition avec le romarin dans un grand faitout. Retirez du feu et laissez infuser 5 min. Retirez le romarin. Faites reprendre l'ébullition, puis faites-y cuire les tagliatelles 8 à 10 min, al dente.",
+    "Coupez la poitrine fumée en lardons. Faites revenir à la poêle, laissez-les à peine dorer.",
+    "Egouttez les pâtes. Versez la créme dans le faitout. Poivrez au moulin. Faites bouillir et réduire 1 min, puis remettez les pâtes. Retirez du feu. Mélangez, ajoutez les lardons. Remuez à nouveau. Rectifiez l'assaisonnement.",
+    "Répartissez aussitôt les tagliatelles dans des assiettes chaudes. Posez au milieu de chacune un jaune d'oeuf dans une coquille. Parsemez de parmesan et laissez à chacun le soin de faire le mélange dans son assiette."
+  ],
+  "tags": [
+    "plats",
+    "pâtes carbo",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:25Z"
+}

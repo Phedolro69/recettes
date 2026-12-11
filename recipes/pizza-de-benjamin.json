@@ -1,0 +1,113 @@
+{
+  "id": "pizza-de-benjamin",
+  "title": "Pizza de Benjamin",
+  "url": "https://www.cuisineaz.com/recettes/pizza-de-benjamin-9304.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 15,
+  "totalTime": 35,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 220,
+      "unit": "g",
+      "name": "pâte à pizza"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "un peu farine"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sucre glace"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "feuille de basilic"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "origan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l sel poivre"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "tomate cerise"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "olives noires"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "poivron"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "champignon de paris"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "mozzarella"
+    },
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "emmental"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l huile d'olive"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Farinez le plan de travail et retravaillez la pâte en l'étalant bien.",
+    "Placez la pâte sur une plaque de cuisson recouverte de papier sulfurisé.",
+    "Coupez les tomates en quartiers et mixez-les avec quelques feuilles de basilic, une pincée d'origan, une pincée de sucre glace, une pincée de sel, un peu de poivre du moulin et un filet d'huile d'olive.",
+    "Etalez la sauce obtenue sur la pâte à pizza.",
+    "Emincez les poivrons tricolores, les champignons et les petits artichauts.",
+    "Coupez les tomates-cerises en 2.",
+    "Détaillez des lamelles de mozzarella et râpez l'emmental.",
+    "Garnissez la pizza des différents ingrédients pour faire une décoration rigolote.",
+    "Mettez au four pour une cuisson de 15 min environ."
+  ],
+  "tags": [
+    "pizza de benjamin",
+    "plats",
+    "pizzas",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:28Z"
+}

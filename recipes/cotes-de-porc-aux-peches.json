@@ -1,0 +1,64 @@
+{
+  "id": "cotes-de-porc-aux-peches",
+  "title": "Côtes de porc aux pêches",
+  "url": "https://www.cuisineaz.com/recettes/cotes-de-porc-aux-peches-1371.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1023x1023/2024/08/08/i199376-cotes-de-porc-aux-peches.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "côte de porc"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pêche"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "oignon"
+    },
+    {
+      "qty": 40,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "cerfeuil"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Plongez les pêches, en 2 fois, 30 secondes, dans une casserole d'eau bouillante. Passez-les sous l'eau froide, pelez-les et coupez-les en quartiers en tournant autour du noyau.",
+    "Faites chauffer le beurre dans une poêle et faites dorer les côtes de porc, à feu moyen, ajoutez les oignons et laissez mijoter à feu doux.",
+    "Ajoutez les quartiers de pêches, salez, poivrez et laissez cuire 10 min à feu trés doux.",
+    "Parsemez de cerfeuil pour servir.",
+    "Vous pouvez accompagner de pâtes fraîches."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:57Z"
+}

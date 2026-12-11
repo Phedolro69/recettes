@@ -1,0 +1,103 @@
+{
+  "id": "canard-sauvage-aux-baies-roses",
+  "title": "Canard sauvage aux baies roses",
+  "url": "https://www.cuisineaz.com/recettes/canard-sauvage-aux-baies-roses-8489.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 50,
+  "totalTime": 80,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "canard"
+    },
+    {
+      "qty": 400,
+      "unit": "g",
+      "name": "gousse d'ail"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "oignon émincé"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "carotte"
+    },
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 80,
+      "unit": "cl",
+      "name": "fond de volaille"
+    },
+    {
+      "qty": 20,
+      "unit": "g",
+      "name": "baie rose"
+    },
+    {
+      "qty": 8,
+      "unit": "cl",
+      "name": "porto"
+    },
+    {
+      "qty": 8,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": 8,
+      "unit": "cl",
+      "name": "cognac"
+    },
+    {
+      "qty": 8,
+      "unit": "cl",
+      "name": "huile d'arachide"
+    },
+    {
+      "qty": 8,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Désossez les cuisses des canards. Emincez les carottes et les oignons. Faites braiser le tout dans l'huile chaude pendant 5 min.",
+    "Hors du feu, flambez avec le cognac puis déglacez au porto et mouillez avec le fond de volaille. Remettez sur feu vif.",
+    "Coupez le reste des canards et ajoutez-les, faites revenir environ 4 min.",
+    "Baissez le feu et laissez cuire à couvert 20 min.",
+    "Pilez les baies roses.",
+    "Faites réduire le jus de cuisson jusqu'à l'obtention d'une consistance crémeuse, ajoutez la créme et les baies roses. Montez au beurre à l'aide d'un fouet, juste avant de servir.",
+    "Parallélement, épluchez le potimaron et retirez les pépins. Coupez-le en morceaux et faites-le cuire à la vapeur pendant 20 min environ. Préchauffez le four th.3 (90°C). Disposez les morceaux de potimaron sur une plaque beurrée et enfournez pendant 20 min. Passez au mixer et assaisonnez.",
+    "Faites cuire les pommes de terre à la vapeur.",
+    "Disposez les morceaux de canards et les filets émincés en 5 tranches sur les assiettes avec la purée de potimaron et les pommes de terre. Servez la sauce à part."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "canard",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:48Z"
+}

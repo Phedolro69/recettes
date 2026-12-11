@@ -1,0 +1,52 @@
+{
+  "id": "potee-de-chou-rouge-et-lard",
+  "title": "Potée de chou rouge et lard",
+  "url": "https://www.cuisineaz.com/recettes/potee-de-chou-rouge-et-lard-8812.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/664x664/2015/11/02/i90085-chou-rouge.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "chou rouge"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": 250,
+      "unit": "g",
+      "name": "lardons"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Emincez le chou rouge, épluchez et coupez les pommes en dés.",
+    "Faites revenir les lardons et les pommes dans un faitout, laissez légérement caraméliser.",
+    "Ajouter le choux rouge et laissez cuire à feu doux pendant 20 min. Salez et poivrez selon votre goût !"
+  ],
+  "tags": [
+    "plats",
+    "légumes",
+    "rapide)",
+    "recettes",
+    "hiver"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 15
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:42Z"
+}

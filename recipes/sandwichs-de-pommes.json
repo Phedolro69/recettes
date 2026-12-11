@@ -1,0 +1,67 @@
+{
+  "id": "sandwichs-de-pommes",
+  "title": "Sandwichs de pommes",
+  "url": "https://www.cuisineaz.com/recettes/sandwichs-de-pommes-1255.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/06/22/i130026-terrine-de-pommes.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": null,
+      "unit": "",
+      "name": "pomme"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "jus de citron"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "fromage de chèvre frais"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "noix"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "tomate séchée"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée poivre"
+    }
+  ],
+  "steps": [
+    "Hachez les noix, coupez finement les tomates et hachez l'ail.",
+    "Mélangez à la fourchette le chévre, les noix, les tomates, l'ail et poivrez.",
+    "Épluchez les pommes, coupez-les en tranches, citronnez-les légérement.",
+    "Serrez le mélange en sandwich entre les tranches de pommes."
+  ],
+  "tags": [
+    "sandwichs de pommes",
+    "plats",
+    "sandwich",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:31Z"
+}

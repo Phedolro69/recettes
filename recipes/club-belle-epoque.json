@@ -1,0 +1,81 @@
+{
+  "id": "club-belle-epoque",
+  "title": "Club belle époque",
+  "url": "https://www.cuisineaz.com/recettes/club-belle-epoque-706.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 10,
+  "totalTime": 30,
+  "servings": 1,
+  "image": "https://img.cuisineaz.com/1200x1200/2017/06/22/i130267-club-belle-epoque.jpeg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tranche pain de mie"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "blanc de poulet"
+    },
+    {
+      "qty": 4,
+      "unit": "feuille",
+      "name": "laitue"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "rondelles tomate"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "olive verte"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "mayonnaise"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "huile"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Pochez le blanc de poulet 5 à 6 min à l'eau bouillante salée. Égouttez et tranchez-le finement.",
+    "Faites revenir le bacon dans l'huile chaude, quelques minutes de chaque côté, égouttez.",
+    "Ciselez la salade et mélangez-la à la mayonnaise.",
+    "Toastez le pain de mie, poêlez l'oeuf dans le jus du bacon, salez, poivrez.",
+    "Garnissez 2 toasts de laitue-mayonnaise, sur l'un, disposez la tomate et le poulet, sur l'autre, le bacon et l'oeuf poêlé.",
+    "Recouvrez du troisiéme toast, avec un fort couteau coupez le club en 4 (facultatif), piquez chaque part d'une olive et accompagnez de chips."
+  ],
+  "tags": [
+    "club belle époque",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:58:29Z"
+}

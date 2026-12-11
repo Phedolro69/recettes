@@ -1,0 +1,67 @@
+{
+  "id": "biscuit-au-chocolat-et-au-gingembre",
+  "title": "Biscuit au chocolat et au gingembre",
+  "url": "https://www.cuisineaz.com/recettes/biscuit-au-chocolat-et-au-gingembre-8366.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 30,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 200,
+      "unit": "g",
+      "name": "chocolat"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 25,
+      "unit": "g",
+      "name": "cacao"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "gingembre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Cassez le chocolat en morceaux et faites-les fondre au bain marie avec le beurre.",
+    "Mélangez dans un bol, la farine, le sucre, le cacao et le gingembre, ajoutez le jaune des oeufs et mélangez. Ajoutez ce mélange au premier.",
+    "Faites une boule de pâte, entourez-la de papier d'aluminium et mettez-la dans le frigo pendant 20 min.",
+    "Détaillez des petits biscuits dans la pâte étalée et enfournez-les pendant 25 min."
+  ],
+  "tags": [
+    "petit déjeuner & goûter",
+    "biscuits",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.7,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:33Z"
+}

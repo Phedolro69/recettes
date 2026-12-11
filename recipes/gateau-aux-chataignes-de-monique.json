@@ -1,0 +1,64 @@
+{
+  "id": "gateau-aux-chataignes-de-monique",
+  "title": "Gâteau aux chataignes de Monique",
+  "url": "https://www.cuisineaz.com/recettes/gateau-aux-chataignes-de-monique-8939.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 15,
+  "totalTime": 35,
+  "servings": 8,
+  "image": "https://img.cuisineaz.com/1003x1003/2023/06/01/i194225-gateau-aux-chataignes-de-moniqu.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte marron"
+    },
+    {
+      "qty": 300,
+      "unit": "g",
+      "name": "chocolat noir pâtissier"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "sachet sachet de sucre"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "sucre en poudre"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 0.25,
+      "unit": "",
+      "name": "verre crème fleurette"
+    }
+  ],
+  "steps": [
+    "Moulinez les marrons en purée.",
+    "Faites fondre le beurre, ajoutez le sucre vanillé, le sucre en poudre et le lait ou la créme fleurette. Malaxez le tout.",
+    "Cassez le chocolat en morceaux.",
+    "Faites fondre 100 g de chocolat au bain marie et ajoutez-le à la préparation précédente.",
+    "Prendre 1 plat rond et plat de grande dimension, étalez la préparation de façon uniforme sur le plat.",
+    "Faites fondre le chocolat restant au bain marie et étalez-le sur le gâteau (glaçage).",
+    "Laissez reposer au réfrigérateur une nuit entiére aprés l'avoir recouvert d'un papier alu ou d'un film transparent."
+  ],
+  "tags": [
+    "desserts",
+    "gâteaux",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:48Z"
+}

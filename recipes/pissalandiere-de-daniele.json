@@ -1,0 +1,65 @@
+{
+  "id": "pissalandiere-de-daniele",
+  "title": "Pissalandière de Danièle",
+  "url": "https://www.cuisineaz.com/recettes/pissalandiere-de-daniele-8447.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 25,
+  "totalTime": 35,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 3,
+      "unit": "c. à soupe",
+      "name": "moutarde"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "anchois"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gruyère"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "c basilic"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.7 (210°C).",
+    "Coupez les oignons et les tomates en fines rondelles.",
+    "Etalez la pâte feuilletée, déposez-y une fine couche de moutarde, ajoutez les rondelles d'oignons, puis les rondelles de tomates, les anchois, un peu de poivre basilic, un peu de gruyére, arrosez légérement d'huile d'olive.",
+    "Enfournez pendant environ 20 min. Bon appétit !"
+  ],
+  "tags": [
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:06Z"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "creme-renversee-au-caramel-solo-italia",
+  "title": "Crème renversée au caramel Solo Italia",
+  "url": "https://www.cuisineaz.com/recettes/creme-renversee-au-caramel-solo-italia-9216.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 50,
+  "totalTime": 60,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i11073-photo-de-creme-renversee.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 90,
+      "unit": "cl",
+      "name": "lait"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "œuf"
+    },
+    {
+      "qty": 150,
+      "unit": "g",
+      "name": "sauce caramel solo italia"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "vanille"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four thermostat 5-6 (160 à 175°C).",
+    "Préparez un bain-marie dans un grand plat et enfournez-le à mi-hauteur du four.",
+    "Portez le lait à ébullition avec la gousse de vanille préalablement morcelée, fendue et grattée avec une lame de couteau pour que ses grains parfument bien le lait. Retirez la gousse.",
+    "Battez ensemble les oeufs et le sucre. Versez progressivement le lait chaud en fouettant bien.",
+    "Nappez un moule de 150 g de caramel. Répartissez-le bien sur les parois.",
+    "Versez la préparation aux oeufs sur le caramel. Faites cuire au four, au bain-marie, pendant 45 min. Vérifiez la cuisson en plongeant un couteau qui doit ressortir sec. Laissez bien refroidir et démoulez."
+  ],
+  "tags": [
+    "desserts",
+    "cremes desserts",
+    "crème caramel",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:22Z"
+}

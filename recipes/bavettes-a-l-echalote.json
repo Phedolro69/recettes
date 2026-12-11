@@ -1,0 +1,62 @@
+{
+  "id": "bavettes-a-l-echalote",
+  "title": "Bavettes à l'échalote",
+  "url": "https://www.cuisineaz.com/recettes/bavettes-a-l-echalote-8309.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 10,
+  "totalTime": 25,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "bavette"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "échalote"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "verre vin rouge"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "estragon"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Epluchez les échalotes et hachez-les finement.",
+    "Dans une poêle antiadhésive, versez les échalotes hachées puis faites-les rissoler à feu doux.",
+    "Dés qu'elles commencent a prendre couleur, versez le vin rouge et le vinaigre.",
+    "Faites réduire a feu doux.",
+    "Faites cuire les bavettes au gril antiadhésif bien chaud 3 à 4 min de chaque côté.",
+    "Passez-les tour à tour dans la poêle des échalotes.",
+    "Disposez-les sur les assiettes, nappez de sauce puis servez."
+  ],
+  "tags": [
+    "bavettes à l'échalote",
+    "plats",
+    "viandes",
+    "viande rouge",
+    "boeuf",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.6,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:53Z"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "biscuits-sales-aux-rice-krispies",
+  "title": "Biscuits salés aux \"Rice Krispies\"",
+  "url": "https://www.cuisineaz.com/recettes/biscuits-sales-aux-rice-krispies-8621.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 15,
+  "totalTime": 30,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2014/08/21/i96623-rice-krispies.jpg",
+  "category": "entrée",
+  "ingredients": [
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre ramolli"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "farine"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "parmesan"
+    },
+    {
+      "qty": 30,
+      "unit": "",
+      "name": "tasse rice krispies"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "tabasco"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Mélangez tous les ingrédients jusqu'à l'obtention d'une pâte compacte. Prélevez des petits bouts de pâte de la taille d'une cerise, roulez dans la main, déposez et aplatissez délicatement sur une plaque de cuisson légérement beurrée (30 à 40 biscuits de 3 cm de diamétre).",
+    "Faites cuire 10 à 15 min à mi-hauteur en surveillant, les biscuits doivent être blonds.",
+    "Laissez refroidir 30 min."
+  ],
+  "tags": [
+    "apéritif",
+    "biscuits apéritif",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 20
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:00Z"
+}

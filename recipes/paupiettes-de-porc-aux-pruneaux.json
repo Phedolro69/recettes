@@ -1,0 +1,100 @@
+{
+  "id": "paupiettes-de-porc-aux-pruneaux",
+  "title": "Paupiettes de porc aux pruneaux",
+  "url": "https://www.cuisineaz.com/recettes/paupiettes-de-porc-aux-pruneaux-445.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 30,
+  "cookTime": 75,
+  "totalTime": 105,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/357x357/2013/12/20/i14546-photo-de-paupiettes-de-porc-aux-pruneaux.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "c porc"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "pruneau"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "carotte"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "tranche gruyère"
+    },
+    {
+      "qty": 30,
+      "unit": "",
+      "name": "beurre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "farine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "oignon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "ail"
+    },
+    {
+      "qty": 10,
+      "unit": "cl",
+      "name": "eau"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet garni"
+    },
+    {
+      "qty": 10,
+      "unit": "",
+      "name": "c vin blanc"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Déposez sur chaque grillade de porc : 1 tranche de gruyére, 2 pruneaux, une tranche de gruyére, du sel et du poivre.",
+    "Roulez-les en paupiettes, ficelez-les et farinez-les.",
+    "Faites dorer ces paupiettes dans le beurre.",
+    "Emincez l'oignon, coupez la carottes en rondelles et hachez l'ail.",
+    "Ajoutez-les, ainsi que la farine, les tomates pelées, le bouquet garni, le vin, l’eau, salez et poivrez.",
+    "Couvrez et laissez mijoter 1 heure."
+  ],
+  "tags": [
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:44Z"
+}

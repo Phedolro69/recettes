@@ -1,0 +1,71 @@
+{
+  "id": "pommes-de-terre-fines-a-l-italienne",
+  "title": "Pommes de terre fines à l'italienne",
+  "url": "https://www.cuisineaz.com/recettes/pommes-de-terre-fines-a-l-italienne-3431.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "pomme de terre"
+    },
+    {
+      "qty": 50,
+      "unit": "",
+      "name": "morceau parmesan"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "zestes de citron"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "ciboulette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "bouquet basilic"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "brin de ciboulette"
+    }
+  ],
+  "steps": [
+    "Epluchez les pommes de terre. Tranchez-les au robot pour obtenir les rondelles les plus fines possible. Plongez-les dans une casserole d'eau froide salée et cuisez 10 min à partir de l'ébullition.",
+    "Egouttez et disposez les tranches de pommes de terre sur les assiettes.",
+    "Salez et poivrez. Arrosez d'un filet d'huile d'olive, saupoudrez de ciboulette ciselée et du zeste de citron. A l'aide d'un économe, parsemez de copeaux de parmesan.",
+    "Décorez d'un bouquet de basilic et de brins de ciboulette. Servez frais."
+  ],
+  "tags": [
+    "plats",
+    "pommes de terre",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:57Z"
+}

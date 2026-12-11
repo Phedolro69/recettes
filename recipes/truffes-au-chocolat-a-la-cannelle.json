@@ -1,0 +1,67 @@
+{
+  "id": "truffes-au-chocolat-a-la-cannelle",
+  "title": "Truffes au chocolat à la cannelle",
+  "url": "https://www.cuisineaz.com/recettes/truffes-au-chocolat-a-la-cannelle-8520.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 3,
+  "totalTime": 18,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/1200x1200/2015/10/18/i791-truffes-au-chocolat-a-la-cannelle.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 50,
+      "unit": "g",
+      "name": "cacao amer"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "chocolat"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "jaune d'œuf"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "beurre"
+    },
+    {
+      "qty": 0.5,
+      "unit": "dl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "cannelle en poudre"
+    }
+  ],
+  "steps": [
+    "Cassez le chocolat en morceaux.",
+    "Faites-le fondre au micro-onde 3 min en position \"décongélation\".",
+    "Quand il est fondu, ajoutez-y les jaunes d'oeufs et le beurre (mou, mais non fondu).",
+    "Remuez vigoureusement.",
+    "Ajoutez ensuite la crème fraîche, le sucre glace et le cacao.",
+    "Mettez la pâte 1 heure au réfrigérateur pour qu'elle soit bien ferme.",
+    "Pour former facilement les truffes, faites tomber une à une, des boulettes de pâte au chocolat (formées avec deux petites cuillères), dans un verre contenant de la cannelle en poudre.",
+    "Tournez le verre pour bien enrober la truffe de cannelle et déposez-la délicatement dans une caissette en papier.",
+    "Remettez au frais avant de servir.",
+    "Ces truffes se gardent 4 à 5 jours maximum."
+  ],
+  "tags": [
+    "desserts",
+    "rapide)",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 12
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:37Z"
+}

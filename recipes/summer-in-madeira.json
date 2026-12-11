@@ -1,0 +1,49 @@
+{
+  "id": "summer-in-madeira",
+  "title": "Summer in madeira",
+  "url": "https://www.cuisineaz.com/recettes/summer-in-madeira-2672.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 5,
+  "cookTime": null,
+  "totalTime": 5,
+  "servings": 1,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 3,
+      "unit": "cl",
+      "name": "liqueur d'abricot"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "cognac"
+    },
+    {
+      "qty": 1,
+      "unit": "cl",
+      "name": "grenadine"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "champagne"
+    }
+  ],
+  "steps": [
+    "Mélangez la liqueur d'abricots, le cognac et la grenadine.",
+    "Servez le champagne et ajoutez le mélange précédent. Mélangez."
+  ],
+  "tags": [
+    "summer in madeira",
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:05Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "tarte-au-thon-de-valerie",
+  "title": "Tarte au thon de Valérie",
+  "url": "https://www.cuisineaz.com/recettes/tarte-au-thon-de-valerie-8322.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 40,
+  "totalTime": 50,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pâte feuilletée"
+    },
+    {
+      "qty": 3,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "boîte thon"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pot crème fraîche"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "gruyère râpé"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "moutarde"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "poivre"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.6 (180°C).",
+    "Disposez la pâte dans un moule, piquez-la avec une fourchette. Etalez la moutarde sur tout le fond.",
+    "Pressez le thon pour extraire le jus et émiettez-le sur la moutarde.",
+    "Coupez les tomates en fines rondelles et disposez-les sur le thon. Poivrez et étalez la créme fraîche et un peu de gruyére. Enfournez pendant 40 min."
+  ],
+  "tags": [
+    "entrées",
+    "tartes salées",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:49Z"
+}

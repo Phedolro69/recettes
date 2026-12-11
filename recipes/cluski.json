@@ -1,0 +1,51 @@
+{
+  "id": "cluski",
+  "title": "Cluski",
+  "url": "https://www.cuisineaz.com/recettes/cluski-9366.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 20,
+  "cookTime": 80,
+  "totalTime": 100,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "c pomme de terre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "eau"
+    }
+  ],
+  "steps": [
+    "Rapez la moitié des pommes de terre.",
+    "Ecrasez l'autre moitié et faites-les cuire comme pour en faire une purée, salez.",
+    "Dans un saladier, mélangez les pommes de terre rapées et la purée et faites-en une pâte bien lisse.",
+    "Faites des grosses boules de pâtes bien fermes.",
+    "Faites bouillir une grande marmite d'eau et lorsque elle est bien à ébulition, plongez-y les boules.",
+    "Laissez cuire 1 heure jusqu'à ce que les pommes de terre change de couleur. Elle doivent être collantes.",
+    "Sortez-les de l'eau et servez-les avec des carbonades et leur sauces, une viande rouge, sauce lapin ou une viande au choix mais saucée."
+  ],
+  "tags": [
+    "cluski",
+    "plats",
+    "pommes de terre",
+    "recette cluski",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.1,
+    "count": 14
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:32Z"
+}

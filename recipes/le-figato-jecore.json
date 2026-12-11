@@ -1,0 +1,61 @@
+{
+  "id": "le-figato-jecore",
+  "title": "Le Figato Jecore",
+  "url": "https://www.cuisineaz.com/recettes/le-figato-jecore-8905.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i6400-photo-de-figato-jecore.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 18,
+      "unit": "",
+      "name": "tranche foie gras de canard"
+    },
+    {
+      "qty": 18,
+      "unit": "",
+      "name": "figues fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "gelée"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "fleur de sel"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "baie rose concassée"
+    }
+  ],
+  "steps": [
+    "Laver les figues et coupez-les en 2 dans le sens de la hauteur. Réservez au frais.",
+    "Coupez la gelée en petits dés égaux et réservez-la au réfrigérateur.",
+    "Sur une assiette individuelle, réalisez un lit doré avec les dés de gelée et disposez dessus 3 tranches de Foie Gras entier. Parsemez de fleur de sel et de baies roses concassées.",
+    "Placez autour les quartiers de figues fraîches.",
+    "Vous pouvez également ajouter d'autres fruits d'automne (raisins blancs et noirs, poires et pommes).",
+    "Servez avec un pain aux noix ou aux raisins et avec un vin blanc liquoreux."
+  ],
+  "tags": [
+    "le figato jecore",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "canard",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.3,
+    "count": 28
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:00:02Z"
+}

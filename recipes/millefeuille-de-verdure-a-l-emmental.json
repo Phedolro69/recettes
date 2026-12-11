@@ -1,0 +1,72 @@
+{
+  "id": "millefeuille-de-verdure-a-l-emmental",
+  "title": "Millefeuille de verdure à l'emmental",
+  "url": "https://www.cuisineaz.com/recettes/millefeuille-de-verdure-a-l-emmental-9346.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/192x192/2013/12/20/i22141-photo-de-mille-feuille.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "tranche viande des grisons"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "tranche emmental"
+    },
+    {
+      "qty": 8,
+      "unit": "",
+      "name": "tomate confite"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "roquette"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à soupe",
+      "name": "vinaigre"
+    },
+    {
+      "qty": 4,
+      "unit": "c. à soupe",
+      "name": "huile de noix"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "moutarde de meaux"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "l sel poivre"
+    }
+  ],
+  "steps": [
+    "Coupez les tomates confites en fins quartiers.",
+    "Epluchez et lavez la roquette puis assaisonnez-la en mélangeant les ingrédients.",
+    "Répartissez les quartiers de tomates sur 4 assiettes, puis, posez 1 tranche d’emmental en forme de dôme.",
+    "Recouvrez avec 2 tranches de viande des grisons (ou Bresi), terminez par une tranche d’emmental.",
+    "Parsemez de feuilles de roquette.",
+    "Servez trés frais."
+  ],
+  "tags": [
+    "desserts",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:55:47Z"
+}

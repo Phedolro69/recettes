@@ -1,0 +1,51 @@
+{
+  "id": "meringues-de-noel-bicolores",
+  "title": "Meringues de Noël bicolores",
+  "url": "https://www.cuisineaz.com/recettes/meringues-de-noel-bicolores-9300.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": 20,
+  "totalTime": 35,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1200x1200/2015/10/18/i90087-meringues-de-noel-bicolores.jpg",
+  "category": "dessert",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "blanc d'œuf"
+    },
+    {
+      "qty": 125,
+      "unit": "g",
+      "name": "sucre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "colorant alimentaire"
+    }
+  ],
+  "steps": [
+    "Préchauffez le four th.4 (110°C).",
+    "Mettez les blancs d'oeufs dans un saladier, faites-les monter en neige en saupoudrant au fur et à mesure le sucre.",
+    "Divisez la préparation dans deux bols.",
+    "Dans l'un, ajoutez quelques gouttes de colorant rouge. Dans l'autre, quelques gouttes de colorant vert.",
+    "Mélangez soigneusement les deux préparations.",
+    "Formez des boules avec les préparations sur une plaque de four recouverte de papier cuisson.",
+    "Enfournez jusqu'au durcissement des meringues.",
+    "Laissez reposer 15 minutes à la sortie du four.",
+    "Dégustez."
+  ],
+  "tags": [
+    "desserts",
+    "rapide)",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:56:36Z"
+}

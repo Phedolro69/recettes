@@ -1,0 +1,53 @@
+{
+  "id": "petits-pains-au-chevre",
+  "title": "Petits pains au chèvre",
+  "url": "https://www.cuisineaz.com/recettes/petits-pains-au-chevre-8504.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 4,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 4,
+      "unit": "",
+      "name": "pain"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tranche jambon cru"
+    },
+    {
+      "qty": 2,
+      "unit": "c. à soupe",
+      "name": "fromage"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "tomate"
+    }
+  ],
+  "steps": [
+    "Ouvrez les pains au lait en 2.",
+    "Disposez sur chacun 1/2 tranche de jambon, 2 ou 3 rondelles de tomates et 1/2 fromage de chévre en dés.",
+    "Refermez les pains et enfournez en position gril pendant 10 min. Servez avec une salade verte."
+  ],
+  "tags": [
+    "petits pains au chèvre",
+    "plats",
+    "viandes",
+    "viande blanche",
+    "porc",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:02:44Z"
+}

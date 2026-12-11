@@ -1,0 +1,77 @@
+{
+  "id": "fougasses-a-la-coppa-et-a-la-mozzarella",
+  "title": "Fougasses à la coppa et à la mozzarella",
+  "url": "https://www.cuisineaz.com/recettes/fougasses-a-la-coppa-et-a-la-mozzarella-1229.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 15,
+  "cookTime": null,
+  "totalTime": 15,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 6,
+      "unit": "",
+      "name": "gousse d'ail"
+    },
+    {
+      "qty": 12,
+      "unit": "",
+      "name": "tranche coppa"
+    },
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "mozzarella"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "botte basilic"
+    },
+    {
+      "qty": 100,
+      "unit": "g",
+      "name": "roquette"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "tomate"
+    },
+    {
+      "qty": 80,
+      "unit": "g",
+      "name": "parmesan râpé"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "filet huile d'olive"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "pincée sel, poivre"
+    }
+  ],
+  "steps": [
+    "Découpez la mozzarella et les tomates en morceaux, salez, poivrez.",
+    "Ajoutez 3 c. à soupe d'huile d'olive et le parmesan.",
+    "Coupez les fougasses en 2. Badigeonnez-les d'huile d'olive.",
+    "Garnissez les fougasses avec 2 tranches de coppa, quelques feuilles de roquette, le mélange tomates-mozzarella, le parmesan, le basilic, salez et poivrez."
+  ],
+  "tags": [
+    "bases",
+    "bases de pâtes",
+    "pâte à pain",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.9,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:57:18Z"
+}

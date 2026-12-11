@@ -1,0 +1,56 @@
+{
+  "id": "spaguettis-au-rocquefort",
+  "title": "Spaguettis au rocquefort",
+  "url": "https://www.cuisineaz.com/recettes/spaguettis-au-rocquefort-8314.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": 10,
+  "totalTime": 20,
+  "servings": 2,
+  "image": "https://img.cuisineaz.com/400x300/default/default.jpg",
+  "category": "plat",
+  "ingredients": [
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "paquet gousse d'ail"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "or"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "noix beurre"
+    },
+    {
+      "qty": 20,
+      "unit": "cl",
+      "name": "crème fraîche"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Faites cuire vos spaguettis et égouttez-les.",
+    "Faites fondre le beurre dans une poêle, ajoutez la créme fraîche.",
+    "Emiettez le roquefort avec une fourchette et ajoutez-le à la créme fraîche.",
+    "Ajoutez les spaguettis dans la poêle, mélangez, salez et poivrez.",
+    "Dégustez !!!"
+  ],
+  "tags": [
+    "plats",
+    "recettes"
+  ],
+  "rating": {
+    "value": 5.0,
+    "count": 11
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T09:03:52Z"
+}

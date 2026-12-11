@@ -1,0 +1,62 @@
+{
+  "id": "salade-au-fenouil",
+  "title": "Salade au fenouil",
+  "url": "https://www.cuisineaz.com/recettes/salade-au-fenouil-9045.aspx",
+  "source": "cuisineaz.com",
+  "prepTime": 10,
+  "cookTime": null,
+  "totalTime": 10,
+  "servings": 6,
+  "image": "https://img.cuisineaz.com/1125x1125/2016/04/28/i30888-salade-au-fenouil.jpg",
+  "category": "salade",
+  "ingredients": [
+    {
+      "qty": 2,
+      "unit": "",
+      "name": "fenouil"
+    },
+    {
+      "qty": 1,
+      "unit": "",
+      "name": "orange"
+    },
+    {
+      "qty": 1,
+      "unit": "c. à café",
+      "name": "moutarde à l'ancienne"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "huile d'olive"
+    },
+    {
+      "qty": 5,
+      "unit": "cl",
+      "name": "vinaigre de cidre"
+    },
+    {
+      "qty": null,
+      "unit": "",
+      "name": "sel poivre"
+    }
+  ],
+  "steps": [
+    "Nettoyez les fenouils et retirez les parties vertes. Emincez-les le plus finement possible dans un saladier.",
+    "Coupez en deux l’orange et pressez-la afin de récupérer son jus.",
+    "Préparez la vinaigrette en mélangeant le vinaigre de cidre, la moutarde à l’ancienne, le jus d'orange et l'huile d’olive dans un bol. Salez et poivrez à votre goût puis remuez bien.",
+    "Versez la vinaigrette sur le fenouil émincé dans le saladier puis mélangez bien. Filmez le saladier avec du film alimentaire et placez la salade de fenouil à l’orange au frais pendant 2 heures minimum avant la dégustation."
+  ],
+  "tags": [
+    "salade au fenouil",
+    "plats",
+    "salades",
+    "recettes"
+  ],
+  "rating": {
+    "value": 4.8,
+    "count": 13
+  },
+  "comments": [],
+  "addedAt": "2026-12-11T08:59:00Z"
+}
